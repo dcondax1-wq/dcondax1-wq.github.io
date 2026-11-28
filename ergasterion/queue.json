@@ -190,21 +190,49 @@
   ]
  },
  "writeups": {
-  "count": 302,
+  "count": 306,
   "latest": [
    {
     "date": "2026-11-28",
     "title": "Setup grades A+/A/B/C + conviction sizing for LIT, ATLAS, BLITZ (POSEIDON not gradable)",
     "status": "rejected",
-    "summary": "A grade from 16 entry facts fitted on 2026 Jan-Jun ranks Jan-Jun trades but flips (LIT) or fades (ATLAS, BLITZ) on Jul-Oct and 2021-25.",
+    "summary": "For you: the grade only works on the months it was fitted on, so betting bigger on 'good' setups is betting bigger on noise; keep today's size.",
     "file": "research/writeups/setup-grades-2026-11-28.md"
    },
    {
     "date": "2026-11-28",
-    "title": "First payout, account by account (2026-11-28, day-payoutready)",
-    "status": "",
-    "summary": "",
+    "title": "First payout, account by account: what MFFU needs, how far away, and when",
+    "status": "finding",
+    "summary": "ATLAS 25K funded needs $1,350 profit for its first payout and has $401, so $949 to go: about Dec 28 at $50 a session, the full $1,000 ask about Jan 19.",
     "file": "research/writeups/payout-ready-2026-11-28.md"
+   },
+   {
+    "date": "2026-11-28",
+    "title": "NQ order flow lane A: full-year out-of-sample check (did not run)",
+    "status": "pending",
+    "summary": "The year of new tick days never reached the cloud (the PC answered neither ask), so lane A has no out-of-sample score yet; the in-sample rerun is +$2,931 at 1 micro over 43 days, and under the $50-a-trade cap only 16 of…",
+    "file": "research/writeups/orderflow-oos-2026-11-28.md"
+   },
+   {
+    "date": "2026-11-28",
+    "title": "All strategies on our 4 accounts: fastest first payout (LIT + ATLAS + BLITZ mixes)",
+    "status": "promising",
+    "summary": "For you: the funded ATLAS 25K can pay in December (median Dec 29 in a Jan-Jun-like market); the 3 evals must pass first, so their first payout is late Jan to mid-Mar, and in a 2021-25-like market every mix loses.",
+    "file": "research/writeups/allstrats-2026-11-28.md"
+   },
+   {
+    "date": "2026-11-27",
+    "title": "NQ order flow v5: eight families ranked after adversarial review",
+    "status": "rejected",
+    "summary": "None of 8 order-flow families has a YES after review; only lane A's own idea (fade a known level when the bar is absorbed) works: 63 trades, +$2,648 at 1 micro, +0.30R.",
+    "file": "research/writeups/orderflow-v5-2026-11-27.md"
+   },
+   {
+    "date": "2026-11-27",
+    "title": "NQ order flow lane A: the Monday previous-day fix",
+    "status": "finding",
+    "summary": "After fixing the Monday bug (7 of 9 Mondays had no prior-day high/low), lane A's first-of-day book over 43 trading days at 1 micro is +$2,931 (51% won, max DD $542), down from +$3,223 before the fix; the later-in-day tr…",
+    "file": "research/writeups/orderflow-monfix-2026-11-27.md"
    },
    {
     "date": "2026-11-27",
@@ -212,6 +240,13 @@
     "status": "",
     "summary": "",
     "file": "research/writeups/ofexec-2026-11-27.md"
+   },
+   {
+    "date": "2026-11-27",
+    "title": "Missed-money audit: every bot lane on every account, Oct 19 - Nov 27 2026",
+    "status": "finding",
+    "summary": "WATCH (bugs found and fixed on a branch, landing pending).",
+    "file": "research/writeups/money-audit-2026-11-27.md"
    },
    {
     "date": "2026-11-27",
@@ -224,14 +259,14 @@
     "date": "2026-11-27",
     "title": "LIT wide-stop setups on MES (2026-11-27 night) - 3 pre-registered variants, all REJECTED; the wide setups los…",
     "status": "rejected",
-    "summary": "Lead idea - LIT is starved in high ATR because a stop above ~89 pts sizes to 0 MNQ, so route those skipped NQ setups to MES (5 $ per ES point, ~0.68 of an MNQ's risk) sized to the same $ risk.",
+    "summary": "Taking LIT's too-wide setups on MES instead of skipping them loses money: those setups net -$447 (Jan-Jun) and -$810 (Jul-Nov), and in the slow weeks the idea made -$1,344 vs -$858 live.",
     "file": "research/writeups/lit-mes-2026-11-27.md"
    },
    {
     "date": "2026-11-27",
     "title": "LIT drought Oct 15 - Nov 26 2026 (why 7 trades) + wider stop caps",
     "status": "rejected",
-    "summary": "Four pre-registered wider caps rejected (H1 and Jul-Oct not both better, Holm p 1.0, all worse in the drought).",
+    "summary": "Widening LIT's stop cap would have lost more: in the slow weeks Oct 15-Nov 26 live LIT made -$858, the wider caps -$1,637 to -$1,938, and the best Jan-Jun gain was +$191 (noise) against $34,261.",
     "file": "research/writeups/lit-drought-2026-11-27.md"
    },
    {
@@ -240,41 +275,6 @@
     "status": "",
     "summary": "",
     "file": "research/writeups/lanea-proof-2026-11-27.md"
-   },
-   {
-    "date": "2026-11-27",
-    "title": "BLITZ more tests (2026-11-27 night) - 12 pre-registered variants + 1 combination; 0 picked on Jan-Jun, nothin…",
-    "status": "rejected",
-    "summary": "Owner - \"BLITZ, I want more tests\". 12 single changes to today's BLITZ (fewer trades a day, loss-streak pause, time cutoffs, morning / afternoon only, daily-trend filter, VIX filter, stop cap, tighter / wider stop, 2R t…",
-    "file": "research/writeups/blitz-more-2026-11-27.md"
-   },
-   {
-    "date": "2026-11-26",
-    "title": "Is there a trustworthy \"market is 2026-like\" switch? (big-regime2026, 2026-11-26)",
-    "status": "finding",
-    "summary": "The joint test fails. No rule keeps ≥ 80% of 2026 Jan-Jun money for BOTH streams (ATLAS and the Asia trades) while helping the old years.",
-    "file": "research/writeups/regime2026-2026-11-26.md"
-   },
-   {
-    "date": "2026-11-26",
-    "title": "Payout engine + 12-month request policy - ask for the full max each time; when you ask moves $25 a year, the…",
-    "status": "research",
-    "summary": "",
-    "file": "research/writeups/payout-year-2026-11-26.md"
-   },
-   {
-    "date": "2026-11-26",
-    "title": "News-day playbook: is there money in CPI / NFP / PPI / FOMC days? (2026-11-26)",
-    "status": "",
-    "summary": "",
-    "file": "research/writeups/news-playbook-2026-11-26.md"
-   },
-   {
-    "date": "2026-11-26",
-    "title": "LIT's Asia slot at real Asia costs (big-litasia, 2026-11-26)",
-    "status": "finding",
-    "summary": "At Zlarior's own size, the 2026 Jan-Jun gain is gone at 2 ticks (+$87) and negative at 4. - On the eval path it passes 2-week evals more often in both halves, with no extra fails: one extra winner per week helps \"one wi…",
-    "file": "research/writeups/litasia-2026-11-26.md"
    }
   ]
  },
@@ -283,25 +283,31 @@
    "date": "2026-11-28",
    "title": "Setup grades A+/A/B/C + conviction sizing for LIT, ATLAS, BLITZ (POSEIDON not gradable)",
    "file": "research/writeups/setup-grades-2026-11-28.md",
-   "summary": "A grade from 16 entry facts fitted on 2026 Jan-Jun ranks Jan-Jun trades but flips (LIT) or fades (ATLAS, BLITZ) on Jul-Oct and 2021-25."
+   "summary": "For you: the grade only works on the months it was fitted on, so betting bigger on 'good' setups is betting bigger on noise; keep today's size."
+  },
+  {
+   "date": "2026-11-27",
+   "title": "NQ order flow v5: eight families ranked after adversarial review",
+   "file": "research/writeups/orderflow-v5-2026-11-27.md",
+   "summary": "None of 8 order-flow families has a YES after review; only lane A's own idea (fade a known level when the bar is absorbed) works: 63 trades, +$2,648 at 1 micro, +0.30R."
   },
   {
    "date": "2026-11-27",
    "title": "LIT wide-stop setups on MES (2026-11-27 night) - 3 pre-registered variants, all REJECTED; the wide setups los…",
    "file": "research/writeups/lit-mes-2026-11-27.md",
-   "summary": "Lead idea - LIT is starved in high ATR because a stop above ~89 pts sizes to 0 MNQ, so route those skipped NQ setups to MES (5 $ per ES point, ~0.68 of an MNQ's risk) sized to the same $ risk."
+   "summary": "Taking LIT's too-wide setups on MES instead of skipping them loses money: those setups net -$447 (Jan-Jun) and -$810 (Jul-Nov), and in the slow weeks the idea made -$1,344 vs -$858 live."
   },
   {
    "date": "2026-11-27",
    "title": "LIT drought Oct 15 - Nov 26 2026 (why 7 trades) + wider stop caps",
    "file": "research/writeups/lit-drought-2026-11-27.md",
-   "summary": "Four pre-registered wider caps rejected (H1 and Jul-Oct not both better, Holm p 1.0, all worse in the drought)."
+   "summary": "Widening LIT's stop cap would have lost more: in the slow weeks Oct 15-Nov 26 live LIT made -$858, the wider caps -$1,637 to -$1,938, and the best Jan-Jun gain was +$191 (noise) against $34,261."
   },
   {
    "date": "2026-11-27",
    "title": "BLITZ more tests (2026-11-27 night) - 12 pre-registered variants + 1 combination; 0 picked on Jan-Jun, nothin…",
    "file": "research/writeups/blitz-more-2026-11-27.md",
-   "summary": "Owner - \"BLITZ, I want more tests\". 12 single changes to today's BLITZ (fewer trades a day, loss-streak pause, time cutoffs, morning / afternoon only, daily-trend filter, VIX filter, stop cap, tighter / wider stop, 2R t…"
+   "summary": "NO (BLITZ stays paper). 0 of 12 changes beat today's BLITZ on Jan-Jun ($912 a month); the best 2021-25 figure ($160 a month vs $89) gives up 2026 money and is not significant (Holm p 1.0)."
   },
   {
    "date": "2026-11-24",
@@ -344,12 +350,6 @@
    "title": "Thanksgiving week, roll weeks, Dec 15 - Jan 5 and FOMC days for LIT and ATLAS - sit out / half size beats tra…",
    "file": "research/writeups/holidays-2026-11-21.md",
    "summary": "LIT roll window and holiday-thin days were already rejected (S2 edge 2026-11-15) - shown only."
-  },
-  {
-   "date": "2026-11-21",
-   "title": "edge2 - 10 new pre-registered ideas for more NQ money (4 ATLAS entry types, 6 new stand-alone NQ setups); 0 p…",
-   "file": "research/writeups/edge2-2026-11-21.md",
-   "summary": "A - ATLAS entries on the live units with atlas_edge's own gate G (6 and 10 ticks arrival, B60 and B40, funded 25K from today, 1,000 paths) - deep limits 8 / 16 ticks better for 15 min fill only 38-45% and miss $22-39k o…"
   }
  ],
  "rejected_ref": [
@@ -372,9 +372,51 @@
   {
    "d": "2026-11-28",
    "who": "atlas",
-   "text": "A grade from 16 entry facts fitted on 2026 Jan-Jun ranks Jan-Jun trades but flips (LIT) or fades (ATLAS, BLITZ) on Jul-Oct and 2021-25.",
+   "text": "For you: the grade only works on the months it was fitted on, so betting bigger on 'good' setups is betting bigger on noise; keep today's size.",
    "src": "research/writeups/setup-grades-2026-11-28.md",
    "kind": "rejected"
+  },
+  {
+   "d": "2026-11-28",
+   "who": "dev",
+   "text": "ATLAS 25K funded needs $1,350 profit for its first payout and has $401, so $949 to go: about Dec 28 at $50 a session, the full $1,000 ask about Jan 19.",
+   "src": "research/writeups/payout-ready-2026-11-28.md",
+   "kind": "finding"
+  },
+  {
+   "d": "2026-11-28",
+   "who": "dev",
+   "text": "The year of new tick days never reached the cloud (the PC answered neither ask), so lane A has no out-of-sample score yet; the in-sample rerun is +$2,931 at 1 micro over 43 days, and under the $50-a-trade cap only 16 of…",
+   "src": "research/writeups/orderflow-oos-2026-11-28.md",
+   "kind": "pending"
+  },
+  {
+   "d": "2026-11-28",
+   "who": "atlas",
+   "text": "For you: the funded ATLAS 25K can pay in December (median Dec 29 in a Jan-Jun-like market); the 3 evals must pass first, so their first payout is late Jan to mid-Mar, and in a 2021-25-like market every mix loses.",
+   "src": "research/writeups/allstrats-2026-11-28.md",
+   "kind": "promising"
+  },
+  {
+   "d": "2026-11-27",
+   "who": "dev",
+   "text": "None of 8 order-flow families has a YES after review; only lane A's own idea (fade a known level when the bar is absorbed) works: 63 trades, +$2,648 at 1 micro, +0.30R.",
+   "src": "research/writeups/orderflow-v5-2026-11-27.md",
+   "kind": "rejected"
+  },
+  {
+   "d": "2026-11-27",
+   "who": "dev",
+   "text": "After fixing the Monday bug (7 of 9 Mondays had no prior-day high/low), lane A's first-of-day book over 43 trading days at 1 micro is +$2,931 (51% won, max DD $542), down from +$3,223 before the fix; the later-in-day tr…",
+   "src": "research/writeups/orderflow-monfix-2026-11-27.md",
+   "kind": "finding"
+  },
+  {
+   "d": "2026-11-27",
+   "who": "chrysos",
+   "text": "WATCH (bugs found and fixed on a branch, landing pending).",
+   "src": "research/writeups/money-audit-2026-11-27.md",
+   "kind": "finding"
   },
   {
    "d": "2026-11-27",
@@ -386,21 +428,21 @@
   {
    "d": "2026-11-27",
    "who": "lit",
-   "text": "Lead idea - LIT is starved in high ATR because a stop above ~89 pts sizes to 0 MNQ, so route those skipped NQ setups to MES (5 $ per ES point, ~0.68 of an MNQ's risk) sized to the same $ risk.",
+   "text": "Taking LIT's too-wide setups on MES instead of skipping them loses money: those setups net -$447 (Jan-Jun) and -$810 (Jul-Nov), and in the slow weeks the idea made -$1,344 vs -$858 live.",
    "src": "research/writeups/lit-mes-2026-11-27.md",
    "kind": "rejected"
   },
   {
    "d": "2026-11-27",
    "who": "lit",
-   "text": "Four pre-registered wider caps rejected (H1 and Jul-Oct not both better, Holm p 1.0, all worse in the drought).",
+   "text": "Widening LIT's stop cap would have lost more: in the slow weeks Oct 15-Nov 26 live LIT made -$858, the wider caps -$1,637 to -$1,938, and the best Jan-Jun gain was +$191 (noise) against $34,261.",
    "src": "research/writeups/lit-drought-2026-11-27.md",
    "kind": "rejected"
   },
   {
    "d": "2026-11-27",
    "who": "blitz",
-   "text": "Owner - \"BLITZ, I want more tests\". 12 single changes to today's BLITZ (fewer trades a day, loss-streak pause, time cutoffs, morning / afternoon only, daily-trend filter, VIX filter, stop cap, tighter / wider stop, 2R t…",
+   "text": "NO (BLITZ stays paper). 0 of 12 changes beat today's BLITZ on Jan-Jun ($912 a month); the best 2021-25 figure ($160 a month vs $89) gives up 2026 money and is not significant (Holm p 1.0).",
    "src": "research/writeups/blitz-more-2026-11-27.md",
    "kind": "rejected"
   },
@@ -816,51 +858,43 @@
    "text": "Owner 17:35 ET \"what's our best way to get clients if cold calling is illegal? plan everything out\".",
    "src": "research/writeups/client-plan-2026-11-20.md",
    "kind": "plan"
-  },
-  {
-   "d": "2026-11-20",
-   "who": "atlas",
-   "text": "The owner's keep-trading YES is right (the old $100 stop loses 20.3 / 23.5%).",
-   "src": "research/writeups/atlas-risk-real-fills-2026-11-20.md",
-   "kind": "finding"
-  },
-  {
-   "d": "2026-11-20",
-   "who": "atlas",
-   "text": "ATLAS enters with a MARKET order at the 5m open right after its signal bar closes; the order leaves 3-5 s after the open.",
-   "src": "research/writeups/atlas-fills-2026-11-20.md",
-   "kind": "finding"
-  },
-  {
-   "d": "2026-11-20",
-   "who": "atlas",
-   "text": "Holds on a second set of random paths; neighbours (1 and 3 losses) behave monotonically.",
-   "src": "research/writeups/atlas-edge-2026-11-20.md",
-   "kind": "one"
-  },
-  {
-   "d": "2026-11-19",
-   "who": "dev",
-   "text": "After reading the rejected list (ORBs, gap fades, every VWAP / band / RSI / turtle-soup fade, level sweep-reclaims in all 9 windows, the lunch squeeze / value-area / 80% rule / London fade, the famous published edges, d…",
-   "src": "research/writeups/third-strategy-2026-11-18.md",
-   "kind": "rejected"
-  },
-  {
-   "d": "2026-11-19",
-   "who": "atlas",
-   "text": "Same headline within Monte Carlo noise (Jul-Oct Zlarior alone $736 vs study $714, Zlarior + ATLAS $1,305 vs $1,286, gap +$569 vs +$572).",
-   "src": "research/writeups/one-account-combo-redteam-2026-11-19.md",
-   "kind": "done"
-  },
-  {
-   "d": "2026-11-19",
-   "who": "atlas",
-   "text": "Design committed before any variant result (f80bacac) - 12 rule sets (conflict first-in / Zlarior-the-other-way closes ATLAS / any Zlarior entry closes ATLAS; ATLAS at 100 / 60 / 40% of its size; ATLAS out of / at 50% i…",
-   "src": "research/writeups/one-account-combo-final-2026-11-19.md",
-   "kind": "done"
   }
  ],
  "lessons": [
+  {
+   "text": "For you: the funded ATLAS 25K can pay in December (median Dec 29 in a Jan-Jun-like market); the 3 evals must pass first, so their first payout is late Jan to mid-Mar, and in a 2021-25-like market every mix loses.",
+   "cat": "NQ strategy",
+   "who": "atlas",
+   "d": "2026-11-28",
+   "kind": "promising",
+   "strength": 2,
+   "merged": 1,
+   "sources": [
+    {
+     "src": "research/writeups/allstrats-2026-11-28.md",
+     "d": "2026-11-28"
+    },
+    {
+     "src": "research/writeups/eval-game.md",
+     "d": "2026-10-17"
+    }
+   ]
+  },
+  {
+   "text": "For you: the grade only works on the months it was fitted on, so betting bigger on 'good' setups is betting bigger on noise; keep today's size.",
+   "cat": "NQ strategy",
+   "who": "atlas",
+   "d": "2026-11-28",
+   "kind": "rejected",
+   "strength": 1,
+   "merged": 1,
+   "sources": [
+    {
+     "src": "research/writeups/setup-grades-2026-11-28.md",
+     "d": "2026-11-28"
+    }
+   ]
+  },
   {
    "text": "Tested and rejected: BLITZ more tests (2026-11-27 night, blitz-more-2026-11-27.md, research/blitzmore/, pre-registered DESIGN.md): 12 single changes (max 3 a day, 2-loss pause, no entry after 14:30, morning onl…",
    "cat": "NQ strategy",
@@ -881,7 +915,37 @@
    ]
   },
   {
-   "text": "Four pre-registered wider caps rejected (H1 and Jul-Oct not both better, Holm p 1.0, all worse in the drought).",
+   "text": "None of 8 order-flow families has a YES after review; only lane A's own idea (fade a known level when the bar is absorbed) works: 63 trades, +$2,648 at 1 micro, +0.30R.",
+   "cat": "NQ strategy",
+   "who": "dev",
+   "d": "2026-11-27",
+   "kind": "rejected",
+   "strength": 1,
+   "merged": 1,
+   "sources": [
+    {
+     "src": "research/writeups/orderflow-v5-2026-11-27.md",
+     "d": "2026-11-27"
+    }
+   ]
+  },
+  {
+   "text": "Taking LIT's too-wide setups on MES instead of skipping them loses money: those setups net -$447 (Jan-Jun) and -$810 (Jul-Nov), and in the slow weeks the idea made -$1,344 vs -$858 live.",
+   "cat": "NQ strategy",
+   "who": "lit",
+   "d": "2026-11-27",
+   "kind": "rejected",
+   "strength": 1,
+   "merged": 1,
+   "sources": [
+    {
+     "src": "research/writeups/lit-mes-2026-11-27.md",
+     "d": "2026-11-27"
+    }
+   ]
+  },
+  {
+   "text": "Widening LIT's stop cap would have lost more: in the slow weeks Oct 15-Nov 26 live LIT made -$858, the wider caps -$1,637 to -$1,938, and the best Jan-Jun gain was +$191 (noise) against $34,261.",
    "cat": "NQ strategy",
    "who": "lit",
    "d": "2026-11-27",
@@ -1728,70 +1792,6 @@
      "d": "2026-10-22"
     }
    ]
-  },
-  {
-   "text": "(b) taking those at 1 micro with the exit limit at the room passes in 28 / 20 sessions vs 31 / 25, first payout 45 / 44 vs 48 / 50 sessions from buying, $2,317 / $1,038 vs $2,312 / $972 a month; costs 60-session fails 1…",
-   "cat": "NQ strategy",
-   "who": "lit",
-   "d": "2026-11-18",
-   "kind": "done",
-   "strength": 2,
-   "merged": 1,
-   "sources": [
-    {
-     "src": "research/writeups/rapid25-lit-lane-2026-11-18.md",
-     "d": "2026-11-18"
-    },
-    {
-     "src": "research/writeups/builder25k-eval-sizing-2026-11-17.md",
-     "d": "2026-11-17"
-    }
-   ]
-  },
-  {
-   "text": "I expect all of our strategies to be better.\" Every trade of the repo's own backtests (costs in) was taken apart - Zlarior 631 (run lit_live, 2026 on 1m), ATLAS 1,288 account trades, BLITZ 2,198 - with MAE / MFE in R an…",
-   "cat": "NQ strategy",
-   "who": "atlas",
-   "d": "2026-11-18",
-   "kind": "finding",
-   "strength": 1,
-   "merged": 1,
-   "sources": [
-    {
-     "src": "research/writeups/win-loss-anatomy-2026-11-18.md",
-     "d": "2026-11-18"
-    }
-   ]
-  },
-  {
-   "text": "Owner - \"I expect all of our strategies to be better\", \"high win rate / profit\".",
-   "cat": "NQ strategy",
-   "who": "blitz",
-   "d": "2026-11-18",
-   "kind": "rejected",
-   "strength": 1,
-   "merged": 1,
-   "sources": [
-    {
-     "src": "research/writeups/blitz-review-2026-11-18.md",
-     "d": "2026-11-18"
-    }
-   ]
-  },
-  {
-   "text": "At a fixed size those 40 sessions were still +8.0R (PF 1.89, 3 trades a week) and the equity was only 1R under its high - ATLAS made less, it did not lose.",
-   "cat": "NQ strategy",
-   "who": "atlas",
-   "d": "2026-11-18",
-   "kind": "rejected",
-   "strength": 1,
-   "merged": 1,
-   "sources": [
-    {
-     "src": "research/writeups/atlas-health-2026-11-18.md",
-     "d": "2026-11-18"
-    }
-   ]
   }
  ],
  "changed": [
@@ -1898,7 +1898,15 @@
    "who": "dev",
    "kind": "writeup",
    "ok": true,
-   "text": "Write-up: First payout, account by account (2026-11-28, day-payoutready)",
+   "text": "Write-up (pending): NQ order flow lane A: full-year out-of-sample check (did not run)",
+   "src": "research/writeups/orderflow-oos-2026-11-28.md"
+  },
+  {
+   "t": 1795867200,
+   "who": "dev",
+   "kind": "writeup",
+   "ok": true,
+   "text": "Write-up (finding): First payout, account by account: what MFFU needs, how far away, and when",
    "src": "research/writeups/payout-ready-2026-11-28.md"
   },
   {
@@ -1908,6 +1916,14 @@
    "ok": true,
    "text": "Write-up (rejected): Setup grades A+/A/B/C + conviction sizing for LIT, ATLAS, BLITZ (POSEIDON not gradable)",
    "src": "research/writeups/setup-grades-2026-11-28.md"
+  },
+  {
+   "t": 1795867200,
+   "who": "atlas",
+   "kind": "writeup",
+   "ok": true,
+   "text": "Write-up (promising): All strategies on our 4 accounts: fastest first payout (LIT + ATLAS + BLITZ mixes)",
+   "src": "research/writeups/allstrats-2026-11-28.md"
   },
   {
    "t": 1795780800,
@@ -1946,8 +1962,32 @@
    "who": "dev",
    "kind": "writeup",
    "ok": true,
+   "text": "Write-up (rejected): NQ order flow v5: eight families ranked after adversarial review",
+   "src": "research/writeups/orderflow-v5-2026-11-27.md"
+  },
+  {
+   "t": 1795780800,
+   "who": "dev",
+   "kind": "writeup",
+   "ok": true,
+   "text": "Write-up (finding): NQ order flow lane A: the Monday previous-day fix",
+   "src": "research/writeups/orderflow-monfix-2026-11-27.md"
+  },
+  {
+   "t": 1795780800,
+   "who": "dev",
+   "kind": "writeup",
+   "ok": true,
    "text": "Write-up (finding): Every live-vs-twin gap, Oct 23 - Nov 26 2026: what live missed, why, and what it cost",
    "src": "research/writeups/missed-trades-2026-11-27.md"
+  },
+  {
+   "t": 1795780800,
+   "who": "chrysos",
+   "kind": "writeup",
+   "ok": true,
+   "text": "Write-up (finding): Missed-money audit: every bot lane on every account, Oct 19 - Nov 27 2026",
+   "src": "research/writeups/money-audit-2026-11-27.md"
   },
   {
    "t": 1795780800,
@@ -3932,46 +3972,6 @@
    "ok": true,
    "text": "1 research run stored (risk): 1 rejected.",
    "src": "research/runs"
-  },
-  {
-   "t": 1792781160,
-   "who": "dev",
-   "kind": "run",
-   "ok": true,
-   "text": "10 research runs stored (risk): 1 adopted, 5 rejected, 4 open.",
-   "src": "research/runs"
-  },
-  {
-   "t": 1792777200,
-   "who": "dev",
-   "kind": "run",
-   "ok": true,
-   "text": "39 research runs stored (other): 28 rejected, 11 open.",
-   "src": "research/runs"
-  },
-  {
-   "t": 1792769460,
-   "who": "dev",
-   "kind": "run",
-   "ok": true,
-   "text": "28 research runs stored (sessions): 23 rejected, 5 open.",
-   "src": "research/runs"
-  },
-  {
-   "t": 1792769400,
-   "who": "atlas",
-   "kind": "run",
-   "ok": true,
-   "text": "3 research runs stored (other): 1 rejected, 2 open.",
-   "src": "research/runs"
-  },
-  {
-   "t": 1792756800,
-   "who": "lit",
-   "kind": "writeup",
-   "ok": true,
-   "text": "Write-up (rejected): LIT Advanced Knowledge Supplement - 8 ideas, 21 tests, nothing worth switching on",
-   "src": "research/writeups/lit-supplement.md"
   }
  ],
  "pipeline": {
@@ -4353,7 +4353,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1795907640,
+   "t": 1795909440,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -4375,6 +4375,86 @@
   "available": true,
   "commits": [
    {
+    "t": 1795909406,
+    "s": "research hub data rebuilt for the final landing"
+   },
+   {
+    "t": 1795909398,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1795909392,
+    "s": "landing: hold engine/funded_life status label (day-quick2) for Monday - update_gate could not finish before t…"
+   },
+   {
+    "t": 1795909075,
+    "s": "landing: bump_versions after the final Sat merges"
+   },
+   {
+    "t": 1795909064,
+    "s": "Merge remote-tracking branch 'olympus/team-rapid50kit' into land-final"
+   },
+   {
+    "t": 1795909063,
+    "s": "Merge remote-tracking branch 'olympus/team-hubcards' into land-final"
+   },
+   {
+    "t": 1795909063,
+    "s": "Merge remote-tracking branch 'olympus/team-datatruth' into land-final"
+   },
+   {
+    "t": 1795909063,
+    "s": "Merge remote-tracking branch 'olympus/day-quick2' into land-final"
+   },
+   {
+    "t": 1795909063,
+    "s": "Merge remote-tracking branch 'olympus/day-hygiene' into land-final"
+   },
+   {
+    "t": 1795909062,
+    "s": "Merge remote-tracking branch 'olympus/day-roomslive' into land-final"
+   },
+   {
+    "t": 1795909062,
+    "s": "Merge remote-tracking branch 'olympus/day-poscap' into land-final"
+   },
+   {
+    "t": 1795907860,
+    "s": "Rapid EOD 50K kit: setup doc refreshed (2 slots, keep-alive via phrase, 50K lines), phone STEPS, Decide card…"
+   },
+   {
+    "t": 1795907855,
+    "s": "Research Hub: plain-words cards (verdict, $ line, meaning) for this week's 10 findings"
+   },
+   {
+    "t": 1795907849,
+    "s": "data truth: build NQ/ES daily for the Nov 27 half day (early-close rule), refresh VIX/CBOE/GEX to Nov 27"
+   },
+   {
+    "t": 1795907795,
+    "s": "funded_life: 'building' (not 'consistency') while below the buffer + minimum; PC health shows the data channe…"
+   },
+   {
+    "t": 1795907699,
+    "s": "POSEIDON risk cap options (research): lane A first-of-day 1 micro at caps $50/75/100/150 + uncapped, Builder…"
+   },
+   {
+    "t": 1795907675,
+    "s": "day-hygiene: test_learn_night plan indexes shifted by the oos step (now really 64/64; the previous message sa…"
+   },
+   {
+    "t": 1795907658,
+    "s": "day-hygiene: test_learn_night expects the oos step after backfill (64/64)"
+   },
+   {
+    "t": 1795907639,
+    "s": "Strategy rooms: Today strip (armed, today's $ per account for the strategy from the feed's 'at', the next tri…"
+   },
+   {
+    "t": 1795907605,
+    "s": "day-hygiene: rehearsal test writes to a temp file (never research/scalp/blitz_rehearsal.json); ship refuses a…"
+   },
+   {
     "t": 1795907591,
     "s": "research hub data rebuilt for this landing"
    },
@@ -4393,86 +4473,6 @@
    {
     "t": 1795906336,
     "s": "Merge commit 'd444b92c4' into land-sat2"
-   },
-   {
-    "t": 1795903766,
-    "s": "day-answerfix: red team #48's trim order (df first, before the board lines; d660b192) + their core check"
-   },
-   {
-    "t": 1795903668,
-    "s": "day-answerfix: an over-size core drops df before the edge chip / accounts; test 9/9"
-   },
-   {
-    "t": 1795903601,
-    "s": "day-answerfix: the backfill keeps the PC's ntfy day for its status (projection floor 9/h, alert reserve 40, 3…"
-   },
-   {
-    "t": 1795903044,
-    "s": "Monday audit: ATLAS's stuck-record heal also accepts the adapter's account-row flat proof when NinjaTrader wr…"
-   },
-   {
-    "t": 1795902816,
-    "s": "Payout readiness: the date uses $ per SESSION since the account's start (not 2 traded-day points), CME holida…"
-   },
-   {
-    "t": 1795884581,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1795884493,
-    "s": "STATE: Saturday session-end next steps (PC data channel silent, POSEIDON full-year pending, open owner cards)"
-   },
-   {
-    "t": 1795838837,
-    "s": "POSEIDON full-year OOS: runner + in-sample reproduction; backfill did not arrive tonight (0 pages), result pe…"
-   },
-   {
-    "t": 1795828185,
-    "s": "jarvis search index rebuilt"
-   },
-   {
-    "t": 1795828158,
-    "s": "research hub data rebuilt (money audit)"
-   },
-   {
-    "t": 1795828151,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1795826776,
-    "s": "STATE: ATLAS funded + 25K #2 combo were STARTUP DISARMED since Nov 26 22:01 ET; fixed (day-moneyaudit-bot, re…"
-   },
-   {
-    "t": 1795826610,
-    "s": "bump_versions: ?v= + sw cache le-public-v232 for the sharefix / POSEIDON rename"
-   },
-   {
-    "t": 1795826546,
-    "s": "Merge commit 'e7a27a567' into land-ma"
-   },
-   {
-    "t": 1795826546,
-    "s": "Land day-moneyaudit-bot 5f6194bff (red team #47 CLEAR): account-row flat proof un-disarms ATLAS funded + 25K…"
-   },
-   {
-    "t": 1795826492,
-    "s": "red team #47: an unchanged NinjaTrader state is still rewritten every SAVE_EVERY_S (600 s): autoupdate.accoun…"
-   },
-   {
-    "t": 1795826172,
-    "s": "NinjaTrader flat proof hardened (red team #47): 5 account-row reads, = 2 pts of move, = 3 distinct 1m closes"
-   },
-   {
-    "t": 1795826091,
-    "s": "NinjaTrader state save: fsync before the replace, a last-good .bak, restore falls back to it, unchanged saves…"
-   },
-   {
-    "t": 1795825283,
-    "s": "data: the PC's bars + context to Nov 27 (tools/data_pull.py --latest)"
-   },
-   {
-    "t": 1795825282,
-    "s": "Money audit (every lane x account, Oct 19 - Nov 27): AUDIT.json + write-up on all 30 PC day folders"
    }
   ],
   "branches": [

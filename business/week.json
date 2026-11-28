@@ -1,7 +1,7 @@
 {
  "v": 1,
  "title": "ZEUS this week",
- "built": "2026-11-28 18:14 ET",
+ "built": "2026-11-28 18:43 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-11-23",
@@ -127,14 +127,14 @@
  "changes": {
   "n": 200,
   "items": [
-   "research hub data rebuilt for this landing",
+   "research hub data rebuilt for the final landing",
    "vault: rebuilt for this landing (tools/obsidian_brain.py)",
-   "Sat 17:50 landing: answerfix + mondayfix-rt + payoutready, version bumps, STATE next",
-   "day-answerfix: red team #48's trim order (df first, before the board lines; d660b192) + their core...",
-   "day-answerfix: an over-size core drops df before the edge chip / accounts; test 9/9",
-   "day-answerfix: the backfill keeps the PC's ntfy day for its status (projection floor 9/h, alert...",
-   "Monday audit: ATLAS's stuck-record heal also accepts the adapter's account-row flat proof when...",
-   "Payout readiness: the date uses $ per SESSION since the account's start (not 2 traded-day points),..."
+   "landing: hold engine/funded_life status label (day-quick2) for Monday - update_gate could not...",
+   "landing: bump_versions after the final Sat merges",
+   "Rapid EOD 50K kit: setup doc refreshed (2 slots, keep-alive via phrase, 50K lines), phone STEPS,...",
+   "Research Hub: plain-words cards (verdict, $ line, meaning) for this week's 10 findings",
+   "data truth: build NQ/ES daily for the Nov 27 half day (early-close rule), refresh VIX/CBOE/GEX to...",
+   "funded_life: 'building' (not 'consistency') while below the buffer + minimum; PC health shows the..."
   ]
  },
  "next": {
@@ -269,6 +269,12 @@
    "src": "Decide card"
   },
   {
+   "id": "rapid-eod-50k",
+   "question": "Buy a Rapid EOD 50K ($165, your CLUB price) now, or wait until LIT is trading like 2026 again?",
+   "usd_month": 2183.0,
+   "src": "Decide card"
+  },
+  {
    "id": "alloc-lit-funded25",
    "question": "Card 2: LIT also trades your funded ATLAS 25K (same 40% risk, never 2 positions at once) - your phrase needed",
    "usd_month": 350.0,
@@ -284,12 +290,6 @@
    "id": "fast-entry",
    "question": "Fast entry: send Zlarior's and ATLAS's orders on the minute's first trade instead of waiting 2 seconds?",
    "usd_month": 100.0,
-   "src": "Decide card"
-  },
-  {
-   "id": "stop-buying-tripwire",
-   "question": "Stop buying NEW evals when LIT's last 40 trades add up to less than 0R, and start again when a free Sim eval (the same bot on NinjaTrader Sim, Builder 50K rules) passes?",
-   "usd_month": 31.0,
    "src": "Decide card"
   }
  ],
