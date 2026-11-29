@@ -2,7 +2,7 @@
  "v": 1,
  "kind": "olympus-plutus-plans",
  "built": "2026-11-04 05:27",
- "source": "research/lit/funded_firms.json (research/writeups/lit-funded-firms.md, rerun 2026-11-04 05:27 with the live presets: eval room 0.8 then safe_eval, funded 60% of the room <= $1,500 and a winner <= $2,000; 1,500 paths x 126 sessions from the purchase: eval -> funded -> payouts; net = payouts - fees; the bot's real LIT trades, costs in); strategies: research/second/ + research/scalp/",
+ "source": "<private>/lit/funded_firms.json (<private>/writeups/lit-funded-firms.md, rerun 2026-11-04 05:27 with the live presets: eval room 0.8 then safe_eval, funded 60% of the room <= $1,500 and a winner <= $2,000; 1,500 paths x 126 sessions from the purchase: eval -> funded -> payouts; net = payouts - fees; the bot's real LIT trades, costs in); strategies: <private>/second/ + <private>/scalp/",
  "spans": {
   "H1": "Jan-Jun 2026",
   "H2": "Jul-Oct 2026 (the honest check)",
@@ -348,7 +348,7 @@
      "H2": 477
     },
     "funded_label": "funded study",
-    "source": "research/lit/funded_firms.json (live presets, rerun 2026-11-04)"
+    "source": "<private>/lit/funded_firms.json (live presets, rerun 2026-11-04)"
    },
    {
     "id": "atlas_25k",
@@ -383,7 +383,7 @@
      "H2": 519
     },
     "funded_label": "funded study",
-    "source": "research/second/atlas_funded.json (funded stage, price now $43), sn_plan.json (from purchase)"
+    "source": "<private>/second/atlas_funded.json (funded stage, price now $43), sn_plan.json (from purchase)"
    },
    {
     "id": "blitz_25k",
@@ -419,7 +419,7 @@
      "H1": 24.0,
      "H2": 58.9
     },
-    "source": "research/scalp/blitz_funded_study.json (funded stage only), ab_blitz_final.json (slot, later-break size), sn_plan.json"
+    "source": "<private>/scalp/blitz_funded_study.json (funded stage only), ab_blitz_final.json (slot, later-break size), sn_plan.json"
    }
   ],
   "corr_pairs": [
@@ -448,7 +448,7 @@
    "funded_50k": 1,
    "funded_25k": 2,
    "funded_total": 3,
-   "source": "research/lit/mffu_rules.json",
+   "source": "<private>/lit/mffu_rules.json",
    "text": "MFFU lets one person hold 1 funded Builder 50K and 2 funded Builder 25K: 3 accounts is the cap. Extra accounts must be another firm."
   },
   "three_accounts": {
@@ -641,14 +641,14 @@
    }
   },
   "first_payout_note": "From the funded start (the repo's own figure) and from the purchase (adds the eval, about 5-6 sessions, and 2 sessions of paperwork); the model's from-purchase medians are shown for ATLAS and BLITZ.",
-  "model_note": "Model: the same sampled 2026 sessions drive every account (research/second/sn_plan.json), daily steps, 2026 only: LIT is under-modelled (model $718 / $477 against the funded study's $907 / $914), ATLAS matches, BLITZ is in the research's range."
+  "model_note": "Model: the same sampled 2026 sessions drive every account (<private>/second/sn_plan.json), daily steps, 2026 only: LIT is under-modelled (model $718 / $477 against the funded study's $907 / $914), ATLAS matches, BLITZ is in the <private>'s range."
  },
  "notes": [
   "Copies of one strategy take the same trades (MFFU forbids long and short at once across your accounts), so those accounts rise and fall together: the study measured a 0.85 correlation between two of them. LIT, ATLAS and BLITZ are different strategies: their daily correlation in 2026 is LIT x ATLAS +0.14, LIT x BLITZ -0.06, ATLAS x BLITZ 0.00.",
   "The study covers 6 months from the purchase. Later months continue at the months 4-6 rate: an extension, not a measurement.",
   "MFFU allows 1 funded Builder 50K and 2 funded Builder 25K per person: 3 accounts is the cap; more accounts must be another firm.",
   "First payout is shown from the purchase (the plan rows) and from the funded start (the strategy rows): the funded start is about 5-6 eval sessions and 2 paperwork sessions later than the purchase.",
-  "All rows and the 3-firm trio (Builder 50K + LucidPro 50K + FundedNext Rapid Daily 50K, three copies of LIT) come from one study run with the live LIT trades and, for the Builder rows, the live sizing; the firms' rules are as researched on 2026-10-19.",
+  "All rows and the 3-firm trio (Builder 50K + LucidPro 50K + FundedNext Rapid Daily 50K, three copies of LIT) come from one study run with the live LIT trades and, for the Builder rows, the live sizing; the firms' rules are as <private>ed on 2026-10-19.",
   "The Builder 50K 2-week pass / fail is the engine's own two_week sizing (uprisk.py); the Builder 25K row is LIT on a 25K: ATLAS and BLITZ have their own eval and money figures in the strategy table."
  ]
 }

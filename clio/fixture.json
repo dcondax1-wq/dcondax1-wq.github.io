@@ -14,7 +14,7 @@
     "a",
     "b"
    ],
-   "body": "# Example: size follows the stop\n\nThis is an example write-up, not real research.\n\n## What we asked\n\n- Does a wide stop deserve fewer contracts?\n\n## What we found\n\n| Stop | Micros | Result |\n|---|---|---|\n| Wide | 4 | +$310 |\n| Tight | 8 | +$290 |\n\nThe wide stop lost less when wrong. Same profit, smaller dips."
+   "body": "# Example: size follows the stop\n\nThis is an example write-up, not real <private>.\n\n## What we asked\n\n- Does a wide stop deserve fewer contracts?\n\n## What we found\n\n| Stop | Micros | Result |\n|---|---|---|\n| Wide | 4 | +$310 |\n| Tight | 8 | +$290 |\n\nThe wide stop lost less when wrong. Same profit, smaller dips."
   },
   {
    "slug": "demo-london-only",

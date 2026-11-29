@@ -1,7 +1,7 @@
 {
  "v": 1,
  "made": "2026-11-26",
- "src": "research/planner/results.json (today's plan K0, no tripwire; 1,000 paths x 12 months, real engine, today's 4 accounts)",
+ "src": "<private>/planner/results.json (today's plan K0, no tripwire; 1,000 paths x 12 months, real engine, today's 4 accounts)",
  "note": "Net $ after eval fees and MFFU's split, before tax. A simulation of the next 12 months, not a promise.",
  "rows": [
   {

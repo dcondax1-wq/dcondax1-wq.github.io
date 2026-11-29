@@ -1,7 +1,7 @@
 {
  "v": 2,
  "asof": "2026-11-28",
- "note": "Built from handoff/QUEUE.md, research/writeups, research/runs, the Archive index, the Mind's proposals and git (when present) by tools/ergasterion_build.py. Plain text only; nothing here is a trade.",
+ "note": "Built from handoff/QUEUE.md, <private>/writeups, <private>/runs, the Archive index, the Mind's proposals and git (when present) by tools/ergasterion_build.py. Plain text only; nothing here is a trade.",
  "queue": {
   "total": 67,
   "open": 67,
@@ -111,7 +111,7 @@
    },
    {
     "id": "athena-more-drills",
-    "text": "Athena Train: 10 more \"read the chart\" drills from research/lab/backtest_live.json via tools/athena_drills.py.",
+    "text": "Athena Train: 10 more \"read the chart\" drills from <private>/lab/backtest_live.json via tools/athena_drills.py.",
     "section": "P3",
     "done": false
    },
@@ -129,7 +129,7 @@
    },
    {
     "id": "gate-full-run",
-    "text": "run python -X utf8 tests/run_gate.py on a quiet machine, write the table to research/handoff/date/gate.md, fix every real FAIL",
+    "text": "run python -X utf8 tests/run_gate.py on a quiet machine, write the table to <private>/handoff/date/gate.md, fix every real FAIL",
     "section": "P5",
     "done": false
    },
@@ -197,84 +197,84 @@
     "title": "Setup grades A+/A/B/C + conviction sizing for LIT, ATLAS, BLITZ (POSEIDON not gradable)",
     "status": "rejected",
     "summary": "For you: the grade only works on the months it was fitted on, so betting bigger on 'good' setups is betting bigger on noise; keep today's size.",
-    "file": "research/writeups/setup-grades-2026-11-28.md"
+    "file": "<private>/writeups/setup-grades-2026-11-28.md"
    },
    {
     "date": "2026-11-28",
     "title": "First payout, account by account: what MFFU needs, how far away, and when",
     "status": "finding",
     "summary": "ATLAS 25K funded needs $1,350 profit for its first payout and has $401, so $949 to go: about Dec 28 at $50 a session, the full $1,000 ask about Jan 19.",
-    "file": "research/writeups/payout-ready-2026-11-28.md"
+    "file": "<private>/writeups/payout-ready-2026-11-28.md"
    },
    {
     "date": "2026-11-28",
     "title": "NQ order flow lane A: full-year out-of-sample check (did not run)",
     "status": "pending",
     "summary": "The year of new tick days never reached the cloud (the PC answered neither ask), so lane A has no out-of-sample score yet; the in-sample rerun is +$2,931 at 1 micro over 43 days, and under the $50-a-trade cap only 16 of…",
-    "file": "research/writeups/orderflow-oos-2026-11-28.md"
+    "file": "<private>/writeups/orderflow-oos-2026-11-28.md"
    },
    {
     "date": "2026-11-28",
     "title": "All strategies on our 4 accounts: fastest first payout (LIT + ATLAS + BLITZ mixes)",
     "status": "promising",
     "summary": "For you: the funded ATLAS 25K can pay in December (median Dec 29 in a Jan-Jun-like market); the 3 evals must pass first, so their first payout is late Jan to mid-Mar, and in a 2021-25-like market every mix loses.",
-    "file": "research/writeups/allstrats-2026-11-28.md"
+    "file": "<private>/writeups/allstrats-2026-11-28.md"
    },
    {
     "date": "2026-11-27",
     "title": "NQ order flow v5: eight families ranked after adversarial review",
     "status": "rejected",
     "summary": "None of 8 order-flow families has a YES after review; only lane A's own idea (fade a known level when the bar is absorbed) works: 63 trades, +$2,648 at 1 micro, +0.30R.",
-    "file": "research/writeups/orderflow-v5-2026-11-27.md"
+    "file": "<private>/writeups/orderflow-v5-2026-11-27.md"
    },
    {
     "date": "2026-11-27",
     "title": "NQ order flow lane A: the Monday previous-day fix",
     "status": "finding",
     "summary": "After fixing the Monday bug (7 of 9 Mondays had no prior-day high/low), lane A's first-of-day book over 43 trading days at 1 micro is +$2,931 (51% won, max DD $542), down from +$3,223 before the fix; the later-in-day tr…",
-    "file": "research/writeups/orderflow-monfix-2026-11-27.md"
+    "file": "<private>/writeups/orderflow-monfix-2026-11-27.md"
    },
    {
     "date": "2026-11-27",
     "title": "Lane A (absorbed level fade): how it would really fill, and the cheapest way in (night-of-exec, 2026-11-27)",
     "status": "",
     "summary": "",
-    "file": "research/writeups/ofexec-2026-11-27.md"
+    "file": "<private>/writeups/ofexec-2026-11-27.md"
    },
    {
     "date": "2026-11-27",
     "title": "Missed-money audit: every bot lane on every account, Oct 19 - Nov 27 2026",
     "status": "finding",
     "summary": "WATCH (bugs found and fixed on a branch, landing pending).",
-    "file": "research/writeups/money-audit-2026-11-27.md"
+    "file": "<private>/writeups/money-audit-2026-11-27.md"
    },
    {
     "date": "2026-11-27",
     "title": "Every live-vs-twin gap, Oct 23 - Nov 26 2026: what live missed, why, and what it cost",
     "status": "finding",
     "summary": "On Fri Nov 20 03:45 ET ATLAS's EMA member went short and hit its +6.6R target.",
-    "file": "research/writeups/missed-trades-2026-11-27.md"
+    "file": "<private>/writeups/missed-trades-2026-11-27.md"
    },
    {
     "date": "2026-11-27",
     "title": "LIT wide-stop setups on MES (2026-11-27 night) - 3 pre-registered variants, all REJECTED; the wide setups los…",
     "status": "rejected",
     "summary": "Taking LIT's too-wide setups on MES instead of skipping them loses money: those setups net -$447 (Jan-Jun) and -$810 (Jul-Nov), and in the slow weeks the idea made -$1,344 vs -$858 live.",
-    "file": "research/writeups/lit-mes-2026-11-27.md"
+    "file": "<private>/writeups/lit-mes-2026-11-27.md"
    },
    {
     "date": "2026-11-27",
     "title": "LIT drought Oct 15 - Nov 26 2026 (why 7 trades) + wider stop caps",
     "status": "rejected",
     "summary": "Widening LIT's stop cap would have lost more: in the slow weeks Oct 15-Nov 26 live LIT made -$858, the wider caps -$1,637 to -$1,938, and the best Jan-Jun gain was +$191 (noise) against $34,261.",
-    "file": "research/writeups/lit-drought-2026-11-27.md"
+    "file": "<private>/writeups/lit-drought-2026-11-27.md"
    },
    {
     "date": "2026-11-27",
     "title": "Lane A (absorbed level fade) stress test, 2026-11-27",
     "status": "",
     "summary": "",
-    "file": "research/writeups/lanea-proof-2026-11-27.md"
+    "file": "<private>/writeups/lanea-proof-2026-11-27.md"
    }
   ]
  },
@@ -282,581 +282,581 @@
   {
    "date": "2026-11-28",
    "title": "Setup grades A+/A/B/C + conviction sizing for LIT, ATLAS, BLITZ (POSEIDON not gradable)",
-   "file": "research/writeups/setup-grades-2026-11-28.md",
+   "file": "<private>/writeups/setup-grades-2026-11-28.md",
    "summary": "For you: the grade only works on the months it was fitted on, so betting bigger on 'good' setups is betting bigger on noise; keep today's size."
   },
   {
    "date": "2026-11-27",
    "title": "NQ order flow v5: eight families ranked after adversarial review",
-   "file": "research/writeups/orderflow-v5-2026-11-27.md",
+   "file": "<private>/writeups/orderflow-v5-2026-11-27.md",
    "summary": "None of 8 order-flow families has a YES after review; only lane A's own idea (fade a known level when the bar is absorbed) works: 63 trades, +$2,648 at 1 micro, +0.30R."
   },
   {
    "date": "2026-11-27",
    "title": "LIT wide-stop setups on MES (2026-11-27 night) - 3 pre-registered variants, all REJECTED; the wide setups los…",
-   "file": "research/writeups/lit-mes-2026-11-27.md",
+   "file": "<private>/writeups/lit-mes-2026-11-27.md",
    "summary": "Taking LIT's too-wide setups on MES instead of skipping them loses money: those setups net -$447 (Jan-Jun) and -$810 (Jul-Nov), and in the slow weeks the idea made -$1,344 vs -$858 live."
   },
   {
    "date": "2026-11-27",
    "title": "LIT drought Oct 15 - Nov 26 2026 (why 7 trades) + wider stop caps",
-   "file": "research/writeups/lit-drought-2026-11-27.md",
+   "file": "<private>/writeups/lit-drought-2026-11-27.md",
    "summary": "Widening LIT's stop cap would have lost more: in the slow weeks Oct 15-Nov 26 live LIT made -$858, the wider caps -$1,637 to -$1,938, and the best Jan-Jun gain was +$191 (noise) against $34,261."
   },
   {
    "date": "2026-11-27",
    "title": "BLITZ more tests (2026-11-27 night) - 12 pre-registered variants + 1 combination; 0 picked on Jan-Jun, nothin…",
-   "file": "research/writeups/blitz-more-2026-11-27.md",
+   "file": "<private>/writeups/blitz-more-2026-11-27.md",
    "summary": "NO (BLITZ stays paper). 0 of 12 changes beat today's BLITZ on Jan-Jun ($912 a month); the best 2021-25 figure ($160 a month vs $89) gives up 2026 money and is not significant (Holm p 1.0)."
   },
   {
    "date": "2026-11-24",
    "title": "\"Stops x targets x TIME: smaller stops and take-profits from other timeframes, and TIME x PRICE\"",
-   "file": "research/writeups/stops-targets-time-2026-11-24.md",
+   "file": "<private>/writeups/stops-targets-time-2026-11-24.md",
    "summary": "Tighter stops from the 1m CISD candle, the 1m entry swing and the 3m FVG cut the stop from ~44-52 pts to 7-22 pts, but at the same dollars at risk every one loses money in Jul-Oct ($8.3k-$14.0k less than live): 40-58% o…"
   },
   {
    "date": "2026-11-23",
    "title": "Popular ICT / SMC strategies on CME NQ, run exactly as taught (Silver Bullet, Judas, Asia sweep, London break…",
-   "file": "research/writeups/popular-ict-2026-11-23.md",
+   "file": "<private>/writeups/popular-ict-2026-11-23.md",
    "summary": "None has an edge after a 10-way multiple-testing correction; 9 of 10 lose money in 2026 H1, the half LIT was picked on."
   },
   {
    "date": "2026-11-22",
    "title": "Regime guard round 3 - 0 of 22",
-   "file": "research/writeups/regime-guard-2026-11-22.md",
+   "file": "<private>/writeups/regime-guard-2026-11-22.md",
    "summary": "No pre-trade market signal separates the losing 2021-25 years from 2026; every guard costs 2026 money."
   },
   {
    "date": "2026-11-22",
    "title": "Rapid 25K slot - best legal use of the slot where Zlarior's LIT lane sits out 58-64% of signals; today's LIT…",
-   "file": "research/writeups/rapid25-slot-2026-11-22.md",
+   "file": "<private>/writeups/rapid25-slot-2026-11-22.md",
    "summary": "Three of the four candidates were already tested and were not re-invented - (a) ATLAS only and (b) 1 micro banking at the day's room (rapid25-lit-lane-2026-11-18; real fills rapid25_launch R4 +$24 / +$101 a month but ev…"
   },
   {
    "date": "2026-11-22",
    "title": "Edge hunt lane D - meta-labeled size and re-entry on LIT's existing signals",
-   "file": "research/writeups/edge-d-meta-2026-11-22.md",
+   "file": "<private>/writeups/edge-d-meta-2026-11-22.md",
    "summary": "One size rule clears the money gate but is leverage, not skill; every re-entry version loses in 2021-25 or in 2026 H1."
   },
   {
    "date": "2026-11-22",
    "title": "Edge hunt lane B (2026-11-22) - cross-asset NQ triggers (dealer gamma, vol term structure, ES/NQ relative str…",
-   "file": "research/writeups/edge-b-cross-2026-11-22.md",
+   "file": "<private>/writeups/edge-b-cross-2026-11-22.md",
    "summary": "The gamma day-type switch (negative gamma = trend, positive gamma = fade) fails in both 2026 halves and 2021-24."
   },
   {
    "date": "2026-11-21",
    "title": "Thanksgiving week, roll weeks, Dec 15 - Jan 5 and FOMC days for LIT and ATLAS - sit out / half size beats tra…",
-   "file": "research/writeups/holidays-2026-11-21.md",
+   "file": "<private>/writeups/holidays-2026-11-21.md",
    "summary": "LIT roll window and holiday-thin days were already rejected (S2 edge 2026-11-15) - shown only."
   }
  ],
  "rejected_ref": [
-  "Exit realism / touch-not-fill (2026-11-26, exitreal-2026-11-26.md, research/exitreal/, pre-registered): of 298 stored target exits (LIT 75, ATLAS 223) 0 were touch-only (all but 6 traded 3+…",
-  "LIT fragility audit (2026-11-26, lit-fragility-2026-11-26.md, research/fragility/, info, not a rule test): 16 knobs at +-10/20%: mostly a plateau; sensitive in Jul-Oct = displacement 0.8 (+…",
-  "News-day playbook (2026-11-26, news-playbook-2026-11-26.md, research/news/, pre-registered): NQ 5m 2021-11..2026-11, 130 Tier-1 08:30 days (CPI / NFP / PPI; CPI / PPI only from 2023-24) + 4…",
+  "Exit realism / touch-not-fill (2026-11-26, exitreal-2026-11-26.md, <private>/exitreal/, pre-registered): of 298 stored target exits (LIT 75, ATLAS 223) 0 were touch-only (all but 6 traded 3+…",
+  "LIT fragility audit (2026-11-26, lit-fragility-2026-11-26.md, <private>/fragility/, info, not a rule test): 16 knobs at +-10/20%: mostly a plateau; sensitive in Jul-Oct = displacement 0.8 (+…",
+  "News-day playbook (2026-11-26, news-playbook-2026-11-26.md, <private>/news/, pre-registered): NQ 5m 2021-11..2026-11, 130 Tier-1 08:30 days (CPI / NFP / PPI; CPI / PPI only from 2023-24) + 4…",
   "LIT gate tweaks via the setup-learning loop (2026-11-26, lit-learns-live-2026-11-26.md, tools/lit_setups_learn.py, pre-registered VARIANTS): 13 versions vs live through the automatic bar (b…",
-  "BLITZ more tests (2026-11-27 night, blitz-more-2026-11-27.md, research/blitzmore/, pre-registered DESIGN.md): 12 single changes (max 3 a day, 2-loss pause, no entry after 14:30, morning onl…",
-  "LIT wide-stop setups on MES (2026-11-27 night, lit-mes-2026-11-27.md, research/lit/mes-2026-11-27/, pre-registered DESIGN.md): NQ setups with a stop of 80-150 pts (0 MNQ) taken on MES at th…",
-  "BLITZ v2 rebuild (2026-11-26, blitz-v2-2026-11-26.md, research/blitzv2/, pre-registered after an anatomy on 2021-24 + Jan-Jun 2026): 8 structural versions (noise-area band/VWAP exit, no tim…",
-  "Day-type classifier + playbook routing (2026-11-26, day-type-2026-11-26.md, code research/dayclass/): 5 RTH day types (range / trend up / trend down / reversal / news expansion), walk-forwa…",
-  "LIT entry refinement on 1m (2026-11-26, entry-fine-2026-11-26.md, research/entryfine/, pre-registered): 5 versions vs today (limit at the 5m CISD level, then the 1m CISD; H1 / H2 / 2021-25…",
-  "Idea mill v3, family-first (2026-11-25, ideamill-v3-2026-11-25.md, research/ideamill/DESIGN_v3.md): 56,160 ideas (26 triggers incl. prior-month, Asia / London breaks, opening drive, 3-bar r…",
-  "Idea mill v2, 38,880 grammar ideas (2026-11-25, ideamill-2026-11-25.md, research/ideamill/, pre-registered DESIGN.md): 18 triggers x with/fade x 5 windows x 9 filters x 2 stops x 4 exits x…",
-  "Personal futures account vs MFFU (2026-11-24, ownacct-2026-11-24.md, research/ownacct/, pre-registered DESIGN.md): LIT + ATLAS, fixed-fractional, $1.24 RT, whole micros. $25k at 0.5%: +$49…",
-  "ATLAS funded 25K at ~$150 a trade, live sizing path (2026-11-24, atlas-funded-150-2026-11-24.md, research/atlasfund/): cap $150 / funded_room_pct 0.15 vs today's preset on engine/account_b.…",
-  "Bad-case plan (2026-11-24, badcase-2026-11-24.md, research/badcase/, pre-registered DESIGN.md, rank.py engine + a 2025 market): in a 2025-like / 2021-25 market every MFFU plan loses ($-236…"
+  "BLITZ more tests (2026-11-27 night, blitz-more-2026-11-27.md, <private>/blitzmore/, pre-registered DESIGN.md): 12 single changes (max 3 a day, 2-loss pause, no entry after 14:30, morning onl…",
+  "LIT wide-stop setups on MES (2026-11-27 night, lit-mes-2026-11-27.md, <private>/lit/mes-2026-11-27/, pre-registered DESIGN.md): NQ setups with a stop of 80-150 pts (0 MNQ) taken on MES at th…",
+  "BLITZ v2 rebuild (2026-11-26, blitz-v2-2026-11-26.md, <private>/blitzv2/, pre-registered after an anatomy on 2021-24 + Jan-Jun 2026): 8 structural versions (noise-area band/VWAP exit, no tim…",
+  "Day-type classifier + playbook routing (2026-11-26, day-type-2026-11-26.md, code <private>/dayclass/): 5 RTH day types (range / trend up / trend down / reversal / news expansion), walk-forwa…",
+  "LIT entry refinement on 1m (2026-11-26, entry-fine-2026-11-26.md, <private>/entryfine/, pre-registered): 5 versions vs today (limit at the 5m CISD level, then the 1m CISD; H1 / H2 / 2021-25…",
+  "Idea mill v3, family-first (2026-11-25, ideamill-v3-2026-11-25.md, <private>/ideamill/DESIGN_v3.md): 56,160 ideas (26 triggers incl. prior-month, Asia / London breaks, opening drive, 3-bar r…",
+  "Idea mill v2, 38,880 grammar ideas (2026-11-25, ideamill-2026-11-25.md, <private>/ideamill/, pre-registered DESIGN.md): 18 triggers x with/fade x 5 windows x 9 filters x 2 stops x 4 exits x…",
+  "Personal futures account vs MFFU (2026-11-24, ownacct-2026-11-24.md, <private>/ownacct/, pre-registered DESIGN.md): LIT + ATLAS, fixed-fractional, $1.24 RT, whole micros. $25k at 0.5%: +$49…",
+  "ATLAS funded 25K at ~$150 a trade, live sizing path (2026-11-24, atlas-funded-150-2026-11-24.md, <private>/atlasfund/): cap $150 / funded_room_pct 0.15 vs today's preset on engine/account_b.…",
+  "Bad-case plan (2026-11-24, badcase-2026-11-24.md, <private>/badcase/, pre-registered DESIGN.md, rank.py engine + a 2025 market): in a 2025-like / 2021-25 market every MFFU plan loses ($-236…"
  ],
  "learnings": [
   {
    "d": "2026-11-28",
    "who": "atlas",
    "text": "For you: the grade only works on the months it was fitted on, so betting bigger on 'good' setups is betting bigger on noise; keep today's size.",
-   "src": "research/writeups/setup-grades-2026-11-28.md",
+   "src": "<private>/writeups/setup-grades-2026-11-28.md",
    "kind": "rejected"
   },
   {
    "d": "2026-11-28",
    "who": "dev",
    "text": "ATLAS 25K funded needs $1,350 profit for its first payout and has $401, so $949 to go: about Dec 28 at $50 a session, the full $1,000 ask about Jan 19.",
-   "src": "research/writeups/payout-ready-2026-11-28.md",
+   "src": "<private>/writeups/payout-ready-2026-11-28.md",
    "kind": "finding"
   },
   {
    "d": "2026-11-28",
    "who": "dev",
    "text": "The year of new tick days never reached the cloud (the PC answered neither ask), so lane A has no out-of-sample score yet; the in-sample rerun is +$2,931 at 1 micro over 43 days, and under the $50-a-trade cap only 16 of…",
-   "src": "research/writeups/orderflow-oos-2026-11-28.md",
+   "src": "<private>/writeups/orderflow-oos-2026-11-28.md",
    "kind": "pending"
   },
   {
    "d": "2026-11-28",
    "who": "atlas",
    "text": "For you: the funded ATLAS 25K can pay in December (median Dec 29 in a Jan-Jun-like market); the 3 evals must pass first, so their first payout is late Jan to mid-Mar, and in a 2021-25-like market every mix loses.",
-   "src": "research/writeups/allstrats-2026-11-28.md",
+   "src": "<private>/writeups/allstrats-2026-11-28.md",
    "kind": "promising"
   },
   {
    "d": "2026-11-27",
    "who": "dev",
    "text": "None of 8 order-flow families has a YES after review; only lane A's own idea (fade a known level when the bar is absorbed) works: 63 trades, +$2,648 at 1 micro, +0.30R.",
-   "src": "research/writeups/orderflow-v5-2026-11-27.md",
+   "src": "<private>/writeups/orderflow-v5-2026-11-27.md",
    "kind": "rejected"
   },
   {
    "d": "2026-11-27",
    "who": "dev",
    "text": "After fixing the Monday bug (7 of 9 Mondays had no prior-day high/low), lane A's first-of-day book over 43 trading days at 1 micro is +$2,931 (51% won, max DD $542), down from +$3,223 before the fix; the later-in-day tr…",
-   "src": "research/writeups/orderflow-monfix-2026-11-27.md",
+   "src": "<private>/writeups/orderflow-monfix-2026-11-27.md",
    "kind": "finding"
   },
   {
    "d": "2026-11-27",
    "who": "chrysos",
    "text": "WATCH (bugs found and fixed on a branch, landing pending).",
-   "src": "research/writeups/money-audit-2026-11-27.md",
+   "src": "<private>/writeups/money-audit-2026-11-27.md",
    "kind": "finding"
   },
   {
    "d": "2026-11-27",
    "who": "dev",
    "text": "On Fri Nov 20 03:45 ET ATLAS's EMA member went short and hit its +6.6R target.",
-   "src": "research/writeups/missed-trades-2026-11-27.md",
+   "src": "<private>/writeups/missed-trades-2026-11-27.md",
    "kind": "finding"
   },
   {
    "d": "2026-11-27",
    "who": "lit",
    "text": "Taking LIT's too-wide setups on MES instead of skipping them loses money: those setups net -$447 (Jan-Jun) and -$810 (Jul-Nov), and in the slow weeks the idea made -$1,344 vs -$858 live.",
-   "src": "research/writeups/lit-mes-2026-11-27.md",
+   "src": "<private>/writeups/lit-mes-2026-11-27.md",
    "kind": "rejected"
   },
   {
    "d": "2026-11-27",
    "who": "lit",
    "text": "Widening LIT's stop cap would have lost more: in the slow weeks Oct 15-Nov 26 live LIT made -$858, the wider caps -$1,637 to -$1,938, and the best Jan-Jun gain was +$191 (noise) against $34,261.",
-   "src": "research/writeups/lit-drought-2026-11-27.md",
+   "src": "<private>/writeups/lit-drought-2026-11-27.md",
    "kind": "rejected"
   },
   {
    "d": "2026-11-27",
    "who": "blitz",
    "text": "NO (BLITZ stays paper). 0 of 12 changes beat today's BLITZ on Jan-Jun ($912 a month); the best 2021-25 figure ($160 a month vs $89) gives up 2026 money and is not significant (Holm p 1.0).",
-   "src": "research/writeups/blitz-more-2026-11-27.md",
+   "src": "<private>/writeups/blitz-more-2026-11-27.md",
    "kind": "rejected"
   },
   {
    "d": "2026-11-26",
    "who": "dev",
    "text": "The joint test fails. No rule keeps ≥ 80% of 2026 Jan-Jun money for BOTH streams (ATLAS and the Asia trades) while helping the old years.",
-   "src": "research/writeups/regime2026-2026-11-26.md",
+   "src": "<private>/writeups/regime2026-2026-11-26.md",
    "kind": "finding"
   },
   {
    "d": "2026-11-26",
    "who": "dev",
    "text": "At Zlarior's own size, the 2026 Jan-Jun gain is gone at 2 ticks (+$87) and negative at 4. - On the eval path it passes 2-week evals more often in both halves, with no extra fails: one extra winner per week helps \"one wi…",
-   "src": "research/writeups/litasia-2026-11-26.md",
+   "src": "<private>/writeups/litasia-2026-11-26.md",
    "kind": "finding"
   },
   {
    "d": "2026-11-26",
    "who": "lit",
    "text": "In that market today's 40% room size fails about half the evals.",
-   "src": "research/writeups/lit-fragility-2026-11-26.md",
+   "src": "<private>/writeups/lit-fragility-2026-11-26.md",
    "kind": "finding"
   },
   {
    "d": "2026-11-26",
    "who": "atlas",
    "text": "Card: no order change for either bot. Instead, ONE logging change makes the ATLAS question answerable with real ticks within ~20 ATLAS signals (below).",
-   "src": "research/writeups/execpol-2026-11-26.md",
+   "src": "<private>/writeups/execpol-2026-11-26.md",
    "kind": "finding"
   },
   {
    "d": "2026-11-26",
    "who": "dev",
    "text": "E4's 2021-25 +$1,397 a month comes from 5m-only fills there; it loses Jan-Jun and the fresh weeks (-$5.6k).",
-   "src": "research/writeups/entry-fine-2026-11-26.md",
+   "src": "<private>/writeups/entry-fine-2026-11-26.md",
    "kind": "finding"
   },
   {
    "d": "2026-11-26",
    "who": "dev",
    "text": "Only BLITZ would gain from a perfect call, and by 13:30 the model still can't tell its range days from its trend days well enough to earn money.",
-   "src": "research/writeups/day-type-2026-11-26.md",
+   "src": "<private>/writeups/day-type-2026-11-26.md",
    "kind": "finding"
   },
   {
    "d": "2026-11-26",
    "who": "blitz",
    "text": "In Jan-Jun 2026 almost every bucket (check time, VIX, band distance, weekday, 1st / later trade) is positive.",
-   "src": "research/writeups/blitz-v2-2026-11-26.md",
+   "src": "<private>/writeups/blitz-v2-2026-11-26.md",
    "kind": "finding"
   },
   {
    "d": "2026-11-26",
    "who": "atlas",
    "text": "No ATLAS v2 card. ATLAS stays as it is, and it is a 2026-like-market bot only.",
-   "src": "research/writeups/atlas2-2026-11-26.md",
+   "src": "<private>/writeups/atlas2-2026-11-26.md",
    "kind": "finding"
   },
   {
    "d": "2026-11-25",
    "who": "atlas",
    "text": "0 of 19 LIT variants and 0 of 7 ATLAS variants meet the pre-registered rule (= +25% trades, 2-week eval pass = today in BOTH 2026 halves, 2021-25 not worse, walk-forward = half the windows).",
-   "src": "research/writeups/more-trades-2026-11-25.md",
+   "src": "<private>/writeups/more-trades-2026-11-25.md",
    "kind": "finding"
   },
   {
    "d": "2026-11-25",
    "who": "dev",
    "text": "Closest families (discovery only): ATR-band momentum (close beyond EMA20 +- 2 ATR) Simes p 0.058; VWAP +-2 sd momentum 0.108; RSI fade 0.377.",
-   "src": "research/writeups/ideamill-v3-2026-11-25.md",
+   "src": "<private>/writeups/ideamill-v3-2026-11-25.md",
    "kind": "finding"
   },
   {
    "d": "2026-11-25",
    "who": "dev",
    "text": "p 0.05: 26 real vs 20.0 by chance = noise level.",
-   "src": "research/writeups/ict-lab2-2026-11-25.md",
+   "src": "<private>/writeups/ict-lab2-2026-11-25.md",
    "kind": "finding"
   },
   {
    "d": "2026-11-25",
    "who": "dev",
    "text": "As their own strategy, 11 of the 12 ICT concepts lose money in at least 2 of the 5 years (PO3 is green 4 of 5 but trades 0.16 a week for +$370 in 5 years), and 16 of the 23 standalone rules lose money in 2026 as well.",
-   "src": "research/writeups/ict-lab-2026-11-25.md",
+   "src": "<private>/writeups/ict-lab-2026-11-25.md",
    "kind": "finding"
   },
   {
    "d": "2026-11-24",
    "who": "dev",
    "text": "0 of 8 ideas pass. The base rates are kept: they now feed the Brain (journal + market read).",
-   "src": "research/writeups/structure-2026-11-24.md",
+   "src": "<private>/writeups/structure-2026-11-24.md",
    "kind": "finding"
   },
   {
    "d": "2026-11-24",
    "who": "dev",
    "text": "Tighter stops from the 1m CISD candle, the 1m entry swing and the 3m FVG cut the stop from ~44-52 pts to 7-22 pts, but at the same dollars at risk every one loses money in Jul-Oct ($8.3k-$14.0k less than live): 40-58% o…",
-   "src": "research/writeups/stops-targets-time-2026-11-24.md",
+   "src": "<private>/writeups/stops-targets-time-2026-11-24.md",
    "kind": "rejected"
   },
   {
    "d": "2026-11-24",
    "who": "dev",
    "text": "No portfolio beats today (LIT + ATLAS) on both hold-outs.",
-   "src": "research/writeups/portfolio-2026-11-24.md",
+   "src": "<private>/writeups/portfolio-2026-11-24.md",
    "kind": "finding"
   },
   {
    "d": "2026-11-24",
    "who": "dev",
    "text": "The windows are not \"tuning to a time\". They are where these setups work (London open, New York open).",
-   "src": "research/writeups/notime-2026-11-24.md",
+   "src": "<private>/writeups/notime-2026-11-24.md",
    "kind": "finding"
   },
   {
    "d": "2026-11-24",
    "who": "lit",
    "text": "- The premise was off: the losers did NOT come at VIX 25+.",
-   "src": "research/writeups/lit-vix-downtrend-2026-11-24.md",
+   "src": "<private>/writeups/lit-vix-downtrend-2026-11-24.md",
    "kind": "finding"
   },
   {
    "d": "2026-11-24",
    "who": "dev",
    "text": "The coverage map's -$7.0k at 05:00-06:00 / -$6.8k at 06:30 is mostly ATLAS EMA in 2021-24 (the pick found it: -$11.2k), and it does not hold in Jul-Oct 2026. - ATLAS S/R after 11:00 is the only one pointing the right wa…",
-   "src": "research/writeups/dead-hours-2026-11-24.md",
+   "src": "<private>/writeups/dead-hours-2026-11-24.md",
    "kind": "finding"
   },
   {
    "d": "2026-11-24",
    "who": "atlas",
    "text": "It only helps in the bad markets (2025: +$17 / +$90 in 6 months). - Accounts are never \"lost\" on the live code (0% in every case: skip_breach stops a trade that could hit the floor).",
-   "src": "research/writeups/atlas-funded-150-2026-11-24.md",
+   "src": "<private>/writeups/atlas-funded-150-2026-11-24.md",
    "kind": "finding"
   },
   {
    "d": "2026-11-23",
    "who": "dev",
    "text": "None has an edge after a 10-way multiple-testing correction; 9 of 10 lose money in 2026 H1, the half LIT was picked on.",
-   "src": "research/writeups/popular-ict-2026-11-23.md",
+   "src": "<private>/writeups/popular-ict-2026-11-23.md",
    "kind": "rejected"
   },
   {
    "d": "2026-11-23",
    "who": "dev",
    "text": "All 16 are rejected. Added to docs/TESTED_AND_REJECTED.md.",
-   "src": "research/writeups/popular-classic-2026-11-23.md",
+   "src": "<private>/writeups/popular-classic-2026-11-23.md",
    "kind": "finding"
   },
   {
    "d": "2026-11-23",
    "who": "dev",
    "text": "On a 5m bar-shape proxy of delta, none of the three proxy-testable setups holds in all of 2021-25, 2026 H1 and 2026 H2, so nothing changes in the live strategy.",
-   "src": "research/writeups/orderflow-2026-11-23.md",
+   "src": "<private>/writeups/orderflow-2026-11-23.md",
    "kind": "plan"
   },
   {
    "d": "2026-11-23",
    "who": "atlas",
    "text": "LIT GREEN (last 40 sessions PF 4.62 vs backtest 3.91) but no edge in 2021-25 (PF 1.01).",
-   "src": "research/writeups/four-pillars-2026-11-23.md",
-   "kind": "research"
+   "src": "<private>/writeups/four-pillars-2026-11-23.md",
+   "kind": "<private>"
   },
   {
    "d": "2026-11-22",
    "who": "dev",
    "text": "No pre-trade market signal separates the losing 2021-25 years from 2026; every guard costs 2026 money.",
-   "src": "research/writeups/regime-guard-2026-11-22.md",
+   "src": "<private>/writeups/regime-guard-2026-11-22.md",
    "kind": "rejected"
   },
   {
    "d": "2026-11-22",
    "who": "atlas",
    "text": "Three of the four candidates were already tested and were not re-invented - (a) ATLAS only and (b) 1 micro banking at the day's room (rapid25-lit-lane-2026-11-18; real fills rapid25_launch R4 +$24 / +$101 a month but ev…",
-   "src": "research/writeups/rapid25-slot-2026-11-22.md",
+   "src": "<private>/writeups/rapid25-slot-2026-11-22.md",
    "kind": "rejected"
   },
   {
    "d": "2026-11-22",
    "who": "dev",
    "text": "Rank-and-rent is weak for us - Google's own rules list lead-generation companies as ineligible for a Business Profile, so the Maps spot (where the calls are) is the part we cannot safely own; a new site takes months to…",
-   "src": "research/writeups/rank-rent-pay-per-job-2026-11-22.md",
-   "kind": "research"
+   "src": "<private>/writeups/rank-rent-pay-per-job-2026-11-22.md",
+   "kind": "<private>"
   },
   {
    "d": "2026-11-22",
    "who": "atlas",
    "text": "LIT + ATLAS on ONE account per plan, ATLAS at its measured real fills (10 ticks a side), LIT as stored; eval = the live two_week LIT sizing on each plan's numbers + ATLAS's $250 / $500 lane + the best-day guard where th…",
-   "src": "research/writeups/plan-ranking-2026-11-22.md",
+   "src": "<private>/writeups/plan-ranking-2026-11-22.md",
    "kind": "ranking"
   },
   {
    "d": "2026-11-22",
    "who": "atlas",
    "text": "Without ATLAS's 5 best Jul-Oct days the Jul-Oct gain is +$114 (SE $136) = about $0.",
-   "src": "research/writeups/one-account-book-2026-11-22.md",
+   "src": "<private>/writeups/one-account-book-2026-11-22.md",
    "kind": "done"
   },
   {
    "d": "2026-11-22",
    "who": "dev",
    "text": "Lucid does not lift the worst 10% much and it adds a real cluster risk (3+ Lucid accounts failed i…",
-   "src": "research/writeups/fleet-v2-2026-11-22.md",
+   "src": "<private>/writeups/fleet-v2-2026-11-22.md",
    "kind": "done"
   },
   {
    "d": "2026-11-22",
    "who": "dev",
    "text": "Picks (best Jul-Oct-like 6-month net with 2021-25 no worse than today's types by more than a month's budget) - $150 = FundedNext 50K first, then Rapid EOD 50K - $26,747 / $34,221 / -$222 in 6 months (Jul-Oct / Jan-Jun /…",
-   "src": "research/writeups/fleet-plan-2026-11-22.md",
+   "src": "<private>/writeups/fleet-plan-2026-11-22.md",
    "kind": "done"
   },
   {
    "d": "2026-11-22",
    "who": "dev",
    "text": "One size rule clears the money gate but is leverage, not skill; every re-entry version loses in 2021-25 or in 2026 H1.",
-   "src": "research/writeups/edge-d-meta-2026-11-22.md",
+   "src": "<private>/writeups/edge-d-meta-2026-11-22.md",
    "kind": "rejected"
   },
   {
    "d": "2026-11-22",
    "who": "dev",
    "text": "The gamma day-type switch (negative gamma = trend, positive gamma = fade) fails in both 2026 halves and 2021-24.",
-   "src": "research/writeups/edge-b-cross-2026-11-22.md",
+   "src": "<private>/writeups/edge-b-cross-2026-11-22.md",
    "kind": "rejected"
   },
   {
    "d": "2026-11-21",
    "who": "dev",
    "text": "As built, 56% / 44% of evals (Jan-Jun / Jul-Oct-like) go 5 trading days without a trade (MFFU closes an account after 7 days).",
-   "src": "research/writeups/rapid25-pass-2026-11-21.md",
+   "src": "<private>/writeups/rapid25-pass-2026-11-21.md",
    "kind": "finding"
   },
   {
    "d": "2026-11-21",
    "who": "dev",
    "text": "Pre-registered grid (cap x amount kept in x room share, 1,000 paths, ATLAS at real fills and sized on a 10-tick stop): on the 25K, cap $2,000 + keep $1,000 makes $2,283 / $1,083 a month vs $1,742 / $769 (Jan-Jun / Jul-O…",
-   "src": "research/writeups/rapid-funded-refit-2026-11-21.md",
+   "src": "<private>/writeups/rapid-funded-refit-2026-11-21.md",
    "kind": "finding"
   },
   {
    "d": "2026-11-21",
    "who": "atlas",
    "text": "LIT roll window and holiday-thin days were already rejected (S2 edge 2026-11-15) - shown only.",
-   "src": "research/writeups/holidays-2026-11-21.md",
+   "src": "<private>/writeups/holidays-2026-11-21.md",
    "kind": "rejected"
   },
   {
    "d": "2026-11-21",
    "who": "dev",
    "text": "Owner \"find big stuff\"; lead \"the biggest lever may be SCALE\".",
-   "src": "research/writeups/fleet-90day-2026-11-21.md",
-   "kind": "research"
+   "src": "<private>/writeups/fleet-90day-2026-11-21.md",
+   "kind": "<private>"
   },
   {
    "d": "2026-11-21",
    "who": "atlas",
    "text": "A - ATLAS entries on the live units with atlas_edge's own gate G (6 and 10 ticks arrival, B60 and B40, funded 25K from today, 1,000 paths) - deep limits 8 / 16 ticks better for 15 min fill only 38-45% and miss $22-39k o…",
-   "src": "research/writeups/edge2-2026-11-21.md",
+   "src": "<private>/writeups/edge2-2026-11-21.md",
    "kind": "rejected"
   },
   {
    "d": "2026-11-21",
    "who": "dev",
    "text": "8 prop firms checked against their own rule pages for automated NinjaTrader bots + copying; income model + car timeline.",
-   "src": "research/writeups/corvette-plan-2026-11-21.md",
-   "kind": "research"
+   "src": "<private>/writeups/corvette-plan-2026-11-21.md",
+   "kind": "<private>"
   },
   {
    "d": "2026-11-20",
    "who": "dev",
    "text": "1. Do not sell \"a website\". Sell a monthly engine that brings calls (site + Google profile + reviews + missed-call text-back), with the site as the first step.",
-   "src": "research/writeups/web-business-2026-11-20.md",
+   "src": "<private>/writeups/web-business-2026-11-20.md",
    "kind": "finding"
   },
   {
    "d": "2026-11-20",
    "who": "atlas",
    "text": "(2) account_b.patch applied to a pc copy with FUNDED_ON = {funded_room_pct 0.4, streak_shrink 2}: never a larger size than today on 3,168 funded states (882 smaller), eval stage identical, Rapid lane untouched (RapidAtl…",
-   "src": "research/writeups/skeptic-live-patches-2026-11-20.md",
+   "src": "<private>/writeups/skeptic-live-patches-2026-11-20.md",
    "kind": "account"
   },
   {
    "d": "2026-11-20",
    "who": "atlas",
    "text": "Holds on 2 more seeds (Jul-Oct-like 23.5 - 12.5%, 23.8 - 11.7%) and lowers the loss odds in every 2021-25 year (but 89-99% are still lost).",
-   "src": "research/writeups/skeptic-atlas-streak-2026-11-20.md",
+   "src": "<private>/writeups/skeptic-atlas-streak-2026-11-20.md",
    "kind": "verdicts"
   },
   {
    "d": "2026-11-20",
    "who": "dev",
    "text": "Read-only check of the public site, the public ntfy status channel, the phone remote, the private Tailscale pages and the repo history.",
-   "src": "research/writeups/security-2026-11-20.md",
+   "src": "<private>/writeups/security-2026-11-20.md",
    "kind": "findings"
   },
   {
    "d": "2026-11-20",
    "who": "atlas",
    "text": "None of the signals is more common in 2021-25 than in 2026 (bad-day share 2021-25 25-40% vs 2026 13-65%…",
-   "src": "research/writeups/regime-guard-2026-11-20.md",
+   "src": "<private>/writeups/regime-guard-2026-11-20.md",
    "kind": "rejected"
   },
   {
    "d": "2026-11-20",
    "who": "dev",
    "text": "MFFU does not auto-close at a CME half-day halt (Thanksgiving 11-26 13:00 ET, 11-27 and 12-24 13:15 ET) and the bot's own flat at halt - 5 min runs only while the bot runs; a STOP, crash or restart without resume left a…",
-   "src": "research/writeups/redteam-live2-2026-11-20.md",
+   "src": "<private>/writeups/redteam-live2-2026-11-20.md",
    "kind": "finding"
   },
   {
    "d": "2026-11-20",
    "who": "dev",
    "text": "Found and fixed - a phone 'Start trading' that re-armed after the owner's STOP, an old remote stop that could stop Friday's bot, a false 'not polling' push after every START / Re-arm, an alarm storm with no limit that c…",
-   "src": "research/writeups/redteam-live-2026-11-20.md",
+   "src": "<private>/writeups/redteam-live-2026-11-20.md",
    "kind": "finding"
   },
   {
    "d": "2026-11-20",
    "who": "dev",
    "text": "At ATLAS's real fills (10 ticks a side, 1,000 paths) the Rapid EOD 50K with LIT + ATLAS $500 makes $5,093 / $2,295 a month (Jan-Jun / Jul-Oct-like; -$89 2021-25-like) vs a 2nd Rapid 25K $1,883 / $800; LIT alone on the 5…",
-   "src": "research/writeups/rapid50-ready-2026-11-20.md",
+   "src": "<private>/writeups/rapid50-ready-2026-11-20.md",
    "kind": "finding"
   },
   {
    "d": "2026-11-20",
    "who": "dev",
    "text": "MFFU's help center (read 2026-11-20) = the code for the Rapid EOD 25K with DLL - $1,500 target, $1,000 EOD trailing floor locking at +$100, DLL $500 = a soft pause (resets 6 PM ET; the bot's day also starts 18:00 ET), 2…",
-   "src": "research/writeups/rapid-launch-2026-11-20.md",
+   "src": "<private>/writeups/rapid-launch-2026-11-20.md",
    "kind": "finding"
   },
   {
    "d": "2026-11-20",
    "who": "dev",
    "text": "Neither beats a coin in all three periods, so the brief shows the call as context only.",
-   "src": "research/writeups/premarket-brief-2026-11-20.md",
+   "src": "<private>/writeups/premarket-brief-2026-11-20.md",
    "kind": "rejected"
   },
   {
    "d": "2026-11-20",
    "who": "dev",
    "text": "At least one payout by Dec 31 62% / by Jan 15 81% in a Jul-Oct-like market (77% / 90% Jan-Jun-like, 15% / 21% 2021-25-like); the first one is almost always ATLAS's 25K ($800 to you). 8 pre-registered levers judged on pa…",
-   "src": "research/writeups/payday-plan-2026-11-20.md",
+   "src": "<private>/writeups/payday-plan-2026-11-20.md",
    "kind": "done"
   },
   {
    "d": "2026-11-20",
    "who": "dev",
    "text": "Owner - \"NQ bot to its max - read data faster, better fills, timing.\" A replay harness runs the real LiveBot (paper, frozen clock) on LE_BarFeed-format files that grow bar by bar, through the real NinjaTrader read, hist…",
-   "src": "research/writeups/nq-speed-fills-2026-11-20.md",
+   "src": "<private>/writeups/nq-speed-fills-2026-11-20.md",
    "kind": "finding"
   },
   {
    "d": "2026-11-20",
    "who": "dev",
    "text": "Owner - \"push the NQ bot to its max ... read data faster, better fills, better timing ... fundeds paying next month\".",
-   "src": "research/writeups/nq-live-reliability-2026-11-20.md",
+   "src": "<private>/writeups/nq-live-reliability-2026-11-20.md",
    "kind": "finding"
   },
   {
    "d": "2026-11-20",
    "who": "dev",
    "text": "Every SMT set loses money in all three periods (PF 0.57-0.99, gross PF before costs 0.59-1.05): SMT used as the trigger has no edge, on NQ or on ES.",
-   "src": "research/writeups/newstrat-ict-smt-2026-11-20.md",
+   "src": "<private>/writeups/newstrat-ict-smt-2026-11-20.md",
    "kind": "rejected"
   },
   {
    "d": "2026-11-20",
    "who": "chrysos",
    "text": "Ranked by $ a month per hour of the owner's time, at his real MFFU prices: answer 4 open Decide cards (about +$1,650 a month in a Jul-Oct 2026-like market, about +$34 in a 2021-25-like one); the 5th funded slot must be…",
-   "src": "research/writeups/money-ideas-2026-11-20.md",
+   "src": "<private>/writeups/money-ideas-2026-11-20.md",
    "kind": "finding"
   },
   {
    "d": "2026-11-20",
    "who": "lit",
    "text": "Room 0.3 cuts the 50K blow to 11% / 10% and passes slightly more often (78% / 74%) but 5-7 sessions later and $49 / $77 a month less; room 0.2 less again.",
-   "src": "research/writeups/lit-eval-rescue-2026-11-20.md",
+   "src": "<private>/writeups/lit-eval-rescue-2026-11-20.md",
    "kind": "rejected"
   },
   {
    "d": "2026-11-20",
    "who": "lit",
-   "text": "Five genuinely new single versions were written down and committed before any run (research/lit/litedge_design_2026-11-20.md), scored exactly like the 2026-11-19 batch - the live LIT trades, costs in, LIT size, the live…",
-   "src": "research/writeups/lit-edge-2026-11-20.md",
+   "text": "Five genuinely new single versions were written down and committed before any run (<private>/lit/litedge_design_2026-11-20.md), scored exactly like the 2026-11-19 batch - the live LIT trades, costs in, LIT size, the live…",
+   "src": "<private>/writeups/lit-edge-2026-11-20.md",
    "kind": "rejected"
   },
   {
    "d": "2026-11-20",
    "who": "dev",
    "text": "Owner 17:00 ET \"what's something huge I haven't thought of?\".",
-   "src": "research/writeups/huge-idea-2026-11-20.md",
-   "kind": "research"
+   "src": "<private>/writeups/huge-idea-2026-11-20.md",
+   "kind": "<private>"
   },
   {
    "d": "2026-11-20",
    "who": "kalshi",
    "text": "Owner \"maximize how much we keep\" / \"fundeds paying next month\".",
-   "src": "research/writeups/fleet-plan-2026-11-20.md",
+   "src": "<private>/writeups/fleet-plan-2026-11-20.md",
    "kind": "done"
   },
   {
    "d": "2026-11-20",
    "who": "dev",
    "text": "Maryland bans AUTOMATED or AI-voice sales calls without signed consent (Com.",
-   "src": "research/writeups/cold-calling-plan-2026-11-20.md",
+   "src": "<private>/writeups/cold-calling-plan-2026-11-20.md",
    "kind": "plan"
   },
   {
    "d": "2026-11-20",
    "who": "dev",
    "text": "Owner 17:35 ET \"what's our best way to get clients if cold calling is illegal? plan everything out\".",
-   "src": "research/writeups/client-plan-2026-11-20.md",
+   "src": "<private>/writeups/client-plan-2026-11-20.md",
    "kind": "plan"
   }
  ],
@@ -871,11 +871,11 @@
    "merged": 1,
    "sources": [
     {
-     "src": "research/writeups/allstrats-2026-11-28.md",
+     "src": "<private>/writeups/allstrats-2026-11-28.md",
      "d": "2026-11-28"
     },
     {
-     "src": "research/writeups/eval-game.md",
+     "src": "<private>/writeups/eval-game.md",
      "d": "2026-10-17"
     }
    ]
@@ -890,13 +890,13 @@
    "merged": 1,
    "sources": [
     {
-     "src": "research/writeups/setup-grades-2026-11-28.md",
+     "src": "<private>/writeups/setup-grades-2026-11-28.md",
      "d": "2026-11-28"
     }
    ]
   },
   {
-   "text": "Tested and rejected: BLITZ more tests (2026-11-27 night, blitz-more-2026-11-27.md, research/blitzmore/, pre-registered DESIGN.md): 12 single changes (max 3 a day, 2-loss pause, no entry after 14:30, morning onl…",
+   "text": "Tested and rejected: BLITZ more tests (2026-11-27 night, blitz-more-2026-11-27.md, <private>/blitzmore/, pre-registered DESIGN.md): 12 single changes (max 3 a day, 2-loss pause, no entry after 14:30, morning onl…",
    "cat": "NQ strategy",
    "who": "blitz",
    "d": "2026-11-27",
@@ -909,7 +909,7 @@
      "d": "2026-11-27"
     },
     {
-     "src": "research/writeups/2026-11-04_second_strategies_night.md",
+     "src": "<private>/writeups/2026-11-04_second_strategies_night.md",
      "d": "2026-11-04"
     }
    ]
@@ -924,7 +924,7 @@
    "merged": 1,
    "sources": [
     {
-     "src": "research/writeups/orderflow-v5-2026-11-27.md",
+     "src": "<private>/writeups/orderflow-v5-2026-11-27.md",
      "d": "2026-11-27"
     }
    ]
@@ -939,7 +939,7 @@
    "merged": 1,
    "sources": [
     {
-     "src": "research/writeups/lit-mes-2026-11-27.md",
+     "src": "<private>/writeups/lit-mes-2026-11-27.md",
      "d": "2026-11-27"
     }
    ]
@@ -954,13 +954,13 @@
    "merged": 1,
    "sources": [
     {
-     "src": "research/writeups/lit-drought-2026-11-27.md",
+     "src": "<private>/writeups/lit-drought-2026-11-27.md",
      "d": "2026-11-27"
     }
    ]
   },
   {
-   "text": "Tested and rejected: LIT wide-stop setups on MES (2026-11-27 night, lit-mes-2026-11-27.md, research/lit/mes-2026-11-27/, pre-registered DESIGN.md): NQ setups with a stop of 80-150 pts (0 MNQ) taken on MES at th…",
+   "text": "Tested and rejected: LIT wide-stop setups on MES (2026-11-27 night, lit-mes-2026-11-27.md, <private>/lit/mes-2026-11-27/, pre-registered DESIGN.md): NQ setups with a stop of 80-150 pts (0 MNQ) taken on MES at th…",
    "cat": "NQ strategy",
    "who": "dev",
    "d": "2026-11-27",
@@ -975,7 +975,7 @@
    ]
   },
   {
-   "text": "Tested and rejected: BLITZ v2 rebuild (2026-11-26, blitz-v2-2026-11-26.md, research/blitzv2/, pre-registered after an anatomy on 2021-24 + Jan-Jun 2026): 8 structural versions (noise-area band/VWAP exit, no tim…",
+   "text": "Tested and rejected: BLITZ v2 rebuild (2026-11-26, blitz-v2-2026-11-26.md, <private>/blitzv2/, pre-registered after an anatomy on 2021-24 + Jan-Jun 2026): 8 structural versions (noise-area band/VWAP exit, no tim…",
    "cat": "NQ strategy",
    "who": "blitz",
    "d": "2026-11-26",
@@ -988,7 +988,7 @@
      "d": "2026-11-26"
     },
     {
-     "src": "research/writeups/2026-11-04_second_strategies_night.md",
+     "src": "<private>/writeups/2026-11-04_second_strategies_night.md",
      "d": "2026-11-04"
     }
    ]
@@ -1003,7 +1003,7 @@
    "merged": 1,
    "sources": [
     {
-     "src": "research/writeups/regime2026-2026-11-26.md",
+     "src": "<private>/writeups/regime2026-2026-11-26.md",
      "d": "2026-11-26"
     }
    ]
@@ -1018,7 +1018,7 @@
    "merged": 1,
    "sources": [
     {
-     "src": "research/writeups/litasia-2026-11-26.md",
+     "src": "<private>/writeups/litasia-2026-11-26.md",
      "d": "2026-11-26"
     }
    ]
@@ -1033,7 +1033,7 @@
    "merged": 1,
    "sources": [
     {
-     "src": "research/writeups/lit-fragility-2026-11-26.md",
+     "src": "<private>/writeups/lit-fragility-2026-11-26.md",
      "d": "2026-11-26"
     }
    ]
@@ -1048,7 +1048,7 @@
    "merged": 1,
    "sources": [
     {
-     "src": "research/writeups/entry-fine-2026-11-26.md",
+     "src": "<private>/writeups/entry-fine-2026-11-26.md",
      "d": "2026-11-26"
     }
    ]
@@ -1063,13 +1063,13 @@
    "merged": 1,
    "sources": [
     {
-     "src": "research/writeups/day-type-2026-11-26.md",
+     "src": "<private>/writeups/day-type-2026-11-26.md",
      "d": "2026-11-26"
     }
    ]
   },
   {
-   "text": "Tested and rejected: News-day playbook (2026-11-26, news-playbook-2026-11-26.md, research/news/, pre-registered): NQ 5m 2021-11..2026-11, 130 Tier-1 08:30 days (CPI / NFP / PPI; CPI / PPI only from 2023-24) + 4…",
+   "text": "Tested and rejected: News-day playbook (2026-11-26, news-playbook-2026-11-26.md, <private>/news/, pre-registered): NQ 5m 2021-11..2026-11, 130 Tier-1 08:30 days (CPI / NFP / PPI; CPI / PPI only from 2023-24) + 4…",
    "cat": "NQ strategy",
    "who": "dev",
    "d": "2026-11-26",
@@ -1099,7 +1099,7 @@
    ]
   },
   {
-   "text": "Tested and rejected: LIT fragility audit (2026-11-26, lit-fragility-2026-11-26.md, research/fragility/, info, not a rule test): 16 knobs at +-10/20%: mostly a plateau; sensitive in Jul-Oct = displacement 0.8 (+…",
+   "text": "Tested and rejected: LIT fragility audit (2026-11-26, lit-fragility-2026-11-26.md, <private>/fragility/, info, not a rule test): 16 knobs at +-10/20%: mostly a plateau; sensitive in Jul-Oct = displacement 0.8 (+…",
    "cat": "NQ strategy",
    "who": "dev",
    "d": "2026-11-26",
@@ -1114,7 +1114,7 @@
    ]
   },
   {
-   "text": "Tested and rejected: LIT entry refinement on 1m (2026-11-26, entry-fine-2026-11-26.md, research/entryfine/, pre-registered): 5 versions vs today (limit at the 5m CISD level, then the 1m CISD; H1 / H2 / 2021-25…",
+   "text": "Tested and rejected: LIT entry refinement on 1m (2026-11-26, entry-fine-2026-11-26.md, <private>/entryfine/, pre-registered): 5 versions vs today (limit at the 5m CISD level, then the 1m CISD; H1 / H2 / 2021-25…",
    "cat": "NQ strategy",
    "who": "dev",
    "d": "2026-11-26",
@@ -1129,7 +1129,7 @@
    ]
   },
   {
-   "text": "Tested and rejected: Exit realism / touch-not-fill (2026-11-26, exitreal-2026-11-26.md, research/exitreal/, pre-registered): of 298 stored target exits (LIT 75, ATLAS 223) 0 were touch-only (all but 6 traded 3+…",
+   "text": "Tested and rejected: Exit realism / touch-not-fill (2026-11-26, exitreal-2026-11-26.md, <private>/exitreal/, pre-registered): of 298 stored target exits (LIT 75, ATLAS 223) 0 were touch-only (all but 6 traded 3+…",
    "cat": "NQ strategy",
    "who": "atlas",
    "d": "2026-11-26",
@@ -1144,7 +1144,7 @@
    ]
   },
   {
-   "text": "Tested and rejected: Day-type classifier + playbook routing (2026-11-26, day-type-2026-11-26.md, code research/dayclass/): 5 RTH day types (range / trend up / trend down / reversal / news expansion), walk-forwa…",
+   "text": "Tested and rejected: Day-type classifier + playbook routing (2026-11-26, day-type-2026-11-26.md, code <private>/dayclass/): 5 RTH day types (range / trend up / trend down / reversal / news expansion), walk-forwa…",
    "cat": "process",
    "who": "dev",
    "d": "2026-11-26",
@@ -1168,7 +1168,7 @@
    "merged": 1,
    "sources": [
     {
-     "src": "research/writeups/more-trades-2026-11-25.md",
+     "src": "<private>/writeups/more-trades-2026-11-25.md",
      "d": "2026-11-25"
     }
    ]
@@ -1183,7 +1183,7 @@
    "merged": 1,
    "sources": [
     {
-     "src": "research/writeups/ideamill-v3-2026-11-25.md",
+     "src": "<private>/writeups/ideamill-v3-2026-11-25.md",
      "d": "2026-11-25"
     }
    ]
@@ -1198,7 +1198,7 @@
    "merged": 1,
    "sources": [
     {
-     "src": "research/writeups/ict-lab2-2026-11-25.md",
+     "src": "<private>/writeups/ict-lab2-2026-11-25.md",
      "d": "2026-11-25"
     }
    ]
@@ -1213,13 +1213,13 @@
    "merged": 1,
    "sources": [
     {
-     "src": "research/writeups/ict-lab-2026-11-25.md",
+     "src": "<private>/writeups/ict-lab-2026-11-25.md",
      "d": "2026-11-25"
     }
    ]
   },
   {
-   "text": "Tested and rejected: Idea mill v3, family-first (2026-11-25, ideamill-v3-2026-11-25.md, research/ideamill/DESIGN_v3.md): 56,160 ideas (26 triggers incl. prior-month, Asia / London breaks, opening drive, 3-bar r…",
+   "text": "Tested and rejected: Idea mill v3, family-first (2026-11-25, ideamill-v3-2026-11-25.md, <private>/ideamill/DESIGN_v3.md): 56,160 ideas (26 triggers incl. prior-month, Asia / London breaks, opening drive, 3-bar r…",
    "cat": "process",
    "who": "dev",
    "d": "2026-11-25",
@@ -1234,7 +1234,7 @@
    ]
   },
   {
-   "text": "Tested and rejected: Idea mill v2, 38,880 grammar ideas (2026-11-25, ideamill-2026-11-25.md, research/ideamill/, pre-registered DESIGN.md): 18 triggers x with/fade x 5 windows x 9 filters x 2 stops x 4 exits x…",
+   "text": "Tested and rejected: Idea mill v2, 38,880 grammar ideas (2026-11-25, ideamill-2026-11-25.md, <private>/ideamill/, pre-registered DESIGN.md): 18 triggers x with/fade x 5 windows x 9 filters x 2 stops x 4 exits x…",
    "cat": "process",
    "who": "dev",
    "d": "2026-11-25",
@@ -1258,7 +1258,7 @@
    "merged": 1,
    "sources": [
     {
-     "src": "research/writeups/stops-targets-time-2026-11-24.md",
+     "src": "<private>/writeups/stops-targets-time-2026-11-24.md",
      "d": "2026-11-24"
     }
    ]
@@ -1273,7 +1273,7 @@
    "merged": 1,
    "sources": [
     {
-     "src": "research/writeups/portfolio-2026-11-24.md",
+     "src": "<private>/writeups/portfolio-2026-11-24.md",
      "d": "2026-11-24"
     }
    ]
@@ -1288,7 +1288,7 @@
    "merged": 1,
    "sources": [
     {
-     "src": "research/writeups/lit-vix-downtrend-2026-11-24.md",
+     "src": "<private>/writeups/lit-vix-downtrend-2026-11-24.md",
      "d": "2026-11-24"
     }
    ]
@@ -1303,13 +1303,13 @@
    "merged": 1,
    "sources": [
     {
-     "src": "research/writeups/dead-hours-2026-11-24.md",
+     "src": "<private>/writeups/dead-hours-2026-11-24.md",
      "d": "2026-11-24"
     }
    ]
   },
   {
-   "text": "Tested and rejected: Personal futures account vs MFFU (2026-11-24, ownacct-2026-11-24.md, research/ownacct/, pre-registered DESIGN.md): LIT + ATLAS, fixed-fractional, $1.24 RT, whole micros. $25k at 0.5%: +$49…",
+   "text": "Tested and rejected: Personal futures account vs MFFU (2026-11-24, ownacct-2026-11-24.md, <private>/ownacct/, pre-registered DESIGN.md): LIT + ATLAS, fixed-fractional, $1.24 RT, whole micros. $25k at 0.5%: +$49…",
    "cat": "NQ strategy",
    "who": "atlas",
    "d": "2026-11-24",
@@ -1324,7 +1324,7 @@
    ]
   },
   {
-   "text": "Tested and rejected: Bad-case plan (2026-11-24, badcase-2026-11-24.md, research/badcase/, pre-registered DESIGN.md, rank.py engine + a 2025 market): in a 2025-like / 2021-25 market every MFFU plan loses ($-236…",
+   "text": "Tested and rejected: Bad-case plan (2026-11-24, badcase-2026-11-24.md, <private>/badcase/, pre-registered DESIGN.md, rank.py engine + a 2025 market): in a 2025-like / 2021-25 market every MFFU plan loses ($-236…",
    "cat": "process",
    "who": "dev",
    "d": "2026-11-24",
@@ -1339,7 +1339,7 @@
    ]
   },
   {
-   "text": "Tested and rejected: ATLAS funded 25K at ~$150 a trade, live sizing path (2026-11-24, atlas-funded-150-2026-11-24.md, research/atlasfund/): cap $150 / funded_room_pct 0.15 vs today's preset on engine/account_b.…",
+   "text": "Tested and rejected: ATLAS funded 25K at ~$150 a trade, live sizing path (2026-11-24, atlas-funded-150-2026-11-24.md, <private>/atlasfund/): cap $150 / funded_room_pct 0.15 vs today's preset on engine/account_b.…",
    "cat": "NQ strategy",
    "who": "atlas",
    "d": "2026-11-24",
@@ -1358,20 +1358,20 @@
    "cat": "NQ strategy",
    "who": "atlas",
    "d": "2026-11-23",
-   "kind": "research",
+   "kind": "<private>",
    "strength": 3,
    "merged": 2,
    "sources": [
     {
-     "src": "research/writeups/four-pillars-2026-11-23.md",
+     "src": "<private>/writeups/four-pillars-2026-11-23.md",
      "d": "2026-11-23"
     },
     {
-     "src": "research/writeups/edge-health-2026-11-17.md",
+     "src": "<private>/writeups/edge-health-2026-11-17.md",
      "d": "2026-11-17"
     },
     {
-     "src": "research/writeups/atlas-chatgpt-breakouts.md",
+     "src": "<private>/writeups/atlas-chatgpt-breakouts.md",
      "d": "2026-10-24"
     }
    ]
@@ -1386,7 +1386,7 @@
    "merged": 1,
    "sources": [
     {
-     "src": "research/writeups/popular-ict-2026-11-23.md",
+     "src": "<private>/writeups/popular-ict-2026-11-23.md",
      "d": "2026-11-23"
     }
    ]
@@ -1401,7 +1401,7 @@
    "merged": 1,
    "sources": [
     {
-     "src": "research/writeups/popular-classic-2026-11-23.md",
+     "src": "<private>/writeups/popular-classic-2026-11-23.md",
      "d": "2026-11-23"
     }
    ]
@@ -1416,7 +1416,7 @@
    "merged": 1,
    "sources": [
     {
-     "src": "research/writeups/orderflow-2026-11-23.md",
+     "src": "<private>/writeups/orderflow-2026-11-23.md",
      "d": "2026-11-23"
     }
    ]
@@ -1431,7 +1431,7 @@
    "merged": 1,
    "sources": [
     {
-     "src": "research/writeups/one-account-book-2026-11-22.md",
+     "src": "<private>/writeups/one-account-book-2026-11-22.md",
      "d": "2026-11-22"
     }
    ]
@@ -1446,7 +1446,7 @@
    "merged": 1,
    "sources": [
     {
-     "src": "research/writeups/fleet-v2-2026-11-22.md",
+     "src": "<private>/writeups/fleet-v2-2026-11-22.md",
      "d": "2026-11-22"
     }
    ]
@@ -1461,7 +1461,7 @@
    "merged": 1,
    "sources": [
     {
-     "src": "research/writeups/fleet-plan-2026-11-22.md",
+     "src": "<private>/writeups/fleet-plan-2026-11-22.md",
      "d": "2026-11-22"
     }
    ]
@@ -1476,7 +1476,7 @@
    "merged": 1,
    "sources": [
     {
-     "src": "research/writeups/edge-d-meta-2026-11-22.md",
+     "src": "<private>/writeups/edge-d-meta-2026-11-22.md",
      "d": "2026-11-22"
     }
    ]
@@ -1491,7 +1491,7 @@
    "merged": 1,
    "sources": [
     {
-     "src": "research/writeups/edge-b-cross-2026-11-22.md",
+     "src": "<private>/writeups/edge-b-cross-2026-11-22.md",
      "d": "2026-11-22"
     }
    ]
@@ -1506,7 +1506,7 @@
    "merged": 1,
    "sources": [
     {
-     "src": "research/writeups/rapid25-pass-2026-11-21.md",
+     "src": "<private>/writeups/rapid25-pass-2026-11-21.md",
      "d": "2026-11-21"
     }
    ]
@@ -1521,7 +1521,7 @@
    "merged": 1,
    "sources": [
     {
-     "src": "research/writeups/holidays-2026-11-21.md",
+     "src": "<private>/writeups/holidays-2026-11-21.md",
      "d": "2026-11-21"
     }
    ]
@@ -1536,7 +1536,7 @@
    "merged": 1,
    "sources": [
     {
-     "src": "research/writeups/edge2-2026-11-21.md",
+     "src": "<private>/writeups/edge2-2026-11-21.md",
      "d": "2026-11-21"
     }
    ]
@@ -1546,12 +1546,12 @@
    "cat": "process",
    "who": "dev",
    "d": "2026-11-21",
-   "kind": "research",
+   "kind": "<private>",
    "strength": 1,
    "merged": 1,
    "sources": [
     {
-     "src": "research/writeups/corvette-plan-2026-11-21.md",
+     "src": "<private>/writeups/corvette-plan-2026-11-21.md",
      "d": "2026-11-21"
     }
    ]
@@ -1566,11 +1566,11 @@
    "merged": 2,
    "sources": [
     {
-     "src": "research/writeups/nq-speed-fills-2026-11-20.md",
+     "src": "<private>/writeups/nq-speed-fills-2026-11-20.md",
      "d": "2026-11-20"
     },
     {
-     "src": "research/writeups/nq-live-reliability-2026-11-20.md",
+     "src": "<private>/writeups/nq-live-reliability-2026-11-20.md",
      "d": "2026-11-20"
     }
    ]
@@ -1585,7 +1585,7 @@
    "merged": 1,
    "sources": [
     {
-     "src": "research/writeups/skeptic-atlas-streak-2026-11-20.md",
+     "src": "<private>/writeups/skeptic-atlas-streak-2026-11-20.md",
      "d": "2026-11-20"
     }
    ]
@@ -1600,7 +1600,7 @@
    "merged": 1,
    "sources": [
     {
-     "src": "research/writeups/regime-guard-2026-11-20.md",
+     "src": "<private>/writeups/regime-guard-2026-11-20.md",
      "d": "2026-11-20"
     }
    ]
@@ -1615,7 +1615,7 @@
    "merged": 1,
    "sources": [
     {
-     "src": "research/writeups/redteam-live2-2026-11-20.md",
+     "src": "<private>/writeups/redteam-live2-2026-11-20.md",
      "d": "2026-11-20"
     }
    ]
@@ -1630,7 +1630,7 @@
    "merged": 1,
    "sources": [
     {
-     "src": "research/writeups/premarket-brief-2026-11-20.md",
+     "src": "<private>/writeups/premarket-brief-2026-11-20.md",
      "d": "2026-11-20"
     }
    ]
@@ -1645,7 +1645,7 @@
    "merged": 1,
    "sources": [
     {
-     "src": "research/writeups/newstrat-ict-smt-2026-11-20.md",
+     "src": "<private>/writeups/newstrat-ict-smt-2026-11-20.md",
      "d": "2026-11-20"
     }
    ]
@@ -1660,7 +1660,7 @@
    "merged": 1,
    "sources": [
     {
-     "src": "research/writeups/lit-eval-rescue-2026-11-20.md",
+     "src": "<private>/writeups/lit-eval-rescue-2026-11-20.md",
      "d": "2026-11-20"
     }
    ]
@@ -1675,7 +1675,7 @@
    "merged": 1,
    "sources": [
     {
-     "src": "research/writeups/atlas-risk-real-fills-2026-11-20.md",
+     "src": "<private>/writeups/atlas-risk-real-fills-2026-11-20.md",
      "d": "2026-11-20"
     }
    ]
@@ -1690,7 +1690,7 @@
    "merged": 1,
    "sources": [
     {
-     "src": "research/writeups/atlas-fills-2026-11-20.md",
+     "src": "<private>/writeups/atlas-fills-2026-11-20.md",
      "d": "2026-11-20"
     }
    ]
@@ -1705,7 +1705,7 @@
    "merged": 1,
    "sources": [
     {
-     "src": "research/writeups/atlas-edge-2026-11-20.md",
+     "src": "<private>/writeups/atlas-edge-2026-11-20.md",
      "d": "2026-11-20"
     }
    ]
@@ -1720,11 +1720,11 @@
    "merged": 2,
    "sources": [
     {
-     "src": "research/writeups/lit-more-money-2026-11-19.md",
+     "src": "<private>/writeups/lit-more-money-2026-11-19.md",
      "d": "2026-11-19"
     },
     {
-     "src": "research/writeups/atlas-more-money-2026-11-19.md",
+     "src": "<private>/writeups/atlas-more-money-2026-11-19.md",
      "d": "2026-11-19"
     }
    ]
@@ -1739,7 +1739,7 @@
    "merged": 1,
    "sources": [
     {
-     "src": "research/writeups/third-strategy-2026-11-18.md",
+     "src": "<private>/writeups/third-strategy-2026-11-18.md",
      "d": "2026-11-19"
     }
    ]
@@ -1754,7 +1754,7 @@
    "merged": 1,
    "sources": [
     {
-     "src": "research/writeups/one-account-combo-redteam-2026-11-19.md",
+     "src": "<private>/writeups/one-account-combo-redteam-2026-11-19.md",
      "d": "2026-11-19"
     }
    ]
@@ -1769,7 +1769,7 @@
    "merged": 1,
    "sources": [
     {
-     "src": "research/writeups/one-account-combo-final-2026-11-19.md",
+     "src": "<private>/writeups/one-account-combo-final-2026-11-19.md",
      "d": "2026-11-19"
     }
    ]
@@ -1784,11 +1784,11 @@
    "merged": 1,
    "sources": [
     {
-     "src": "research/writeups/zeus-lab-lit-ideas-2026-11-18.md",
+     "src": "<private>/writeups/zeus-lab-lit-ideas-2026-11-18.md",
      "d": "2026-11-18"
     },
     {
-     "src": "research/writeups/second-sr.md",
+     "src": "<private>/writeups/second-sr.md",
      "d": "2026-10-22"
     }
    ]
@@ -1801,7 +1801,7 @@
    "d": "2026-11-24",
    "who": "dev",
    "cat": "NQ strategy",
-   "src": "research/writeups/dead-hours-2026-11-24.md"
+   "src": "<private>/writeups/dead-hours-2026-11-24.md"
   },
   {
    "text": "This matches the earlier finding that SMT does not mark better LIT trades.",
@@ -1809,7 +1809,7 @@
    "d": "2026-11-20",
    "who": "dev",
    "cat": "NQ strategy",
-   "src": "research/writeups/newstrat-ict-smt-2026-11-20.md"
+   "src": "<private>/writeups/newstrat-ict-smt-2026-11-20.md"
   },
   {
    "text": "A yes replaces the older funded-only card atlas-on-50k-funded (its exact $500-lane version did not hold in 2021-25 here: +$0).",
@@ -1817,7 +1817,7 @@
    "d": "2026-11-19",
    "who": "atlas",
    "cat": "NQ strategy",
-   "src": "research/writeups/one-account-combo-2026-11-19.md"
+   "src": "<private>/writeups/one-account-combo-2026-11-19.md"
   },
   {
    "text": "Uncorrelated, but it does not hold in 2021-25 and passes evals too slowly.",
@@ -1825,7 +1825,7 @@
    "d": "2026-11-13",
    "who": "atlas",
    "cat": "NQ strategy",
-   "src": "research/writeups/es-and-sessions-2026-11-13.md"
+   "src": "<private>/writeups/es-and-sessions-2026-11-13.md"
   },
   {
    "text": "One pocket looked real (and replicated across two assets) until I ran it on two months of data it had never seen: it vanished.",
@@ -1833,7 +1833,7 @@
    "d": "2026-11-10",
    "who": "kalshi",
    "cat": "Kalshi",
-   "src": "research/writeups/kalshi_edge_B.md"
+   "src": "<private>/writeups/kalshi_edge_B.md"
   },
   {
    "text": "The earlier finding \"95c and above is +1.4% per $\" came from the bot's own bets (no market-wide data). On the market-wide data it is +0.1% (train) and -0.6% (test): that pocket is not an edge, it is the bot's entry timing plus luck.",
@@ -1841,7 +1841,7 @@
    "d": "2026-11-10",
    "who": "kalshi",
    "cat": "Kalshi",
-   "src": "research/writeups/kalshi_edge_A.md"
+   "src": "<private>/writeups/kalshi_edge_A.md"
   },
   {
    "text": "The H2 gain of the pick (fail in 2 weeks 17.4% vs 21.7%) rests on 31 trades and does not hold in 2021-25.",
@@ -1849,7 +1849,7 @@
    "d": "2026-10-31",
    "who": "blitz",
    "cat": "NQ strategy",
-   "src": "research/writeups/blitz-streak-size-2026-10-31.md"
+   "src": "<private>/writeups/blitz-streak-size-2026-10-31.md"
   },
   {
    "text": "If shuffled outcomes do as well, the previous result carries no information.",
@@ -1857,7 +1857,7 @@
    "d": "2026-10-31",
    "who": "blitz",
    "cat": "NQ strategy",
-   "src": "research/writeups/blitz-streak-size-2026-10-31.md"
+   "src": "<private>/writeups/blitz-streak-size-2026-10-31.md"
   },
   {
    "text": "That does not hold afterwards: H2 +0.93 / +0.14 / +0.92, 2025 +0.04 / -0.03 / +0.28, 2021-24 +0.04 / +0.16 / -0.12.",
@@ -1865,7 +1865,7 @@
    "d": "2026-10-30",
    "who": "atlas",
    "cat": "NQ strategy",
-   "src": "research/writeups/discretion-score-2026-10-30.md"
+   "src": "<private>/writeups/discretion-score-2026-10-30.md"
   },
   {
    "text": "A lead that did not hold: the other way round, years of memory and a later period as the check:",
@@ -1873,7 +1873,7 @@
    "d": "2026-10-29",
    "who": "mind",
    "cat": "NQ strategy",
-   "src": "research/writeups/mind.md"
+   "src": "<private>/writeups/mind.md"
   },
   {
    "text": "Almost nothing clears the bar, and the pick does not hold.",
@@ -1881,7 +1881,7 @@
    "d": "2026-10-23",
    "who": "dev",
    "cat": "NQ strategy",
-   "src": "research/writeups/hq-bias.md"
+   "src": "<private>/writeups/hq-bias.md"
   },
   {
    "text": "The earlier LIT add-on study (lit-retail-entries.md) found the 15m S/D retest positive in both halves on 5-18 trades; as its own strategy with more trades that does not hold up.",
@@ -1889,7 +1889,7 @@
    "d": "2026-10-22",
    "who": "dev",
    "cat": "NQ strategy",
-   "src": "research/writeups/second-md.md"
+   "src": "<private>/writeups/second-md.md"
   }
  ],
  "events": [
@@ -1899,7 +1899,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (pending): NQ order flow lane A: full-year out-of-sample check (did not run)",
-   "src": "research/writeups/orderflow-oos-2026-11-28.md"
+   "src": "<private>/writeups/orderflow-oos-2026-11-28.md"
   },
   {
    "t": 1795867200,
@@ -1907,7 +1907,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (finding): First payout, account by account: what MFFU needs, how far away, and when",
-   "src": "research/writeups/payout-ready-2026-11-28.md"
+   "src": "<private>/writeups/payout-ready-2026-11-28.md"
   },
   {
    "t": 1795867200,
@@ -1915,7 +1915,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (rejected): Setup grades A+/A/B/C + conviction sizing for LIT, ATLAS, BLITZ (POSEIDON not gradable)",
-   "src": "research/writeups/setup-grades-2026-11-28.md"
+   "src": "<private>/writeups/setup-grades-2026-11-28.md"
   },
   {
    "t": 1795867200,
@@ -1923,7 +1923,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (promising): All strategies on our 4 accounts: fastest first payout (LIT + ATLAS + BLITZ mixes)",
-   "src": "research/writeups/allstrats-2026-11-28.md"
+   "src": "<private>/writeups/allstrats-2026-11-28.md"
   },
   {
    "t": 1795780800,
@@ -1931,7 +1931,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (rejected): LIT wide-stop setups on MES (2026-11-27 night) - 3 pre-registered variants, all REJECTED; the wide setups los…",
-   "src": "research/writeups/lit-mes-2026-11-27.md"
+   "src": "<private>/writeups/lit-mes-2026-11-27.md"
   },
   {
    "t": 1795780800,
@@ -1939,7 +1939,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (rejected): LIT drought Oct 15 - Nov 26 2026 (why 7 trades) + wider stop caps",
-   "src": "research/writeups/lit-drought-2026-11-27.md"
+   "src": "<private>/writeups/lit-drought-2026-11-27.md"
   },
   {
    "t": 1795780800,
@@ -1947,7 +1947,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up: Lane A (absorbed level fade): how it would really fill, and the cheapest way in (night-of-exec, 2026-11-27)",
-   "src": "research/writeups/ofexec-2026-11-27.md"
+   "src": "<private>/writeups/ofexec-2026-11-27.md"
   },
   {
    "t": 1795780800,
@@ -1955,7 +1955,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up: Lane A (absorbed level fade) stress test, 2026-11-27",
-   "src": "research/writeups/lanea-proof-2026-11-27.md"
+   "src": "<private>/writeups/lanea-proof-2026-11-27.md"
   },
   {
    "t": 1795780800,
@@ -1963,7 +1963,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (rejected): NQ order flow v5: eight families ranked after adversarial review",
-   "src": "research/writeups/orderflow-v5-2026-11-27.md"
+   "src": "<private>/writeups/orderflow-v5-2026-11-27.md"
   },
   {
    "t": 1795780800,
@@ -1971,7 +1971,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (finding): NQ order flow lane A: the Monday previous-day fix",
-   "src": "research/writeups/orderflow-monfix-2026-11-27.md"
+   "src": "<private>/writeups/orderflow-monfix-2026-11-27.md"
   },
   {
    "t": 1795780800,
@@ -1979,7 +1979,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (finding): Every live-vs-twin gap, Oct 23 - Nov 26 2026: what live missed, why, and what it cost",
-   "src": "research/writeups/missed-trades-2026-11-27.md"
+   "src": "<private>/writeups/missed-trades-2026-11-27.md"
   },
   {
    "t": 1795780800,
@@ -1987,7 +1987,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (finding): Missed-money audit: every bot lane on every account, Oct 19 - Nov 27 2026",
-   "src": "research/writeups/money-audit-2026-11-27.md"
+   "src": "<private>/writeups/money-audit-2026-11-27.md"
   },
   {
    "t": 1795780800,
@@ -1995,7 +1995,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (rejected): BLITZ more tests (2026-11-27 night) - 12 pre-registered variants + 1 combination; 0 picked on Jan-Jun, nothin…",
-   "src": "research/writeups/blitz-more-2026-11-27.md"
+   "src": "<private>/writeups/blitz-more-2026-11-27.md"
   },
   {
    "t": 1795694400,
@@ -2003,7 +2003,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up: LIT learns from live (day-litlearn 2026-11-26)",
-   "src": "research/writeups/lit-learns-live-2026-11-26.md"
+   "src": "<private>/writeups/lit-learns-live-2026-11-26.md"
   },
   {
    "t": 1795694400,
@@ -2011,7 +2011,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (finding): How fragile is LIT (Zlarior)? Robustness & fragility audit (2026-11-26)",
-   "src": "research/writeups/lit-fragility-2026-11-26.md"
+   "src": "<private>/writeups/lit-fragility-2026-11-26.md"
   },
   {
    "t": 1795694400,
@@ -2019,15 +2019,15 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up: Which signals go to which account: the 4-account allocation optimizer (2026-11-26)",
-   "src": "research/writeups/alloc-2026-11-26.md"
+   "src": "<private>/writeups/alloc-2026-11-26.md"
   },
   {
    "t": 1795694400,
    "who": "dev",
    "kind": "writeup",
    "ok": true,
-   "text": "Write-up: Research-engine fix: a Builder pass never blocked by a missing best-day rule (2026-11-26)",
-   "src": "research/writeups/consfix-2026-11-26.md"
+   "text": "Write-up: <private>-engine fix: a Builder pass never blocked by a missing best-day rule (2026-11-26)",
+   "src": "<private>/writeups/consfix-2026-11-26.md"
   },
   {
    "t": 1795694400,
@@ -2035,7 +2035,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up: Order latency: where the seconds go from the bar close to the order (big-execution, 2026-11-26)",
-   "src": "research/writeups/latency-2026-11-26.md"
+   "src": "<private>/writeups/latency-2026-11-26.md"
   },
   {
    "t": 1795694400,
@@ -2043,7 +2043,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up: Optimal eval sizing policy: today's rule is already the best (2026-11-26)",
-   "src": "research/writeups/evalsizer-2026-11-26.md"
+   "src": "<private>/writeups/evalsizer-2026-11-26.md"
   },
   {
    "t": 1795694400,
@@ -2051,7 +2051,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up: News-day playbook: is there money in CPI / NFP / PPI / FOMC days? (2026-11-26)",
-   "src": "research/writeups/news-playbook-2026-11-26.md"
+   "src": "<private>/writeups/news-playbook-2026-11-26.md"
   },
   {
    "t": 1795694400,
@@ -2059,7 +2059,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up: Forward-paper harness (2026-11-26, big-forward)",
-   "src": "research/writeups/forward-paper-2026-11-26.md"
+   "src": "<private>/writeups/forward-paper-2026-11-26.md"
   },
   {
    "t": 1795694400,
@@ -2067,7 +2067,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up: Exit + backtest realism: are our $ numbers too rosy on the exits? (big-exitreal, 2026-11-26)",
-   "src": "research/writeups/exitreal-2026-11-26.md"
+   "src": "<private>/writeups/exitreal-2026-11-26.md"
   },
   {
    "t": 1795694400,
@@ -2075,7 +2075,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up: Business planner: what to buy, when to stop, what cash to expect (2026-11-26)",
-   "src": "research/writeups/business-planner-2026-11-26.md"
+   "src": "<private>/writeups/business-planner-2026-11-26.md"
   },
   {
    "t": 1795694400,
@@ -2083,15 +2083,15 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up: A sturdier execution path for the MFFU accounts (big-execution, 2026-11-26)",
-   "src": "research/writeups/execution-2026-11-26.md"
+   "src": "<private>/writeups/execution-2026-11-26.md"
   },
   {
    "t": 1795694400,
    "who": "dev",
    "kind": "writeup",
    "ok": true,
-   "text": "Write-up (research): Payout engine + 12-month request policy - ask for the full max each time; when you ask moves $25 a year, the…",
-   "src": "research/writeups/payout-year-2026-11-26.md"
+   "text": "Write-up (<private>): Payout engine + 12-month request policy - ask for the full max each time; when you ask moves $25 a year, the…",
+   "src": "<private>/writeups/payout-year-2026-11-26.md"
   },
   {
    "t": 1795694400,
@@ -2099,7 +2099,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (finding): LIT's Asia slot at real Asia costs (big-litasia, 2026-11-26)",
-   "src": "research/writeups/litasia-2026-11-26.md"
+   "src": "<private>/writeups/litasia-2026-11-26.md"
   },
   {
    "t": 1795694400,
@@ -2107,7 +2107,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (finding): LIT entry refinement on 1m bars (2026-11-26)",
-   "src": "research/writeups/entry-fine-2026-11-26.md"
+   "src": "<private>/writeups/entry-fine-2026-11-26.md"
   },
   {
    "t": 1795694400,
@@ -2115,7 +2115,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (finding): Is there a trustworthy \"market is 2026-like\" switch? (big-regime2026, 2026-11-26)",
-   "src": "research/writeups/regime2026-2026-11-26.md"
+   "src": "<private>/writeups/regime2026-2026-11-26.md"
   },
   {
    "t": 1795694400,
@@ -2123,7 +2123,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (finding): Day-type classifier + playbook routing (2026-11-26, big-regime)",
-   "src": "research/writeups/day-type-2026-11-26.md"
+   "src": "<private>/writeups/day-type-2026-11-26.md"
   },
   {
    "t": 1795694400,
@@ -2131,7 +2131,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (finding): BLITZ v2: worth real money, or retire it? (2026-11-26)",
-   "src": "research/writeups/blitz-v2-2026-11-26.md"
+   "src": "<private>/writeups/blitz-v2-2026-11-26.md"
   },
   {
    "t": 1795694400,
@@ -2139,7 +2139,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up: Batch 5: ATLAS fills, eval forecaster, health bands, BLITZ paper (2026-11-26)",
-   "src": "research/writeups/batch5-2026-11-26.md"
+   "src": "<private>/writeups/batch5-2026-11-26.md"
   },
   {
    "t": 1795694400,
@@ -2147,7 +2147,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up: ATLAS fill forensics + the cheapest entry (big-atlasfill, 2026-11-26)",
-   "src": "research/writeups/atlasfill-2026-11-26.md"
+   "src": "<private>/writeups/atlasfill-2026-11-26.md"
   },
   {
    "t": 1795694400,
@@ -2155,7 +2155,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (finding): Entry execution policy for LIT and ATLAS: market vs limit vs pullback (big-execution, 2026-11-26)",
-   "src": "research/writeups/execpol-2026-11-26.md"
+   "src": "<private>/writeups/execpol-2026-11-26.md"
   },
   {
    "t": 1795694400,
@@ -2163,7 +2163,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (finding): ATLAS v2: can ATLAS survive real fills? (day-atlas2, 2026-11-26)",
-   "src": "research/writeups/atlas2-2026-11-26.md"
+   "src": "<private>/writeups/atlas2-2026-11-26.md"
   },
   {
    "t": 1795608000,
@@ -2171,7 +2171,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up: IDEA MILL: thousands of ideas under one honest protocol (2026-11-25)",
-   "src": "research/writeups/ideamill-2026-11-25.md"
+   "src": "<private>/writeups/ideamill-2026-11-25.md"
   },
   {
    "t": 1795608000,
@@ -2179,7 +2179,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up: ICT lab proof 2026-11-25: the eval-safe forms, real engine",
-   "src": "research/writeups/ict-lab-proof-2026-11-25.md"
+   "src": "<private>/writeups/ict-lab-proof-2026-11-25.md"
   },
   {
    "t": 1795608000,
@@ -2187,7 +2187,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (finding): IDEA MILL v3: family-first testing, 56,160 ideas (2026-11-25)",
-   "src": "research/writeups/ideamill-v3-2026-11-25.md"
+   "src": "<private>/writeups/ideamill-v3-2026-11-25.md"
   },
   {
    "t": 1795608000,
@@ -2195,7 +2195,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (finding): ICT lab round 2 (2026-11-25): 22 more concepts + 120 pairs, every test view",
-   "src": "research/writeups/ict-lab2-2026-11-25.md"
+   "src": "<private>/writeups/ict-lab2-2026-11-25.md"
   },
   {
    "t": 1795608000,
@@ -2203,7 +2203,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (finding): ICT lab 2026-11-25: every popular ICT / time-price concept, tested the other ways",
-   "src": "research/writeups/ict-lab-2026-11-25.md"
+   "src": "<private>/writeups/ict-lab-2026-11-25.md"
   },
   {
    "t": 1795608000,
@@ -2211,7 +2211,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (finding): More trades: can Zlarior / ATLAS trade more without losing the edge? (2026-11-25)",
-   "src": "research/writeups/more-trades-2026-11-25.md"
+   "src": "<private>/writeups/more-trades-2026-11-25.md"
   },
   {
    "t": 1795521600,
@@ -2219,7 +2219,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (finding): LIT in high-VIX falling markets: bad luck or a losing regime? (2026-11-24)",
-   "src": "research/writeups/lit-vix-downtrend-2026-11-24.md"
+   "src": "<private>/writeups/lit-vix-downtrend-2026-11-24.md"
   },
   {
    "t": 1795521600,
@@ -2227,7 +2227,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up: The BAD case: what to buy and what to do if the market turns 2025-like (2026-11-24)",
-   "src": "research/writeups/badcase-2026-11-24.md"
+   "src": "<private>/writeups/badcase-2026-11-24.md"
   },
   {
    "t": 1795521600,
@@ -2235,7 +2235,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up: Live vs backtest: where the money went (2026-11-24)",
-   "src": "research/writeups/livegap-2026-11-24.md"
+   "src": "<private>/writeups/livegap-2026-11-24.md"
   },
   {
    "t": 1795521600,
@@ -2243,15 +2243,15 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up: A personal futures account vs the MFFU prop path (2026-11-24)",
-   "src": "research/writeups/ownacct-2026-11-24.md"
+   "src": "<private>/writeups/ownacct-2026-11-24.md"
   },
   {
    "t": 1795521600,
    "who": "dev",
    "kind": "writeup",
    "ok": true,
-   "text": "Write-up (research): Pro / institutional edges (EOD rebalancing flow, gamma-sign momentum, overnight-vs-intraday, a causal LIT exp…",
-   "src": "research/writeups/proedge-2026-11-24.md"
+   "text": "Write-up (<private>): Pro / institutional edges (EOD rebalancing flow, gamma-sign momentum, overnight-vs-intraday, a causal LIT exp…",
+   "src": "<private>/writeups/proedge-2026-11-24.md"
   },
   {
    "t": 1795521600,
@@ -2259,7 +2259,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (rejected): \"Stops x targets x TIME: smaller stops and take-profits from other timeframes, and TIME x PRICE\"",
-   "src": "research/writeups/stops-targets-time-2026-11-24.md"
+   "src": "<private>/writeups/stops-targets-time-2026-11-24.md"
   },
   {
    "t": 1795521600,
@@ -2267,7 +2267,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (finding): Market structure: expansion and retracement base rates + 8 pre-registered ideas (2026-11-24)",
-   "src": "research/writeups/structure-2026-11-24.md"
+   "src": "<private>/writeups/structure-2026-11-24.md"
   },
   {
    "t": 1795521600,
@@ -2275,7 +2275,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (finding): Do the time windows add money? (2026-11-24)",
-   "src": "research/writeups/notime-2026-11-24.md"
+   "src": "<private>/writeups/notime-2026-11-24.md"
   },
   {
    "t": 1795521600,
@@ -2283,7 +2283,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (finding): Dead hours per pillar: are 05:00-06:30 and 11:00 really bad? (2026-11-24)",
-   "src": "research/writeups/dead-hours-2026-11-24.md"
+   "src": "<private>/writeups/dead-hours-2026-11-24.md"
   },
   {
    "t": 1795521600,
@@ -2291,7 +2291,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (finding): 24-hour coverage + a walk-forward portfolio of everything built (2026-11-24)",
-   "src": "research/writeups/portfolio-2026-11-24.md"
+   "src": "<private>/writeups/portfolio-2026-11-24.md"
   },
   {
    "t": 1795521600,
@@ -2299,7 +2299,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (finding): ATLAS funded 25K at ~$150 a trade, on the LIVE sizing code (2026-11-24)",
-   "src": "research/writeups/atlas-funded-150-2026-11-24.md"
+   "src": "<private>/writeups/atlas-funded-150-2026-11-24.md"
   },
   {
    "t": 1795435200,
@@ -2307,7 +2307,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up: Payday check (night-payday 2026-11-23): payout math + dates against docs/ACCOUNT_RULES.md",
-   "src": "research/writeups/payday-check-2026-11-23.md"
+   "src": "<private>/writeups/payday-check-2026-11-23.md"
   },
   {
    "t": 1795435200,
@@ -2315,7 +2315,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up: Order-flow program - what pros use, what our bars can test, and 3 tick designs ready to run",
-   "src": "research/writeups/orderflow-program-2026-11-23.md"
+   "src": "<private>/writeups/orderflow-program-2026-11-23.md"
   },
   {
    "t": 1795435200,
@@ -2323,7 +2323,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (rejected): Popular ICT / SMC strategies on CME NQ, run exactly as taught (Silver Bullet, Judas, Asia sweep, London break…",
-   "src": "research/writeups/popular-ict-2026-11-23.md"
+   "src": "<private>/writeups/popular-ict-2026-11-23.md"
   },
   {
    "t": 1795435200,
@@ -2331,7 +2331,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (plan): Order flow - what we have, what we need, first (proxy) results",
-   "src": "research/writeups/orderflow-2026-11-23.md"
+   "src": "<private>/writeups/orderflow-2026-11-23.md"
   },
   {
    "t": 1795435200,
@@ -2339,15 +2339,15 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (finding): Popular classic NQ / ES strategies, as the textbook states them (2026-11-23)",
-   "src": "research/writeups/popular-classic-2026-11-23.md"
+   "src": "<private>/writeups/popular-classic-2026-11-23.md"
   },
   {
    "t": 1795435200,
    "who": "atlas",
    "kind": "writeup",
    "ok": true,
-   "text": "Write-up (research): The four pillars (LIT, ATLAS, BLITZ, ORDER FLOW) - each case at its honest strongest; BLITZ on the Rapid 25K…",
-   "src": "research/writeups/four-pillars-2026-11-23.md"
+   "text": "Write-up (<private>): The four pillars (LIT, ATLAS, BLITZ, ORDER FLOW) - each case at its honest strongest; BLITZ on the Rapid 25K…",
+   "src": "<private>/writeups/four-pillars-2026-11-23.md"
   },
   {
    "t": 1795348800,
@@ -2355,7 +2355,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up: Edge hunt lane C: calendar and money-flow timing on NQ (2026-11-22)",
-   "src": "research/writeups/edge-c-calendar-2026-11-22.md"
+   "src": "<private>/writeups/edge-c-calendar-2026-11-22.md"
   },
   {
    "t": 1795348800,
@@ -2363,15 +2363,15 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up: Edge hunt lane A: NQ RTH session structure (2026-11-22)",
-   "src": "research/writeups/edge-a-session-2026-11-22.md"
+   "src": "<private>/writeups/edge-a-session-2026-11-22.md"
   },
   {
    "t": 1795348800,
    "who": "dev",
    "kind": "writeup",
    "ok": true,
-   "text": "Write-up (research): Rank-and-rent and pay-per-booked-job for Maryland trades - priced honestly against the website retainer",
-   "src": "research/writeups/rank-rent-pay-per-job-2026-11-22.md"
+   "text": "Write-up (<private>): Rank-and-rent and pay-per-booked-job for Maryland trades - priced honestly against the website retainer",
+   "src": "<private>/writeups/rank-rent-pay-per-job-2026-11-22.md"
   },
   {
    "t": 1795348800,
@@ -2379,7 +2379,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (rejected): Regime guard round 3 - 0 of 22",
-   "src": "research/writeups/regime-guard-2026-11-22.md"
+   "src": "<private>/writeups/regime-guard-2026-11-22.md"
   },
   {
    "t": 1795348800,
@@ -2387,7 +2387,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (rejected): Edge hunt lane D - meta-labeled size and re-entry on LIT's existing signals",
-   "src": "research/writeups/edge-d-meta-2026-11-22.md"
+   "src": "<private>/writeups/edge-d-meta-2026-11-22.md"
   },
   {
    "t": 1795348800,
@@ -2395,7 +2395,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (rejected): Edge hunt lane B (2026-11-22) - cross-asset NQ triggers (dealer gamma, vol term structure, ES/NQ relative str…",
-   "src": "research/writeups/edge-b-cross-2026-11-22.md"
+   "src": "<private>/writeups/edge-b-cross-2026-11-22.md"
   },
   {
    "t": 1795348800,
@@ -2403,7 +2403,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (done): Fleet v2 - adding LucidPro 50K accounts to the $300 fleet: more accounts only pay if the budget grows with th…",
-   "src": "research/writeups/fleet-v2-2026-11-22.md"
+   "src": "<private>/writeups/fleet-v2-2026-11-22.md"
   },
   {
    "t": 1795348800,
@@ -2411,7 +2411,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (done): Fleet plan - which mix of prop accounts for a $150 / $300 / $500 a month eval budget, and when the $70,000 Co…",
-   "src": "research/writeups/fleet-plan-2026-11-22.md"
+   "src": "<private>/writeups/fleet-plan-2026-11-22.md"
   },
   {
    "t": 1795348800,
@@ -2419,7 +2419,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (rejected): Rapid 25K slot - best legal use of the slot where Zlarior's LIT lane sits out 58-64% of signals; today's LIT…",
-   "src": "research/writeups/rapid25-slot-2026-11-22.md"
+   "src": "<private>/writeups/rapid25-slot-2026-11-22.md"
   },
   {
    "t": 1795348800,
@@ -2427,7 +2427,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (ranking): Plan ranking - every allowed eval plan for Zlarior (LIT) + ATLAS by real money; MFFU Rapid EOD 50K first (MFF…",
-   "src": "research/writeups/plan-ranking-2026-11-22.md"
+   "src": "<private>/writeups/plan-ranking-2026-11-22.md"
   },
   {
    "t": 1795348800,
@@ -2435,7 +2435,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (done): One account, combined book - every mix of Zlarior (LIT) + ATLAS (+ BLITZ) on ONE MFFU account at real fills;…",
-   "src": "research/writeups/one-account-book-2026-11-22.md"
+   "src": "<private>/writeups/one-account-book-2026-11-22.md"
   },
   {
    "t": 1795262400,
@@ -2443,23 +2443,23 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (one): K8 goes live Monday (2026-11-23, $55, $2.50 a bet): red team of the live path + the edge at your size",
-   "src": "research/writeups/kalshi-k8-live-2026-11-21.md"
+   "src": "<private>/writeups/kalshi-k8-live-2026-11-21.md"
   },
   {
    "t": 1795262400,
    "who": "dev",
    "kind": "writeup",
    "ok": true,
-   "text": "Write-up (research): The Corvette plan - prop income scale-up (MFFU + other firms) and car timeline",
-   "src": "research/writeups/corvette-plan-2026-11-21.md"
+   "text": "Write-up (<private>): The Corvette plan - prop income scale-up (MFFU + other firms) and car timeline",
+   "src": "<private>/writeups/corvette-plan-2026-11-21.md"
   },
   {
    "t": 1795262400,
    "who": "dev",
    "kind": "writeup",
    "ok": true,
-   "text": "Write-up (research): The 90-day money machine - MFFU's cap is 5 funded accounts; fill the 5th NOW, swap dead 25Ks for Rapid 50Ks,…",
-   "src": "research/writeups/fleet-90day-2026-11-21.md"
+   "text": "Write-up (<private>): The 90-day money machine - MFFU's cap is 5 funded accounts; fill the 5th NOW, swap dead 25Ks for Rapid 50Ks,…",
+   "src": "<private>/writeups/fleet-90day-2026-11-21.md"
   },
   {
    "t": 1795262400,
@@ -2467,7 +2467,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (finding): Rapid EOD funded refit - the Builder's winner cap does not belong on a Rapid; a bigger cap + keep more in the…",
-   "src": "research/writeups/rapid-funded-refit-2026-11-21.md"
+   "src": "<private>/writeups/rapid-funded-refit-2026-11-21.md"
   },
   {
    "t": 1795262400,
@@ -2475,7 +2475,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (finding): Rapid EOD 25K - the fastest rule-legal pass (the bot barely trades it; MFFU's 7-day inactivity close)",
-   "src": "research/writeups/rapid25-pass-2026-11-21.md"
+   "src": "<private>/writeups/rapid25-pass-2026-11-21.md"
   },
   {
    "t": 1795262400,
@@ -2483,7 +2483,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (rejected): edge2 - 10 new pre-registered ideas for more NQ money (4 ATLAS entry types, 6 new stand-alone NQ setups); 0 p…",
-   "src": "research/writeups/edge2-2026-11-21.md"
+   "src": "<private>/writeups/edge2-2026-11-21.md"
   },
   {
    "t": 1795262400,
@@ -2491,7 +2491,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (rejected): Thanksgiving week, roll weeks, Dec 15 - Jan 5 and FOMC days for LIT and ATLAS - sit out / half size beats tra…",
-   "src": "research/writeups/holidays-2026-11-21.md"
+   "src": "<private>/writeups/holidays-2026-11-21.md"
   },
   {
    "t": 1795262400,
@@ -2499,7 +2499,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (info): Live vs model, every real trade so far - entries fill 3 (Zlarior) / 11 (ATLAS) ticks late, $37 in all over 4…",
-   "src": "research/writeups/live-vs-model-2026-11-21.md"
+   "src": "<private>/writeups/live-vs-model-2026-11-21.md"
   },
   {
    "t": 1795176000,
@@ -2507,7 +2507,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (rejected): Zlarior eval rescue (2026-11-20) - from today's hole, keep the live sizing, smaller room share, pause on the…",
-   "src": "research/writeups/lit-eval-rescue-2026-11-20.md"
+   "src": "<private>/writeups/lit-eval-rescue-2026-11-20.md"
   },
   {
    "t": 1795176000,
@@ -2515,7 +2515,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (rejected): Zlarior (LIT) edge 2026-11-20 - 5 new pre-registered ideas (limit 2 ticks better, stale-sweep skip, news-day…",
-   "src": "research/writeups/lit-edge-2026-11-20.md"
+   "src": "<private>/writeups/lit-edge-2026-11-20.md"
   },
   {
    "t": 1795176000,
@@ -2523,7 +2523,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up: Kalshi K8 for a $55 account, ready by Monday 6 PM (sizing, better-edge tests, dry run, phone pages)",
-   "src": "research/writeups/kalshi-k8-monday-2026-11-20.md"
+   "src": "<private>/writeups/kalshi-k8-monday-2026-11-20.md"
   },
   {
    "t": 1795176000,
@@ -2531,15 +2531,15 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (done): Fleet plan to June 2027 - all 5 MFFU slots + Kalshi K8, month by month, after fees and a 35% tax set-aside",
-   "src": "research/writeups/fleet-plan-2026-11-20.md"
+   "src": "<private>/writeups/fleet-plan-2026-11-20.md"
   },
   {
    "t": 1795176000,
    "who": "dev",
    "kind": "writeup",
    "ok": true,
-   "text": "Write-up (research): The \"huge idea\" check - a Prop Co-Pilot for other prop traders, plus 2 new big ideas (buy a small business wi…",
-   "src": "research/writeups/huge-idea-2026-11-20.md"
+   "text": "Write-up (<private>): The \"huge idea\" check - a Prop Co-Pilot for other prop traders, plus 2 new big ideas (buy a small business wi…",
+   "src": "<private>/writeups/huge-idea-2026-11-20.md"
   },
   {
    "t": 1795176000,
@@ -2547,7 +2547,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (rejected): Premarket brief - the \"thinking before the trade\" page data, and a pre-registered day bias that is no better…",
-   "src": "research/writeups/premarket-brief-2026-11-20.md"
+   "src": "<private>/writeups/premarket-brief-2026-11-20.md"
   },
   {
    "t": 1795176000,
@@ -2555,7 +2555,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (rejected): New strategy for the extra accounts (Rapid EOD 25K) - ICT ATM range + ES/NQ SMT as the trigger, MES as the tr…",
-   "src": "research/writeups/newstrat-ict-smt-2026-11-20.md"
+   "src": "<private>/writeups/newstrat-ict-smt-2026-11-20.md"
   },
   {
    "t": 1795176000,
@@ -2563,7 +2563,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (plan): How we get website clients without cold calls (the Website Factory plan)",
-   "src": "research/writeups/client-plan-2026-11-20.md"
+   "src": "<private>/writeups/client-plan-2026-11-20.md"
   },
   {
    "t": 1795176000,
@@ -2571,7 +2571,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (plan): Cold calling, done legally - a real person dials, the AI and Claude do everything else",
-   "src": "research/writeups/cold-calling-plan-2026-11-20.md"
+   "src": "<private>/writeups/cold-calling-plan-2026-11-20.md"
   },
   {
    "t": 1795176000,
@@ -2579,7 +2579,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (info): Keep the most, part 2 - 2027 health cover, the MFFU question list, Saver's Match, closing 2026, payout plumbi…",
-   "src": "research/writeups/keep-the-most-2-2026-11-20.md"
+   "src": "<private>/writeups/keep-the-most-2-2026-11-20.md"
   },
   {
    "t": 1795176000,
@@ -2587,7 +2587,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (info): Keep the most of every payout - taxes, the payout waterfall, and when to open a live account (2026-11-20)",
-   "src": "research/writeups/keep-the-most-2026-11-20.md"
+   "src": "<private>/writeups/keep-the-most-2026-11-20.md"
   },
   {
    "t": 1795176000,
@@ -2595,7 +2595,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (findings): Security check - who can see, fake or touch the bot (2026-11-20)",
-   "src": "research/writeups/security-2026-11-20.md"
+   "src": "<private>/writeups/security-2026-11-20.md"
   },
   {
    "t": 1795176000,
@@ -2603,7 +2603,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (finding): The website business for local businesses: what pays in 2026, the offers most people miss, and how a solo own…",
-   "src": "research/writeups/web-business-2026-11-20.md"
+   "src": "<private>/writeups/web-business-2026-11-20.md"
   },
   {
    "t": 1795176000,
@@ -2611,7 +2611,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (finding): Red team of tonight's live code (2026-11-20) - what could stop the bot, slow an order, send a wrong order or…",
-   "src": "research/writeups/redteam-live-2026-11-20.md"
+   "src": "<private>/writeups/redteam-live-2026-11-20.md"
   },
   {
    "t": 1795176000,
@@ -2619,7 +2619,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (finding): Red team 2 of the live bot (2026-11-20) - Thanksgiving / Christmas half days, restarts mid-trade, a 4th accou…",
-   "src": "research/writeups/redteam-live2-2026-11-20.md"
+   "src": "<private>/writeups/redteam-live2-2026-11-20.md"
   },
   {
    "t": 1795176000,
@@ -2627,7 +2627,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (finding): Rapid EOD 50K readiness - the 5th funded slot at real fills, its rules vs the code, lanes, size, payout path,…",
-   "src": "research/writeups/rapid50-ready-2026-11-20.md"
+   "src": "<private>/writeups/rapid50-ready-2026-11-20.md"
   },
   {
    "t": 1795176000,
@@ -2635,7 +2635,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (finding): Rapid EOD 25K launch check - MFFU rules vs the code, what it trades at real fills, sizing vs the $500 DLL, pa…",
-   "src": "research/writeups/rapid-launch-2026-11-20.md"
+   "src": "<private>/writeups/rapid-launch-2026-11-20.md"
   },
   {
    "t": 1795176000,
@@ -2643,7 +2643,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (finding): NQ live bot reliability - every way a backtest trade can miss the account, the fix or alarm for each, entry t…",
-   "src": "research/writeups/nq-live-reliability-2026-11-20.md"
+   "src": "<private>/writeups/nq-live-reliability-2026-11-20.md"
   },
   {
    "t": 1795176000,
@@ -2651,7 +2651,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (finding): NQ bot speed and fills - where the 2.7 s from bar open to order go, 2 free speed-ups (-56% bot work, same tra…",
-   "src": "research/writeups/nq-speed-fills-2026-11-20.md"
+   "src": "<private>/writeups/nq-speed-fills-2026-11-20.md"
   },
   {
    "t": 1795176000,
@@ -2659,7 +2659,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (done): Payday plan - when each account pays first, what could make it sooner, and where the losses sit (2026-11-20)",
-   "src": "research/writeups/payday-plan-2026-11-20.md"
+   "src": "<private>/writeups/payday-plan-2026-11-20.md"
   },
   {
    "t": 1795176000,
@@ -2667,7 +2667,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (finding): Money ideas (2026-11-20, night-moneyideas)",
-   "src": "research/writeups/money-ideas-2026-11-20.md"
+   "src": "<private>/writeups/money-ideas-2026-11-20.md"
   },
   {
    "t": 1795176000,
@@ -2675,7 +2675,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (verdicts): Skeptic check of Decide card atlas-funded-streak-1micro (after 2 ATLAS losses in a row, 1 micro until a win)…",
-   "src": "research/writeups/skeptic-atlas-streak-2026-11-20.md"
+   "src": "<private>/writeups/skeptic-atlas-streak-2026-11-20.md"
   },
   {
    "t": 1795176000,
@@ -2683,7 +2683,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (rejected): Regime guard - can a pre-session market signal (volatility risk premium, 1-year ATR percentile, 1-year trend-…",
-   "src": "research/writeups/regime-guard-2026-11-20.md"
+   "src": "<private>/writeups/regime-guard-2026-11-20.md"
   },
   {
    "t": 1795176000,
@@ -2691,7 +2691,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (one): ATLAS edge at real fills - 1 of 15 changes passes (after 2 losses in a row, 1 micro until a win); limit order…",
-   "src": "research/writeups/atlas-edge-2026-11-20.md"
+   "src": "<private>/writeups/atlas-edge-2026-11-20.md"
   },
   {
    "t": 1795176000,
@@ -2699,7 +2699,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (info): ATLAS with split costs (late entry 10 ticks, resting stop 1-3, target 0) - about +$25 a month and safer than…",
-   "src": "research/writeups/atlas-costs-split-2026-11-20.md"
+   "src": "<private>/writeups/atlas-costs-split-2026-11-20.md"
   },
   {
    "t": 1795176000,
@@ -2707,7 +2707,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (finding): ATLAS real fills - why its NinjaTrader entries fill ~11 ticks worse than the backtest, what it costs at 3 / 6…",
-   "src": "research/writeups/atlas-fills-2026-11-20.md"
+   "src": "<private>/writeups/atlas-fills-2026-11-20.md"
   },
   {
    "t": 1795176000,
@@ -2715,7 +2715,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (finding): ATLAS funded 25K at real fills - room 40% now wins, keep trading (don't pause), $750 ping and the Rapid ATLAS…",
-   "src": "research/writeups/atlas-risk-real-fills-2026-11-20.md"
+   "src": "<private>/writeups/atlas-risk-real-fills-2026-11-20.md"
   },
   {
    "t": 1795176000,
@@ -2723,23 +2723,23 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (account): Skeptic check of the two live sizing patches (ATLAS funded switches in engine/account_b.py, ATLAS 10-tick siz…",
-   "src": "research/writeups/skeptic-live-patches-2026-11-20.md"
+   "src": "<private>/writeups/skeptic-live-patches-2026-11-20.md"
   },
   {
    "t": 1795172820,
    "who": "dev",
    "kind": "run",
    "ok": true,
-   "text": "1 research run stored (baseline): 1 open.",
-   "src": "research/runs"
+   "text": "1 <private> run stored (baseline): 1 open.",
+   "src": "<private>/runs"
   },
   {
    "t": 1795172820,
    "who": "atlas",
    "kind": "run",
    "ok": true,
-   "text": "1 research run stored (other): 1 open.",
-   "src": "research/runs"
+   "text": "1 <private> run stored (other): 1 open.",
+   "src": "<private>/runs"
   },
   {
    "t": 1795089600,
@@ -2747,7 +2747,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (the): Kalshi red team on K8 (the friend's 15-minute gold / silver clock bets)",
-   "src": "research/writeups/kalshi-red-team-K8-2026-11-19.md"
+   "src": "<private>/writeups/kalshi-red-team-K8-2026-11-19.md"
   },
   {
    "t": 1795089600,
@@ -2755,7 +2755,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (rejected): Kalshi edge, team K6 (Fed, Treasury yields, SOFR vs official rates data): NO EDGE PROVEN",
-   "src": "research/writeups/kalshi-edge-K6-2026-11-18.md"
+   "src": "<private>/writeups/kalshi-edge-K6-2026-11-18.md"
   },
   {
    "t": 1795089600,
@@ -2763,7 +2763,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (rejected): Kalshi K7 (2026-11-18/19), the high-win-rate \"carry\" family - buying 90-99c near-certainties, by category and…",
-   "src": "research/writeups/kalshi-edge-K7-2026-11-18.md"
+   "src": "<private>/writeups/kalshi-edge-K7-2026-11-18.md"
   },
   {
    "t": 1795089600,
@@ -2771,7 +2771,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (real): Kalshi K8 commodities - the friend's \"printer\" bot (15-minute gold/silver clock bets + index-roll bets)",
-   "src": "research/writeups/kalshi-metals-2026-11-19.md"
+   "src": "<private>/writeups/kalshi-metals-2026-11-19.md"
   },
   {
    "t": 1795089600,
@@ -2779,7 +2779,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (rejected): Third strategy hunt (2026-11-18/19 night) - post-close move into the 18:00 reopen, Camarilla / floor pivots,…",
-   "src": "research/writeups/third-strategy-2026-11-18.md"
+   "src": "<private>/writeups/third-strategy-2026-11-18.md"
   },
   {
    "t": 1795089600,
@@ -2787,7 +2787,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (rejected): Zlarior (LIT) more money - 9 pre-registered ideas in 2 batches (ES filler, breakeven, fills, bias, news, thro…",
-   "src": "research/writeups/lit-more-money-2026-11-19.md"
+   "src": "<private>/writeups/lit-more-money-2026-11-19.md"
   },
   {
    "t": 1795089600,
@@ -2795,7 +2795,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (done): Red team - Zlarior + ATLAS on ONE Builder 50K (one-account-combo-2026-11-19.md)",
-   "src": "research/writeups/one-account-combo-redteam-2026-11-19.md"
+   "src": "<private>/writeups/one-account-combo-redteam-2026-11-19.md"
   },
   {
    "t": 1795089600,
@@ -2803,7 +2803,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (done): One account, Zlarior + ATLAS on the Builder 50K - the FINAL rules (12 pre-registered rule sets, MFFU live mov…",
-   "src": "research/writeups/one-account-combo-final-2026-11-19.md"
+   "src": "<private>/writeups/one-account-combo-final-2026-11-19.md"
   },
   {
    "t": 1795089600,
@@ -2811,7 +2811,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (done): ONE account, several bots - Zlarior + ATLAS (+ BLITZ) on a Builder 50K, Builder 25K or Rapid EOD 25K",
-   "src": "research/writeups/one-account-combo-2026-11-19.md"
+   "src": "<private>/writeups/one-account-combo-2026-11-19.md"
   },
   {
    "t": 1795089600,
@@ -2819,7 +2819,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (adopt-candidate): ATLAS more money (2026-11-19) - 10 pre-registered ideas on the funded 25K from today's $887 room; one small s…",
-   "src": "research/writeups/atlas-more-money-2026-11-19.md"
+   "src": "<private>/writeups/atlas-more-money-2026-11-19.md"
   },
   {
    "t": 1795003200,
@@ -2827,7 +2827,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (rejected): Zlarior ideas night 2 (2026-11-18b) - the two live evals together - zombie-eval rule, staggered size, and an…",
-   "src": "research/writeups/lit-ideas-2026-11-18b.md"
+   "src": "<private>/writeups/lit-ideas-2026-11-18b.md"
   },
   {
    "t": 1795003200,
@@ -2835,7 +2835,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (rejected): ZEUS Lab - 10 new Zlarior (LIT) ideas, 2026-11-18",
-   "src": "research/writeups/zeus-lab-lit-ideas-2026-11-18.md"
+   "src": "<private>/writeups/zeus-lab-lit-ideas-2026-11-18.md"
   },
   {
    "t": 1795003200,
@@ -2843,7 +2843,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (done): Rapid EOD 25K - which LIT lane rule under the 30% best-day rule",
-   "src": "research/writeups/rapid25-lit-lane-2026-11-18.md"
+   "src": "<private>/writeups/rapid25-lit-lane-2026-11-18.md"
   },
   {
    "t": 1795003200,
@@ -2851,7 +2851,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (rejected): Kalshi best shot - the liquidity-rewards maker, scored the way Kalshi actually pays",
-   "src": "research/writeups/kalshi-best-shot-rewards-2026-11-18.md"
+   "src": "<private>/writeups/kalshi-best-shot-rewards-2026-11-18.md"
   },
   {
    "t": 1795003200,
@@ -2859,7 +2859,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (not): Kalshi red team, the liquidity-rewards lead checked from raw data (paper test, tape backtest, Kalshi's filed…",
-   "src": "research/writeups/kalshi-red-team-2026-11-18.md"
+   "src": "<private>/writeups/kalshi-red-team-2026-11-18.md"
   },
   {
    "t": 1795003200,
@@ -2867,7 +2867,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (info): What the best trading bots, prop tools and trade journals have that ZEUS did not (bot gap, 2026-11-18)",
-   "src": "research/writeups/bot-gap-2026-11-18.md"
+   "src": "<private>/writeups/bot-gap-2026-11-18.md"
   },
   {
    "t": 1795003200,
@@ -2875,7 +2875,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (rejected): BLITZ review (2026-11-18 night) - today's rule measured honestly, why its trades win and lose, 8 new exit ide…",
-   "src": "research/writeups/blitz-review-2026-11-18.md"
+   "src": "<private>/writeups/blitz-review-2026-11-18.md"
   },
   {
    "t": 1795003200,
@@ -2883,7 +2883,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (rejected): Setup grade (2026-11-18) - a calm trader's 7-warning checklist (A / B / C) before every Zlarior and ATLAS sig…",
-   "src": "research/writeups/setup-grade-2026-11-18.md"
+   "src": "<private>/writeups/setup-grade-2026-11-18.md"
   },
   {
    "t": 1795003200,
@@ -2891,7 +2891,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (rejected): ATLAS new members (2026-11-18) - VWAP pullback, opening-drive 1m continuation, value-area re-entry, 15m Keltn…",
-   "src": "research/writeups/atlas-members-2026-11-18.md"
+   "src": "<private>/writeups/atlas-members-2026-11-18.md"
   },
   {
    "t": 1795003200,
@@ -2899,7 +2899,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (rejected): ATLAS health (2026-11-18) - the AMBER light is a calm-market dip, not a broken member; 17 protective rules (+…",
-   "src": "research/writeups/atlas-health-2026-11-18.md"
+   "src": "<private>/writeups/atlas-health-2026-11-18.md"
   },
   {
    "t": 1795003200,
@@ -2907,7 +2907,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (finding): Why we win, why we lose (2026-11-18) - every Zlarior, ATLAS and BLITZ trade taken apart; the losers are mostl…",
-   "src": "research/writeups/win-loss-anatomy-2026-11-18.md"
+   "src": "<private>/writeups/win-loss-anatomy-2026-11-18.md"
   },
   {
    "t": 1794916800,
@@ -2915,7 +2915,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (rejected): LIT walk-forward re-tuning (2026-11-17) - re-fit LIT's knobs every month / quarter on the trailing 6 / 12 mon…",
-   "src": "research/writeups/lit-walkforward-2026-11-17.md"
+   "src": "<private>/writeups/lit-walkforward-2026-11-17.md"
   },
   {
    "t": 1794916800,
@@ -2923,7 +2923,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (rejected): LIT smart entries (2026-11-17) - same setups, smarter ways in - conditional pullback limits, 1m confirmation…",
-   "src": "research/writeups/lit-smart-entries-2026-11-17.md"
+   "src": "<private>/writeups/lit-smart-entries-2026-11-17.md"
   },
   {
    "t": 1794916800,
@@ -2931,7 +2931,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (rejected): LIT regime sizing (2026-11-17) - bigger / smaller LIT size by the day's regime - dealer gamma, VIX level and…",
-   "src": "research/writeups/lit-regime-sizing-2026-11-17.md"
+   "src": "<private>/writeups/lit-regime-sizing-2026-11-17.md"
   },
   {
    "t": 1794916800,
@@ -2939,7 +2939,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (rejected): Kalshi liquidity rewards, the paper rule replayed on the last 30 days of the public tape",
-   "src": "research/writeups/kalshi-rewards-backtest-2026-11-17.md"
+   "src": "<private>/writeups/kalshi-rewards-backtest-2026-11-17.md"
   },
   {
    "t": 1794916800,
@@ -2947,7 +2947,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (rejected): Kalshi edge, team K5 (answer partly public before close, slow niche markets, liquidity rewards)",
-   "src": "research/writeups/kalshi-edge-K5-2026-11-17.md"
+   "src": "<private>/writeups/kalshi-edge-K5-2026-11-17.md"
   },
   {
    "t": 1794916800,
@@ -2955,7 +2955,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (rejected): Kalshi edge, team K4 (cross-venue Polymarket, sports, 15-min crypto slices): NO EDGE FOUND",
-   "src": "research/writeups/kalshi-edge-K4-2026-11-17.md"
+   "src": "<private>/writeups/kalshi-edge-K4-2026-11-17.md"
   },
   {
    "t": 1794916800,
@@ -2963,7 +2963,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (rejected): New-strategy hunt - a third NQ strategy for more winning days (lunch squeeze, PM continuation, value-area fai…",
-   "src": "research/writeups/new-strategy-hunt-2026-11-17.md"
+   "src": "<private>/writeups/new-strategy-hunt-2026-11-17.md"
   },
   {
    "t": 1794916800,
@@ -2971,7 +2971,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (rejected): Famous published strategies on CME NQ - none beats LIT, none passes an MFFU eval in a way we can trust",
-   "src": "research/writeups/public-strategies-2026-11-17.md"
+   "src": "<private>/writeups/public-strategies-2026-11-17.md"
   },
   {
    "t": 1794916800,
@@ -2979,7 +2979,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (plan): Fleet plan - all 5 MFFU accounts on one Monte Carlo, month by month for 6 months",
-   "src": "research/writeups/fleet-plan-2026-11-17.md"
+   "src": "<private>/writeups/fleet-plan-2026-11-17.md"
   },
   {
    "t": 1794916800,
@@ -2987,7 +2987,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (mostly): Rule-native search - pick by \"days to the first payout\" and \"P(no payout in 6 months)\" instead of PF / net $…",
-   "src": "research/writeups/rule-native-2026-11-17.md"
+   "src": "<private>/writeups/rule-native-2026-11-17.md"
   },
   {
    "t": 1794916800,
@@ -2995,7 +2995,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (info): Taxes for a prop-firm trader (US, 2026 rules): study notes, 2026-11-17",
-   "src": "research/writeups/taxes-2026-11-17.md"
+   "src": "<private>/writeups/taxes-2026-11-17.md"
   },
   {
    "t": 1794916800,
@@ -3003,7 +3003,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (info): More work next to the bots (2026-11-17)",
-   "src": "research/writeups/more-work-2026-11-17.md"
+   "src": "<private>/writeups/more-work-2026-11-17.md"
   },
   {
    "t": 1794916800,
@@ -3011,7 +3011,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (finding): MFFU rules audit (2026-11-17): can anything the bots do void an eval or a payout?",
-   "src": "research/writeups/mffu-rules-audit-2026-11-17.md"
+   "src": "<private>/writeups/mffu-rules-audit-2026-11-17.md"
   },
   {
    "t": 1794916800,
@@ -3019,7 +3019,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (finding): Edge health, 2026-11-17: is the market still the 2026 kind?",
-   "src": "research/writeups/edge-health-2026-11-17.md"
+   "src": "<private>/writeups/edge-health-2026-11-17.md"
   },
   {
    "t": 1794916800,
@@ -3027,7 +3027,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (rejected): ATLAS revive (2026-11-17) - the fade is a low-VIX summer plus eval sizing, not a broken member; no weight / d…",
-   "src": "research/writeups/atlas-revive-2026-11-17.md"
+   "src": "<private>/writeups/atlas-revive-2026-11-17.md"
   },
   {
    "t": 1794916800,
@@ -3035,7 +3035,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (rejected): \"Edge stopped working\" switch - cut size when LIT's / ATLAS's own record drifts below expectation, restore on…",
-   "src": "research/writeups/drift-switch-2026-11-17.md"
+   "src": "<private>/writeups/drift-switch-2026-11-17.md"
   },
   {
    "t": 1794916800,
@@ -3043,7 +3043,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (done): MFFU Rapid EOD 25K vs Rapid EOD 50K for LIT + ATLAS (buy tonight)",
-   "src": "research/writeups/rapid-25k-vs-50k-2026-11-17.md"
+   "src": "<private>/writeups/rapid-25k-vs-50k-2026-11-17.md"
   },
   {
    "t": 1794916800,
@@ -3051,7 +3051,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (candidate): ATLAS's funded Builder 25K - ATLAS alone vs LIT + ATLAS $250 on the same account",
-   "src": "research/writeups/funded25-lit-atlas-2026-11-17.md"
+   "src": "<private>/writeups/funded25-lit-atlas-2026-11-17.md"
   },
   {
    "t": 1794916800,
@@ -3059,7 +3059,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (adopt-candidate): Funded Builder 25K payout policy - when and how much to request (ATLAS alone and LIT + ATLAS $250)",
-   "src": "research/writeups/payout-policy-funded25-2026-11-17.md"
+   "src": "<private>/writeups/payout-policy-funded25-2026-11-17.md"
   },
   {
    "t": 1794916800,
@@ -3067,7 +3067,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (adopt-candidate): Eval sizing for a FRESH MFFU Builder 25K - room share, $ caps, first-hit, ATLAS in the eval",
-   "src": "research/writeups/builder25k-eval-sizing-2026-11-17.md"
+   "src": "<private>/writeups/builder25k-eval-sizing-2026-11-17.md"
   },
   {
    "t": 1794830400,
@@ -3075,7 +3075,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (mixed): Rapid EOD 50K levers - different mixes per account, the Asia slot, give-up / withdrawal / day-cap rules",
-   "src": "research/writeups/rapid-levers-2026-11-16.md"
+   "src": "<private>/writeups/rapid-levers-2026-11-16.md"
   },
   {
    "t": 1794830400,
@@ -3083,7 +3083,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (adopt-candidate): Three MFFU Builder levers for money sooner - a parallel fresh eval, the second Builder 25K, the funded payout…",
-   "src": "research/writeups/builder-levers-2026-11-16.md"
+   "src": "<private>/writeups/builder-levers-2026-11-16.md"
   },
   {
    "t": 1794830400,
@@ -3091,31 +3091,31 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (promising): More strategies on ONE MFFU account - LIT + ATLAS (+ BLITZ) on the Builder 50K and on a Rapid EOD 50K",
-   "src": "research/writeups/stack-one-account-2026-11-16.md"
+   "src": "<private>/writeups/stack-one-account-2026-11-16.md"
   },
   {
    "t": 1794763200,
    "who": "atlas",
    "kind": "run",
    "ok": true,
-   "text": "8 research runs stored (risk): 1 adopted, 4 rejected, 3 open.",
-   "src": "research/runs"
+   "text": "8 <private> runs stored (risk): 1 adopted, 4 rejected, 3 open.",
+   "src": "<private>/runs"
   },
   {
    "t": 1794760260,
    "who": "dev",
    "kind": "run",
    "ok": true,
-   "text": "9 research runs stored (other): 8 rejected, 1 open.",
-   "src": "research/runs"
+   "text": "9 <private> runs stored (other): 8 rejected, 1 open.",
+   "src": "<private>/runs"
   },
   {
    "t": 1794758340,
    "who": "dev",
    "kind": "run",
    "ok": true,
-   "text": "8 research runs stored (other): 6 rejected, 2 open.",
-   "src": "research/runs"
+   "text": "8 <private> runs stored (other): 6 rejected, 2 open.",
+   "src": "<private>/runs"
   },
   {
    "t": 1794744000,
@@ -3123,7 +3123,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (rejected): LIT deep edge (2026-11-15) - why LIT loses, why Jul-Oct made less than Jan-Jun, the setups it skipped, and 16…",
-   "src": "research/writeups/2026-11-15-lit-deep.md"
+   "src": "<private>/writeups/2026-11-15-lit-deep.md"
   },
   {
    "t": 1794744000,
@@ -3131,7 +3131,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (adopt-candidate): S2 edge (2026-11-15) - six things other NQ / prop bots use that LIT had not tested (holiday-thin days, contra…",
-   "src": "research/writeups/2026-11-15-s2-edge.md"
+   "src": "<private>/writeups/2026-11-15-s2-edge.md"
   },
   {
    "t": 1794744000,
@@ -3139,23 +3139,23 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (adopt-candidate): ATLAS deep edge (2026-11-15) - the losers are not in the trades but in the account; a \"zombie-eval rule\" lift…",
-   "src": "research/writeups/2026-11-15-atlas-deep.md"
+   "src": "<private>/writeups/2026-11-15-atlas-deep.md"
   },
   {
    "t": 1794689460,
    "who": "dev",
    "kind": "run",
    "ok": true,
-   "text": "2 research runs stored (risk): 1 adopted, 1 open.",
-   "src": "research/runs"
+   "text": "2 <private> runs stored (risk): 1 adopted, 1 open.",
+   "src": "<private>/runs"
   },
   {
    "t": 1794682860,
    "who": "dev",
    "kind": "run",
    "ok": true,
-   "text": "1 research run stored (other): 1 adopted.",
-   "src": "research/runs"
+   "text": "1 <private> run stored (other): 1 adopted.",
+   "src": "<private>/runs"
   },
   {
    "t": 1794657600,
@@ -3163,7 +3163,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (info): Prop-firm affiliate income (2026-11-14) - $500 a month takes about 35-45 referred purchases every month; most…",
-   "src": "research/writeups/affiliate-income-2026-11-14.md"
+   "src": "<private>/writeups/affiliate-income-2026-11-14.md"
   },
   {
    "t": 1794657600,
@@ -3171,7 +3171,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (adopt-candidate): Account #4 (A4, 2026-11-14) - a LucidPro 50K that copies Zlarior is the same bet twice - it passes and fails…",
-   "src": "research/writeups/account-4-2026-11-14.md"
+   "src": "<private>/writeups/account-4-2026-11-14.md"
   },
   {
    "t": 1794571200,
@@ -3179,7 +3179,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (rejected): Kalshi edges, team K1 (2026-11-13): NO EDGE FOUND",
-   "src": "research/writeups/kalshi-edge-2026-11-13.md"
+   "src": "<private>/writeups/kalshi-edge-2026-11-13.md"
   },
   {
    "t": 1794571200,
@@ -3187,7 +3187,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (rejected): Kalshi edge, team K3 (arbitrage, economic releases, late resolution): NO EDGE FOUND",
-   "src": "research/writeups/kalshi-edge-K3-2026-11-13.md"
+   "src": "<private>/writeups/kalshi-edge-K3-2026-11-13.md"
   },
   {
    "t": 1794571200,
@@ -3195,7 +3195,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (proposal): Eval guard (2026-11-13) - from today's room, risking 80% of it fails Zlarior's eval 4 times in 10; 40% is wor…",
-   "src": "research/writeups/eval-guard-2026-11-13.md"
+   "src": "<private>/writeups/eval-guard-2026-11-13.md"
   },
   {
    "t": 1794571200,
@@ -3203,7 +3203,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (adopt-candidate): The millionaire plan (M1, 2026-11-13) - from prop-firm evals to $1M. In a market like Jul-Oct 2026, 10 LIT ac…",
-   "src": "research/writeups/millionaire-plan-2026-11-13.md"
+   "src": "<private>/writeups/millionaire-plan-2026-11-13.md"
   },
   {
    "t": 1794571200,
@@ -3211,7 +3211,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (adopt-candidate): NQ edge sprint (2026-11-13) - the eval guard halves dead evals at the same money; the rest is chance or alrea…",
-   "src": "research/writeups/nq-edge-2026-11-13.md"
+   "src": "<private>/writeups/nq-edge-2026-11-13.md"
   },
   {
    "t": 1794571200,
@@ -3219,7 +3219,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (rejected): New NQ strategies for more eval accounts (Team E2, 2026-11-13). Seven new families, one real but small edge (…",
-   "src": "research/writeups/nq-new-strategies-2026-11-13.md"
+   "src": "<private>/writeups/nq-new-strategies-2026-11-13.md"
   },
   {
    "t": 1794571200,
@@ -3227,23 +3227,23 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (rejected): Same edge, more markets (Team E3, 2026-11-13). LIT and ATLAS on ES (MES) and in other session slots, as a 2nd…",
-   "src": "research/writeups/es-and-sessions-2026-11-13.md"
+   "src": "<private>/writeups/es-and-sessions-2026-11-13.md"
   },
   {
    "t": 1794537120,
    "who": "atlas",
    "kind": "run",
    "ok": true,
-   "text": "18 research runs stored (risk): 12 rejected, 6 open.",
-   "src": "research/runs"
+   "text": "18 <private> runs stored (risk): 12 rejected, 6 open.",
+   "src": "<private>/runs"
   },
   {
    "t": 1794537060,
    "who": "dev",
    "kind": "run",
    "ok": true,
-   "text": "26 research runs stored (other): 2 adopted, 17 rejected, 7 open.",
-   "src": "research/runs"
+   "text": "26 <private> runs stored (other): 2 adopted, 17 rejected, 7 open.",
+   "src": "<private>/runs"
   },
   {
    "t": 1794398400,
@@ -3251,7 +3251,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (rejected): Kalshi edge, team C (weather, economics, daily index, other daily series): NO EDGE FOUND",
-   "src": "research/writeups/kalshi_edge_C.md"
+   "src": "<private>/writeups/kalshi_edge_C.md"
   },
   {
    "t": 1794312000,
@@ -3259,7 +3259,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (rejected): Kalshi edge, team B (structure and behaviour): NO EDGE FOUND",
-   "src": "research/writeups/kalshi_edge_B.md"
+   "src": "<private>/writeups/kalshi_edge_B.md"
   },
   {
    "t": 1794312000,
@@ -3267,7 +3267,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (rejected): Kalshi edge, team A (calibration / base rate): NO EDGE FOUND",
-   "src": "research/writeups/kalshi_edge_A.md"
+   "src": "<private>/writeups/kalshi_edge_A.md"
   },
   {
    "t": 1793793600,
@@ -3275,7 +3275,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (rejected): LIT ideas round 3 (48 versions of 10 new ideas - quarterly / monthly / weekly levels, inside day, overnight-r…",
-   "src": "research/writeups/2026-11-04_lit_ideas_round3.md"
+   "src": "<private>/writeups/2026-11-04_lit_ideas_round3.md"
   },
   {
    "t": 1793793600,
@@ -3283,7 +3283,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (rejected): LIT ideas round 2 - scale-in again (bootstrap by session, best trades removed in steps) and six more new idea…",
-   "src": "research/writeups/2026-11-04_lit_ideas_round2.md"
+   "src": "<private>/writeups/2026-11-04_lit_ideas_round2.md"
   },
   {
    "t": 1793793600,
@@ -3291,7 +3291,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (rejected): LIT ideas night - 16 new ideas (165 versions) on the live LIT - partials and stair stops, a second cut check,…",
-   "src": "research/writeups/2026-11-04_lit_ideas_night.md"
+   "src": "<private>/writeups/2026-11-04_lit_ideas_night.md"
   },
   {
    "t": 1793793600,
@@ -3299,7 +3299,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (finding): Kalshi Edge v2: why it loses, and what (if anything) works",
-   "src": "research/writeups/2026-11-04_kalshi_edges.md"
+   "src": "<private>/writeups/2026-11-04_kalshi_edges.md"
   },
   {
    "t": 1793793600,
@@ -3307,7 +3307,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (finding): Money roadmap: the next 12 months (2026-11-04)",
-   "src": "research/writeups/2026-11-04_money_roadmap.md"
+   "src": "<private>/writeups/2026-11-04_money_roadmap.md"
   },
   {
    "t": 1793793600,
@@ -3315,7 +3315,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (rejected): Second strategies night - ATLAS and BLITZ on the 25K accounts (72 new versions, none beats today), how they c…",
-   "src": "research/writeups/2026-11-04_second_strategies_night.md"
+   "src": "<private>/writeups/2026-11-04_second_strategies_night.md"
   },
   {
    "t": 1793793600,
@@ -3323,47 +3323,47 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (rejected): ATLAS round 3 - why the funded 25K pays about $580 a month and what could raise it (39 versions), plus the BL…",
-   "src": "research/writeups/2026-11-04_atlas_round3.md"
+   "src": "<private>/writeups/2026-11-04_atlas_round3.md"
   },
   {
    "t": 1793776740,
    "who": "dev",
    "kind": "run",
    "ok": true,
-   "text": "11 research runs stored (other): 7 rejected, 4 open.",
-   "src": "research/runs"
+   "text": "11 <private> runs stored (other): 7 rejected, 4 open.",
+   "src": "<private>/runs"
   },
   {
    "t": 1793766720,
    "who": "blitz",
    "kind": "run",
    "ok": true,
-   "text": "4 research runs stored (other): 2 rejected, 2 open.",
-   "src": "research/runs"
+   "text": "4 <private> runs stored (other): 2 rejected, 2 open.",
+   "src": "<private>/runs"
   },
   {
    "t": 1793766720,
    "who": "atlas",
    "kind": "run",
    "ok": true,
-   "text": "1 research run stored (other): 1 rejected.",
-   "src": "research/runs"
+   "text": "1 <private> run stored (other): 1 rejected.",
+   "src": "<private>/runs"
   },
   {
    "t": 1793764140,
    "who": "dev",
    "kind": "run",
    "ok": true,
-   "text": "10 research runs stored (other): 7 rejected, 3 open.",
-   "src": "research/runs"
+   "text": "10 <private> runs stored (other): 7 rejected, 3 open.",
+   "src": "<private>/runs"
   },
   {
    "t": 1793723400,
    "who": "dev",
    "kind": "run",
    "ok": true,
-   "text": "1 research run stored (other): 1 open.",
-   "src": "research/runs"
+   "text": "1 <private> run stored (other): 1 open.",
+   "src": "<private>/runs"
   },
   {
    "t": 1793707200,
@@ -3371,7 +3371,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (rejected): PROMETHEUS - a genetic algorithm evolves the live LIT's ten knobs on 2026 H1; does anything it breeds beat li…",
-   "src": "research/writeups/2026-11-03-prometheus.md"
+   "src": "<private>/writeups/2026-11-03-prometheus.md"
   },
   {
    "t": 1793707200,
@@ -3379,7 +3379,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (rejected): DAPHNE strategy-tree search (2026-11-03) - 1.13 million rule combinations on plain NQ level trades; the best…",
-   "src": "research/writeups/2026-11-03-strategy-tree.md"
+   "src": "<private>/writeups/2026-11-03-strategy-tree.md"
   },
   {
    "t": 1793707200,
@@ -3387,7 +3387,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (info): Olympus Data City - a nightly data machine that tests 114,200 time / confluence / while-state combinations on…",
-   "src": "research/writeups/datacity.md"
+   "src": "<private>/writeups/datacity.md"
   },
   {
    "t": 1793707200,
@@ -3395,7 +3395,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (adopt-candidate): Zlarior eval size worked out state by state (dynamic programming, 2026-11-03 night) - far fewer dead evals at…",
-   "src": "research/writeups/2026-11-03-eval-dp.md"
+   "src": "<private>/writeups/2026-11-03-eval-dp.md"
   },
   {
    "t": 1793707200,
@@ -3403,7 +3403,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (adopt-candidate): The money plan on today's settings (2026-11-03 night) - put Zlarior on the free MFFU 25K instead of BLITZ (+$…",
-   "src": "research/writeups/2026-11-03-money-plan.md"
+   "src": "<private>/writeups/2026-11-03-money-plan.md"
   },
   {
    "t": 1793707200,
@@ -3411,7 +3411,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (adopt-candidate): Night R&D 2026-11-03 (money + eval agent) - the biggest lever is WHERE the bots sit, not a new rule; Zlarior…",
-   "src": "research/writeups/2026-11-03-night-rnd.md"
+   "src": "<private>/writeups/2026-11-03-night-rnd.md"
   },
   {
    "t": 1793707200,
@@ -3419,7 +3419,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (info): How much slippage each bot survives (2026-11-03 night) - Zlarior barely notices it in 2026, ATLAS holds to +4…",
-   "src": "research/writeups/2026-11-03-slippage.md"
+   "src": "<private>/writeups/2026-11-03-slippage.md"
   },
   {
    "t": 1793707200,
@@ -3427,31 +3427,31 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (info): FATES - your two evals and your money as 1,000 futures each. Zlarior passes this eval in 67% of 2026 futures…",
-   "src": "research/writeups/2026-11-03-fates.md"
+   "src": "<private>/writeups/2026-11-03-fates.md"
   },
   {
    "t": 1793673180,
    "who": "dev",
    "kind": "run",
    "ok": true,
-   "text": "7 research runs stored (other): 7 rejected.",
-   "src": "research/runs"
+   "text": "7 <private> runs stored (other): 7 rejected.",
+   "src": "<private>/runs"
   },
   {
    "t": 1793668200,
    "who": "dev",
    "kind": "run",
    "ok": true,
-   "text": "7 research runs stored (risk): 1 adopted, 2 rejected, 4 open.",
-   "src": "research/runs"
+   "text": "7 <private> runs stored (risk): 1 adopted, 2 rejected, 4 open.",
+   "src": "<private>/runs"
   },
   {
    "t": 1793490000,
    "who": "dev",
    "kind": "run",
    "ok": true,
-   "text": "8 research runs stored (risk): 7 rejected, 1 open.",
-   "src": "research/runs"
+   "text": "8 <private> runs stored (risk): 7 rejected, 1 open.",
+   "src": "<private>/runs"
   },
   {
    "t": 1793448000,
@@ -3459,7 +3459,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (rejected): BLITZ in-day streak size (2026-10-31 evening) - size the day's next BLITZ trade by how its previous one ended",
-   "src": "research/writeups/blitz-streak-size-2026-10-31.md"
+   "src": "<private>/writeups/blitz-streak-size-2026-10-31.md"
   },
   {
    "t": 1793448000,
@@ -3467,55 +3467,55 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (rejected): ATLAS funded 25K - one trade a day (2026-10-31) - fewer trades on the funded account pays the owner LESS; the…",
-   "src": "research/writeups/atlas-funded-one-a-day-2026-10-31.md"
+   "src": "<private>/writeups/atlas-funded-one-a-day-2026-10-31.md"
   },
   {
    "t": 1793382240,
    "who": "dev",
    "kind": "run",
    "ok": true,
-   "text": "24 research runs stored (risk): 15 rejected, 9 open.",
-   "src": "research/runs"
+   "text": "24 <private> runs stored (risk): 15 rejected, 9 open.",
+   "src": "<private>/runs"
   },
   {
    "t": 1793382240,
    "who": "blitz",
    "kind": "run",
    "ok": true,
-   "text": "2 research runs stored (risk): 2 rejected.",
-   "src": "research/runs"
+   "text": "2 <private> runs stored (risk): 2 rejected.",
+   "src": "<private>/runs"
   },
   {
    "t": 1793379240,
    "who": "dev",
    "kind": "run",
    "ok": true,
-   "text": "4 research runs stored (risk): 3 rejected, 1 open.",
-   "src": "research/runs"
+   "text": "4 <private> runs stored (risk): 3 rejected, 1 open.",
+   "src": "<private>/runs"
   },
   {
    "t": 1793379120,
    "who": "blitz",
    "kind": "run",
    "ok": true,
-   "text": "5 research runs stored (risk): 4 rejected, 1 open.",
-   "src": "research/runs"
+   "text": "5 <private> runs stored (risk): 4 rejected, 1 open.",
+   "src": "<private>/runs"
   },
   {
    "t": 1793379120,
    "who": "atlas",
    "kind": "run",
    "ok": true,
-   "text": "5 research runs stored (risk): 5 rejected.",
-   "src": "research/runs"
+   "text": "5 <private> runs stored (risk): 5 rejected.",
+   "src": "<private>/runs"
   },
   {
    "t": 1793373240,
    "who": "blitz",
    "kind": "run",
    "ok": true,
-   "text": "1 research run stored (other): 1 open.",
-   "src": "research/runs"
+   "text": "1 <private> run stored (other): 1 open.",
+   "src": "<private>/runs"
   },
   {
    "t": 1793361600,
@@ -3523,7 +3523,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (adopt-candidate): Zlarior edge night - 17 new ideas on the live LIT (realised-volatility targets, ATR breakeven and 15-minute c…",
-   "src": "research/writeups/lit-edge-2026-10-30.md"
+   "src": "<private>/writeups/lit-edge-2026-10-30.md"
   },
   {
    "t": 1793361600,
@@ -3531,7 +3531,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (rejected): BLITZ edge, rounds 2-4 (2026-10-30 afternoon) - funded size, eval rules, signal facts, a momentum-regime gate…",
-   "src": "research/writeups/blitz-edge-2026-10-30b.md"
+   "src": "<private>/writeups/blitz-edge-2026-10-30b.md"
   },
   {
    "t": 1793361600,
@@ -3539,7 +3539,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (info): BLITZ - the whole 2026 backtest on its own 25K (live rule, account C, live eval and funded sizes) - +$8,351 a…",
-   "src": "research/writeups/blitz-2026-backtest.md"
+   "src": "<private>/writeups/blitz-2026-backtest.md"
   },
   {
    "t": 1793361600,
@@ -3547,7 +3547,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (rejected): Discretion score for ATLAS and BLITZ (2026-10-30) - judging each trade before entry and sizing the good ones…",
-   "src": "research/writeups/discretion-score-2026-10-30.md"
+   "src": "<private>/writeups/discretion-score-2026-10-30.md"
   },
   {
    "t": 1793361600,
@@ -3555,7 +3555,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (rejected): ATLAS per-member trading windows and limit entries (2026-10-30) - no window cut or limit entry beats today's…",
-   "src": "research/writeups/atlas-windows-entries-2026-10-30.md"
+   "src": "<private>/writeups/atlas-windows-entries-2026-10-30.md"
   },
   {
    "t": 1793361600,
@@ -3563,7 +3563,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (promising): ATLAS edge, day session (2026-10-30 b) - the stop hunts pay most on the FUNDED 25K; the NA day-hold member's…",
-   "src": "research/writeups/atlas-edge-2026-10-30b.md"
+   "src": "<private>/writeups/atlas-edge-2026-10-30b.md"
   },
   {
    "t": 1793361600,
@@ -3571,39 +3571,39 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (adopt-candidate): ATLAS + BLITZ edge night (2026-10-30) - BLITZ - size the 25K eval by the day's break count (first band break…",
-   "src": "research/writeups/atlas-blitz-edge-2026-10-30.md"
+   "src": "<private>/writeups/atlas-blitz-edge-2026-10-30.md"
   },
   {
    "t": 1793316860,
    "who": "mind",
    "kind": "mind",
    "ok": true,
-   "src": "research/mind/proposals_seed.json",
-   "text": "Nightly research: 22 ideas tested, 8 notes about recent trades."
+   "src": "<private>/mind/proposals_seed.json",
+   "text": "Nightly <private>: 22 ideas tested, 8 notes about recent trades."
   },
   {
    "t": 1793316060,
    "who": "atlas",
    "kind": "run",
    "ok": true,
-   "text": "6 research runs stored (other): 5 rejected, 1 open.",
-   "src": "research/runs"
+   "text": "6 <private> runs stored (other): 5 rejected, 1 open.",
+   "src": "<private>/runs"
   },
   {
    "t": 1793315820,
    "who": "dev",
    "kind": "run",
    "ok": true,
-   "text": "25 research runs stored (targets): 1 adopted, 18 rejected, 6 open.",
-   "src": "research/runs"
+   "text": "25 <private> runs stored (targets): 1 adopted, 18 rejected, 6 open.",
+   "src": "<private>/runs"
   },
   {
    "t": 1793315280,
    "who": "blitz",
    "kind": "run",
    "ok": true,
-   "text": "3 research runs stored (risk): 1 adopted, 2 rejected.",
-   "src": "research/runs"
+   "text": "3 <private> runs stored (risk): 1 adopted, 2 rejected.",
+   "src": "<private>/runs"
   },
   {
    "t": 1793275200,
@@ -3611,7 +3611,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (finding): Mind - a thinking layer for Zlarior, ATLAS and BLITZ (similar-setup memory, regime and trend-day odds, game p…",
-   "src": "research/writeups/mind.md"
+   "src": "<private>/writeups/mind.md"
   },
   {
    "t": 1793275200,
@@ -3619,7 +3619,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (rejected): BLITZ on its own MFFU Builder 25K (account C) - keep today's rule; trading \"like a person\" (structure stops,…",
-   "src": "research/writeups/blitz-25k.md"
+   "src": "<private>/writeups/blitz-25k.md"
   },
   {
    "t": 1793275200,
@@ -3627,55 +3627,55 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (rejected): Trade like a person - market structure targets, trails, CHoCH exits and higher-timeframe agreement for LIT an…",
-   "src": "research/writeups/structure-management.md"
+   "src": "<private>/writeups/structure-management.md"
   },
   {
    "t": 1793240400,
    "who": "dev",
    "kind": "run",
    "ok": true,
-   "text": "15 research runs stored (management): 13 rejected, 2 open.",
-   "src": "research/runs"
+   "text": "15 <private> runs stored (management): 13 rejected, 2 open.",
+   "src": "<private>/runs"
   },
   {
    "t": 1793239140,
    "who": "atlas",
    "kind": "run",
    "ok": true,
-   "text": "8 research runs stored (management): 7 rejected, 1 open.",
-   "src": "research/runs"
+   "text": "8 <private> runs stored (management): 7 rejected, 1 open.",
+   "src": "<private>/runs"
   },
   {
    "t": 1793239080,
    "who": "blitz",
    "kind": "run",
    "ok": true,
-   "text": "3 research runs stored (other): 2 rejected, 1 open.",
-   "src": "research/runs"
+   "text": "3 <private> runs stored (other): 2 rejected, 1 open.",
+   "src": "<private>/runs"
   },
   {
    "t": 1793207940,
    "who": "blitz",
    "kind": "run",
    "ok": true,
-   "text": "2 research runs stored (other): 2 open.",
-   "src": "research/runs"
+   "text": "2 <private> runs stored (other): 2 open.",
+   "src": "<private>/runs"
   },
   {
    "t": 1793207940,
    "who": "atlas",
    "kind": "run",
    "ok": true,
-   "text": "1 research run stored (other): 1 rejected.",
-   "src": "research/runs"
+   "text": "1 <private> run stored (other): 1 rejected.",
+   "src": "<private>/runs"
   },
   {
    "t": 1793205720,
    "who": "dev",
    "kind": "run",
    "ok": true,
-   "text": "7 research runs stored (other): 3 rejected, 4 open.",
-   "src": "research/runs"
+   "text": "7 <private> runs stored (other): 3 rejected, 4 open.",
+   "src": "<private>/runs"
   },
   {
    "t": 1793188800,
@@ -3683,7 +3683,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (rejected): LIT reversal exits - get out on a violent reversal, trail after 0.5-1R, breakeven near 1R, stop at the first…",
-   "src": "research/writeups/lit-reversal-exit.md"
+   "src": "<private>/writeups/lit-reversal-exit.md"
   },
   {
    "t": 1793188800,
@@ -3691,7 +3691,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (rejected): Mean-reversion scalps for a third account - none makes money in both 2026 and 2021-25 after costs",
-   "src": "research/writeups/scalp-mean-reversion.md"
+   "src": "<private>/writeups/scalp-mean-reversion.md"
   },
   {
    "t": 1793188800,
@@ -3699,7 +3699,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (promising): Momentum scalps for a third account - one real edge (noise-area scalp) that holds in both 2026 halves, but it…",
-   "src": "research/writeups/scalp-momentum.md"
+   "src": "<private>/writeups/scalp-momentum.md"
   },
   {
    "t": 1793188800,
@@ -3707,23 +3707,23 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (promising): BLITZ (the noise-area scalp) on MFFU - it pays as an add-on on LIT's funded 50K (about +$290-300 a month in b…",
-   "src": "research/writeups/scalp-na-mffu.md"
+   "src": "<private>/writeups/scalp-na-mffu.md"
   },
   {
    "t": 1793180160,
    "who": "dev",
    "kind": "run",
    "ok": true,
-   "text": "13 research runs stored (management): 12 rejected, 1 open.",
-   "src": "research/runs"
+   "text": "13 <private> runs stored (management): 12 rejected, 1 open.",
+   "src": "<private>/runs"
   },
   {
    "t": 1793115780,
    "who": "dev",
    "kind": "run",
    "ok": true,
-   "text": "4 research runs stored (other): 2 rejected, 2 open.",
-   "src": "research/runs"
+   "text": "4 <private> runs stored (other): 2 rejected, 2 open.",
+   "src": "<private>/runs"
   },
   {
    "t": 1793102400,
@@ -3731,31 +3731,31 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (rejected): B-holds vs LIT priority - when ATLAS is in a trade and LIT signals the other way, who gives way?",
-   "src": "research/writeups/b-holds-vs-lit-priority.md"
+   "src": "<private>/writeups/b-holds-vs-lit-priority.md"
   },
   {
    "t": 1793037840,
    "who": "dev",
    "kind": "run",
    "ok": true,
-   "text": "4 research runs stored (management): 4 adopted.",
-   "src": "research/runs"
+   "text": "4 <private> runs stored (management): 4 adopted.",
+   "src": "<private>/runs"
   },
   {
    "t": 1793036460,
    "who": "dev",
    "kind": "run",
    "ok": true,
-   "text": "9 research runs stored (other): 3 rejected, 6 open.",
-   "src": "research/runs"
+   "text": "9 <private> runs stored (other): 3 rejected, 6 open.",
+   "src": "<private>/runs"
   },
   {
    "t": 1793020020,
    "who": "atlas",
    "kind": "run",
    "ok": true,
-   "text": "2 research runs stored (risk): 1 adopted, 1 open.",
-   "src": "research/runs"
+   "text": "2 <private> runs stored (risk): 1 adopted, 1 open.",
+   "src": "<private>/runs"
   },
   {
    "t": 1793016000,
@@ -3763,7 +3763,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (promising): A strategy uncorrelated with LIT - noise-area intraday momentum (Zarattini 2024) holds on NQ 2021-26, but pro…",
-   "src": "research/writeups/diversifier-search.md"
+   "src": "<private>/writeups/diversifier-search.md"
   },
   {
    "t": 1793016000,
@@ -3771,7 +3771,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (adopt-candidate): MNQ feed vs NQ backtest - does the bot trade the backtest's signals? (and the NQ signal chart option)",
-   "src": "research/writeups/mnq-vs-nq-feed.md"
+   "src": "<private>/writeups/mnq-vs-nq-feed.md"
   },
   {
    "t": 1793016000,
@@ -3779,7 +3779,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (adopt-candidate): Funded-phase money from the payout rules - ask line, consistency-aware size, a stack payout reserve and pre-b…",
-   "src": "research/writeups/payout-policy.md"
+   "src": "<private>/writeups/payout-policy.md"
   },
   {
    "t": 1793016000,
@@ -3787,7 +3787,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (adopt-candidate): Cheaper evals - which eval sizing buys a funded account cheapest and fastest at the owner's real prices",
-   "src": "research/writeups/eval-cost.md"
+   "src": "<private>/writeups/eval-cost.md"
   },
   {
    "t": 1793016000,
@@ -3795,39 +3795,39 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (adopt-candidate): ATLAS's funded account - what the 25K pays once its eval passes",
-   "src": "research/writeups/atlas-funded.md"
+   "src": "<private>/writeups/atlas-funded.md"
   },
   {
    "t": 1792965000,
    "who": "dev",
    "kind": "run",
    "ok": true,
-   "text": "7 research runs stored (risk): 2 adopted, 3 rejected, 2 open.",
-   "src": "research/runs"
+   "text": "7 <private> runs stored (risk): 2 adopted, 3 rejected, 2 open.",
+   "src": "<private>/runs"
   },
   {
    "t": 1792960800,
    "who": "dev",
    "kind": "run",
    "ok": true,
-   "text": "5 research runs stored (risk): 2 adopted, 3 rejected.",
-   "src": "research/runs"
+   "text": "5 <private> runs stored (risk): 2 adopted, 3 rejected.",
+   "src": "<private>/runs"
   },
   {
    "t": 1792960740,
    "who": "atlas",
    "kind": "run",
    "ok": true,
-   "text": "3 research runs stored (risk): 1 adopted, 2 rejected.",
-   "src": "research/runs"
+   "text": "3 <private> runs stored (risk): 1 adopted, 2 rejected.",
+   "src": "<private>/runs"
   },
   {
    "t": 1792934760,
    "who": "atlas",
    "kind": "run",
    "ok": true,
-   "text": "11 research runs stored (other): 6 rejected, 5 open.",
-   "src": "research/runs"
+   "text": "11 <private> runs stored (other): 6 rejected, 5 open.",
+   "src": "<private>/runs"
   },
   {
    "t": 1792929600,
@@ -3835,7 +3835,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (adopt-candidate): Uprisk - where the funded money is capped, and what really pays more a month",
-   "src": "research/writeups/uprisk.md"
+   "src": "<private>/writeups/uprisk.md"
   },
   {
    "t": 1792929600,
@@ -3843,7 +3843,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (adopt-candidate): The funded path - from a passed eval to money in the bank",
-   "src": "research/writeups/funded-path.md"
+   "src": "<private>/writeups/funded-path.md"
   },
   {
    "t": 1792929600,
@@ -3851,7 +3851,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (promising): ATLAS v2 - making ATLAS (account B, Builder 25K) hold up outside 2026 (best lead - the two stop hunts as memb…",
-   "src": "research/writeups/atlas-v2.md"
+   "src": "<private>/writeups/atlas-v2.md"
   },
   {
    "t": 1792929600,
@@ -3859,39 +3859,39 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (info): Live learning - Zlarior and ATLAS learn from real trading like a disciplined trader (costs, trade reviews, su…",
-   "src": "research/writeups/live-learning.md"
+   "src": "<private>/writeups/live-learning.md"
   },
   {
    "t": 1792906860,
    "who": "atlas",
    "kind": "run",
    "ok": true,
-   "text": "8 research runs stored (other): 1 adopted, 4 rejected, 3 open.",
-   "src": "research/runs"
+   "text": "8 <private> runs stored (other): 1 adopted, 4 rejected, 3 open.",
+   "src": "<private>/runs"
   },
   {
    "t": 1792878720,
    "who": "dev",
    "kind": "run",
    "ok": true,
-   "text": "68 research runs stored (other): 2 adopted, 66 rejected.",
-   "src": "research/runs"
+   "text": "68 <private> runs stored (other): 2 adopted, 66 rejected.",
+   "src": "<private>/runs"
   },
   {
    "t": 1792878060,
    "who": "atlas",
    "kind": "run",
    "ok": true,
-   "text": "30 research runs stored (other): 30 rejected.",
-   "src": "research/runs"
+   "text": "30 <private> runs stored (other): 30 rejected.",
+   "src": "<private>/runs"
   },
   {
    "t": 1792866300,
    "who": "dev",
    "kind": "run",
    "ok": true,
-   "text": "6 research runs stored (other): 6 open.",
-   "src": "research/runs"
+   "text": "6 <private> runs stored (other): 6 open.",
+   "src": "<private>/runs"
   },
   {
    "t": 1792843200,
@@ -3899,7 +3899,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (rejected): ChatGPT's 20 LIT filters and the VXN / VIX9D target band - 66 tests, nothing worth switching on",
-   "src": "research/writeups/lit-chatgpt-filters.md"
+   "src": "<private>/writeups/lit-chatgpt-filters.md"
   },
   {
    "t": 1792843200,
@@ -3907,7 +3907,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (rejected): HQ habits - four \"what a successful trader does\" rules on LIT (news blackout, house-money sizing, cool-off af…",
-   "src": "research/writeups/hq-habits.md"
+   "src": "<private>/writeups/hq-habits.md"
   },
   {
    "t": 1792843200,
@@ -3915,7 +3915,7 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (adopt-candidate): Sizing cap invariant - a budget is a ceiling, never \"min 1 micro\" past it (pre-launch audit)",
-   "src": "research/writeups/sizing-caps.md"
+   "src": "<private>/writeups/sizing-caps.md"
   },
   {
    "t": 1792843200,
@@ -3923,55 +3923,55 @@
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (rejected): ChatGPT's 10 ATLAS breakout templates (A01-A10) as members for the 25K account B - none earns a place",
-   "src": "research/writeups/atlas-chatgpt-breakouts.md"
+   "src": "<private>/writeups/atlas-chatgpt-breakouts.md"
   },
   {
    "t": 1792801440,
    "who": "dev",
    "kind": "run",
    "ok": true,
-   "text": "75 research runs stored (risk): 42 rejected, 33 open.",
-   "src": "research/runs"
+   "text": "75 <private> runs stored (risk): 42 rejected, 33 open.",
+   "src": "<private>/runs"
   },
   {
    "t": 1792799940,
    "who": "dev",
    "kind": "run",
    "ok": true,
-   "text": "79 research runs stored (other): 13 adopted, 55 rejected, 11 open.",
-   "src": "research/runs"
+   "text": "79 <private> runs stored (other): 13 adopted, 55 rejected, 11 open.",
+   "src": "<private>/runs"
   },
   {
    "t": 1792792980,
    "who": "dev",
    "kind": "run",
    "ok": true,
-   "text": "2 research runs stored (other): 2 open.",
-   "src": "research/runs"
+   "text": "2 <private> runs stored (other): 2 open.",
+   "src": "<private>/runs"
   },
   {
    "t": 1792792080,
    "who": "dev",
    "kind": "run",
    "ok": true,
-   "text": "31 research runs stored (other): 31 open.",
-   "src": "research/runs"
+   "text": "31 <private> runs stored (other): 31 open.",
+   "src": "<private>/runs"
   },
   {
    "t": 1792789020,
    "who": "dev",
    "kind": "run",
    "ok": true,
-   "text": "3 research runs stored (risk): 3 rejected.",
-   "src": "research/runs"
+   "text": "3 <private> runs stored (risk): 3 rejected.",
+   "src": "<private>/runs"
   },
   {
    "t": 1792789020,
    "who": "atlas",
    "kind": "run",
    "ok": true,
-   "text": "1 research run stored (risk): 1 rejected.",
-   "src": "research/runs"
+   "text": "1 <private> run stored (risk): 1 rejected.",
+   "src": "<private>/runs"
   }
  ],
  "pipeline": {
@@ -3985,7 +3985,7 @@
   },
   "families": [
    {
-    "name": "LIT research",
+    "name": "LIT <private>",
     "runs": 685,
     "adopted": 25,
     "rejected": 532,
@@ -4094,119 +4094,119 @@
    {
     "id": "lit_s2_thin_thin_x0p75",
     "title": "S2 edge (2026-11-15): thin:thinx0.75",
-    "family": "LIT research",
+    "family": "LIT <private>",
     "verdict": "rejected",
     "d": "2026-11-15"
    },
    {
     "id": "lit_s2_rs_lead_x1p25",
     "title": "S2 edge (2026-11-15): rs:leadx1.25",
-    "family": "LIT research",
+    "family": "LIT <private>",
     "verdict": "rejected",
     "d": "2026-11-15"
    },
    {
     "id": "lit_s2_roll_roll_x0p75",
     "title": "S2 edge (2026-11-15): roll:rollx0.75",
-    "family": "LIT research",
+    "family": "LIT <private>",
     "verdict": "rejected",
     "d": "2026-11-15"
    },
    {
     "id": "lit_s2_recheck_stopatr_tight_x1p25",
     "title": "S2 edge (2026-11-15): recheck:stopatrtightx1.25",
-    "family": "LIT research",
+    "family": "LIT <private>",
     "verdict": "rejected",
     "d": "2026-11-15"
    },
    {
     "id": "lit_s2_reach_easy_x1p25",
     "title": "S2 edge (2026-11-15): reach:easyx1.25",
-    "family": "LIT research",
+    "family": "LIT <private>",
     "verdict": "open",
     "d": "2026-11-15"
    },
    {
     "id": "lit_s2_opex_tom_x1p25",
     "title": "S2 edge (2026-11-15): opex:tomx1.25",
-    "family": "LIT research",
+    "family": "LIT <private>",
     "verdict": "rejected",
     "d": "2026-11-15"
    },
    {
     "id": "lit_s2_dayext_dayext_x1p25",
     "title": "S2 edge (2026-11-15): dayext:dayextx1.25",
-    "family": "LIT research",
+    "family": "LIT <private>",
     "verdict": "rejected",
     "d": "2026-11-15"
    },
    {
     "id": "lit_s2_base",
     "title": "S2 edge (2026-11-15): base",
-    "family": "LIT research",
+    "family": "LIT <private>",
     "verdict": "open",
     "d": "2026-11-15"
    },
    {
     "id": "lit_deep_skip_tgt_vix_t",
     "title": "LIT deep edge (2026-11-15): skip:tgtvixt",
-    "family": "LIT research",
+    "family": "LIT <private>",
     "verdict": "rejected",
     "d": "2026-11-15"
    },
    {
     "id": "lit_deep_skip_stop_vix_t",
     "title": "LIT deep edge (2026-11-15): skip:stopvixt",
-    "family": "LIT research",
+    "family": "LIT <private>",
     "verdict": "rejected",
     "d": "2026-11-15"
    },
    {
     "id": "lit_deep_skip_stop_atr_t",
     "title": "LIT deep edge (2026-11-15): skip:stopatrt",
-    "family": "LIT research",
+    "family": "LIT <private>",
     "verdict": "rejected",
     "d": "2026-11-15"
    },
    {
     "id": "lit_deep_skip_obst_t",
     "title": "LIT deep edge (2026-11-15): skip:obstt",
-    "family": "LIT research",
+    "family": "LIT <private>",
     "verdict": "rejected",
     "d": "2026-11-15"
    },
    {
     "id": "lit_deep_skip_low_rr_t",
     "title": "LIT deep edge (2026-11-15): skip:lowrrt",
-    "family": "LIT research",
+    "family": "LIT <private>",
     "verdict": "rejected",
     "d": "2026-11-15"
    },
    {
     "id": "lit_deep_skip_far_tgt_t",
     "title": "LIT deep edge (2026-11-15): skip:fartgtt",
-    "family": "LIT research",
+    "family": "LIT <private>",
     "verdict": "rejected",
     "d": "2026-11-15"
    },
    {
     "id": "lit_deep_skip_day_ext_t",
     "title": "LIT deep edge (2026-11-15): skip:dayextt",
-    "family": "LIT research",
+    "family": "LIT <private>",
     "verdict": "rejected",
     "d": "2026-11-15"
    },
    {
     "id": "lit_deep_skip_breakout_t",
     "title": "LIT deep edge (2026-11-15): skip:breakoutt",
-    "family": "LIT research",
+    "family": "LIT <private>",
     "verdict": "rejected",
     "d": "2026-11-15"
    },
    {
     "id": "lit_deep_base",
     "title": "LIT deep edge (2026-11-15): base",
-    "family": "LIT research",
+    "family": "LIT <private>",
     "verdict": "open",
     "d": "2026-11-15"
    },
@@ -4322,7 +4322,7 @@
     "score": 0.58
    }
   ],
-  "source": "research/mind/proposals_seed.json"
+  "source": "<private>/mind/proposals_seed.json"
  },
  "money_runs": [
   {
@@ -4353,7 +4353,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1795909440,
+   "t": 1795981980,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -4375,8 +4375,88 @@
   "available": true,
   "commits": [
    {
+    "t": 1795981951,
+    "s": "site data rebuilt for ship"
+   },
+   {
+    "t": 1795981948,
+    "s": "site data rebuilt for ship"
+   },
+   {
+    "t": 1795981938,
+    "s": "brain hub data rebuilt"
+   },
+   {
+    "t": 1795981930,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1795981909,
+    "s": "STATE: Sunday landing (Monday list) - what landed, what's left"
+   },
+   {
+    "t": 1795981100,
+    "s": "NQ cards data rebuilt (weekahead, lit_regime, payfan, bias)"
+   },
+   {
+    "t": 1795980998,
+    "s": "bump_versions --apply"
+   },
+   {
+    "t": 1795980980,
+    "s": "Monday-list wires: nightly weekahead/lit_regime/payfan/bias builders in learn_night nqsite, bias card on NQ h…"
+   },
+   {
+    "t": 1795980918,
+    "s": "Merge remote-tracking branch 'olympus/team-atlaspre' into land-sun"
+   },
+   {
+    "t": 1795980918,
+    "s": "Merge team-payfan (payout fan chart)"
+   },
+   {
+    "t": 1795980902,
+    "s": "Merge team-pnlcal (P&L calendar)"
+   },
+   {
+    "t": 1795980894,
+    "s": "Merge remote-tracking branch 'olympus/team-poslevels' into land-sun"
+   },
+   {
+    "t": 1795980894,
+    "s": "Merge remote-tracking branch 'olympus/team-biascard' into land-sun"
+   },
+   {
+    "t": 1795980894,
+    "s": "Merge remote-tracking branch 'olympus/team-biasfilter' into land-sun"
+   },
+   {
+    "t": 1795980894,
+    "s": "Merge team-sitesweep (label fixes)"
+   },
+   {
+    "t": 1795980883,
+    "s": "Merge remote-tracking branch 'olympus/team-atlasfresh' into land-sun"
+   },
+   {
+    "t": 1795980883,
+    "s": "Merge team-droughtcard (LIT regime meter)"
+   },
+   {
+    "t": 1795980871,
+    "s": "Merge remote-tracking branch 'olympus/team-weekahead' into land-sun"
+   },
+   {
+    "t": 1795980870,
+    "s": "Merge remote-tracking branch 'olympus/team-rollcheck-rt' into land-sun"
+   },
+   {
+    "t": 1795980870,
+    "s": "funded_life: 'building' below the payout buffer (red team #49 CLEAR; re-land of day-quick2's held engine chan…"
+   },
+   {
     "t": 1795909406,
-    "s": "research hub data rebuilt for the final landing"
+    "s": "<private> hub data rebuilt for the final landing"
    },
    {
     "t": 1795909398,
@@ -4393,86 +4473,6 @@
    {
     "t": 1795909064,
     "s": "Merge remote-tracking branch 'olympus/team-rapid50kit' into land-final"
-   },
-   {
-    "t": 1795909063,
-    "s": "Merge remote-tracking branch 'olympus/team-hubcards' into land-final"
-   },
-   {
-    "t": 1795909063,
-    "s": "Merge remote-tracking branch 'olympus/team-datatruth' into land-final"
-   },
-   {
-    "t": 1795909063,
-    "s": "Merge remote-tracking branch 'olympus/day-quick2' into land-final"
-   },
-   {
-    "t": 1795909063,
-    "s": "Merge remote-tracking branch 'olympus/day-hygiene' into land-final"
-   },
-   {
-    "t": 1795909062,
-    "s": "Merge remote-tracking branch 'olympus/day-roomslive' into land-final"
-   },
-   {
-    "t": 1795909062,
-    "s": "Merge remote-tracking branch 'olympus/day-poscap' into land-final"
-   },
-   {
-    "t": 1795907860,
-    "s": "Rapid EOD 50K kit: setup doc refreshed (2 slots, keep-alive via phrase, 50K lines), phone STEPS, Decide card…"
-   },
-   {
-    "t": 1795907855,
-    "s": "Research Hub: plain-words cards (verdict, $ line, meaning) for this week's 10 findings"
-   },
-   {
-    "t": 1795907849,
-    "s": "data truth: build NQ/ES daily for the Nov 27 half day (early-close rule), refresh VIX/CBOE/GEX to Nov 27"
-   },
-   {
-    "t": 1795907795,
-    "s": "funded_life: 'building' (not 'consistency') while below the buffer + minimum; PC health shows the data channe…"
-   },
-   {
-    "t": 1795907699,
-    "s": "POSEIDON risk cap options (research): lane A first-of-day 1 micro at caps $50/75/100/150 + uncapped, Builder…"
-   },
-   {
-    "t": 1795907675,
-    "s": "day-hygiene: test_learn_night plan indexes shifted by the oos step (now really 64/64; the previous message sa…"
-   },
-   {
-    "t": 1795907658,
-    "s": "day-hygiene: test_learn_night expects the oos step after backfill (64/64)"
-   },
-   {
-    "t": 1795907639,
-    "s": "Strategy rooms: Today strip (armed, today's $ per account for the strategy from the feed's 'at', the next tri…"
-   },
-   {
-    "t": 1795907605,
-    "s": "day-hygiene: rehearsal test writes to a temp file (never research/scalp/blitz_rehearsal.json); ship refuses a…"
-   },
-   {
-    "t": 1795907591,
-    "s": "research hub data rebuilt for this landing"
-   },
-   {
-    "t": 1795907584,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1795906362,
-    "s": "Sat 17:50 landing: answerfix + mondayfix-rt + payoutready, version bumps, STATE next"
-   },
-   {
-    "t": 1795906337,
-    "s": "Merge commit '5820c67ee' into land-sat2"
-   },
-   {
-    "t": 1795906336,
-    "s": "Merge commit 'd444b92c4' into land-sat2"
    }
   ],
   "branches": [

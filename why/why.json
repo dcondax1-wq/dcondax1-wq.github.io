@@ -3,8 +3,8 @@
  "kind": "olympus-why",
  "built": "2026-11-19 01:42",
  "data_to": "2026-10-16",
- "source": "research/writeups/win-loss-anatomy-2026-11-18.md",
- "note": "Research only (tools/win_loss_anatomy.py). Nothing here changes a live setting.",
+ "source": "<private>/writeups/win-loss-anatomy-2026-11-18.md",
+ "note": "<private> only (tools/win_loss_anatomy.py). Nothing here changes a live setting.",
  "title": "Why we win / why we lose",
  "intro": "Every Zlarior and ATLAS trade of 2021-2026 taken apart, costs in: how far it went for and against us and when, what the day and the trends did, news, the prior day's levels, and what came after the exit.",
  "verdict": "Our losers are mostly good trades that lost: at the entry they look like the winners, the stops are real, and the trades a careful human would skip carry as many winners as losers. The money is in a few big winners.",
@@ -511,7 +511,7 @@
     "avg_loss": -15.12
    }
   ],
-  "source": "research/kalshi_edge_K8/data/legs_bets.csv (writeups/kalshi-red-team-K8-2026-11-19.md)"
+  "source": "<private>/kalshi_edge_K8/data/legs_bets.csv (writeups/kalshi-red-team-K8-2026-11-19.md)"
  },
  "hidden_note": "1 more bot is hidden (paper); its anatomy is in the write-up.",
  "hidden_bots": [

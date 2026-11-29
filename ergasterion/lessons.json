@@ -10,9 +10,9 @@
    "d": "2026-11-23",
    "strength": 3,
    "sources": [
-    "research/writeups/four-pillars-2026-11-23.md",
-    "research/writeups/edge-health-2026-11-17.md",
-    "research/writeups/atlas-chatgpt-breakouts.md"
+    "<private>/writeups/four-pillars-2026-11-23.md",
+    "<private>/writeups/edge-health-2026-11-17.md",
+    "<private>/writeups/atlas-chatgpt-breakouts.md"
    ]
   },
   {
@@ -21,28 +21,28 @@
    "d": "2026-11-28",
    "strength": 2,
    "sources": [
-    "research/writeups/allstrats-2026-11-28.md",
-    "research/writeups/eval-game.md"
+    "<private>/writeups/allstrats-2026-11-28.md",
+    "<private>/writeups/eval-game.md"
    ]
   },
   {
-   "text": "Tested and rejected: BLITZ more tests (2026-11-27 night, blitz-more-2026-11-27.md, research/blitzmore/, pre-registered DESIGN.md): 12 single changes (max 3 a day, 2-loss pause, no entry after 14:30, morning onl…",
+   "text": "Tested and rejected: BLITZ more tests (2026-11-27 night, blitz-more-2026-11-27.md, <private>/blitzmore/, pre-registered DESIGN.md): 12 single changes (max 3 a day, 2-loss pause, no entry after 14:30, morning onl…",
    "cat": "NQ strategy",
    "d": "2026-11-27",
    "strength": 2,
    "sources": [
     "docs/TESTED_AND_REJECTED.md",
-    "research/writeups/2026-11-04_second_strategies_night.md"
+    "<private>/writeups/2026-11-04_second_strategies_night.md"
    ]
   },
   {
-   "text": "Tested and rejected: BLITZ v2 rebuild (2026-11-26, blitz-v2-2026-11-26.md, research/blitzv2/, pre-registered after an anatomy on 2021-24 + Jan-Jun 2026): 8 structural versions (noise-area band/VWAP exit, no tim…",
+   "text": "Tested and rejected: BLITZ v2 rebuild (2026-11-26, blitz-v2-2026-11-26.md, <private>/blitzv2/, pre-registered after an anatomy on 2021-24 + Jan-Jun 2026): 8 structural versions (noise-area band/VWAP exit, no tim…",
    "cat": "NQ strategy",
    "d": "2026-11-26",
    "strength": 2,
    "sources": [
     "docs/TESTED_AND_REJECTED.md",
-    "research/writeups/2026-11-04_second_strategies_night.md"
+    "<private>/writeups/2026-11-04_second_strategies_night.md"
    ]
   },
   {
@@ -51,7 +51,7 @@
    "d": "2026-11-28",
    "strength": 1,
    "sources": [
-    "research/writeups/setup-grades-2026-11-28.md"
+    "<private>/writeups/setup-grades-2026-11-28.md"
    ]
   },
   {
@@ -60,11 +60,11 @@
    "d": "2026-11-27",
    "strength": 1,
    "sources": [
-    "research/writeups/lit-drought-2026-11-27.md"
+    "<private>/writeups/lit-drought-2026-11-27.md"
    ]
   },
   {
-   "text": "Tested and rejected: LIT wide-stop setups on MES (2026-11-27 night, lit-mes-2026-11-27.md, research/lit/mes-2026-11-27/, pre-registered DESIGN.md): NQ setups with a stop of 80-150 pts (0 MNQ) taken on MES at th…",
+   "text": "Tested and rejected: LIT wide-stop setups on MES (2026-11-27 night, lit-mes-2026-11-27.md, <private>/lit/mes-2026-11-27/, pre-registered DESIGN.md): NQ setups with a stop of 80-150 pts (0 MNQ) taken on MES at th…",
    "cat": "NQ strategy",
    "d": "2026-11-27",
    "strength": 1,
@@ -78,7 +78,7 @@
    "d": "2026-11-27",
    "strength": 1,
    "sources": [
-    "research/writeups/lit-mes-2026-11-27.md"
+    "<private>/writeups/lit-mes-2026-11-27.md"
    ]
   }
  ],
@@ -89,9 +89,9 @@
    "d": "2026-11-23",
    "strength": 3,
    "sources": [
-    "research/writeups/four-pillars-2026-11-23.md",
-    "research/writeups/edge-health-2026-11-17.md",
-    "research/writeups/atlas-chatgpt-breakouts.md"
+    "<private>/writeups/four-pillars-2026-11-23.md",
+    "<private>/writeups/edge-health-2026-11-17.md",
+    "<private>/writeups/atlas-chatgpt-breakouts.md"
    ]
   },
   {
@@ -100,28 +100,28 @@
    "d": "2026-11-28",
    "strength": 2,
    "sources": [
-    "research/writeups/allstrats-2026-11-28.md",
-    "research/writeups/eval-game.md"
+    "<private>/writeups/allstrats-2026-11-28.md",
+    "<private>/writeups/eval-game.md"
    ]
   },
   {
-   "text": "Tested and rejected: BLITZ more tests (2026-11-27 night, blitz-more-2026-11-27.md, research/blitzmore/, pre-registered DESIGN.md): 12 single changes (max 3 a day, 2-loss pause, no entry after 14:30, morning onl…",
+   "text": "Tested and rejected: BLITZ more tests (2026-11-27 night, blitz-more-2026-11-27.md, <private>/blitzmore/, pre-registered DESIGN.md): 12 single changes (max 3 a day, 2-loss pause, no entry after 14:30, morning onl…",
    "cat": "NQ strategy",
    "d": "2026-11-27",
    "strength": 2,
    "sources": [
     "docs/TESTED_AND_REJECTED.md",
-    "research/writeups/2026-11-04_second_strategies_night.md"
+    "<private>/writeups/2026-11-04_second_strategies_night.md"
    ]
   },
   {
-   "text": "Tested and rejected: BLITZ v2 rebuild (2026-11-26, blitz-v2-2026-11-26.md, research/blitzv2/, pre-registered after an anatomy on 2021-24 + Jan-Jun 2026): 8 structural versions (noise-area band/VWAP exit, no tim…",
+   "text": "Tested and rejected: BLITZ v2 rebuild (2026-11-26, blitz-v2-2026-11-26.md, <private>/blitzv2/, pre-registered after an anatomy on 2021-24 + Jan-Jun 2026): 8 structural versions (noise-area band/VWAP exit, no tim…",
    "cat": "NQ strategy",
    "d": "2026-11-26",
    "strength": 2,
    "sources": [
     "docs/TESTED_AND_REJECTED.md",
-    "research/writeups/2026-11-04_second_strategies_night.md"
+    "<private>/writeups/2026-11-04_second_strategies_night.md"
    ]
   },
   {
@@ -130,8 +130,8 @@
    "d": "2026-11-20",
    "strength": 2,
    "sources": [
-    "research/writeups/nq-speed-fills-2026-11-20.md",
-    "research/writeups/nq-live-reliability-2026-11-20.md"
+    "<private>/writeups/nq-speed-fills-2026-11-20.md",
+    "<private>/writeups/nq-live-reliability-2026-11-20.md"
    ]
   },
   {
@@ -140,8 +140,8 @@
    "d": "2026-11-19",
    "strength": 2,
    "sources": [
-    "research/writeups/lit-more-money-2026-11-19.md",
-    "research/writeups/atlas-more-money-2026-11-19.md"
+    "<private>/writeups/lit-more-money-2026-11-19.md",
+    "<private>/writeups/atlas-more-money-2026-11-19.md"
    ]
   },
   {
@@ -150,8 +150,8 @@
    "d": "2026-11-18",
    "strength": 2,
    "sources": [
-    "research/writeups/zeus-lab-lit-ideas-2026-11-18.md",
-    "research/writeups/second-sr.md"
+    "<private>/writeups/zeus-lab-lit-ideas-2026-11-18.md",
+    "<private>/writeups/second-sr.md"
    ]
   },
   {
@@ -160,7 +160,7 @@
    "d": "2026-11-28",
    "strength": 1,
    "sources": [
-    "research/writeups/setup-grades-2026-11-28.md"
+    "<private>/writeups/setup-grades-2026-11-28.md"
    ]
   }
  ],
@@ -170,42 +170,42 @@
    "was": "",
    "cat": "NQ strategy",
    "d": "2026-11-24",
-   "source": "research/writeups/dead-hours-2026-11-24.md"
+   "source": "<private>/writeups/dead-hours-2026-11-24.md"
   },
   {
    "text": "This matches the earlier finding that SMT does not mark better LIT trades.",
    "was": "",
    "cat": "NQ strategy",
    "d": "2026-11-20",
-   "source": "research/writeups/newstrat-ict-smt-2026-11-20.md"
+   "source": "<private>/writeups/newstrat-ict-smt-2026-11-20.md"
   },
   {
    "text": "A yes replaces the older funded-only card atlas-on-50k-funded (its exact $500-lane version did not hold in 2021-25 here: +$0).",
    "was": "",
    "cat": "NQ strategy",
    "d": "2026-11-19",
-   "source": "research/writeups/one-account-combo-2026-11-19.md"
+   "source": "<private>/writeups/one-account-combo-2026-11-19.md"
   },
   {
    "text": "Uncorrelated, but it does not hold in 2021-25 and passes evals too slowly.",
    "was": "",
    "cat": "NQ strategy",
    "d": "2026-11-13",
-   "source": "research/writeups/es-and-sessions-2026-11-13.md"
+   "source": "<private>/writeups/es-and-sessions-2026-11-13.md"
   },
   {
    "text": "One pocket looked real (and replicated across two assets) until I ran it on two months of data it had never seen: it vanished.",
    "was": "",
    "cat": "Kalshi",
    "d": "2026-11-10",
-   "source": "research/writeups/kalshi_edge_B.md"
+   "source": "<private>/writeups/kalshi_edge_B.md"
   },
   {
    "text": "The earlier finding \"95c and above is +1.4% per $\" came from the bot's own bets (no market-wide data). On the market-wide data it is +0.1% (train) and -0.6% (test): that pocket is not an edge, it is the bot's entry timing plus luck.",
    "was": "95c and above is +1.4% per $",
    "cat": "Kalshi",
    "d": "2026-11-10",
-   "source": "research/writeups/kalshi_edge_A.md"
+   "source": "<private>/writeups/kalshi_edge_A.md"
   }
  ],
  "counts": {
@@ -215,5 +215,5 @@
   "process": 17,
   "app": 0
  },
- "note": "Every lesson is a sentence lifted from a file in the repo; strength = how many independent files agree. Research notes, never a trade signal."
+ "note": "Every lesson is a sentence lifted from a file in the repo; strength = how many independent files agree. <private> notes, never a trade signal."
 }

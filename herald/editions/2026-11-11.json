@@ -11,10 +11,10 @@
  },
  "label": "Written from the published files. Nothing is invented.",
  "lead": {
-  "id": "kalshi-research",
+  "id": "kalshi-<private>",
   "kicker": "Kalshi desk",
   "headline": "3 Kalshi edge hunts report: no edge found",
-  "standfirst": "The research teams' verdicts, one honest sentence each, copied from their write-ups.",
+  "standfirst": "The <private> teams' verdicts, one honest sentence each, copied from their write-ups.",
   "body": [
    "Kalshi edge, team A (calibration / base rate): NO EDGE FOUND (dated 2026-11-10).",
    "In its own words: No edge found. Out of the 38 cells that were big enough to test (and 7 pre-written textbook ideas), none beat the noise on training data, and none is positive with a confidence interval above zero on the held-out last 14 days.",
@@ -26,60 +26,60 @@
   "facts": [
    {
     "t": "Kalshi edge, team A (calibration / base rate): NO EDGE FOUND",
-    "src": "research/writeups/kalshi_edge_A.md",
+    "src": "<private>/writeups/kalshi_edge_A.md",
     "quote": true
    },
    {
     "t": "2026-11-10",
-    "src": "research/writeups/kalshi_edge_A.md",
+    "src": "<private>/writeups/kalshi_edge_A.md",
     "quote": true
    },
    {
     "t": "No edge found. Out of the 38 cells that were big enough to test (and 7 pre-written textbook ideas), none beat the noise on training data, and none is positive with a confidence interval above zero on the held-out last 14 days.",
-    "src": "research/writeups/kalshi_edge_A.md",
+    "src": "<private>/writeups/kalshi_edge_A.md",
     "quote": true
    },
    {
     "t": "Kalshi edge, team B (structure and behaviour): NO EDGE FOUND",
-    "src": "research/writeups/kalshi_edge_B.md",
+    "src": "<private>/writeups/kalshi_edge_B.md",
     "quote": true
    },
    {
     "t": "2026-11-10",
-    "src": "research/writeups/kalshi_edge_B.md",
+    "src": "<private>/writeups/kalshi_edge_B.md",
     "quote": true
    },
    {
     "t": "None gives an edge that survives fees, a held-out block and a second asset.",
-    "src": "research/writeups/kalshi_edge_B.md",
+    "src": "<private>/writeups/kalshi_edge_B.md",
     "quote": true
    },
    {
     "t": "Kalshi edge, team C (weather, economics, daily index, other daily series): NO EDGE FOUND",
-    "src": "research/writeups/kalshi_edge_C.md",
+    "src": "<private>/writeups/kalshi_edge_C.md",
     "quote": true
    },
    {
     "t": "2026-11-11",
-    "src": "research/writeups/kalshi_edge_C.md",
+    "src": "<private>/writeups/kalshi_edge_C.md",
     "quote": true
    },
    {
     "t": "No edge found. I looked at 262 cells in three families.",
-    "src": "research/writeups/kalshi_edge_C.md",
+    "src": "<private>/writeups/kalshi_edge_C.md",
     "quote": true
    },
    {
     "t": "3",
-    "src": "research/writeups/kalshi_edge_A.md",
+    "src": "<private>/writeups/kalshi_edge_A.md",
     "calc": "count of kalshi_edge_*.md write-ups read",
     "raw": 3
    }
   ],
   "sources": [
-   "research/writeups/kalshi_edge_A.md",
-   "research/writeups/kalshi_edge_B.md",
-   "research/writeups/kalshi_edge_C.md"
+   "<private>/writeups/kalshi_edge_A.md",
+   "<private>/writeups/kalshi_edge_B.md",
+   "<private>/writeups/kalshi_edge_C.md"
   ],
   "sample": false
  },
@@ -93,8 +93,8 @@
     "The roster the lead keeps lists 10 build agents at work on OLYMPUS, each on a branch of its own.",
     "On the bench today: Kalshi team C: Hunting for a real Kalshi edge in weather and index markets.",
     "Next to it: Theme finisher: One calm AGORA look in every app; a unique accent per app.",
-    "And a third: Hellas: A world of 200+ cities built from the real research data.",
-    "Between them they cover 9 areas: arena, cities, data, design, factory, jarvis, quality, research, trading.",
+    "And a third: Hellas: A world of 200+ cities built from the real <private> data.",
+    "Between them they cover 9 areas: arena, cities, data, design, factory, jarvis, quality, <private>, trading.",
     "The roster was last updated at 2026-11-11T01:10:00Z."
    ],
    "facts": [
@@ -130,7 +130,7 @@
      "quote": true
     },
     {
-     "t": "A world of 200+ cities built from the real research data",
+     "t": "A world of 200+ cities built from the real <private> data",
      "src": "handoff/agents_now.json",
      "quote": true
     },
@@ -176,7 +176,7 @@
      "quote": true
     },
     {
-     "t": "research",
+     "t": "<private>",
      "src": "handoff/agents_now.json",
      "quote": true
     },
@@ -327,11 +327,11 @@
   },
   {
    "id": "archive",
-   "kicker": "Research",
+   "kicker": "<private>",
    "headline": "Archive: 98 adopted, 1,712 rejected",
-   "standfirst": "What the research library holds and its newest batch.",
+   "standfirst": "What the <private> library holds and its newest batch.",
    "body": [
-    "The Archive now holds 2,345 research runs: 98 adopted, 1,712 rejected and 535 still open.",
+    "The Archive now holds 2,345 <private> runs: 98 adopted, 1,712 rejected and 535 still open.",
     "The newest batch in the index is stamped 26-11-20: 1 runs kept there, 1 open.",
     "Still open, from the ATLAS family: ATLAS at a fixed $250 a trade, to the newest bars (edge-health input).",
     "On the rejected shelf, so nobody redoes it: Zlarior edge, 5 pre-registered ideas.",
@@ -539,9 +539,9 @@
    "body": [
     "The build queue holds 67 tasks: 67 open and 0 done.",
     "First in line (P0): cities/ renders almost nothing after 30 s (only 160 characters of text, a few dots, no labels, no cards). It is the worst app. Find why (console, fet…",
-    "The research shelf now counts 224 write-ups.",
+    "The <private> shelf now counts 224 write-ups.",
     "The newest lesson on file, dated 2026-11-20, reads: (2) account_b.patch applied to a pc copy with FUNDED_ON = {funded_room_pct 0.4, streak_shrink 2}: never a larger size than today on 3,168 funded states (882 smaller), eval stage identical, Rapid lane…",
-    "It was filed under \"account\" and comes from research/writeups/skeptic-live-patches-2026-11-20.md."
+    "It was filed under \"account\" and comes from <private>/writeups/skeptic-live-patches-2026-11-20.md."
    ],
    "facts": [
     {
@@ -594,7 +594,7 @@
      "quote": true
     },
     {
-     "t": "research/writeups/skeptic-live-patches-2026-11-20.md",
+     "t": "<private>/writeups/skeptic-live-patches-2026-11-20.md",
      "src": "ergasterion/queue.json",
      "quote": true
     }
@@ -608,7 +608,7 @@
    "id": "mind",
    "kicker": "The Mind",
    "headline": "The Mind's notebook: 14 of the last 20 Zlarior losses came after a buildup level sweep (22…",
-   "standfirst": "What the nightly self-research wrote down. Context only.",
+   "standfirst": "What the nightly self-<private> wrote down. Context only.",
    "body": [
     "The Mind has tested 22 of its own ideas; its notes are dated 2026-10-29.",
     "It noticed: 14 of the last 20 Zlarior losses came after a buildup level sweep (22 of its last 40 trades, history + live, were there).",
@@ -661,8 +661,8 @@
   {
    "value": "3",
    "label": "3 Kalshi edge hunts report: no edge found",
-   "src": "research/writeups/kalshi_edge_A.md",
-   "article": "kalshi-research"
+   "src": "<private>/writeups/kalshi_edge_A.md",
+   "article": "kalshi-<private>"
   },
   {
    "value": "10",
@@ -729,7 +729,7 @@
   {
    "was": "We hoped a Kalshi edge was hiding in the data.",
    "now": "No edge found. Out of the 38 cells that were big enough to test (and 7 pre-written textbook ideas), none beat the noise on training data, and none is positive with a confidence interval above zero on the held-out last 14 days.",
-   "src": "research/writeups/kalshi_edge_A.md"
+   "src": "<private>/writeups/kalshi_edge_A.md"
   }
  ],
  "classifieds": {
@@ -823,7 +823,7 @@
   {
    "id": "mind",
    "name": "The Mind",
-   "title": "Nightly self-research",
+   "title": "Nightly self-<private>",
    "src": "ergasterion/queue.json",
    "qa": [
     {
@@ -892,9 +892,9 @@
    "lyceum/lyceumcore.js",
    "mercury/fixture.json",
    "pythia/events.json",
-   "research/writeups/kalshi_edge_A.md",
-   "research/writeups/kalshi_edge_B.md",
-   "research/writeups/kalshi_edge_C.md"
+   "<private>/writeups/kalshi_edge_A.md",
+   "<private>/writeups/kalshi_edge_B.md",
+   "<private>/writeups/kalshi_edge_C.md"
   ],
   "missing": [
    "home.json",

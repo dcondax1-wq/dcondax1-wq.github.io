@@ -51,7 +51,7 @@
    ],
    "copy": "Decide atlas-funded-room-40: YES",
    "copy_note": "Or paste this line to Claude in chat.",
-   "src": "research/writeups/atlas-risk-real-fills-2026-11-20.md",
+   "src": "<private>/writeups/atlas-risk-real-fills-2026-11-20.md",
    "n": 3
   },
   {
@@ -86,7 +86,7 @@
    ],
    "copy": "I ACCEPT KALSHI LIVE RISK",
    "copy_note": "The phrase to type, yourself.",
-   "src": "research/writeups/kalshi-k8-monday-2026-11-20.md"
+   "src": "<private>/writeups/kalshi-k8-monday-2026-11-20.md"
   },
   {
    "id": "combo-test",

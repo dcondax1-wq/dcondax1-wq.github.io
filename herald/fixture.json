@@ -99,10 +99,10 @@
   },
   "articles": [
    {
-    "id": "kalshi-research",
+    "id": "kalshi-<private>",
     "kicker": "Kalshi desk",
     "headline": "1 Kalshi edge hunts report: no edge found",
-    "standfirst": "The research teams' verdicts, one honest sentence each, copied from their write-ups.",
+    "standfirst": "The <private> teams' verdicts, one honest sentence each, copied from their write-ups.",
     "body": [
      "Example edge hunt, team Z: NO EDGE FOUND (dated 2026-11-09).",
      "In its own words: No edge found. Out of the 12 example cells none beat the noise after fees.",
@@ -111,28 +111,28 @@
     "facts": [
      {
       "t": "Example edge hunt, team Z: NO EDGE FOUND",
-      "src": "research/writeups/kalshi_edge_Z.md",
+      "src": "<private>/writeups/kalshi_edge_Z.md",
       "quote": true
      },
      {
       "t": "2026-11-09",
-      "src": "research/writeups/kalshi_edge_Z.md",
+      "src": "<private>/writeups/kalshi_edge_Z.md",
       "quote": true
      },
      {
       "t": "No edge found. Out of the 12 example cells none beat the noise after fees.",
-      "src": "research/writeups/kalshi_edge_Z.md",
+      "src": "<private>/writeups/kalshi_edge_Z.md",
       "quote": true
      },
      {
       "t": "1",
-      "src": "research/writeups/kalshi_edge_Z.md",
+      "src": "<private>/writeups/kalshi_edge_Z.md",
       "calc": "count of kalshi_edge_*.md write-ups read",
       "raw": 1
      }
     ],
     "sources": [
-     "research/writeups/kalshi_edge_Z.md"
+     "<private>/writeups/kalshi_edge_Z.md"
     ],
     "sample": false
    },
@@ -373,11 +373,11 @@
    },
    {
     "id": "archive",
-    "kicker": "Research",
+    "kicker": "<private>",
     "headline": "Archive: 3 adopted, 30 rejected",
-    "standfirst": "What the research library holds and its newest batch.",
+    "standfirst": "What the <private> library holds and its newest batch.",
     "body": [
-     "The Archive now holds 40 research runs: 3 adopted, 30 rejected and 7 still open.",
+     "The Archive now holds 40 <private> runs: 3 adopted, 30 rejected and 7 still open.",
      "The newest batch in the index is stamped 26-11-09: 2 runs kept there, 1 adopted, 1 open.",
      "Adopted, from the example family family: Example run that was adopted.",
      "Still open, from the example family family: Example run still open.",
@@ -602,9 +602,9 @@
     "body": [
      "The build queue holds 9 tasks: 4 open and 5 done.",
      "First in line (P1): Example task: polish the example page.",
-     "The research shelf now counts 21 write-ups.",
+     "The <private> shelf now counts 21 write-ups.",
      "The newest lesson on file, dated 2026-11-09, reads: Example lesson: a wide stop means fewer micros.",
-     "It was filed under \"adopted\" and comes from research/writeups/example.md."
+     "It was filed under \"adopted\" and comes from <private>/writeups/example.md."
     ],
     "facts": [
      {
@@ -657,7 +657,7 @@
       "quote": true
      },
      {
-      "t": "research/writeups/example.md",
+      "t": "<private>/writeups/example.md",
       "src": "ergasterion/queue.json",
       "quote": true
      }
@@ -671,7 +671,7 @@
     "id": "mind",
     "kicker": "The Mind",
     "headline": "The Mind's notebook: Example: 7 of the last 10 example losses came after lunch",
-    "standfirst": "What the nightly self-research wrote down. Context only.",
+    "standfirst": "What the nightly self-<private> wrote down. Context only.",
     "body": [
      "The Mind has tested 6 of its own ideas; its notes are dated 2026-11-08.",
      "It noticed: Example: 7 of the last 10 example losses came after lunch.",
@@ -752,8 +752,8 @@
    {
     "value": "1",
     "label": "1 Kalshi edge hunts report: no edge found",
-    "src": "research/writeups/kalshi_edge_Z.md",
-    "article": "kalshi-research"
+    "src": "<private>/writeups/kalshi_edge_Z.md",
+    "article": "kalshi-<private>"
    },
    {
     "value": "3",
@@ -802,7 +802,7 @@
    {
     "was": "We hoped a Kalshi edge was hiding in the data.",
     "now": "No edge found. Out of the 12 example cells none beat the noise after fees.",
-    "src": "research/writeups/kalshi_edge_Z.md"
+    "src": "<private>/writeups/kalshi_edge_Z.md"
    }
   ],
   "classifieds": {
@@ -881,7 +881,7 @@
    {
     "id": "mind",
     "name": "The Mind",
-    "title": "Nightly self-research",
+    "title": "Nightly self-<private>",
     "src": "ergasterion/queue.json",
     "qa": [
      {
@@ -952,7 +952,7 @@
     "mercury/fixture.json",
     "money/index.json",
     "pythia/events.json",
-    "research/writeups/kalshi_edge_Z.md"
+    "<private>/writeups/kalshi_edge_Z.md"
    ],
    "missing": [
     "money/mercury.json"

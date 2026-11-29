@@ -1,7 +1,7 @@
 {
   "name": "Clio",
   "short_name": "Clio",
-  "description": "OLYMPUS CLIO: the research library. Browse and search every write-up the site publishes in plain words, grouped by verdict, with the best and worst ideas by dollars a month.",
+  "description": "OLYMPUS CLIO: the <private> library. Browse and search every write-up the site publishes in plain words, grouped by verdict, with the best and worst ideas by dollars a month.",
   "id": "./",
   "start_url": "./",
   "scope": "./",

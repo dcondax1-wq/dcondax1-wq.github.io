@@ -7,14 +7,14 @@
   "watch": 9
  },
  "evidence_files": [
-  "research/writeups/kalshi_edge_B.md",
-  "research/kalshi/edge_tables.json",
-  "research/kalshi_edge_B/stop_bleed.json",
-  "research/kalshi_edge_B/results_frozen.json"
+  "<private>/writeups/kalshi_edge_B.md",
+  "<private>/kalshi/edge_tables.json",
+  "<private>/kalshi_edge_B/stop_bleed.json",
+  "<private>/kalshi_edge_B/results_frozen.json"
  ],
  "items": [
   {
-   "evidence": "research/kalshi/edge_tables.json (buckets); research/kalshi_edge_B/results.json (favourites_15m, favourites_hourly)",
+   "evidence": "<private>/kalshi/edge_tables.json (buckets); <private>/kalshi_edge_B/results.json (favourites_15m, favourites_hourly)",
    "interval_pct": [
     -7.9,
     -1.6
@@ -27,7 +27,7 @@
    "verdict": "stop"
   },
   {
-   "evidence": "research/kalshi/edge_tables.json (categories); research/kalshi_edge_B/stop_bleed.json",
+   "evidence": "<private>/kalshi/edge_tables.json (categories); <private>/kalshi_edge_B/stop_bleed.json",
    "interval_pct": [
     -10.9,
     -1.2
@@ -40,7 +40,7 @@
    "verdict": "stop"
   },
   {
-   "evidence": "research/kalshi/edge_tables.json (strategies); research/kalshi_edge_B/stop_bleed.json",
+   "evidence": "<private>/kalshi/edge_tables.json (strategies); <private>/kalshi_edge_B/stop_bleed.json",
    "interval_is": "win rate",
    "interval_pct": [
     93.5,
@@ -54,7 +54,7 @@
    "verdict": "stop"
   },
   {
-   "evidence": "research/kalshi/edge_tables.json (strategies); research/kalshi_edge_B/stop_bleed.json",
+   "evidence": "<private>/kalshi/edge_tables.json (strategies); <private>/kalshi_edge_B/stop_bleed.json",
    "interval_is": "win rate",
    "interval_pct": [
     59.8,
@@ -68,7 +68,7 @@
    "verdict": "pause"
   },
   {
-   "evidence": "research/kalshi/edge_tables.json (categories); research/kalshi_edge_B/stop_bleed.json",
+   "evidence": "<private>/kalshi/edge_tables.json (categories); <private>/kalshi_edge_B/stop_bleed.json",
    "interval_pct": [
     -4.0,
     0.8
@@ -81,7 +81,7 @@
    "verdict": "watch"
   },
   {
-   "evidence": "research/kalshi/edge_tables.json (categories); research/kalshi_edge_B/stop_bleed.json",
+   "evidence": "<private>/kalshi/edge_tables.json (categories); <private>/kalshi_edge_B/stop_bleed.json",
    "interval_pct": [
     -5.9,
     3.5
@@ -94,7 +94,7 @@
    "verdict": "watch"
   },
   {
-   "evidence": "research/kalshi/edge_tables.json (categories); research/kalshi_edge_B/stop_bleed.json",
+   "evidence": "<private>/kalshi/edge_tables.json (categories); <private>/kalshi_edge_B/stop_bleed.json",
    "interval_pct": [
     -7.7,
     4.3
@@ -107,7 +107,7 @@
    "verdict": "watch"
   },
   {
-   "evidence": "research/kalshi/edge_tables.json (strategies); research/kalshi_edge_B/stop_bleed.json",
+   "evidence": "<private>/kalshi/edge_tables.json (strategies); <private>/kalshi_edge_B/stop_bleed.json",
    "interval_is": "win rate",
    "interval_pct": [
     14.2,
@@ -121,7 +121,7 @@
    "verdict": "watch"
   },
   {
-   "evidence": "research/kalshi/edge_tables.json (categories); research/kalshi_edge_B/stop_bleed.json",
+   "evidence": "<private>/kalshi/edge_tables.json (categories); <private>/kalshi_edge_B/stop_bleed.json",
    "interval_pct": [
     -3.9,
     2.7
@@ -134,7 +134,7 @@
    "verdict": "watch"
   },
   {
-   "evidence": "research/kalshi/edge_tables.json (strategies); research/kalshi_edge_B/stop_bleed.json",
+   "evidence": "<private>/kalshi/edge_tables.json (strategies); <private>/kalshi_edge_B/stop_bleed.json",
    "interval_is": "win rate",
    "interval_pct": [
     45.4,
@@ -148,7 +148,7 @@
    "verdict": "watch"
   },
   {
-   "evidence": "research/kalshi/edge_tables.json (strategies); research/kalshi_edge_B/stop_bleed.json",
+   "evidence": "<private>/kalshi/edge_tables.json (strategies); <private>/kalshi_edge_B/stop_bleed.json",
    "interval_is": "win rate",
    "interval_pct": [
     4.6,
@@ -162,7 +162,7 @@
    "verdict": "watch"
   },
   {
-   "evidence": "research/kalshi/edge_tables.json (categories); research/kalshi_edge_B/stop_bleed.json",
+   "evidence": "<private>/kalshi/edge_tables.json (categories); <private>/kalshi_edge_B/stop_bleed.json",
    "interval_pct": [
     -2.5,
     2.0
@@ -175,7 +175,7 @@
    "verdict": "watch"
   },
   {
-   "evidence": "research/kalshi/edge_tables.json (strategies); research/kalshi_edge_B/stop_bleed.json",
+   "evidence": "<private>/kalshi/edge_tables.json (strategies); <private>/kalshi_edge_B/stop_bleed.json",
    "interval_is": "win rate",
    "interval_pct": [
     0.0,
@@ -189,7 +189,7 @@
    "verdict": "watch"
   },
   {
-   "evidence": "research/kalshi/edge_tables.json (strategies); research/kalshi_edge_B/stop_bleed.json",
+   "evidence": "<private>/kalshi/edge_tables.json (strategies); <private>/kalshi_edge_B/stop_bleed.json",
    "interval_is": "win rate",
    "interval_pct": [
     94.6,
@@ -203,7 +203,7 @@
    "verdict": "keep"
   },
   {
-   "evidence": "research/kalshi/edge_tables.json (strategies); research/kalshi_edge_B/stop_bleed.json",
+   "evidence": "<private>/kalshi/edge_tables.json (strategies); <private>/kalshi_edge_B/stop_bleed.json",
    "interval_is": "win rate",
    "interval_pct": [
     95.3,
@@ -217,7 +217,7 @@
    "verdict": "keep"
   },
   {
-   "evidence": "research/kalshi/edge_tables.json (categories); research/kalshi_edge_B/stop_bleed.json",
+   "evidence": "<private>/kalshi/edge_tables.json (categories); <private>/kalshi_edge_B/stop_bleed.json",
    "interval_pct": [
     -1.6,
     2.3
@@ -230,7 +230,7 @@
    "verdict": "keep"
   },
   {
-   "evidence": "research/kalshi/edge_tables.json (strategies); research/kalshi_edge_B/stop_bleed.json",
+   "evidence": "<private>/kalshi/edge_tables.json (strategies); <private>/kalshi_edge_B/stop_bleed.json",
    "interval_is": "win rate",
    "interval_pct": [
     92.1,
@@ -244,7 +244,7 @@
    "verdict": "keep"
   },
   {
-   "evidence": "research/kalshi/edge_tables.json (categories); research/kalshi_edge_B/stop_bleed.json",
+   "evidence": "<private>/kalshi/edge_tables.json (categories); <private>/kalshi_edge_B/stop_bleed.json",
    "interval_pct": [
     0.1,
     1.2

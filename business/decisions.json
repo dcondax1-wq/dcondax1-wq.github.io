@@ -16,7 +16,7 @@
     "later"
    ],
    "status": "no",
-   "source": "research/writeups/payout-policy-funded25-2026-11-17.md",
+   "source": "<private>/writeups/payout-policy-funded25-2026-11-17.md",
    "applies": "engine/funded_life builder25k ask_above 750 -> 1000 (push line only)",
    "added": "2026-11-17",
    "usd_month": -9,
@@ -43,7 +43,7 @@
     "later"
    ],
    "status": "no",
-   "source": "research/writeups/funded25-lit-atlas-2026-11-17.md",
+   "source": "<private>/writeups/funded25-lit-atlas-2026-11-17.md",
    "applies": "python -X utf8 -m engine.lit25 --funded \"<Name>\" --start <day> (added DISARMED; you arm it)",
    "added": "2026-11-17",
    "usd_month": 125,
@@ -70,7 +70,7 @@
     "later"
    ],
    "status": "superseded",
-   "source": "research/writeups/rapid25-pass-2026-11-21.md",
+   "source": "<private>/writeups/rapid25-pass-2026-11-21.md",
    "applies": "python -X utf8 -m engine.rapid --lit-bank on (built OFF)",
    "added": "2026-11-18",
    "usd_month": 164,
@@ -82,10 +82,10 @@
    "risk": "Trades more: without the inactivity close it fails the eval a bit more often (0.5% -> 3.1% Jan-Jun-like, 2.0% -> 2.7% Jul-Oct-like) and loses a funded Rapid a bit more often (27% -> 29%, 38% -> 39%). In Nov 6-19 its 3 extra trades (1 micro each) lost $288 in a cold week.",
    "recommend": "yes",
    "recommend_why": "Turn it on: as built the Rapid 25K hardly trades and risks MFFU's 7-day inactivity close; this lane passes much more often and sooner for slightly more eval risk. The pre-set test (which did not model the inactivity close) said no; with the close counted it wins in both 2026 halves.",
-   "valued": "2026-11-21 tools/money/rapid25_pass.py posthoc (ATLAS 10 ticks a side, LIT unchanged, MFFU's 7-day inactivity close = 5 idle trading days in the eval; 1,000 paths; $ a month after fees and MFFU's split, before the 30% tax pot; design research/second/rapid25_pass_design.md)",
+   "valued": "2026-11-21 tools/money/rapid25_pass.py posthoc (ATLAS 10 ticks a side, LIT unchanged, MFFU's 7-day inactivity close = 5 idle trading days in the eval; 1,000 paths; $ a month after fees and MFFU's split, before the 30% tax pot; design <private>/second/rapid25_pass_design.md)",
    "answered": "2026-11-20 ~08:00 ET in chat (\"Yes to whatever you think it should be ... make sure your choice is good\"): Claude's pick from the data | reopened 2026-11-21: new evidence (MFFU's inactivity close), recommendation changed to yes",
-   "checked": "research/writeups/skeptic-atlas-streak-2026-11-20.md",
-   "superseded_by": "research/writeups/rapid25-slot-2026-11-22.md",
+   "checked": "<private>/writeups/skeptic-atlas-streak-2026-11-20.md",
+   "superseded_by": "<private>/writeups/rapid25-slot-2026-11-22.md",
    "closed_note": "Retired by tonight's Rapid 25K slot study: the 1-micro bank lane stays NO (at real fills about +$24 / +$101 a month, but the eval fail rate rises 0.5% -> 3.1%). Nothing changes; the lane stays OFF.",
    "triage": "2026-11-23"
   },
@@ -101,7 +101,7 @@
     "later"
    ],
    "status": "done",
-   "source": "research/writeups/stack-one-account-2026-11-16.md",
+   "source": "<private>/writeups/stack-one-account-2026-11-16.md",
    "applies": "add the ATLAS $500 lane to the 50K's funded account once MFFU funds it (lead wires, Sim first)",
    "added": "2026-11-16",
    "usd_month": 451,
@@ -128,7 +128,7 @@
     "later"
    ],
    "status": "yes",
-   "source": "research/writeups/stack-one-account-2026-11-16.md",
+   "source": "<private>/writeups/stack-one-account-2026-11-16.md",
    "applies": "Rapid preset already built LIT + ATLAS ($250 on the 25K, $500 on a 50K); a no turns ATLAS off there",
    "added": "2026-11-16",
    "usd_month": 609,
@@ -143,7 +143,7 @@
    "valued": "2026-11-20 tools/atlas_risk.py (real fills: ATLAS 10 ticks a side, LIT unchanged; the Rapid 25K as built, keep $500, 1,000 paths; $ a month after fees and MFFU's split, before the 30% tax pot)",
    "answered": "2026-11-20 ~08:00 ET in chat (\"Yes to whatever you think it should be ... make sure your choice is good\"): Claude's pick from the data",
    "next": "already the built default: the Rapid trades LIT + ATLAS once added",
-   "checked": "research/writeups/skeptic-atlas-streak-2026-11-20.md"
+   "checked": "<private>/writeups/skeptic-atlas-streak-2026-11-20.md"
   },
   {
    "id": "keep-1000-rapid",
@@ -157,7 +157,7 @@
     "later"
    ],
    "status": "superseded",
-   "source": "research/writeups/rapid-funded-refit-2026-11-21.md",
+   "source": "<private>/writeups/rapid-funded-refit-2026-11-21.md",
    "applies": "Rapid funded payout rule: the 25K keeps $500 above the buffer today (a yes raises it to $1,000); the 50K preset keeps $1,000 already",
    "added": "2026-11-16",
    "usd_month": -18,
@@ -169,7 +169,7 @@
    "risk": "Safer: a funded Rapid 25K lost in 6 months 24.0% -> 14.2% (Jan-Jun-like), 34.5% -> 24.8% (Jul-Oct-like): about 10 fewer lost Rapids in 100.",
    "recommend": "yes",
    "recommend_why": "Yes, best together with rapid-funded-refit (a bigger winner cap): the $1,000 kept in pays for the bigger cap's extra risk. On its own it costs about nothing and loses 10 fewer funded Rapids in 100.",
-   "valued": "2026-11-21 tools/money/rapid_funded_refit.py (ATLAS 10 ticks a side + sized on a 10-tick stop, 1,000 paths, Rapid eval as built; $ a month after fees and MFFU's split, before the 30% tax pot; design research/second/rapid_funded_refit_design.md)",
+   "valued": "2026-11-21 tools/money/rapid_funded_refit.py (ATLAS 10 ticks a side + sized on a 10-tick stop, 1,000 paths, Rapid eval as built; $ a month after fees and MFFU's split, before the 30% tax pot; design <private>/second/rapid_funded_refit_design.md)",
    "answered": "2026-11-20 ~08:00 ET in chat (\"Yes to whatever you think it should be ... make sure your choice is good\"): Claude's pick from the data | reopened 2026-11-21: re-valued at real fills with the funded refit",
    "superseded_by": "rapid-funded-refit",
    "closed_note": "Merged into rapid-funded-refit: the same knob (the Rapid's cushion above the buffer, 25K $500 -> $1,000), decided together with the winner cap.",
@@ -187,7 +187,7 @@
     "later"
    ],
    "status": "waiting",
-   "source": "research/writeups/rapid-funded-refit-2026-11-21.md",
+   "source": "<private>/writeups/rapid-funded-refit-2026-11-21.md",
    "applies": "engine/multi_account presets mffu_rapid_eod_25k / _50k sizing.funded max_win (1,000 -> 2,000 / 2,000 -> 4,000) + engine/rapid.PLANS cushion (500 -> 1,000 / 1,000 -> 2,000); funded stage only, after a Sim check",
    "added": "2026-11-21",
    "usd_month": 314,
@@ -199,7 +199,7 @@
    "risk": "Funded Rapid 25K lost in 6 months 24.0% -> 18.3% (Jan-Jun-like), 34.5% -> 31.8% (Jul-Oct-like); 50K 19.4% -> 15.3% / 22.7% -> 21.6%. The 50K stays at $4,000 (not $7,500): its biggest day stays near $7,200, far from MFFU's $10,000 day that would move it to live and pause every sim account. The cap alone (without keeping more in) loses more accounts.",
    "recommend": "yes",
    "recommend_why": "More money in both 2026 halves and fewer lost accounts; ~$0 in 2021-25-like markets. Needs both halves: the bigger cap and the bigger amount kept in.",
-   "valued": "2026-11-21 tools/money/rapid_funded_refit.py (ATLAS 10 ticks a side + sized on a 10-tick stop, 1,000 paths, Rapid eval as built; $ a month after fees and MFFU's split, before the 30% tax pot; design research/second/rapid_funded_refit_design.md)",
+   "valued": "2026-11-21 tools/money/rapid_funded_refit.py (ATLAS 10 ticks a side + sized on a 10-tick stop, 1,000 paths, Rapid eval as built; $ a month after fees and MFFU's split, before the 30% tax pot; design <private>/second/rapid_funded_refit_design.md)",
    "waiting_on": "the Rapid EOD 25K passing its eval (median about Jan 4): the change is for the funded stage only, nothing to decide while it is an eval. It comes back as a live card the day the Rapid is funded.",
    "closed_note": "Waiting on the Rapid EOD 25K passing its eval (median about Jan 4): the change is for the funded stage only, nothing to decide while it is an eval. It comes back as a live card the day the Rapid is funded.",
    "triage": "2026-11-23"
@@ -216,7 +216,7 @@
     "later"
    ],
    "status": "yes",
-   "source": "research/writeups/mffu-rules-audit-2026-11-17.md",
+   "source": "<private>/writeups/mffu-rules-audit-2026-11-17.md",
    "applies": "Claude drafts the message to MFFU support; you send it",
    "added": "2026-11-17",
    "usd_month": 56,
@@ -271,7 +271,7 @@
     "later"
    ],
    "status": "yes",
-   "source": "research/writeups/atlas-health-2026-11-18.md",
+   "source": "<private>/writeups/atlas-health-2026-11-18.md",
    "applies": "ATLAS's funded sizing 60% -> 40% of the room (engine/account_b funded preset; Claude changes it only after your yes, Sim check first)",
    "added": "2026-11-19",
    "usd_month": -9,
@@ -326,8 +326,8 @@
     "later"
    ],
    "status": "yes",
-   "source": "research/writeups/one-account-combo-final-2026-11-19.md",
-   "applies": "the lead builds research/lab/combo_50k.json on Zlarior's 50K: ATLAS added, one position (first in keeps it), ATLAS at 50% of its own size in the eval and 100% once funded; Sim test first; a yes replaces the funded-only card atlas-on-50k-funded",
+   "source": "<private>/writeups/one-account-combo-final-2026-11-19.md",
+   "applies": "the lead builds <private>/lab/combo_50k.json on Zlarior's 50K: ATLAS added, one position (first in keeps it), ATLAS at 50% of its own size in the eval and 100% once funded; Sim test first; a yes replaces the funded-only card atlas-on-50k-funded",
    "added": "2026-11-19",
    "usd_month": 696,
    "usd_month_by": {
@@ -356,7 +356,7 @@
     "later"
    ],
    "status": "yes",
-   "source": "research/writeups/atlas-more-money-2026-11-19.md",
+   "source": "<private>/writeups/atlas-more-money-2026-11-19.md",
    "applies": "data/account_b.json \"min_room\": 0 (built key: the funded stuck line $100 -> none; Claude changes it only after your yes)",
    "added": "2026-11-19",
    "usd_month": 6,
@@ -384,7 +384,7 @@
     "later"
    ],
    "status": "done",
-   "source": "research/writeups/money-ideas-2026-11-20.md",
+   "source": "<private>/writeups/money-ideas-2026-11-20.md",
    "applies": "the K8 page's own bet pick ($5 / $8 / $10 / $15): pick $8 Monday, move up by the ladder (no code change); an automatic ladder in engine/kalshi_clock.py only after your yes",
    "added": "2026-11-20",
    "usd_month": -37,
@@ -411,7 +411,7 @@
     "later"
    ],
    "status": "yes",
-   "source": "research/writeups/atlas-edge-2026-11-20.md",
+   "source": "<private>/writeups/atlas-edge-2026-11-20.md",
    "applies": "ATLAS's funded sizing: after 2 losing ATLAS trades in a row, 1 micro until a winner (engine/account_b funded preset; Claude builds it only after your yes, Sim check first)",
    "added": "2026-11-20",
    "usd_month": -22,
@@ -420,12 +420,12 @@
     "jul_oct": 6,
     "y2021_25": -1
    },
-   "risk": "At real fills the funded 25K is lost in 6 months 12.2% of the time instead of 17.6% (Jan-Jun-like) and 10.9% instead of 21.7% (Jul-Oct-like). With room 40% too: 10.1% and 7.7% (room 40% alone: 11.0% and 14.0%). 2021-25-like: 96% either way. Independent check (2026-11-20, research/writeups/skeptic-atlas-streak-2026-11-20.md): the safety holds on 3 path seeds and in every 2021-25 year, but it costs more when market days are shuffled one by one: Jul-Oct-like $372 -> $319 a month (-$53), lost 23.5% -> 18.5%. On top of room 40%: Jul-Oct-like lost 14.0% -> 7.7% for $0, Jan-Jun-like 11.0% -> 10.1% for -$49 a month.",
+   "risk": "At real fills the funded 25K is lost in 6 months 12.2% of the time instead of 17.6% (Jan-Jun-like) and 10.9% instead of 21.7% (Jul-Oct-like). With room 40% too: 10.1% and 7.7% (room 40% alone: 11.0% and 14.0%). 2021-25-like: 96% either way. Independent check (2026-11-20, <private>/writeups/skeptic-atlas-streak-2026-11-20.md): the safety holds on 3 path seeds and in every 2021-25 year, but it costs more when market days are shuffled one by one: Jul-Oct-like $372 -> $319 a month (-$53), lost 23.5% -> 18.5%. On top of room 40%: Jul-Oct-like lost 14.0% -> 7.7% for $0, Jan-Jun-like 11.0% -> 10.1% for -$49 a month.",
    "recommend": "yes",
    "recommend_why": "It is the only one of 15 tested changes that passed, and an independent re-check confirms it makes losing the account less likely in every test. But it is weaker than first said: in a Jan-Jun-like market a plain smaller size (room 40%) is as safe and pays more, so its real value is in a Jul-Oct-like market, where losing trades come in bunches: there, with room 40%, it nearly halves the chance of losing the account (14% -> 8%) at the same money. Say yes if keeping the account matters more to you than about $25-50 a month; tap room 40% first.",
    "answered": "2026-11-20 ~08:00 ET in chat (\"Yes to whatever you think it should be ... make sure your choice is good\"): Claude's pick from the data",
    "next": "live after a code review + tests this weekend, together with room 40%",
-   "checked": "research/writeups/skeptic-atlas-streak-2026-11-20.md"
+   "checked": "<private>/writeups/skeptic-atlas-streak-2026-11-20.md"
   },
   {
    "id": "rapid-atlas-size-10t",
@@ -439,7 +439,7 @@
     "later"
    ],
    "status": "yes",
-   "source": "research/writeups/rapid-launch-2026-11-20.md",
+   "source": "<private>/writeups/rapid-launch-2026-11-20.md",
    "applies": "engine/rapid.py: ATLAS's Rapid lane sizes on stop + 10 ticks; LIT unchanged (Claude applies the patch only after your yes, Sim check first)",
    "added": "2026-11-20",
    "usd_month": -31,
@@ -467,7 +467,7 @@
     "later"
    ],
    "status": "later",
-   "source": "research/writeups/huge-idea-2026-11-20.md",
+   "source": "<private>/writeups/huge-idea-2026-11-20.md",
    "applies": "Claude builds the free page + waitlist on a separate faceless site (no MFFU logos, rules math only, never signals); you post the videos. Nothing goes public before your yes.",
    "added": "2026-11-20",
    "usd_month": 600,
@@ -489,7 +489,7 @@
     "later"
    ],
    "status": "open",
-   "source": "research/writeups/nq-speed-fills-2026-11-20.md",
+   "source": "<private>/writeups/nq-speed-fills-2026-11-20.md",
    "applies": "On the PC, once: python -X utf8 -m engine.fast_entry --on (off again: --off). No code change; the bot picks it up within 30 s.",
    "added": "2026-11-20",
    "usd_month": 100,
@@ -501,7 +501,7 @@
    "risk": "No trade decision changes (replay: same ledger ON vs OFF). A minute that spikes and snaps back can make an early fill a few $ worse; expected cost if it does not help: ~$0, a few $ a trade either way.",
    "recommend": "yes",
    "recommend_why": "Free to try and undo; the only way to measure it. Check ATLAS's next ~8 fills: if they are not clearly better than 10-16 ticks, switch it off.",
-   "valued": "2026-11-20 4 real fills, research/speed/fast_entry_value.py (jump / sqrt / linear price paths)",
+   "valued": "2026-11-20 4 real fills, <private>/speed/fast_entry_value.py (jump / sqrt / linear price paths)",
    "triage": "2026-11-23",
    "live_rank": 2
   },
@@ -515,7 +515,7 @@
     "later"
    ],
    "status": "superseded",
-   "source": "research/writeups/fleet-90day-2026-11-21.md",
+   "source": "<private>/writeups/fleet-90day-2026-11-21.md",
    "applies": "You buy it (Claude never buys); then ADD_ACCOUNT -> Rapid EOD 50K goes in Rapid slot 2 (multi-Rapid, landed on pc, OFF until added + your phrase; Sim check first). $165 is $15 over your $150 a round.",
    "added": "2026-11-21",
    "recommend": "yes",
@@ -544,7 +544,7 @@
     "later"
    ],
    "status": "superseded",
-   "source": "research/writeups/fleet-90day-2026-11-21.md",
+   "source": "<private>/writeups/fleet-90day-2026-11-21.md",
    "applies": "A buying rule for the night an account dies (money_book.dead_eval would say the Rapid EOD 50K); you buy, Claude adds it OFF; at most 3 Rapid EOD 50Ks in all.",
    "added": "2026-11-21",
    "recommend": "yes",
@@ -560,7 +560,7 @@
    "recommend_why": "+$43 Dec-Feb and +$1,993 by June in a Jul-Oct-like market for $165.00; still +$12 Dec-Feb if the edge halves; the 2021-25-like market costs $573 by June.",
    "valued": "2026-11-21 tools/money/fleet_90day.py (whole fleet, 1,000 paths a market, real fills; $ after MFFU's split, fees and the 30% tax pot)",
    "superseded_by": "plan-rapid50k-max2-rebuys",
-   "closed_note": "Merged into plan-rapid50k-max2-rebuys: the fleet plan (research/writeups/fleet-plan-2026-11-22.md) already makes the Rapid EOD 50K the buy for any open slot; the fleet manager (engine/fleet_mgr) offers it the night a Builder 25K dies.",
+   "closed_note": "Merged into plan-rapid50k-max2-rebuys: the fleet plan (<private>/writeups/fleet-plan-2026-11-22.md) already makes the Rapid EOD 50K the buy for any open slot; the fleet manager (engine/fleet_mgr) offers it the night a Builder 25K dies.",
    "triage": "2026-11-23"
   },
   {
@@ -573,7 +573,7 @@
     "later"
    ],
    "status": "superseded",
-   "source": "research/writeups/fleet-90day-2026-11-21.md",
+   "source": "<private>/writeups/fleet-90day-2026-11-21.md",
    "applies": "You buy it; ADD_ACCOUNT -> Builder 50K eval, LIT alone (same as Zlarior's), added OFF + your phrase. If one passes, the other is dropped (MFFU funds one Builder 50K).",
    "added": "2026-11-21",
    "recommend": "yes",
@@ -604,14 +604,14 @@
     "later"
    ],
    "status": "later",
-   "source": "research/writeups/kalshi-k8-live-2026-11-21.md",
-   "applies": "research/lab/kalshi_clock.json live_legs without silver_1700_up (silver stays on paper); you type the phrase again after the change",
+   "source": "<private>/writeups/kalshi-k8-live-2026-11-21.md",
+   "applies": "<private>/lab/kalshi_clock.json live_legs without silver_1700_up (silver stays on paper); you type the phrase again after the change",
    "added": "2026-11-21",
    "usd_month": -17,
    "risk": "Bot switches itself off within 4 weeks 4% -> 1% (planning case 17% -> 7%); within 12 weeks 14% -> 3%; no run of either setting falls below $30.",
    "recommend": "no",
    "recommend_why": "Keep all 3 legs: the edge has not weakened (no price creep, every leg positive), and 3 legs make about 50% more. The stops already cap a bad week at -$13.75. Say yes if a calm start matters more than ~$4 a week.",
-   "valued": "2026-11-21 research/kalshi_k8_live/edge.py (236 real bets of the 3 live legs Aug 3-Nov 20, exact fees, the $2.50 fill price; 20,000 runs from $55 with every stop and the real calendar)",
+   "valued": "2026-11-21 <private>/kalshi_k8_live/edge.py (236 real bets of the 3 live legs Aug 3-Nov 20, exact fees, the $2.50 fill price; 20,000 runs from $55 with every stop and the real calendar)",
    "closed_note": "Claude's advice is no (about -$17 a month); nothing changes unless you ask for it.",
    "triage": "2026-11-23"
   },
@@ -627,7 +627,7 @@
     "later"
    ],
    "status": "open",
-   "source": "research/writeups/plan-ranking-2026-11-22.md",
+   "source": "<private>/writeups/plan-ranking-2026-11-22.md",
    "applies": "YES = you buy one Rapid EOD 50K on MFFU (CLUB $165); the PC's Start page shows it as 'New Rapid EOD 50K eval: Zlarior + ATLAS?' -> one tap (added NOT armed, Rapid slot 2) -> START BOT + you type the phrase. Today's approved sizing (LIT eval two_week, ATLAS $500 lane). If it fails or dies: re-buy at most twice, then that slot stops (engine/fleet_mgr counts it). Claude never buys or arms.",
    "added": "2026-11-22",
    "usd_month": 2282,
@@ -639,7 +639,7 @@
    "risk": "In a 2021-25-like market it loses about $311 in 6 months (95% of runs lose money; worst case $495 = 3 evals). Funded account lost within 6 months ~36% of the time (then a re-buy). Any live move at MFFU (a Builder's 5th payout too) pauses ALL sim accounts incl. this one.",
    "recommend": "yes",
    "recommend_why": "Highest money per account by far and MFFU confirms no payout cap on Rapid; the 2-re-buy stop caps the bad-market loss at $495.",
-   "valued": "2026-11-22 research/plans/rebuy2.py (LIT + ATLAS on one account, ATLAS at 10 ticks a side, the plan's own eval + payout rules, at most 2 re-buys, 1,000 paths a market, 6 months; $ after the firm's split and every fee, before tax)",
+   "valued": "2026-11-22 <private>/plans/rebuy2.py (LIT + ATLAS on one account, ATLAS at 10 ticks a side, the plan's own eval + payout rules, at most 2 re-buys, 1,000 paths a market, 6 months; $ after the firm's split and every fee, before tax)",
    "triage": "2026-11-23",
    "live_rank": 1
   },
@@ -655,7 +655,7 @@
     "later"
    ],
    "status": "waiting",
-   "source": "research/writeups/plan-ranking-2026-11-22.md",
+   "source": "<private>/writeups/plan-ranking-2026-11-22.md",
    "applies": "Buy one FundedNext Rapid Daily 50K; Claude adds it as an extra account (LIT + ATLAS $500 lane) paper-checked on Sim first; re-buy at most twice",
    "added": "2026-11-22",
    "usd_month": 1546,
@@ -667,7 +667,7 @@
    "risk": "In a 2021-25-like market it loses about $169 in 6 months (89% of runs lose money; worst $450). Funded lost within 6 months ~34%. Price is a code price (unconfirmed); the 15th payout on the profile triggers FundedNext's live review. Same bots as MFFU: bad weeks hit every account together.",
    "recommend": "yes",
    "recommend_why": "Spreads the money across a second firm so an MFFU live move or account cap does not stop everything; small, capped risk ($450 at most).",
-   "valued": "2026-11-22 research/plans/rebuy2.py (LIT + ATLAS on one account, ATLAS at 10 ticks a side, the plan's own eval + payout rules, at most 2 re-buys, 1,000 paths a market, 6 months; $ after the firm's split and every fee, before tax)",
+   "valued": "2026-11-22 <private>/plans/rebuy2.py (LIT + ATLAS on one account, ATLAS at 10 ticks a side, the plan's own eval + payout rules, at most 2 re-buys, 1,000 paths a market, 6 months; $ after the firm's split and every fee, before tax)",
    "waiting_on": "FundedNext's written answer: its FAQ says 'Using an EA that incorporates third-party applications such as Telegram or WhatsApp is strictly prohibited', and the bot's phone alerts (Telegram / ntfy / the Olympus app) are exactly that. Decide only after FundedNext says in writing that the alerts are OK (or Claude builds a FundedNext-only no-alert mode).",
    "closed_note": "Waiting on FundedNext's written answer: its FAQ says 'Using an EA that incorporates third-party applications such as Telegram or WhatsApp is strictly prohibited', and the bot's phone alerts (Telegram / ntfy / the Olympus app) are exactly that. Decide only after FundedNext says in writing that the alerts are OK (or Claude builds a FundedNext-only no-alert mode).",
    "triage": "2026-11-23"
@@ -684,7 +684,7 @@
     "later"
    ],
    "status": "waiting",
-   "source": "research/writeups/fleet-v2-2026-11-22.md",
+   "source": "<private>/writeups/fleet-v2-2026-11-22.md",
    "applies": "Only AFTER Lucid's written yes (docs/LUCID_SETUP.md step 1): buy 1 LucidPro 50K (DLL on), then up to 2 more as the budget allows; LIT only; budget $500 a month total. Claude adds them paper-checked first; the owner types the live phrase.",
    "added": "2026-11-22",
    "usd_month": 2215,
@@ -696,7 +696,7 @@
    "risk": "UNVERIFIED: the Lucid price ($126 assumed), NinjaTrader support, and Lucid's OK for the same bot at other firms. 3+ Lucid accounts dying in the same 2 weeks: ~19% of runs in 2026-like markets (~29% in 2021-25-like), mostly copies bought the same week. In a 2021-25-like market the plan loses about $1,456 in 6 months (0.50x its fees; $672 more than the $300 plan, almost all of it the larger budget). Worst 10% of runs barely improves.",
    "recommend": "later",
    "recommend_why": "Do not buy before Lucid answers in writing and NinjaTrader support is confirmed; then yes. Stagger the buys one a week (not tested).",
-   "valued": "2026-11-22 research/fleet/fleet2.py (LIT only on Lucid, assumed $126 price, 1,000 paths a market, 6 months; $ after the firm's split and every fee, before tax; every account on the same market path)",
+   "valued": "2026-11-22 <private>/fleet/fleet2.py (LIT only on Lucid, assumed $126 price, 1,000 paths a market, 6 months; $ after the firm's split and every fee, before tax; every account on the same market path)",
    "waiting_on": "Lucid's written OK for an automated NinjaTrader bot (docs/LUCID_SETUP.md step 1) and the Lucid red team; the price ($126) is unverified too.",
    "closed_note": "Waiting on Lucid's written OK for an automated NinjaTrader bot (docs/LUCID_SETUP.md step 1) and the Lucid red team; the price ($126) is unverified too.",
    "triage": "2026-11-23"
@@ -713,7 +713,7 @@
     "later"
    ],
    "status": "open",
-   "source": "research/writeups/ict-lab-proof-2026-11-25.md (B2)",
+   "source": "<private>/writeups/ict-lab-proof-2026-11-25.md (B2)",
    "applies": "ATLAS on Zlarior 50K + Zlarior 25K #2 (Builder evals); not Rapid, not the funded 25K",
    "added": "2026-11-25",
    "usd_month": 0,
@@ -736,7 +736,7 @@
     "later"
    ],
    "status": "open",
-   "source": "research/writeups/business-planner-2026-11-26.md",
+   "source": "<private>/writeups/business-planner-2026-11-26.md",
    "applies": "a buy gate (no live trading change): money_plan / payout autopilot 'buy next eval' line + a Sim101 shadow eval on the PC (lead builds; paper only)",
    "added": "2026-11-26",
    "usd_month": 31,
@@ -764,7 +764,7 @@
     "later"
    ],
    "status": "open",
-   "source": "research/writeups/business-planner-2026-11-26.md",
+   "source": "<private>/writeups/business-planner-2026-11-26.md",
    "applies": "buy 1 Rapid EOD 25K (owner, $97.20) + ADD_ACCOUNT 5; buy gate in money_plan (lead builds) + Sim101 shadow eval (paper)",
    "added": "2026-11-26",
    "usd_month": 238,
@@ -792,7 +792,7 @@
     "later"
    ],
    "status": "open",
-   "source": "research/writeups/alloc-2026-11-26.md (Card 2)",
+   "source": "<private>/writeups/alloc-2026-11-26.md (Card 2)",
    "applies": "ATLAS funded 25K: ATLAS's account B off, then the combo lane on with LIT (python -X utf8 -m engine.lit25 --on + your I ACCEPT LIVE RISK; NinjaTrader self-test must pass). Built and tested, OFF until you say yes.",
    "added": "2026-11-26",
    "usd_month": 350,
@@ -819,8 +819,8 @@
     "later"
    ],
    "status": "open",
-   "source": "research/writeups/alloc-2026-11-26.md (Card 3)",
-   "applies": "research/lab/combo_50k.json guards.atlas_from_et = 09:30 (built and tested, OFF); only the combo lanes on the Zlarior 50K + 25K #2",
+   "source": "<private>/writeups/alloc-2026-11-26.md (Card 3)",
+   "applies": "<private>/lab/combo_50k.json guards.atlas_from_et = 09:30 (built and tested, OFF); only the combo lanes on the Zlarior 50K + 25K #2",
    "added": "2026-11-26",
    "usd_month": -223,
    "usd_month_by": {
@@ -846,7 +846,7 @@
     "later"
    ],
    "status": "open",
-   "source": "docs/OF_LANE.md; research/orderflow/monfix/results.json (after|first|e5); research/orderflow/v5/SUMMARY.md; research/orderflow/real_verdict.md; research/writeups/ofexec-2026-11-27.md; tools/of_lane_realcheck.py; research/evalplan/ladder.json",
+   "source": "docs/OF_LANE.md; <private>/orderflow/monfix/results.json (after|first|e5); <private>/orderflow/v5/SUMMARY.md; <private>/orderflow/real_verdict.md; <private>/writeups/ofexec-2026-11-27.md; tools/of_lane_realcheck.py; <private>/evalplan/ladder.json",
    "applies": "YES = text /oflane on (or on the PC: python -X utf8 -m engine.of_lane --sim on). It starts by itself at 09:20 ET on weekdays on Sim102, or on Sim101 when Sim102 does not exist and nothing else uses Sim101 (the reply says which). /oflane off stops new trades. Real / MFFU accounts are refused in three places and never touched.",
    "added": "2026-11-27",
    "usd_month": 0,
@@ -858,7 +858,7 @@
   {
    "id": "atlas-full-50k",
    "question": "ATLAS at full size (x1.0 instead of x0.5) on the Zlarior 50K eval?",
-   "why": "day-50ksize (research/lit/size50k-2026-11-27/RESULT.md): ATLAS x1.0 on the 50K combo = +$183 / +$111 / +$44 a month (2026 Jan-Jun / Jul-Oct / 2021-25), passes in ~5 sessions vs ~10, first payout ~1 week sooner; fails 3 -> 9% (H1) and 9 -> 13% (Jul-Oct) fresh, 6 -> 15% / 14 -> 20% from today's $1,313 room; biggest single loss ~$700 = half today's room. LIT upsizing (room_f 0.5-0.7) rejected.",
+   "why": "day-50ksize (<private>/lit/size50k-2026-11-27/RESULT.md): ATLAS x1.0 on the 50K combo = +$183 / +$111 / +$44 a month (2026 Jan-Jun / Jul-Oct / 2021-25), passes in ~5 sessions vs ~10, first payout ~1 week sooner; fails 3 -> 9% (H1) and 9 -> 13% (Jul-Oct) fresh, 6 -> 15% / 14 -> 20% from today's $1,313 room; biggest single loss ~$700 = half today's room. LIT upsizing (room_f 0.5-0.7) rejected.",
    "impact": "+$110 to +$180 a month vs more eval fails ($91.80 + ~3 weeks each)",
    "impact_usd": 150,
    "options": [
@@ -871,7 +871,7 @@
    "answered": "2026-11-27",
    "owner_words": "Wait until more room",
    "revisit": "when the Zlarior 50K room is back above $2,000",
-   "source": "research/lit/size50k-2026-11-27/RESULT.md",
+   "source": "<private>/lit/size50k-2026-11-27/RESULT.md",
    "usd_month": 150,
    "added": "2026-11-27",
    "applies": "Zlarior 50K eval (ATLAS combo lane)",
@@ -891,8 +891,8 @@
     "later"
    ],
    "status": "open",
-   "source": "tools/roi_build.py -> nq/roi.html (research/evalroi/rapid50_y25.json for the 2025-like run)",
-   "applies": "YES = you buy it (Claude never buys); then the 5 steps in research/handoff/2026-11-28/rapid50/STEPS.md and docs/RAPID_EOD_SETUP.md: add it (slot 2, NOT armed), START BOT, you type the phrase. Related card plan-rapid50k-max2-rebuys (same purchase with a 2-re-buy stop): answer one, the other follows.",
+   "source": "tools/roi_build.py -> nq/roi.html (<private>/evalroi/rapid50_y25.json for the 2025-like run)",
+   "applies": "YES = you buy it (Claude never buys); then the 5 steps in <private>/handoff/2026-11-28/rapid50/STEPS.md and docs/RAPID_EOD_SETUP.md: add it (slot 2, NOT armed), START BOT, you type the phrase. Related card plan-rapid50k-max2-rebuys (same purchase with a 2-re-buy stop): answer one, the other follows.",
    "added": "2026-11-28",
    "usd_month": 2183,
    "usd_month_by": {
@@ -909,5 +909,5 @@
    "answered": null
   }
  ],
- "triage_note": "2026-11-23 triage (research/handoff/2026-11-23/DECISIONS.md): 2 live decisions; 5 merged / retired (status superseded, superseded_by points to the card or study that replaced them), 3 waiting on an outside answer or an account stage, 2 later. Nothing deleted, nothing live changed."
+ "triage_note": "2026-11-23 triage (<private>/handoff/2026-11-23/DECISIONS.md): 2 live decisions; 5 merged / retired (status superseded, superseded_by points to the card or study that replaced them), 3 waiting on an outside answer or an account stage, 2 later. Nothing deleted, nothing live changed."
 }

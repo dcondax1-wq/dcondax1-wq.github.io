@@ -249,9 +249,9 @@
    "id": "mind",
    "name": "Metis",
    "meaning": "wise counsel",
-   "title": "The Mind: nightly self-research",
+   "title": "The Mind: nightly self-<private>",
    "kind": "mind",
-   "area": "research",
+   "area": "<private>",
    "app": "mind",
    "seed": 2139746121,
    "temperament": "curious",
@@ -275,7 +275,7 @@
    "meaning": "flame-coloured",
    "title": "Prometheus: breeds LIT settings",
    "kind": "mind",
-   "area": "research",
+   "area": "<private>",
    "app": "prometheus",
    "seed": 2772506166,
    "temperament": "blunt",
@@ -302,7 +302,7 @@
    "meaning": "the bronze-smith",
    "title": "Hephaestus: stored LIT results",
    "kind": "mind",
-   "area": "research",
+   "area": "<private>",
    "app": "hephaestus",
    "seed": 3711708228,
    "temperament": "calm",
@@ -328,7 +328,7 @@
    "meaning": "the timely one",
    "title": "Cronos: the night clock",
    "kind": "mind",
-   "area": "research",
+   "area": "<private>",
    "app": "kronos",
    "seed": 3394696368,
    "temperament": "blunt",
@@ -450,12 +450,12 @@
    }
   },
   {
-   "id": "keeper:research",
+   "id": "keeper:<private>",
    "name": "Zetes",
    "meaning": "the seeker",
-   "title": "Keeper of the Research district",
+   "title": "Keeper of the <private> district",
    "kind": "keeper",
-   "area": "research",
+   "area": "<private>",
    "app": "atlas",
    "seed": 3201345270,
    "temperament": "curious",
@@ -476,13 +476,13 @@
    ],
    "home": {
     "scene": "hellas",
-    "place": "research"
+    "place": "<private>"
    },
-   "bio": "Looks after the 9 apps of the Research district and knows which ones need you.",
+   "bio": "Looks after the 9 apps of the <private> district and knows which ones need you.",
    "aliases": [],
    "district": {
-    "id": "research",
-    "title": "Research",
+    "id": "<private>",
+    "title": "<private>",
     "colour": "#4b7a99",
     "apps": [
      "datacity",
@@ -777,12 +777,12 @@
     "scene": "ergasterion",
     "place": "dev"
    },
-   "bio": "A world of 200+ cities built from the real research data",
+   "bio": "A world of 200+ cities built from the real <private> data",
    "aliases": [
     "worktree-agent-a802da4078c305b1b",
     "builder:hellas"
    ],
-   "job": "A world of 200+ cities built from the real research data",
+   "job": "A world of 200+ cities built from the real <private> data",
    "branch": "worktree-agent-a802da4078c305b1b",
    "agent": "Hellas"
   },
@@ -885,7 +885,7 @@
    "meaning": "the blooming one",
    "title": "Kalshi team C builder",
    "kind": "builder",
-   "area": "research",
+   "area": "<private>",
    "app": "ergasterion",
    "seed": 4033582370,
    "temperament": "curious",
@@ -1285,7 +1285,7 @@
    "run": {
     "id": "lit_tight_cap30_tap",
     "title": "LIT, 1m protected-swing stop when the sweep-extreme stop is wider than 30 pts (…",
-    "family": "LIT research",
+    "family": "LIT <private>",
     "verdict": "rejected",
     "status": "rejected",
     "built": "26-10-18",
@@ -1339,7 +1339,7 @@
    "run": {
     "id": "lit_tight_tap_lit",
     "title": "LIT, stop beyond the 1m protected swing (+1 tick), LIT size rule",
-    "family": "LIT research",
+    "family": "LIT <private>",
     "verdict": "rejected",
     "status": "rejected",
     "built": "26-10-18",
@@ -1520,7 +1520,7 @@
     "scene": "athens",
     "place": "observatory"
    },
-   "bio": "Data health and research evidence",
+   "bio": "Data health and <private> evidence",
    "appName": "Observatory"
   },
   {
@@ -3057,7 +3057,7 @@
     "scene": "athens",
     "place": "clio"
    },
-   "bio": "The research library: every study in plain words",
+   "bio": "The <private> library: every study in plain words",
    "appName": "Clio"
   },
   {

@@ -23,7 +23,7 @@
   },
   {
    "name": "Hellas",
-   "job": "A world of 200+ cities built from the real research data",
+   "job": "A world of 200+ cities built from the real <private> data",
    "area": "cities",
    "branch": "worktree-agent-a802da4078c305b1b"
   },
@@ -48,7 +48,7 @@
   {
    "name": "Kalshi team C",
    "job": "Hunting for a real Kalshi edge in weather and index markets",
-   "area": "research",
+   "area": "<private>",
    "branch": "worktree-agent-aa29a7ded798881ae"
   },
   {

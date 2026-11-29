@@ -71,7 +71,7 @@
    "bank": "2026-12-28",
    "to_you": 1600.0
   },
-  "note": "Typical pace from the research (not a promise). Evals can fail; the slow date is about twice the sessions. Bank dates assume about 4 business days after the request: check MFFU's payout page.",
+  "note": "Typical pace from the <private> (not a promise). Evals can fail; the slow date is about twice the sessions. Bank dates assume about 4 business days after the request: check MFFU's payout page.",
   "demo": true
  },
  "costs": {
@@ -129,7 +129,7 @@
     "when": "$0.20 per listing; Payhip and Gumroad cost $0 up front"
    }
   ],
-  "note": "Evals from research/props/roadmap.json paid_already ($197.80). No monthly subscription is on the money plan: every business account is a free plan. Add a line here if you start paying for one (name, $ a month)."
+  "note": "Evals from <private>/props/roadmap.json paid_already ($197.80). No monthly subscription is on the money plan: every business account is a free plan. Add a line here if you start paying for one (name, $ a month)."
  },
  "ready": [
   {
@@ -555,7 +555,7 @@
  ],
  "door_rules": [
   "Nothing here posts, emails, uploads or calls by itself: you press every button.",
-  "Every $ is an ESTIMATE range from research, not income; 'real' is only what the ledger recorded.",
+  "Every $ is an ESTIMATE range from <private>, not income; 'real' is only what the ledger recorded.",
   "No paid services: every account on this page is a free plan (Etsy's $0.20 listing fee is the one optional cost)."
  ],
  "v": 1,
@@ -658,7 +658,7 @@
    "id": "ai_training",
    "name": "AI training tasks",
    "rank": 3,
-   "what": "Rate and write answers for AI companies on the PC, in your own words (new, researched 2026-11-16).",
+   "what": "Rate and write answers for AI companies on the PC, in your own words (new, <private>ed 2026-11-16).",
    "built": [
     "Starter kit: where to apply, the assessment, the honest rules, the tax set-aside",
     "Ranked against 5 other ideas with sources"
@@ -723,7 +723,7 @@
    "id": "user_testing",
    "name": "Paid website tests",
    "rank": 5,
-   "what": "Test websites and apps while you think out loud, 20 minutes at a time (new, researched 2026-11-16).",
+   "what": "Test websites and apps while you think out loud, 20 minutes at a time (new, <private>ed 2026-11-16).",
    "built": [
     "Starter kit: sign-up, the practice test, the honest screener rule, payouts"
    ],
@@ -821,7 +821,7 @@
    "rank": 8,
    "what": "A site for one trade in one town, ranked, then rented to a local business.",
    "built": [
-    "Research and a 6-month plan only"
+    "<private> and a 6-month plan only"
    ],
    "first_dollar": [
     "A $12 domain (not free: your call)",
@@ -852,7 +852,7 @@
    "rank": 9,
    "what": "Prediction-market bot.",
    "built": [
-    "Bot, Kalshi City page, edge research"
+    "Bot, Kalshi City page, edge <private>"
    ],
    "first_dollar": [
     "Paused: no proven edge"
@@ -869,7 +869,7 @@
     0,
     0
    ],
-   "why": "Paused until research shows an edge. Nothing to do.",
+   "why": "Paused until <private> shows an edge. Nothing to do.",
    "doc": "docs/KALSHI_STOP_LIST.md",
    "paused": true,
    "next": "Nothing: paused.",
@@ -971,7 +971,7 @@
  "prop": {
   "label": "ESTIMATE",
   "span": "Jul-Oct 2026 replay (the check half)",
-  "source": "tools/money/payout_plan.py -> research/lab/payout_plan.json",
+  "source": "tools/money/payout_plan.py -> <private>/lab/payout_plan.json",
   "table": [
    {
     "accounts": 2,
@@ -1025,7 +1025,7 @@
    "The table was worked out at $134.40 an account (an older plan); the MFFU Rapid EOD 50K costs $165, about $31 more a buy.",
    "Every account copies the SAME Zlarior signal (daily correlation about 0.94): a bad week hits all of them at once, so more accounts multiply the good months AND the empty ones.",
    "Backtest of 2026 (where LIT works); on 2021-25 (no edge) the same plan makes about $0 a month. Nothing is promised.",
-   "ATLAS's $ is the stored research estimate (a different bot), added from month 3."
+   "ATLAS's $ is the stored <private> estimate (a different bot), added from month 3."
   ]
  },
  "edge": {
@@ -1051,7 +1051,7 @@
    "tpw40": 3.38,
    "usd_pf40_eval_sized": 2.27
   },
-  "source": "tools/edge_health.py -> research/lab/edge_health.json",
+  "source": "tools/edge_health.py -> <private>/lab/edge_health.json",
   "built": "2026-11-20T11:07:47+00:00"
  }
 }

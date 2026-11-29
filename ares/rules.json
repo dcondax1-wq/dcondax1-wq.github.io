@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "olympus-ares-rules",
- "source": "research/lit/mffu_rules.json (built 2026-10-18; re-check before the first live payout)",
+ "source": "<private>/lit/mffu_rules.json (built 2026-10-18; re-check before the first live payout)",
  "plans": {
   "50k": {
    "name": "Builder 50K",
