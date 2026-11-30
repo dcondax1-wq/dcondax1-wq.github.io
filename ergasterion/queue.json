@@ -4353,7 +4353,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1795981980,
+   "t": 1796051100,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -4374,6 +4374,62 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1796051111,
+    "s": "jarvis search index rebuilt"
+   },
+   {
+    "t": 1796050540,
+    "s": "bump versions for day-appqa"
+   },
+   {
+    "t": 1796049139,
+    "s": "Week ahead draws at once and redraws when the PC's clocks arrive (no late jump); the tour's callout never lea…"
+   },
+   {
+    "t": 1796047767,
+    "s": "day-appqa: LEAD_WIRES (version bumps, PC-side gaps found on the live site)"
+   },
+   {
+    "t": 1796047737,
+    "s": "Week ahead: the 7-day-clock warnings come from the PC's live clocks when they are in (the Sunday plan said 'W…"
+   },
+   {
+    "t": 1796047650,
+    "s": "Payout fan: the app's sans font for its headings (was Georgia serif), a wider label margin so '-$2,000' keeps…"
+   },
+   {
+    "t": 1796047609,
+    "s": "NQ home desktop: the header's 15 buttons wrap at = 900 px (the last, 'Go to', was hidden behind the fade)"
+   },
+   {
+    "t": 1796047545,
+    "s": "Insta card: a $0 day is FLAT (gold), not red; the note says no trade has closed yet and how many are still op…"
+   },
+   {
+    "t": 1796047495,
+    "s": "Plain words: strategy rooms say the practice lanes are 'not reported yet' from their due Monday (11-30) inste…"
+   },
+   {
+    "t": 1796047431,
+    "s": "Plain words: ROI says 'You hold 4 accounts' (no internal card ids); Brains say the PC needs the brains update…"
+   },
+   {
+    "t": 1796047385,
+    "s": "Week in Review: 'This week' / 'Last week' follow today's New York date (Mon 11-30 showed Nov 23-27 as 'This w…"
+   },
+   {
+    "t": 1796047293,
+    "s": "NQ phone QA 3: '= 0.5 ATR' no longer shows as '= 0.5' (cleaners keep = / = as the signs); strategy rooms say…"
+   },
+   {
+    "t": 1796046968,
+    "s": "NQ phone QA 2: Accounts shows each open trade (25K #2 from the post's trade rows) with live $ at the last pri…"
+   },
+   {
+    "t": 1796046386,
+    "s": "NQ phone QA: hero shows open trades' $ beside today's closed $; an account without PC numbers still shows its…"
+   },
    {
     "t": 1795981951,
     "s": "site data rebuilt for ship"
@@ -4417,62 +4473,6 @@
    {
     "t": 1795980902,
     "s": "Merge team-pnlcal (P&L calendar)"
-   },
-   {
-    "t": 1795980894,
-    "s": "Merge remote-tracking branch 'olympus/team-poslevels' into land-sun"
-   },
-   {
-    "t": 1795980894,
-    "s": "Merge remote-tracking branch 'olympus/team-biascard' into land-sun"
-   },
-   {
-    "t": 1795980894,
-    "s": "Merge remote-tracking branch 'olympus/team-biasfilter' into land-sun"
-   },
-   {
-    "t": 1795980894,
-    "s": "Merge team-sitesweep (label fixes)"
-   },
-   {
-    "t": 1795980883,
-    "s": "Merge remote-tracking branch 'olympus/team-atlasfresh' into land-sun"
-   },
-   {
-    "t": 1795980883,
-    "s": "Merge team-droughtcard (LIT regime meter)"
-   },
-   {
-    "t": 1795980871,
-    "s": "Merge remote-tracking branch 'olympus/team-weekahead' into land-sun"
-   },
-   {
-    "t": 1795980870,
-    "s": "Merge remote-tracking branch 'olympus/team-rollcheck-rt' into land-sun"
-   },
-   {
-    "t": 1795980870,
-    "s": "funded_life: 'building' below the payout buffer (red team #49 CLEAR; re-land of day-quick2's held engine chan…"
-   },
-   {
-    "t": 1795909406,
-    "s": "<private> hub data rebuilt for the final landing"
-   },
-   {
-    "t": 1795909398,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1795909392,
-    "s": "landing: hold engine/funded_life status label (day-quick2) for Monday - update_gate could not finish before t…"
-   },
-   {
-    "t": 1795909075,
-    "s": "landing: bump_versions after the final Sat merges"
-   },
-   {
-    "t": 1795909064,
-    "s": "Merge remote-tracking branch 'olympus/team-rapid50kit' into land-final"
    }
   ],
   "branches": [

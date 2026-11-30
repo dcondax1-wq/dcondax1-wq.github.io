@@ -1,13 +1,13 @@
 {
  "v": 1,
- "date": "2026-11-29",
+ "date": "2026-11-30",
  "number": 2,
- "built": "2026-11-29T19:53:17Z",
+ "built": "2026-11-30T15:05:45Z",
  "demo": false,
  "masthead": {
   "title": "The Olympus Herald",
   "motto": "Only what the files say",
-  "date_words": "Sunday, 29 November 2026"
+  "date_words": "Monday, 30 November 2026"
  },
  "label": "Some stories rest on sample data and say so.",
  "lead": {
@@ -149,9 +149,9 @@
    "standfirst": "Who is building what today, straight from the lead's roster.",
    "body": [
     "The roster the lead keeps lists 10 build agents at work on OLYMPUS, each on a branch of its own.",
-    "On the bench today: Hellas: A world of 200+ cities built from the real <private> data.",
-    "Next to it: Pinakes: A browser for every table of data OLYMPUS has.",
-    "And a third: Fixer: Fixing the broken tests and phone-layout bugs in old apps.",
+    "On the bench today: Theme finisher: One calm AGORA look in every app; a unique accent per app.",
+    "Next to it: Hellas: A world of 200+ cities built from the real <private> data.",
+    "And a third: Pinakes: A browser for every table of data OLYMPUS has.",
     "Between them they cover 9 areas: arena, cities, data, design, factory, jarvis, quality, <private>, trading.",
     "The roster was last updated at 2026-11-11T01:10:00Z."
    ],
@@ -161,6 +161,16 @@
      "src": "handoff/agents_now.json",
      "calc": "count of agents",
      "raw": 10
+    },
+    {
+     "t": "Theme finisher",
+     "src": "handoff/agents_now.json",
+     "quote": true
+    },
+    {
+     "t": "One calm AGORA look in every app; a unique accent per app",
+     "src": "handoff/agents_now.json",
+     "quote": true
     },
     {
      "t": "Hellas",
@@ -179,16 +189,6 @@
     },
     {
      "t": "A browser for every table of data OLYMPUS has",
-     "src": "handoff/agents_now.json",
-     "quote": true
-    },
-    {
-     "t": "Fixer",
-     "src": "handoff/agents_now.json",
-     "quote": true
-    },
-    {
-     "t": "Fixing the broken tests and phone-layout bugs in old apps",
      "src": "handoff/agents_now.json",
      "quote": true
     },
@@ -958,40 +958,40 @@
  },
  "quiz": [
   {
-   "id": "z3",
-   "topic": "size",
-   "q": "What do you decide first?",
-   "o": [
-    "The stop, then the size from it",
-    "The size, then fit a stop to it",
-    "The target, then skip the stop"
-   ],
-   "a": 0,
-   "why": "Stop first. The size is worked out from the stop distance and the dollars you may risk (1R)."
-  },
-  {
-   "id": "g1",
+   "id": "g2",
    "topic": "greed",
-   "q": "You are up on the day and a new setup appears. The plan allows",
+   "q": "You lost today and want it back right now. You",
    "o": [
-    "One trade a day, so no",
-    "As many as show up",
-    "A bigger one to finish strong"
+    "Stop for the day",
+    "Take a revenge trade",
+    "Double the size"
    ],
    "a": 0,
-   "why": "One trade a day. Quiet days and early finishes are normal: the plan wants 2 to 4 trades a week."
+   "why": "One trade a day and a loss is a loss of 1R, not an insult. Revenge trades are how evals end."
   },
   {
-   "id": "f3",
+   "id": "f4",
    "topic": "flat",
-   "q": "A trade is open at 15:50 and looks great. You",
+   "q": "A trade has not moved in 15 minutes. The plan says",
    "o": [
-    "Let it close at 15:55",
-    "Hold it overnight",
-    "Add to it"
+    "Cut it (the 15-minute cut)",
+    "Wait all day",
+    "Widen the stop"
    ],
    "a": 0,
-   "why": "Flat at 15:55, every day. Overnight is not part of the plan."
+   "why": "The 15-minute cut frees you from a trade that is not working."
+  },
+  {
+   "id": "z2",
+   "topic": "size",
+   "q": "The stop is tight today. The rules allow",
+   "o": [
+    "More micros, up to the risk cap",
+    "Fewer micros",
+    "Exactly the same number"
+   ],
+   "a": 0,
+   "why": "A small stop allows more micros, but never above the cap the account rules give you."
   }
  ],
  "interviews": [
@@ -1037,22 +1037,22 @@
    ]
   },
   {
-   "id": "builder:a1d36b03",
-   "name": "Ergasterion",
-   "title": "Build agent, factory",
+   "id": "builder:a43a2dae",
+   "name": "Jarvis home",
+   "title": "Build agent, jarvis",
    "src": "handoff/agents_now.json",
    "qa": [
     {
      "q": "What are you building?",
-     "a": "The agent factory: watch every worker and what it learned."
+     "a": "A clean, beautiful Jarvis first screen with a golden-hour courtyard."
     },
     {
      "q": "Where does your work live?",
-     "a": "On my own branch, worktree-agent-a1d36b031da943214. The lead merges it when it is ready."
+     "a": "On my own branch, worktree-agent-a43a2daec19cf8666. The lead merges it when it is ready."
     },
     {
      "q": "Which part of OLYMPUS is yours?",
-     "a": "The factory area."
+     "a": "The jarvis area."
     }
    ]
   }
