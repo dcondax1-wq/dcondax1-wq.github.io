@@ -1,13 +1,13 @@
 {
  "v": 1,
- "date": "2026-11-30",
+ "date": "2026-12-01",
  "number": 2,
- "built": "2026-11-30T15:05:45Z",
+ "built": "2026-12-01T02:24:19Z",
  "demo": false,
  "masthead": {
   "title": "The Olympus Herald",
   "motto": "Only what the files say",
-  "date_words": "Monday, 30 November 2026"
+  "date_words": "Tuesday, 1 December 2026"
  },
  "label": "Some stories rest on sample data and say so.",
  "lead": {
@@ -149,9 +149,9 @@
    "standfirst": "Who is building what today, straight from the lead's roster.",
    "body": [
     "The roster the lead keeps lists 10 build agents at work on OLYMPUS, each on a branch of its own.",
-    "On the bench today: Theme finisher: One calm AGORA look in every app; a unique accent per app.",
-    "Next to it: Hellas: A world of 200+ cities built from the real <private> data.",
-    "And a third: Pinakes: A browser for every table of data OLYMPUS has.",
+    "On the bench today: Kalshi team C: Hunting for a real Kalshi edge in weather and index markets.",
+    "Next to it: Theme finisher: One calm AGORA look in every app; a unique accent per app.",
+    "And a third: Hellas: A world of 200+ cities built from the real <private> data.",
     "Between them they cover 9 areas: arena, cities, data, design, factory, jarvis, quality, <private>, trading.",
     "The roster was last updated at 2026-11-11T01:10:00Z."
    ],
@@ -161,6 +161,16 @@
      "src": "handoff/agents_now.json",
      "calc": "count of agents",
      "raw": 10
+    },
+    {
+     "t": "Kalshi team C",
+     "src": "handoff/agents_now.json",
+     "quote": true
+    },
+    {
+     "t": "Hunting for a real Kalshi edge in weather and index markets",
+     "src": "handoff/agents_now.json",
+     "quote": true
     },
     {
      "t": "Theme finisher",
@@ -179,16 +189,6 @@
     },
     {
      "t": "A world of 200+ cities built from the real <private> data",
-     "src": "handoff/agents_now.json",
-     "quote": true
-    },
-    {
-     "t": "Pinakes",
-     "src": "handoff/agents_now.json",
-     "quote": true
-    },
-    {
-     "t": "A browser for every table of data OLYMPUS has",
      "src": "handoff/agents_now.json",
      "quote": true
     },
@@ -679,7 +679,7 @@
    "body": [
     "The build queue holds 67 tasks: 67 open and 0 done.",
     "First in line (P0): cities/ renders almost nothing after 30 s (only 160 characters of text, a few dots, no labels, no cards). It is the worst app. Find why (console, fet…",
-    "The <private> shelf now counts 306 write-ups.",
+    "The <private> shelf now counts 307 write-ups.",
     "The newest lesson on file, dated 2026-11-28, reads: For you: the grade only works on the months it was fitted on, so betting bigger on 'good' setups is betting bigger on noise; keep today's size.",
     "It was filed under \"rejected\" and comes from <private>/writeups/setup-grades-2026-11-28.md."
    ],
@@ -713,10 +713,10 @@
      "quote": true
     },
     {
-     "t": "306",
+     "t": "307",
      "src": "ergasterion/queue.json",
      "at": "writeups/count",
-     "raw": 306
+     "raw": 307
     },
     {
      "t": "2026-11-28",
@@ -921,12 +921,6 @@
   "src": "money/mercury.json",
   "items": [
    {
-    "title": "Free reset at MyFundedFutures",
-    "detail": "A free reset is worth about $22.95, an estimate: a reset only helps if an eval fails, so it is valued at a quarter of 50K at $91.80. Until 2026-11-30.",
-    "usd": 22.95,
-    "expires": "2026-11-30"
-   },
-   {
     "title": "20% off at NinjaTrader",
     "detail": "20% off, with code NTHOLIDAY. About $20.00 saved on about $100 for one purchase (estimate, edit ref_usd in the config), an estimate. It ends in 25 days (2026-12-05).",
     "usd": 20.0,
@@ -945,6 +939,10 @@
    {
     "title": "Rule change at Apex Trader Funding",
     "detail": "A firm you do not use now. Only matters if you switch. The page says: New rule: trailing drawdown now freezes at the starting balance plus $100."
+   },
+   {
+    "title": "Rule change at MyFundedFutures",
+    "detail": "It can change when and how much you can withdraw. The page says: Rule change: the consistency rule on payouts is now 40% instead of 50% for new Builder accounts."
    }
   ],
   "note": "Savings are estimates. Sample offers, not real ones."
@@ -958,40 +956,40 @@
  },
  "quiz": [
   {
-   "id": "g2",
-   "topic": "greed",
-   "q": "You lost today and want it back right now. You",
+   "id": "s1",
+   "topic": "stop",
+   "q": "Where does the stop go?",
    "o": [
-    "Stop for the day",
-    "Take a revenge trade",
-    "Double the size"
+    "1 tick beyond the sweep extreme, the protected high or low",
+    "A fixed 20 points from the entry",
+    "Wherever feels safe"
    ],
    "a": 0,
-   "why": "One trade a day and a loss is a loss of 1R, not an insult. Revenge trades are how evals end."
+   "why": "The stop sits at the protected low or high, one tick beyond the sweep extreme. Never a random or fixed distance."
   },
   {
-   "id": "f4",
-   "topic": "flat",
-   "q": "A trade has not moved in 15 minutes. The plan says",
-   "o": [
-    "Cut it (the 15-minute cut)",
-    "Wait all day",
-    "Widen the stop"
-   ],
-   "a": 0,
-   "why": "The 15-minute cut frees you from a trade that is not working."
-  },
-  {
-   "id": "z2",
+   "id": "z3",
    "topic": "size",
-   "q": "The stop is tight today. The rules allow",
+   "q": "What do you decide first?",
    "o": [
-    "More micros, up to the risk cap",
-    "Fewer micros",
-    "Exactly the same number"
+    "The stop, then the size from it",
+    "The size, then fit a stop to it",
+    "The target, then skip the stop"
    ],
    "a": 0,
-   "why": "A small stop allows more micros, but never above the cap the account rules give you."
+   "why": "Stop first. The size is worked out from the stop distance and the dollars you may risk (1R)."
+  },
+  {
+   "id": "g1",
+   "topic": "greed",
+   "q": "You are up on the day and a new setup appears. The plan allows",
+   "o": [
+    "One trade a day, so no",
+    "As many as show up",
+    "A bigger one to finish strong"
+   ],
+   "a": 0,
+   "why": "One trade a day. Quiet days and early finishes are normal: the plan wants 2 to 4 trades a week."
   }
  ],
  "interviews": [
@@ -1028,7 +1026,7 @@
     },
     {
      "q": "Which one comes first?",
-     "a": "Free reset at MyFundedFutures, ending 2026-11-30."
+     "a": "20% off at NinjaTrader, ending 2026-12-05."
     },
     {
      "q": "Can you buy it for me?",
@@ -1037,22 +1035,22 @@
    ]
   },
   {
-   "id": "builder:a43a2dae",
-   "name": "Jarvis home",
-   "title": "Build agent, jarvis",
+   "id": "builder:a9fa9fcc",
+   "name": "Colosseum",
+   "title": "Build agent, arena",
    "src": "handoff/agents_now.json",
    "qa": [
     {
      "q": "What are you building?",
-     "a": "A clean, beautiful Jarvis first screen with a golden-hour courtyard."
+     "a": "A 3D arena where two strategies duel on real numbers."
     },
     {
      "q": "Where does your work live?",
-     "a": "On my own branch, worktree-agent-a43a2daec19cf8666. The lead merges it when it is ready."
+     "a": "On my own branch, worktree-agent-a9fa9fcc5a553e79b. The lead merges it when it is ready."
     },
     {
      "q": "Which part of OLYMPUS is yours?",
-     "a": "The jarvis area."
+     "a": "The arena area."
     }
    ]
   }

@@ -14,7 +14,7 @@
  ],
  "counts": {
   "app": 80,
-  "writeup": 323,
+  "writeup": 324,
   "run": 633,
   "rejected": 121,
   "event": 42,
@@ -24,7 +24,7 @@
   "term": 46,
   "rule": 11
  },
- "sha": "784ff82eb95c",
+ "sha": "74189cb1bcee",
  "docs": [
   [
    0,
@@ -2697,6 +2697,14 @@
    "archive",
    "#find=edge2-2026-11-21",
    "<private>/writeups/edge2-2026-11-21.md"
+  ],
+  [
+   1,
+   "EMPIRE breakout result (2026-11-30, <private> only, paper)",
+   "Verdict: NO. No variant makes money in all three spans. Pre-registered pick (best Jan-Jun 2026 with PF >= 1.2) = V3, which had 5 trades in Jan-Jun and lost in both check spans. Holm p over 5: 0.31…",
+   "archive",
+   "#find=empire-breakout-2026-11-30",
+   "<private>/writeups/empire-breakout-2026-11-30.md"
   ],
   [
    1,

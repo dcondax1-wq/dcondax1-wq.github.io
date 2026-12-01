@@ -1,18 +1,17 @@
 {
  "v": 1,
  "name": "Ergasterion lessons",
- "asof": "2026-11-28",
- "say": "This week we wrote down 41 lessons. The strongest (3 files agree): LIT GREEN (last 40 sessions PF 4.62 vs backtest 3.91) but no edge in 2021-25 (PF 1.01). What changed our mind: The coverage map's -$7.0k at 05:00-06:00 / -$6.8k at 06:30 is mostly ATLAS EMA in 2021-24 (the pick found it: -$11.2k), and it does not hold in Jul-Oct 2026.",
+ "asof": "2026-11-30",
+ "say": "This week we wrote down 25 lessons. The strongest (2 files agree): Tested and rejected: 2026-11-30 ATLAS MACD member breakeven / profit lock (<private>/atlas/macd-be-2026-11-30/, pre-registered DESIGN.md 1d752f559; owner's Nov 30 MACD short ran +6.2R then hit the ful… What changed our mind: The coverage map's -$7.0k at 05:00-06:00 / -$6.8k at 06:30 is mostly ATLAS EMA in 2021-24 (the pick found it: -$11.2k), and it does not hold in Jul-Oct 2026.",
  "week": [
   {
-   "text": "LIT GREEN (last 40 sessions PF 4.62 vs backtest 3.91) but no edge in 2021-25 (PF 1.01).",
+   "text": "Tested and rejected: 2026-11-30 ATLAS MACD member breakeven / profit lock (<private>/atlas/macd-be-2026-11-30/, pre-registered DESIGN.md 1d752f559; owner's Nov 30 MACD short ran +6.2R then hit the full stop): ma…",
    "cat": "NQ strategy",
-   "d": "2026-11-23",
-   "strength": 3,
+   "d": "2026-11-30",
+   "strength": 2,
    "sources": [
-    "<private>/writeups/four-pillars-2026-11-23.md",
-    "<private>/writeups/edge-health-2026-11-17.md",
-    "<private>/writeups/atlas-chatgpt-breakouts.md"
+    "docs/TESTED_AND_REJECTED.md",
+    "<private>/writeups/2026-11-04_second_strategies_night.md"
    ]
   },
   {
@@ -26,23 +25,48 @@
    ]
   },
   {
-   "text": "Tested and rejected: BLITZ more tests (2026-11-27 night, blitz-more-2026-11-27.md, <private>/blitzmore/, pre-registered DESIGN.md): 12 single changes (max 3 a day, 2-loss pause, no entry after 14:30, morning onl…",
-   "cat": "NQ strategy",
-   "d": "2026-11-27",
-   "strength": 2,
+   "text": "Tested and rejected: News second move / fade-failed-first-move / FOMC drift (2026-11-30, <private>/empire/news/WRITEUP.md, pre-registered): E1 CPI/NFP pullback continuation PF 0.32 / 0.12 / 0.00 (2021-25 / H1 /…",
+   "cat": "process",
+   "d": "2026-11-30",
+   "strength": 1,
    "sources": [
-    "docs/TESTED_AND_REJECTED.md",
-    "<private>/writeups/2026-11-04_second_strategies_night.md"
+    "docs/TESTED_AND_REJECTED.md"
    ]
   },
   {
-   "text": "Tested and rejected: BLITZ v2 rebuild (2026-11-26, blitz-v2-2026-11-26.md, <private>/blitzv2/, pre-registered after an anatomy on 2021-24 + Jan-Jun 2026): 8 structural versions (noise-area band/VWAP exit, no tim…",
+   "text": "Tested and rejected: Factory batch multimarket-2026-11-30: vwap_reclaim_am (2026-11-30, <private>/factory/vwap_reclaim_am/CARD.md, pre-registered 4 variants, picked on Jan-Jun): After NQ spends several 5m closes…",
    "cat": "NQ strategy",
-   "d": "2026-11-26",
-   "strength": 2,
+   "d": "2026-11-30",
+   "strength": 1,
    "sources": [
-    "docs/TESTED_AND_REJECTED.md",
-    "<private>/writeups/2026-11-04_second_strategies_night.md"
+    "docs/TESTED_AND_REJECTED.md"
+   ]
+  },
+  {
+   "text": "Tested and rejected: 2026-11-30 stop-hunt candidates re-check (<private>/candidates-2026-11-30/RESULT.md, <private> only): sh_asia / sh_trend re-run identical (558/558, 467/467), look-ahead 23/23 + 26/26, live re…",
+   "cat": "NQ strategy",
+   "d": "2026-11-30",
+   "strength": 1,
+   "sources": [
+    "docs/TESTED_AND_REJECTED.md"
+   ]
+  },
+  {
+   "text": "Tested and rejected: 2026-11-30 EMPIRE wild-swing breakout for LIT's starved high-ATR weeks (<private>/empire/breakout/, branch empire-breakout, pre-registered DESIGN.md e726a2a0): 5 variants gated on 5m ATR = 1…",
+   "cat": "NQ strategy",
+   "d": "2026-11-30",
+   "strength": 1,
+   "sources": [
+    "docs/TESTED_AND_REJECTED.md"
+   ]
+  },
+  {
+   "text": "Tested and rejected: 2026-11-30 ATLAS members on ES (MES) as an extra stream (<private>/multimarket-2026-11-30/, pre-registered DESIGN.md 6b15253ba, ES 5m exists 2025-04-14 - 2026-11-26 only): EMA / MD / SR, k =…",
+   "cat": "NQ strategy",
+   "d": "2026-11-30",
+   "strength": 1,
+   "sources": [
+    "docs/TESTED_AND_REJECTED.md"
    ]
   },
   {
@@ -52,33 +76,6 @@
    "strength": 1,
    "sources": [
     "<private>/writeups/setup-grades-2026-11-28.md"
-   ]
-  },
-  {
-   "text": "Widening LIT's stop cap would have lost more: in the slow weeks Oct 15-Nov 26 live LIT made -$858, the wider caps -$1,637 to -$1,938, and the best Jan-Jun gain was +$191 (noise) against $34,261.",
-   "cat": "NQ strategy",
-   "d": "2026-11-27",
-   "strength": 1,
-   "sources": [
-    "<private>/writeups/lit-drought-2026-11-27.md"
-   ]
-  },
-  {
-   "text": "Tested and rejected: LIT wide-stop setups on MES (2026-11-27 night, lit-mes-2026-11-27.md, <private>/lit/mes-2026-11-27/, pre-registered DESIGN.md): NQ setups with a stop of 80-150 pts (0 MNQ) taken on MES at th…",
-   "cat": "NQ strategy",
-   "d": "2026-11-27",
-   "strength": 1,
-   "sources": [
-    "docs/TESTED_AND_REJECTED.md"
-   ]
-  },
-  {
-   "text": "Taking LIT's too-wide setups on MES instead of skipping them loses money: those setups net -$447 (Jan-Jun) and -$810 (Jul-Nov), and in the slow weeks the idea made -$1,344 vs -$858 live.",
-   "cat": "NQ strategy",
-   "d": "2026-11-27",
-   "strength": 1,
-   "sources": [
-    "<private>/writeups/lit-mes-2026-11-27.md"
    ]
   }
  ],
@@ -95,6 +92,16 @@
    ]
   },
   {
+   "text": "Tested and rejected: 2026-11-30 ATLAS MACD member breakeven / profit lock (<private>/atlas/macd-be-2026-11-30/, pre-registered DESIGN.md 1d752f559; owner's Nov 30 MACD short ran +6.2R then hit the full stop): ma…",
+   "cat": "NQ strategy",
+   "d": "2026-11-30",
+   "strength": 2,
+   "sources": [
+    "docs/TESTED_AND_REJECTED.md",
+    "<private>/writeups/2026-11-04_second_strategies_night.md"
+   ]
+  },
+  {
    "text": "For you: the funded ATLAS 25K can pay in December (median Dec 29 in a Jan-Jun-like market); the 3 evals must pass first, so their first payout is late Jan to mid-Mar, and in a 2021-25-like market every mix loses.",
    "cat": "NQ strategy",
    "d": "2026-11-28",
@@ -102,26 +109,6 @@
    "sources": [
     "<private>/writeups/allstrats-2026-11-28.md",
     "<private>/writeups/eval-game.md"
-   ]
-  },
-  {
-   "text": "Tested and rejected: BLITZ more tests (2026-11-27 night, blitz-more-2026-11-27.md, <private>/blitzmore/, pre-registered DESIGN.md): 12 single changes (max 3 a day, 2-loss pause, no entry after 14:30, morning onl…",
-   "cat": "NQ strategy",
-   "d": "2026-11-27",
-   "strength": 2,
-   "sources": [
-    "docs/TESTED_AND_REJECTED.md",
-    "<private>/writeups/2026-11-04_second_strategies_night.md"
-   ]
-  },
-  {
-   "text": "Tested and rejected: BLITZ v2 rebuild (2026-11-26, blitz-v2-2026-11-26.md, <private>/blitzv2/, pre-registered after an anatomy on 2021-24 + Jan-Jun 2026): 8 structural versions (noise-area band/VWAP exit, no tim…",
-   "cat": "NQ strategy",
-   "d": "2026-11-26",
-   "strength": 2,
-   "sources": [
-    "docs/TESTED_AND_REJECTED.md",
-    "<private>/writeups/2026-11-04_second_strategies_night.md"
    ]
   },
   {
@@ -155,12 +142,23 @@
    ]
   },
   {
-   "text": "For you: the grade only works on the months it was fitted on, so betting bigger on 'good' setups is betting bigger on noise; keep today's size.",
+   "text": "(b) taking those at 1 micro with the exit limit at the room passes in 28 / 20 sessions vs 31 / 25, first payout 45 / 44 vs 48 / 50 sessions from buying, $2,317 / $1,038 vs $2,312 / $972 a month; costs 60-session fails 1…",
    "cat": "NQ strategy",
-   "d": "2026-11-28",
-   "strength": 1,
+   "d": "2026-11-18",
+   "strength": 2,
    "sources": [
-    "<private>/writeups/setup-grades-2026-11-28.md"
+    "<private>/writeups/rapid25-lit-lane-2026-11-18.md",
+    "<private>/writeups/builder25k-eval-sizing-2026-11-17.md"
+   ]
+  },
+  {
+   "text": "In 2021-25 they halve the failed Builder evals (55% - 28% within 60 sessions) and cut fees ($212 - $166 per 6 months), but the payouts fall by the same amount: the Builder still makes -$7 instead of -$9 a m…",
+   "cat": "NQ strategy",
+   "d": "2026-11-17",
+   "strength": 2,
+   "sources": [
+    "<private>/writeups/drift-switch-2026-11-17.md",
+    "<private>/writeups/eval-game.md"
    ]
   }
  ],
@@ -209,10 +207,10 @@
   }
  ],
  "counts": {
-  "NQ strategy": 42,
+  "NQ strategy": 44,
   "Kalshi": 0,
   "money": 1,
-  "process": 17,
+  "process": 15,
   "app": 0
  },
  "note": "Every lesson is a sentence lifted from a file in the repo; strength = how many independent files agree. <private> notes, never a trade signal."
