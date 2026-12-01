@@ -4361,7 +4361,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1796125560,
+   "t": 1796125860,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -4382,6 +4382,10 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1796125833,
+    "s": "Insta card: no week $ next to NinjaTrader's day (the bot's week misses hand closes)"
+   },
    {
     "t": 1796125438,
     "s": "Insta card: today = NinjaTrader's own realized $ per account when its row is fresh (hand closes the bot did n…"
@@ -4477,10 +4481,6 @@
    {
     "t": 1796091004,
     "s": "Merge remote-tracking branch 'olympus/<private>-candidates' into land-cand"
-   },
-   {
-    "t": 1796090978,
-    "s": "<private>: stop-hunt candidates re-check (sh_asia WATCH, sh_trend NO, v2 shadow NO)"
    }
   ],
   "branches": []
