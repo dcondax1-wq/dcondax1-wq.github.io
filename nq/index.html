@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="../olympus/olympus.css?v=o7">
 <link rel="stylesheet" href="../olympus/agora.css?v=a11">
 <script src="../olympus/themes.js?v=o11"></script>
-<script defer src="../pc_feed.js?v=n11"></script><script defer src="nqfeed.js?v=2"></script><script defer src="sharebtn.js?v=2"></script><!-- day-sharecard: "📸 Make Insta card" on green days --><script defer src="../business/payoutcoach.js?v=4"></script><!-- night-feedsB: the PC's status post reader and the payout coach, before the kit (a missing file never trips its "could not load") -->
+<script defer src="../pc_feed.js?v=n11"></script><script defer src="nqfeed.js?v=2"></script><script defer src="sharebtn.js?v=3"></script><!-- day-sharecard: "📸 Make Insta card" on green days --><script defer src="../business/payoutcoach.js?v=4"></script><!-- night-feedsB: the PC's status post reader and the payout coach, before the kit (a missing file never trips its "could not load") -->
 <script src="../olympus/olympus.js?v=o30" data-app="nq"></script>
 <script src="../olympus/intro-app.js?v=i14" defer></script>
 <script src="../olympus/a11y.js" defer></script>
@@ -40,7 +40,7 @@
 <link rel="stylesheet" href="nq.css?v=a12">
 <link rel="stylesheet" href="../nqdeep.css?v=2" media="print" onload="this.media='all'"><!-- perf: the deep views (.nqd-*) are far below the first screen: not render-blocking -->
 <link rel="stylesheet" href="nqdesk.css?v=14">
-<link rel="stylesheet" href="nqhero.css?v=13">
+<link rel="stylesheet" href="nqhero.css?v=14">
 <link rel="stylesheet" href="plan.css?v=4" media="print" onload="this.media='all'"><link rel="stylesheet" href="december.css?v=1" media="print" onload="this.media='all'"><link rel="stylesheet" href="ports.css?v=1" media="print" onload="this.media='all'"><link rel="stylesheet" href="story.css?v=3" media="print" onload="this.media='all'">
 <link rel="stylesheet" href="nqgoals.css?v=12" media="print" onload="this.media='all'">
 <link rel="stylesheet" href="nqtheme.css?v=11">
@@ -67,7 +67,7 @@
         <div class="hx-clock"><b data-hx="phase"></b><span class="hx-who" data-hx="who"></span><span class="hx-next" data-hx="next"></span></div>
       </div>
       <p class="hx-story" data-hx="story" hidden></p>
-      <div class="hx-tools" role="group" aria-label="Hear the brief, or switch to the high-contrast outdoor look"><button type="button" class="btn hx-tool" id="hxBrief" aria-pressed="false" aria-controls="hxBriefText"><i class="hx-ti" aria-hidden="true"></i><span class="hx-tl">Brief me</span></button><button type="button" class="btn hx-tool" id="hxSun" aria-pressed="false"><i class="hx-ti sun" aria-hidden="true"></i><span class="hx-tl">Sunlight</span></button></div>
+      <div class="hx-tools" role="group" aria-label="Share today's P&L, hear the brief, or switch to the high-contrast outdoor look"><a class="btn hx-tool hx-share" id="shareDoor" href="share.html" aria-label="Share today's P&L: make the Instagram card"><span class="hx-cam" aria-hidden="true">📸</span><span class="hx-tl">Share today's P&amp;L</span></a><!-- day-cardfx 12-01 (owner: "a button on the main screen"): always here, static (no layout shift); sharebtn.js lights it on a green day --><button type="button" class="btn hx-tool" id="hxBrief" aria-pressed="false" aria-controls="hxBriefText"><i class="hx-ti" aria-hidden="true"></i><span class="hx-tl">Brief me</span></button><button type="button" class="btn hx-tool" id="hxSun" aria-pressed="false"><i class="hx-ti sun" aria-hidden="true"></i><span class="hx-tl">Sunlight</span></button></div>
       <p class="hx-brief" id="hxBriefText" hidden></p>
       <div class="hx-honestw" data-hx="honestw" hidden><p class="hx-honest" data-hx="honest"></p><button type="button" class="btn hx-how" data-howto aria-haspopup="dialog" aria-expanded="false">How to get the PC reporting again</button></div>
       <div class="hx-bots" data-hx="bots" role="group" aria-label="What LIT and ATLAS are doing now"></div>

@@ -6,13 +6,13 @@ import * as K7 from './clock7.js?v=4';
 import * as A from './acctcore.js?v=4';
 import * as B from './nqbars.js?v=b2';
 import * as L from './livecore.js?v=3';
-import { cardModel, draw, textOf, SIZES } from './sharecard.js?v=2';
+import { cardModel, draw, textOf, SIZES } from './sharecard.js?v=3';
 
 const $ = (id) => document.getElementById(id);
 const Q = new URLSearchParams(location.search);
 const AT = (() => { const v = Q.get('at'); const t = v ? Date.parse(v) : NaN; return Number.isFinite(t) ? t / 1000 : null; })();
 const nowS = () => (AT || Date.now() / 1000);
-const S = { src: null, M: null, opts: { size: 'post', style: 'neon', hideBalances: false, hideUsd: false }, ready: false, blob: null, why: '' };
+const S = { src: null, M: null, opts: { size: 'post', style: 'prime', hideBalances: false, hideUsd: false }, ready: false, blob: null, why: '' };
 
 async function getJSON(url, ms) {
   const ac = typeof AbortController === 'function' ? new AbortController() : null, tm = ac ? setTimeout(() => ac.abort(), ms || 8000) : 0;

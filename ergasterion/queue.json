@@ -4361,7 +4361,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1796125860,
+   "t": 1796129820,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -4382,6 +4382,14 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1796129583,
+    "s": "bump versions for day-cardfx"
+   },
+   {
+    "t": 1796129524,
+    "s": "Insta card: new PRIME style (default) + '📸 Share today's P&L' button on the NQ home hero"
+   },
    {
     "t": 1796125833,
     "s": "Insta card: no week $ next to NinjaTrader's day (the bot's week misses hand closes)"
@@ -4473,14 +4481,6 @@
    {
     "t": 1796091387,
     "s": "NQ site vs the PC's fast post: Rapid / 25K #2 numbers, trading-day wording, journal dedupe, chart closed rows…"
-   },
-   {
-    "t": 1796091119,
-    "s": "Hand close on Zlarior's LIT copies on the extra accounts (25K #2, Rapid EOD, any extra): booked, open_t freed"
-   },
-   {
-    "t": 1796091004,
-    "s": "Merge remote-tracking branch 'olympus/<private>-candidates' into land-cand"
    }
   ],
   "branches": []
