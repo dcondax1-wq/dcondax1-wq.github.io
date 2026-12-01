@@ -4361,7 +4361,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1796099460,
+   "t": 1796124360,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -4382,6 +4382,14 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1796124205,
+    "s": "NQ pages: NinjaTrader rows count as fresh by the block's time when the PC's size trim dropped the per-row age…"
+   },
+   {
+    "t": 1796099548,
+    "s": "STATE: 11-30 night landing"
+   },
    {
     "t": 1796098972,
     "s": "landing night 11-30: version bumps vs pc (bump_versions --apply --base olympus/pc)"
@@ -4473,14 +4481,6 @@
    {
     "t": 1796090664,
     "s": "NinjaTrader truth on the phone: PC core post 'nt' block + NQ home / accounts / live show it next to the bot's…"
-   },
-   {
-    "t": 1796090360,
-    "s": "day-pcdisk: nightly order-flow tick/depth retention (NQ-only compaction, depth + age caps, low-disk emergency…"
-   },
-   {
-    "t": 1796089976,
-    "s": "<private>: multimarket (ATLAS on ES) + factory batch of 8 specs, all NO"
    }
   ],
   "branches": []
