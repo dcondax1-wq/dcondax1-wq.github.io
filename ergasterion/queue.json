@@ -353,6 +353,7 @@
   }
  ],
  "rejected_ref": [
+  "2026-11-30 night edge hunt (<private>/night-2026-11-30/, 12 agents, pre-registered, skeptic-verified): ALL NO. Order flow as a LIT/ATLAS filter (12 filters, real ticks Sep 27-Nov 26 only: LI…",
   "2026-11-30 ATLAS members on ES (MES) as an extra stream (<private>/multimarket-2026-11-30/, pre-registered DESIGN.md 6b15253ba, ES 5m exists 2025-04-14 - 2026-11-26 only): EMA / MD / SR, k =…",
   "Factory batch multimarket-2026-11-30: vwap_reclaim_am (2026-11-30, <private>/factory/vwap_reclaim_am/CARD.md, pre-registered 4 variants, picked on Jan-Jun): After NQ spends several 5m closes…",
   "Factory batch multimarket-2026-11-30: value_area_reentry (2026-11-30, <private>/factory/value_area_reentry/CARD.md, pre-registered 4 variants, picked on Jan-Jun): When NQ opens the RTH sessi…",
@@ -365,8 +366,7 @@
   "2026-11-30 stop-hunt candidates re-check (<private>/candidates-2026-11-30/RESULT.md, <private> only): sh_asia / sh_trend re-run identical (558/558, 467/467), look-ahead 23/23 + 26/26, live re…",
   "2026-11-30 ATLAS MACD member breakeven / profit lock (<private>/atlas/macd-be-2026-11-30/, pre-registered DESIGN.md 1d752f559; owner's Nov 30 MACD short ran +6.2R then hit the full stop): ma…",
   "2026-11-30 EMPIRE wild-swing breakout for LIT's starved high-ATR weeks (<private>/empire/breakout/, branch empire-breakout, pre-registered DESIGN.md e726a2a0): 5 variants gated on 5m ATR = 1…",
-  "News second move / fade-failed-first-move / FOMC drift (2026-11-30, <private>/empire/news/WRITEUP.md, pre-registered): E1 CPI/NFP pullback continuation PF 0.32 / 0.12 / 0.00 (2021-25 / H1 /…",
-  "Exit realism / touch-not-fill (2026-11-26, exitreal-2026-11-26.md, <private>/exitreal/, pre-registered): of 298 stored target exits (LIT 75, ATLAS 223) 0 were touch-only (all but 6 traded 3+…"
+  "News second move / fade-failed-first-move / FOMC drift (2026-11-30, <private>/empire/news/WRITEUP.md, pre-registered): E1 CPI/NFP pullback continuation PF 0.32 / 0.12 / 0.00 (2021-25 / H1 /…"
  ],
  "learnings": [
   {
@@ -926,6 +926,21 @@
    ]
   },
   {
+   "text": "Tested and rejected: 2026-11-30 night edge hunt (<private>/night-2026-11-30/, 12 agents, pre-registered, skeptic-verified): ALL NO. Order flow as a LIT/ATLAS filter (12 filters, real ticks Sep 27-Nov 26 only: LI…",
+   "cat": "NQ strategy",
+   "who": "atlas",
+   "d": "2026-11-30",
+   "kind": "rejected",
+   "strength": 1,
+   "merged": 1,
+   "sources": [
+    {
+     "src": "docs/TESTED_AND_REJECTED.md",
+     "d": "2026-11-30"
+    }
+   ]
+  },
+  {
    "text": "Tested and rejected: 2026-11-30 EMPIRE wild-swing breakout for LIT's starved high-ATR weeks (<private>/empire/breakout/, branch empire-breakout, pre-registered DESIGN.md e726a2a0): 5 variants gated on 5m ATR = 1…",
    "cat": "NQ strategy",
    "who": "dev",
@@ -1105,21 +1120,6 @@
    "sources": [
     {
      "src": "<private>/writeups/day-type-2026-11-26.md",
-     "d": "2026-11-26"
-    }
-   ]
-  },
-  {
-   "text": "Tested and rejected: Exit realism / touch-not-fill (2026-11-26, exitreal-2026-11-26.md, <private>/exitreal/, pre-registered): of 298 stored target exits (LIT 75, ATLAS 223) 0 were touch-only (all but 6 traded 3+…",
-   "cat": "NQ strategy",
-   "who": "atlas",
-   "d": "2026-11-26",
-   "kind": "rejected",
-   "strength": 1,
-   "merged": 1,
-   "sources": [
-    {
-     "src": "docs/TESTED_AND_REJECTED.md",
      "d": "2026-11-26"
     }
    ]
@@ -4361,7 +4361,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1796091840,
+   "t": 1796099460,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -4383,6 +4383,70 @@
   "available": true,
   "commits": [
    {
+    "t": 1796098972,
+    "s": "landing night 11-30: version bumps vs pc (bump_versions --apply --base olympus/pc)"
+   },
+   {
+    "t": 1796098807,
+    "s": "Merge remote-tracking branch 'olympus/<private>-night' into land-night"
+   },
+   {
+    "t": 1796098790,
+    "s": "landing night 11-30: bump versions"
+   },
+   {
+    "t": 1796097421,
+    "s": "Merge remote-tracking branch 'olympus/day-notify-fix-rt' into land-night"
+   },
+   {
+    "t": 1796097323,
+    "s": "red team #55: the topic gate drops a 'prefix:' only when it is a problem sentence (PROBLEM_RX / a topic phras…"
+   },
+   {
+    "t": 1796097115,
+    "s": "<private>: night edge hunt 2026-11-30 (12 agents, all NO after skeptics)"
+   },
+   {
+    "t": 1796095824,
+    "s": "bump versions for day-nttruth"
+   },
+   {
+    "t": 1796095798,
+    "s": "Merge remote-tracking branch 'olympus/day-nttruth' into land-night"
+   },
+   {
+    "t": 1796094131,
+    "s": "day-notify-fix: every phone message audited and fixed (one sentence, no jargon, no duplicates)"
+   },
+   {
+    "t": 1796092171,
+    "s": "tick retention: keep a full year of NQ ticks; deletions only under 2.5 GB free (owner: POSEIDON's year)"
+   },
+   {
+    "t": 1796092138,
+    "s": "Merge remote-tracking branch 'olympus/day-acctb-anchor-rt' into land-night"
+   },
+   {
+    "t": 1796092137,
+    "s": "Merge remote-tracking branch 'olympus/day-handclose-extras' into land-night"
+   },
+   {
+    "t": 1796092137,
+    "s": "Merge remote-tracking branch 'olympus/day-pcdisk' into land-night"
+   },
+   {
+    "t": 1796092103,
+    "s": "red team (acctb-anchor): a zero-based funded day-close cash (MFFU shows profit as the balance) anchors as sta…"
+   },
+   {
+    "t": 1796092047,
+    "s": "jarvis search index rebuilt"
+   },
+   {
+    "t": 1796091498,
+    "s": "ATLAS funded (and Rapid / combo25 / lit25 / funded extras) follow NinjaTrader's real cash at each day close"
+   },
+   {
     "t": 1796091485,
     "s": "bump versions for day-appqa2"
    },
@@ -4395,6 +4459,10 @@
     "s": "NQ site vs the PC's fast post: Rapid / 25K #2 numbers, trading-day wording, journal dedupe, chart closed rows…"
    },
    {
+    "t": 1796091119,
+    "s": "Hand close on Zlarior's LIT copies on the extra accounts (25K #2, Rapid EOD, any extra): booked, open_t freed"
+   },
+   {
     "t": 1796091004,
     "s": "Merge remote-tracking branch 'olympus/<private>-candidates' into land-cand"
    },
@@ -4403,92 +4471,18 @@
     "s": "<private>: stop-hunt candidates re-check (sh_asia WATCH, sh_trend NO, v2 shadow NO)"
    },
    {
+    "t": 1796090664,
+    "s": "NinjaTrader truth on the phone: PC core post 'nt' block + NQ home / accounts / live show it next to the bot's…"
+   },
+   {
+    "t": 1796090360,
+    "s": "day-pcdisk: nightly order-flow tick/depth retention (NQ-only compaction, depth + age caps, low-disk emergency…"
+   },
+   {
     "t": 1796089976,
     "s": "<private>: multimarket (ATLAS on ES) + factory batch of 8 specs, all NO"
-   },
-   {
-    "t": 1796089927,
-    "s": "factory: 8 pre-registered specs (<private> only)"
-   },
-   {
-    "t": 1796089775,
-    "s": "<private>: multimarket DESIGN (pre-registered)"
-   },
-   {
-    "t": 1796077822,
-    "s": "<private>: ATLAS MACD breakeven / lock - 0 of 6 pass, keep MACD without BE"
-   },
-   {
-    "t": 1796077667,
-    "s": "<private>: pre-register ATLAS MACD breakeven / lock test (DESIGN.md, before any run)"
-   },
-   {
-    "t": 1796068387,
-    "s": "Merge remote-tracking branch 'olympus/empire-sizing' into land-res"
-   },
-   {
-    "t": 1796068387,
-    "s": "Merge remote-tracking branch 'olympus/empire-fills' into land-res"
-   },
-   {
-    "t": 1796068387,
-    "s": "Merge remote-tracking branch 'olympus/empire-news' into land-res"
-   },
-   {
-    "t": 1796068380,
-    "s": "Merge remote-tracking branch 'olympus/empire-breakout' into land-res"
-   },
-   {
-    "t": 1796068380,
-    "s": "Merge remote-tracking branch 'olympus/empire-factory' into land-res"
-   },
-   {
-    "t": 1796057856,
-    "s": "STATE: 11-30 midday landing"
-   },
-   {
-    "t": 1796056796,
-    "s": "of_lane flatten file saved through fsutil.replace; of_conflog is import-isolated (selfheal allow list)"
-   },
-   {
-    "t": 1796055673,
-    "s": "landing 11-30: bump versions after fastpost"
-   },
-   {
-    "t": 1796055631,
-    "s": "Merge remote-tracking branch 'olympus/day-fastpost' into land-1130"
-   },
-   {
-    "t": 1796055485,
-    "s": "day-fastpost: trade changes reach the phone within ~1 min (event posts + RTH cadence)"
-   },
-   {
-    "t": 1796055332,
-    "s": "landing 11-30: bump versions"
-   },
-   {
-    "t": 1796055297,
-    "s": "Merge remote-tracking branch 'olympus/day-oflane-kill' into land-1130"
-   },
-   {
-    "t": 1796055297,
-    "s": "Merge remote-tracking branch 'olympus/day-onesentence' into land-1130"
-   },
-   {
-    "t": 1796055277,
-    "s": "day-onesentence: every phone notification is ONE sentence (= 110 chars), hand close = the ✋ sentence"
-   },
-   {
-    "t": 1796053982,
-    "s": "Merge remote-tracking branch 'olympus/day-handclose' into day-onesentence"
    }
   ],
-  "branches": [
-   {
-    "name": "claude/clever-heisenberg-51zwcr",
-    "t": 1795187858,
-    "s": "Land the ntfy fix (day-nqdash3 a76ce7ab: ext_hash ignores clocks + paper accruals, ext every 3rd ru…"
-   }
-  ]
+  "branches": []
  }
 }
