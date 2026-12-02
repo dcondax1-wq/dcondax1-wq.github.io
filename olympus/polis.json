@@ -1,15 +1,44 @@
 {
  "v": 1,
  "kind": "olympus-polis",
- "date": "2026-12-01",
- "built": "2026-12-01T12:57:41Z",
+ "date": "2026-12-02",
+ "built": "2026-12-02T00:03:24Z",
  "demo": false,
  "paper": true,
  "label": "Written from the published files. Nothing is invented. Paper only.",
  "herald": [
   {
+   "kind": "festival",
+   "day": "2026-12-04",
+   "cry": "The Thesmophoria comes in 2 days! The Jobs report (NFP) at 08:30 ET.",
+   "plain": "Jobs report (NFP, November data) in 2 days at 08:30 ET.",
+   "usd": null,
+   "r": null,
+   "src": "pythia/events.json",
+   "by": {
+    "id": "villager:herald",
+    "name": "Hero"
+   },
+   "facts": [
+    {
+     "t": "in 2 days at 08:30 ET",
+     "src": "pythia/events.json",
+     "at": "events/2026-12-04"
+    },
+    {
+     "t": "Jobs report (NFP, November data)",
+     "src": "pythia/events.json",
+     "at": "events/2026-12-04/title"
+    }
+   ],
+   "crier": {
+    "id": "villager:herald",
+    "name": "Hero"
+   }
+  },
+  {
    "kind": "money",
-   "day": "2026-12-01",
+   "day": "2026-12-02",
    "cry": "The 5 money machines reckon about $1,493.81 a month. An estimate, not a promise.",
    "plain": "Money machines (paper): an estimate of about $1,493.81 a month. Not a promise.",
    "usd": 1493.81,
@@ -97,7 +126,7 @@
  ],
  "oracle": {
   "src": "home.json",
-  "day": "2026-11-27",
+  "day": "2026-11-30",
   "stale": true,
   "speaker": {
    "id": "villager:pythia",
@@ -123,8 +152,8 @@
     "date": "2026-12-04",
     "date_words": "Fri 4 Dec",
     "time": "08:30",
-    "days_left": 3,
-    "when": "in 3 days",
+    "days_left": 2,
+    "when": "in 2 days",
     "verify": true,
     "week_of": null
    },
@@ -140,8 +169,8 @@
     "date": "2026-12-09",
     "date_words": "Wed 9 Dec",
     "time": "14:00",
-    "days_left": 8,
-    "when": "in 8 days",
+    "days_left": 7,
+    "when": "in 7 days",
     "verify": true,
     "week_of": null
    },
@@ -157,8 +186,8 @@
     "date": "2026-12-09",
     "date_words": "Wed 9 Dec",
     "time": "16:00",
-    "days_left": 8,
-    "when": "in 8 days",
+    "days_left": 7,
+    "when": "in 7 days",
     "verify": false,
     "week_of": "2026-12-07"
    },
@@ -174,8 +203,8 @@
     "date": "2027-01-27",
     "date_words": "Wed 27 Jan",
     "time": "14:00",
-    "days_left": 57,
-    "when": "in 57 days",
+    "days_left": 56,
+    "when": "in 56 days",
     "verify": true,
     "week_of": null
    },
@@ -191,8 +220,8 @@
     "date": "2027-02-05",
     "date_words": "Fri 5 Feb",
     "time": "08:30",
-    "days_left": 66,
-    "when": "in 66 days",
+    "days_left": 65,
+    "when": "in 65 days",
     "verify": true,
     "week_of": null
    },
@@ -208,8 +237,8 @@
     "date": "2027-03-05",
     "date_words": "Fri 5 Mar",
     "time": "08:30",
-    "days_left": 94,
-    "when": "in 94 days",
+    "days_left": 93,
+    "when": "in 93 days",
     "verify": true,
     "week_of": null
    },
@@ -225,8 +254,8 @@
     "date": "2027-03-10",
     "date_words": "Wed 10 Mar",
     "time": "16:00",
-    "days_left": 99,
-    "when": "in 99 days",
+    "days_left": 98,
+    "when": "in 98 days",
     "verify": false,
     "week_of": "2027-03-08"
    },
@@ -242,8 +271,8 @@
     "date": "2027-03-17",
     "date_words": "Wed 17 Mar",
     "time": "14:00",
-    "days_left": 106,
-    "when": "in 106 days",
+    "days_left": 105,
+    "when": "in 105 days",
     "verify": true,
     "week_of": null
    }
@@ -346,10 +375,10 @@
  "stoic": {
   "mood": "quiet",
   "why": "A quiet day with no fresh trade: a line on today's task.",
-  "text": "Everywhere means nowhere.",
-  "author": "Seneca",
-  "work": "Moral Letters 2",
-  "translator": "R. M. Gummere",
+  "text": "Don't demand that things happen as you wish, but wish that they happen as they do happen, and you will go on well.",
+  "author": "Epictetus",
+  "work": "Enchiridion 8",
+  "translator": "T. W. Higginson",
   "public_domain": true
  },
  "sources": {
