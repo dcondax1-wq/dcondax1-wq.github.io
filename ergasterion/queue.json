@@ -4357,7 +4357,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1796311080,
+   "t": 1796312100,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -4379,104 +4379,104 @@
   "available": true,
   "commits": [
    {
-    "t": 1796310997,
-    "s": "Olympus Deck preview round 2: frame fa32ab53 + newest lane heads (gl 04d69f74, design d1f20e41, brain 63eadf8…"
+    "t": 1796312074,
+    "s": "Olympus Deck preview publish 3: frame 656bba98 + newest lane heads (gl 01bfa28d, design 0da3eeae, brain 37876…"
    },
    {
-    "t": 1796310980,
-    "s": "Merge remote-tracking branch 'origin/dash-motion' into pv6b"
+    "t": 1796311941,
+    "s": "NQ site data refresh (nqsite: ports VIX 12-02 18.38, regime, bias, replay, strats)"
    },
    {
-    "t": 1796310979,
-    "s": "Merge remote-tracking branch 'origin/dash-system' into pv6b"
+    "t": 1796311872,
+    "s": "Merge remote-tracking branch 'origin/dash-motion' into pv6c"
    },
    {
-    "t": 1796310979,
-    "s": "merge dash-journal (lane wins)"
+    "t": 1796311872,
+    "s": "Merge remote-tracking branch 'origin/dash-system' into pv6c"
    },
    {
-    "t": 1796310979,
-    "s": "Merge remote-tracking branch 'origin/dash-perf' into pv6b"
+    "t": 1796311872,
+    "s": "Merge remote-tracking branch 'origin/dash-journal' into pv6c"
    },
    {
-    "t": 1796310978,
-    "s": "Merge remote-tracking branch 'origin/dash-chart' into pv6b"
+    "t": 1796311871,
+    "s": "Merge remote-tracking branch 'origin/dash-perf' into pv6c"
    },
    {
-    "t": 1796310978,
-    "s": "Merge remote-tracking branch 'origin/dash-accounts' into pv6b"
+    "t": 1796311871,
+    "s": "Merge remote-tracking branch 'origin/dash-chart' into pv6c"
    },
    {
-    "t": 1796310978,
-    "s": "Merge remote-tracking branch 'origin/dash-cockpit' into pv6b"
+    "t": 1796311871,
+    "s": "merge dash-accounts (lane wins)"
    },
    {
-    "t": 1796310977,
-    "s": "Merge remote-tracking branch 'origin/dash-market' into pv6b"
+    "t": 1796311870,
+    "s": "Merge remote-tracking branch 'origin/dash-cockpit' into pv6c"
    },
    {
-    "t": 1796310977,
-    "s": "Merge remote-tracking branch 'origin/dash-ports' into pv6b"
+    "t": 1796311869,
+    "s": "Merge remote-tracking branch 'origin/dash-market' into pv6c"
    },
    {
-    "t": 1796310977,
-    "s": "Merge remote-tracking branch 'origin/dash-brain' into pv6b"
+    "t": 1796311869,
+    "s": "Merge remote-tracking branch 'origin/dash-ports' into pv6c"
    },
    {
-    "t": 1796310976,
-    "s": "Merge remote-tracking branch 'origin/dash-gl' into pv6b"
+    "t": 1796311869,
+    "s": "Merge remote-tracking branch 'origin/dash-brain' into pv6c"
    },
    {
-    "t": 1796310976,
-    "s": "Merge remote-tracking branch 'origin/dash-design' into pv6b"
+    "t": 1796311868,
+    "s": "Merge remote-tracking branch 'origin/dash-gl' into pv6c"
    },
    {
-    "t": 1796310976,
-    "s": "merge dash-frame (lane wins)"
+    "t": 1796311868,
+    "s": "Merge remote-tracking branch 'origin/dash-design' into pv6c"
    },
    {
-    "t": 1796310966,
-    "s": "brain mini: 2-3 words that fit a 150 px tile (No report / LIT done / ATLAS confirming), no chip without a rep…"
+    "t": 1796311855,
+    "s": "DASH v6 journal: the $-match only when exactly one side is a book row (combo copies in the book keep their ac…"
    },
    {
-    "t": 1796310933,
-    "s": "Olympus Deck: critic round 1 + motion / gl / brain / design asks"
+    "t": 1796311831,
+    "s": "Olympus Deck: the legacy Market ports card (an 8-day-old VIX 28.29 'ELEVATED') and the old 3D market card ret…"
    },
    {
-    "t": 1796310928,
-    "s": "dash-gl: critic round 1 (layout-critical CSS inside x-gl.js, hidden-panel views draw when shown, pure gold ri…"
+    "t": 1796311807,
+    "s": "DASH v6 cockpit: flat price keeps its age chip on the PC cadence (LIVE = 20 min, N min to 60, STALE after), o…"
    },
    {
-    "t": 1796310907,
-    "s": "dash-perf v6: hero({ageOpts}) from design d1f20e41; drop the chip swap and the R-pill hide"
+    "t": 1796311799,
+    "s": "System v6: gl view opts host: the card + the engine's nqx-gl-drawn event as a second first-frame signal"
    },
    {
-    "t": 1796310906,
-    "s": "DASH v6 motion: budget round 2 (790 KB / 136 req, CLS 0 on load, 1 WebGL, 0 errors); harness takes design's x…"
+    "t": 1796311794,
+    "s": "chart v6 (critic r3): the full-height empty state reads as a chart waiting for bars: stronger ghost at the ed…"
    },
    {
-    "t": 1796310873,
-    "s": "x-design v6.7: hero({ageOpts}) passes every age option; no R = no empty R pill"
+    "t": 1796311777,
+    "s": "DASH v6 accounts: motion r4 - ONE shared gl view over the vault grid (one first draw instead of four); poster…"
    },
    {
-    "t": 1796310868,
-    "s": "DASH v6 ports (critic round 1): one 52 px row per port grouped by state (down, stale, late/check, no date, li…"
+    "t": 1796311761,
+    "s": "dash-gl: sliced warm-up queue (idle, per object, deadline-aware), one first draw per frame, fainter receding…"
    },
    {
-    "t": 1796310850,
-    "s": "DASH v6 accounts: critic r1 (Room = the one hero ring, 2 gauge chips; one status mark; no-data accounts as a…"
+    "t": 1796311756,
+    "s": "dash-perf v6: journal's exact merge tolerance (±2 min, ±$1, fills or ledger rows)"
    },
    {
-    "t": 1796310839,
-    "s": "dash-perf v6: design's trading-day age chip everywhere (hero included), no empty R chip"
+    "t": 1796311750,
+    "s": "DASH v6 journal (critic r2): the count explained in one visible muted line under the hero"
    },
    {
-    "t": 1796310812,
-    "s": "chart v6 (design notes): shared age chip tuned fresh 600 / stale 3900, design.empty() in the plot when there…"
+    "t": 1796311735,
+    "s": "DASH v6 cockpit: price age rule (lead 12-03): LIVE = 2 min, gold N min to 20, red STALE after; the one age ch…"
    },
    {
-    "t": 1796310789,
-    "s": "System v6: the 3D switch reads NQX.gl.choice / stats().forced / motionOff (gl API)"
+    "t": 1796311719,
+    "s": "dash-perf v6: one trade list with Journal - a book row matching a PC fill on another account (minute + side +…"
    }
   ],
   "branches": []
