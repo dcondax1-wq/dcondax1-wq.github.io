@@ -4357,7 +4357,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1796310780,
+   "t": 1796311080,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -4379,104 +4379,104 @@
   "available": true,
   "commits": [
    {
-    "t": 1796310658,
-    "s": "Olympus Deck v6 preview (nq/v5.html): 13 lanes + design v6 + shared 3D engine; index.html untouched; bump ver…"
+    "t": 1796310997,
+    "s": "Olympus Deck preview round 2: frame fa32ab53 + newest lane heads (gl 04d69f74, design d1f20e41, brain 63eadf8…"
    },
    {
-    "t": 1796310480,
-    "s": "Merge pc a89658d33 into the Olympus Deck preview (index.html = pc; lane files = v6 heads)"
+    "t": 1796310980,
+    "s": "Merge remote-tracking branch 'origin/dash-motion' into pv6b"
    },
    {
-    "t": 1796310469,
-    "s": "Olympus Deck preview: lead wiring (design v6 tokens, x-gl css, icons, Space Grotesk)"
+    "t": 1796310979,
+    "s": "Merge remote-tracking branch 'origin/dash-system' into pv6b"
    },
    {
-    "t": 1796310402,
-    "s": "Merge remote-tracking branch 'origin/dash-motion' into pv6-1506"
+    "t": 1796310979,
+    "s": "merge dash-journal (lane wins)"
    },
    {
-    "t": 1796310387,
-    "s": "Merge remote-tracking branch 'origin/dash-system' into pv6-1506"
+    "t": 1796310979,
+    "s": "Merge remote-tracking branch 'origin/dash-perf' into pv6b"
    },
    {
-    "t": 1796310387,
-    "s": "Merge remote-tracking branch 'origin/dash-journal' into pv6-1506"
+    "t": 1796310978,
+    "s": "Merge remote-tracking branch 'origin/dash-chart' into pv6b"
    },
    {
-    "t": 1796310386,
-    "s": "Merge remote-tracking branch 'origin/dash-perf' into pv6-1506"
+    "t": 1796310978,
+    "s": "Merge remote-tracking branch 'origin/dash-accounts' into pv6b"
    },
    {
-    "t": 1796310386,
-    "s": "Merge remote-tracking branch 'origin/dash-chart' into pv6-1506"
+    "t": 1796310978,
+    "s": "Merge remote-tracking branch 'origin/dash-cockpit' into pv6b"
    },
    {
-    "t": 1796310386,
-    "s": "Merge remote-tracking branch 'origin/dash-accounts' into pv6-1506"
+    "t": 1796310977,
+    "s": "Merge remote-tracking branch 'origin/dash-market' into pv6b"
    },
    {
-    "t": 1796310386,
-    "s": "Merge remote-tracking branch 'origin/dash-cockpit' into pv6-1506"
+    "t": 1796310977,
+    "s": "Merge remote-tracking branch 'origin/dash-ports' into pv6b"
    },
    {
-    "t": 1796310385,
-    "s": "Merge remote-tracking branch 'origin/dash-market' into pv6-1506"
+    "t": 1796310977,
+    "s": "Merge remote-tracking branch 'origin/dash-brain' into pv6b"
    },
    {
-    "t": 1796310385,
-    "s": "Merge remote-tracking branch 'origin/dash-ports' into pv6-1506"
+    "t": 1796310976,
+    "s": "Merge remote-tracking branch 'origin/dash-gl' into pv6b"
    },
    {
-    "t": 1796310385,
-    "s": "Merge remote-tracking branch 'origin/dash-brain' into pv6-1506"
+    "t": 1796310976,
+    "s": "Merge remote-tracking branch 'origin/dash-design' into pv6b"
    },
    {
-    "t": 1796310385,
-    "s": "Merge remote-tracking branch 'origin/dash-gl' into pv6-1506"
+    "t": 1796310976,
+    "s": "merge dash-frame (lane wins)"
    },
    {
-    "t": 1796310384,
-    "s": "Merge remote-tracking branch 'origin/dash-design' into pv6-1506"
+    "t": 1796310966,
+    "s": "brain mini: 2-3 words that fit a 150 px tile (No report / LIT done / ATLAS confirming), no chip without a rep…"
    },
    {
-    "t": 1796310370,
-    "s": "DASH v6 motion: follow x-design v6 (--x- tokens, html.x-calm + x-lowpower in Low), frame's call shapes sectio…"
+    "t": 1796310933,
+    "s": "Olympus Deck: critic round 1 + motion / gl / brain / design asks"
    },
    {
-    "t": 1796310314,
-    "s": "dash-gl: direct draw mode (auto when 2D copies are slow), ambient-only first-frame fix, mode tests"
+    "t": 1796310928,
+    "s": "dash-gl: critic round 1 (layout-critical CSS inside x-gl.js, hidden-panel views draw when shown, pure gold ri…"
    },
    {
-    "t": 1796310308,
-    "s": "dash-market v6: x-design v6 (sechead, icons, tilt, age-chip markup, --x tokens, no per-card blur, type roles)…"
+    "t": 1796310907,
+    "s": "dash-perf v6: hero({ageOpts}) from design d1f20e41; drop the chip swap and the R-pill hide"
    },
    {
-    "t": 1796310306,
-    "s": "DASH v6 journal (motion r1): the list builds 10 rows now + idle chunks of 6 (no long task at 4x), trades.json…"
+    "t": 1796310906,
+    "s": "DASH v6 motion: budget round 2 (790 KB / 136 req, CLS 0 on load, 1 WebGL, 0 errors); harness takes design's x…"
    },
    {
-    "t": 1796310302,
-    "s": "DASH v6 ports (motion round 1): honour NQX.motion.low() / x-lowpower (no SVG pulses, still 3D frame), redraw…"
+    "t": 1796310873,
+    "s": "x-design v6.7: hero({ageOpts}) passes every age option; no R = no empty R pill"
    },
    {
-    "t": 1796310256,
-    "s": "DASH v6 cockpit: the price ladder in x-gl's shared WebGL context (still view, planes + bead + rail fill), CSS…"
+    "t": 1796310868,
+    "s": "DASH v6 ports (critic round 1): one 52 px row per port grouped by state (down, stale, late/check, no date, li…"
    },
    {
-    "t": 1796310241,
-    "s": "DASH v6 ports on x-design v6: sechead, glass cards (tilt), odometer score, design pills + the ONE age chip fo…"
+    "t": 1796310850,
+    "s": "DASH v6 accounts: critic r1 (Room = the one hero ring, 2 gauge chips; one status mark; no-data accounts as a…"
    },
    {
-    "t": 1796310235,
-    "s": "chart v6: design v6 glass card ('NQ · 5 min', trade icon, source + the shared age chip with chart thresholds)…"
+    "t": 1796310839,
+    "s": "dash-perf v6: design's trading-day age chip everywhere (hero included), no empty R chip"
    },
    {
-    "t": 1796310232,
-    "s": "System v6: the real shared engine (NQX.gl.view + poster, 1 context), a 3D Auto/High/Low/Off switch, design v6…"
+    "t": 1796310812,
+    "s": "chart v6 (design notes): shared age chip tuned fresh 600 / stale 3900, design.empty() in the plot when there…"
    },
    {
-    "t": 1796310218,
-    "s": "test_dash_perf: the x-gl ambient makes the body transparent (allowed with the shared view)"
+    "t": 1796310789,
+    "s": "System v6: the 3D switch reads NQX.gl.choice / stats().forced / motionOff (gl API)"
    }
   ],
   "branches": []

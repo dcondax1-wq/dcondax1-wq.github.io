@@ -1,7 +1,7 @@
 {
  "v": 1,
  "title": "ZEUS this week",
- "built": "2026-12-03 10:11 ET",
+ "built": "2026-12-03 10:18 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-11-30",
@@ -10,7 +10,7 @@
   "complete": false,
   "sessions_done": 4
  },
- "pc": "PC last reported Dec 3 10:04 ET",
+ "pc": "PC last reported Dec 3 10:15 ET",
  "accounts": [
   {
    "key": "zlarior",
@@ -18,7 +18,7 @@
    "plan": "MFFU Builder 50K",
    "stage": "eval",
    "end": 51867.34,
-   "src": "PC live, Dec 3 10:04 ET",
+   "src": "PC live, Dec 3 10:15 ET",
    "room": 1788.24,
    "to_pass": 1132.66,
    "trades": 4,
@@ -47,7 +47,7 @@
    "plan": "MFFU Builder 25K (funded)",
    "stage": "funded",
    "end": 25882.96,
-   "src": "PC live, Dec 3 10:04 ET",
+   "src": "PC live, Dec 3 10:15 ET",
    "room": 1000.0,
    "to_pass": null,
    "trades": 1,
@@ -75,7 +75,7 @@
    "plan": "MFFU Rapid EOD 25K",
    "stage": "eval",
    "end": 25368.72,
-   "src": "PC live, Dec 3 10:04 ET",
+   "src": "PC live, Dec 3 10:15 ET",
    "room": null,
    "to_pass": 1131.28,
    "trades": 3,
@@ -103,7 +103,7 @@
    "plan": "MFFU Builder 25K",
    "stage": "eval",
    "end": 25669.84,
-   "src": "PC live, Dec 3 10:04 ET",
+   "src": "PC live, Dec 3 10:15 ET",
    "room": null,
    "to_pass": 830.16,
    "trades": 4,
@@ -177,14 +177,14 @@
  "changes": {
   "n": 200,
   "items": [
-   "Olympus Deck v6 preview (nq/v5.html): 13 lanes + design v6 + shared 3D engine; index.html...",
-   "Olympus Deck preview: lead wiring (design v6 tokens, x-gl css, icons, Space Grotesk)",
-   "DASH v6 motion: follow x-design v6 (--x-* tokens, html.x-calm + x-lowpower in Low), frame's call...",
-   "dash-gl: direct draw mode (auto when 2D copies are slow), ambient-only first-frame fix, mode tests",
-   "dash-market v6: x-design v6 (sechead, icons, tilt, age-chip markup, --x tokens, no per-card blur,...",
-   "DASH v6 journal (motion r1): the list builds 10 rows now + idle chunks of 6 (no long task at 4x),...",
-   "DASH v6 ports (motion round 1): honour NQX.motion.low() / x-lowpower (no SVG pulses, still 3D...",
-   "DASH v6 cockpit: the price ladder in x-gl's shared WebGL context (still view, planes + bead + rail..."
+   "Olympus Deck preview round 2: frame fa32ab53 + newest lane heads (gl 04d69f74, design d1f20e41,...",
+   "brain mini: 2-3 words that fit a 150 px tile (No report / LIT done / ATLAS confirming), no chip...",
+   "Olympus Deck: critic round 1 + motion / gl / brain / design asks",
+   "dash-gl: critic round 1 (layout-critical CSS inside x-gl.js, hidden-panel views draw when shown,...",
+   "dash-perf v6: hero({ageOpts}) from design d1f20e41; drop the chip swap and the R-pill hide",
+   "DASH v6 motion: budget round 2 (790 KB / 136 req, CLS 0 on load, 1 WebGL, 0 errors); harness takes...",
+   "x-design v6.7: hero({ageOpts}) passes every age option; no R = no empty R pill",
+   "DASH v6 ports (critic round 1): one 52 px row per port grouped by state (down, stale, late/check,..."
   ]
  },
  "next": {
@@ -479,6 +479,6 @@
  "sources": {
   "trades": "PC status post",
   "plan_updated": "2026-11-20",
-  "board_pc": "Dec 3 10:04 ET"
+  "board_pc": "Dec 3 10:15 ET"
  }
 }
