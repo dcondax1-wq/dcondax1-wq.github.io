@@ -1,7 +1,7 @@
 {
  "v": 1,
  "title": "ZEUS this week",
- "built": "2026-12-03 14:10 ET",
+ "built": "2026-12-03 17:30 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-11-30",
@@ -10,7 +10,7 @@
   "complete": false,
   "sessions_done": 4
  },
- "pc": "PC last reported Dec 3 14:00 ET",
+ "pc": "PC last reported Dec 3 17:28 ET",
  "accounts": [
   {
    "key": "zlarior",
@@ -18,7 +18,7 @@
    "plan": "MFFU Builder 50K",
    "stage": "eval",
    "end": 51867.34,
-   "src": "PC live, Dec 3 14:00 ET",
+   "src": "PC live, Dec 3 17:28 ET",
    "room": 1788.24,
    "to_pass": 1132.66,
    "trades": 4,
@@ -47,7 +47,7 @@
    "plan": "MFFU Builder 25K (funded)",
    "stage": "funded",
    "end": 25882.96,
-   "src": "PC live, Dec 3 14:00 ET",
+   "src": "PC live, Dec 3 17:28 ET",
    "room": 1000.0,
    "to_pass": null,
    "trades": 1,
@@ -75,7 +75,7 @@
    "plan": "MFFU Rapid EOD 25K",
    "stage": "eval",
    "end": 25368.72,
-   "src": "PC live, Dec 3 14:00 ET",
+   "src": "PC live, Dec 3 17:28 ET",
    "room": null,
    "to_pass": 1131.28,
    "trades": 3,
@@ -103,7 +103,7 @@
    "plan": "MFFU Builder 25K",
    "stage": "eval",
    "end": 25669.84,
-   "src": "PC live, Dec 3 14:00 ET",
+   "src": "PC live, Dec 3 17:28 ET",
    "room": null,
    "to_pass": 830.16,
    "trades": 4,
@@ -177,14 +177,14 @@
  "changes": {
   "n": 200,
   "items": [
-   "publish 4: version bumps",
-   "publish 4:",
-   "Publish 4 frame: Command lifts the Olympus veil once painted (nq.js, which lifted it, is in...",
-   "dash-market (v6 fix): week strip items were not appended (a comment swallowed the line since...",
-   "nqfeed: an empty 60 s probe confirms the kept post (no full read for 60 s), failed reads wait for...",
-   "chart: ONE shared bars reader on the NQ page (window.NQCHART / 'nq-bars' / NQ_EARLY's...",
-   "After the pc merge: launcher pins in step (l16), strats rebuilt, gate-nav pin nv17,...",
-   "DASH v6 journal (critic r3 / QA): the hero chip ages the NEWEST source (feed, else the newer of..."
+   "v7 landing: test pins follow the version bumps",
+   "v7 landing: frame/market tests read version-bumped asset tags (nqnav v9, lab-market)",
+   "v7 landing: version bumps (le-public-v251)",
+   "v7 landing: payfan + core data rebuilt",
+   "nq budget: agora-ui stays eager (its shell adds the header back link; late = layout jump, 1440 tap...",
+   "nq budget: intro film loads only when it will play; nqdeep + agora-ui after load (NQ.lazy...",
+   "DASH v7 cockpit (CLS fix on 5c727cf4): the height reserve lives in a CSS variable (--xc-hold), not...",
+   "journal v7 hotfix: the 3D replay draws in blit mode"
   ]
  },
  "next": {
@@ -479,6 +479,6 @@
  "sources": {
   "trades": "PC status post",
   "plan_updated": "2026-11-20",
-  "board_pc": "Dec 3 14:00 ET"
+  "board_pc": "Dec 3 17:28 ET"
  }
 }

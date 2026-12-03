@@ -4306,7 +4306,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1796325000,
+   "t": 1796337000,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -4328,104 +4328,104 @@
   "available": true,
   "commits": [
    {
-    "t": 1796323728,
-    "s": "publish 4: version bumps"
+    "t": 1796336882,
+    "s": "v7 landing: test pins follow the version bumps"
    },
    {
-    "t": 1796323708,
-    "s": "publish 4:"
+    "t": 1796336872,
+    "s": "v7 landing: frame/market tests read version-bumped asset tags (nqnav v9, lab-market)"
    },
    {
-    "t": 1796323594,
-    "s": "Merge remote-tracking branch 'origin/dash-ports' into pv6d"
+    "t": 1796336266,
+    "s": "v7 landing: version bumps (le-public-v251)"
    },
    {
-    "t": 1796323594,
-    "s": "Merge remote-tracking branch 'origin/dash-market' into pv6d"
+    "t": 1796336254,
+    "s": "v7 landing: payfan + core data rebuilt"
    },
    {
-    "t": 1796323594,
-    "s": "Merge remote-tracking branch 'origin/dash-journal' into pv6d"
+    "t": 1796336214,
+    "s": "Merge remote-tracking branch 'lane/fix-nqbudget' into pv7"
    },
    {
-    "t": 1796323593,
-    "s": "Merge remote-tracking branch 'origin/dash-gl' into pv6d"
+    "t": 1796336214,
+    "s": "Merge remote-tracking branch 'lane/fix-pcfeed2' into pv7"
    },
    {
-    "t": 1796323593,
-    "s": "Merge remote-tracking branch 'origin/dash-cockpit' into pv6d"
+    "t": 1796336213,
+    "s": "Merge remote-tracking branch 'lane/dash-features' into pv7"
    },
    {
-    "t": 1796323593,
-    "s": "Merge remote-tracking branch 'origin/dash-chart' into pv6d"
+    "t": 1796336212,
+    "s": "Merge remote-tracking branch 'lane/dash-core' into pv7"
    },
    {
-    "t": 1796323593,
-    "s": "Merge remote-tracking branch 'origin/dash-accounts' into pv6d"
+    "t": 1796336211,
+    "s": "Merge remote-tracking branch 'lane/dash-worlds' into pv7"
    },
    {
-    "t": 1796323583,
-    "s": "Merge remote-tracking branch 'origin/dash-frame' into pv6d"
+    "t": 1796336210,
+    "s": "Merge remote-tracking branch 'lane/dash7-system' into pv7"
    },
    {
-    "t": 1796323583,
-    "s": "Merge remote-tracking branch 'origin/fix-nqfeed' into pv6d"
+    "t": 1796336210,
+    "s": "Merge remote-tracking branch 'lane/dash7-journal-fix' into pv7"
    },
    {
-    "t": 1796321680,
-    "s": "Publish 4 frame: Command lifts the Olympus veil once painted (nq.js, which lifted it, is in #nqfLater after l…"
+    "t": 1796336210,
+    "s": "Merge remote-tracking branch 'lane/dash7-perf' into pv7"
    },
    {
-    "t": 1796320461,
-    "s": "dash-market (v6 fix): week strip items were not appended (a comment swallowed the line since 848b6e82); test"
+    "t": 1796336209,
+    "s": "Merge remote-tracking branch 'lane/dash7-market' into pv7"
    },
    {
-    "t": 1796318445,
-    "s": "nqfeed: an empty 60 s probe confirms the kept post (no full read for 60 s), failed reads wait for the queued…"
+    "t": 1796336202,
+    "s": "Merge remote-tracking branch 'lane/dash7-accounts' into pv7"
    },
    {
-    "t": 1796315657,
-    "s": "chart: ONE shared bars reader on the NQ page (window.NQCHART / 'nq-bars' / NQ_EARLY's since=latest, awaited n…"
+    "t": 1796336194,
+    "s": "Merge remote-tracking branch 'lane/dash7-chart' into pv7"
    },
    {
-    "t": 1796314536,
-    "s": "After the pc merge: launcher pins in step (l16), strats rebuilt, gate-nav pin nv17, test_dash_ports fake id (…"
+    "t": 1796336185,
+    "s": "Merge remote-tracking branch 'lane/dash7-cockpit-cls' into pv7"
    },
    {
-    "t": 1796313804,
-    "s": "DASH v6 journal (critic r3 / QA): the hero chip ages the NEWEST source (feed, else the newer of review / uplo…"
+    "t": 1796336185,
+    "s": "Merge remote-tracking branch 'lane/dash7-ports' into pv7"
    },
    {
-    "t": 1796313784,
-    "s": "Publish 4 frame fixes: day $ from Accounts' summary at once (modulepreload, no idle wait), todayStale = '—' +…"
+    "t": 1796336185,
+    "s": "Merge remote-tracking branch 'lane/dash7-brain' into pv7"
    },
    {
-    "t": 1796313761,
-    "s": "conflicts resolved (pc's weekahead/trading_export/test hi…"
+    "t": 1796336183,
+    "s": "Merge remote-tracking branch 'lane/dash7-film' into pv7"
    },
    {
-    "t": 1796313660,
-    "s": "Merge origin/pc into dash-frame"
+    "t": 1796336183,
+    "s": "Merge remote-tracking branch 'lane/dash7-frame' into pv7"
    },
    {
-    "t": 1796313441,
-    "s": "chart (motion): no long frame on the first data: levelsFast (nqbars.levels with cached ET parts, parity-teste…"
+    "t": 1796336173,
+    "s": "Merge remote-tracking branch 'lane/dash7-gl' into pv7"
    },
    {
-    "t": 1796313276,
-    "s": "nq_brain_mind: brain.js ?v pin as a prefix (the ?v cascade moves it every landing; 21/21)"
+    "t": 1796336172,
+    "s": "Merge remote-tracking branch 'lane/dash7-design' into pv7"
    },
    {
-    "t": 1796312938,
-    "s": "DASH v6 ports (lead): trades.json reads PAUSED · Nov 18 'until the private repo lands' (the PC's data push is…"
+    "t": 1796333916,
+    "s": "nq budget: agora-ui stays eager (its shell adds the header back link; late = layout jump, 1440 tap test); eag…"
    },
    {
-    "t": 1796312704,
-    "s": "DASH v7 'Olympus 3000' team brief"
+    "t": 1796331558,
+    "s": "nq budget: intro film loads only when it will play; nqdeep + agora-ui after load (NQ.lazy re-renders, wires p…"
    },
    {
-    "t": 1796312645,
-    "s": "trading_export: no a4 in trades.json; week_review.py writes without hidden bots; nq/fixture.json + week_revie…"
+    "t": 1796331554,
+    "s": "DASH v7 cockpit (CLS fix on 5c727cf4): the height reserve lives in a CSS variable (--xc-hold), not the slot's…"
    }
   ],
   "branches": []

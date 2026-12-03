@@ -407,7 +407,7 @@ function render() {
   S.ready = true;
   try {                                  // night-nq-main: the battle plan + alert history (plan.js) read the SAME merged PC state, never a 2nd feed read
     window.NQ_HOME = { home: deskHome(), lite: S.lite || null, demo: S.demo, chart: deskChart(), bars: heroBars() };   // chart = the PC's last 5-min bar (the battle plan's only "now" price)
-    dispatchEvent(new CustomEvent('nq-home', { detail: window.NQ_HOME }));
+    { const h = window.NQ_HOME; setTimeout(() => dispatchEvent(new CustomEvent('nq-home', { detail: h })), 0); }
     loadPlan(); loadDec(); loadPorts(); loadStory();
   } catch (_) { /* the plan keeps its last draw */ }
   try { if (O && O.ready) O.ready(); } catch (_) { /* the veil lifts by itself */ }
@@ -628,15 +628,18 @@ async function boot() {
   render();
   if (!early && home) post.then((h) => { if (h && h !== home && !S.forced) { S.home = h; render(); } });
   if (q.get('howto') === '1') openSheet($('howBtn'));
-  // ages tick only while one of these cards is on screen (v5: closed tabs)
   const NQ_CARDS = '#hero,#banner,#bots,#tradesCard,#factsCard,#planCard,#newsCard,#gateCard,#acctCard,#dayCard,#numCard,#sceneCard';
   const cardsShown = () => { for (const el of document.querySelectorAll(NQ_CARDS)) if (el.getClientRects().length) return true; return false; };
-  setInterval(() => { if (!document.hidden && cardsShown()) render(); }, 60000);
-  window.addEventListener('nqx:tab', () => { if (S.ready && !document.hidden && cardsShown()) render(); });
+  let at = Date.now(); const tk = () => { at = Date.now(); render(); };
+  setInterval(() => { if (!document.hidden && cardsShown()) tk(); }, 60000);
+  window.addEventListener('nqx:tab', () => { if (S.ready && Date.now() - at >= 6e4) setTimeout(() => { if (!document.hidden && cardsShown()) tk(); }, 50); });   // stale ages only, after the tab paints
   setInterval(refresh, 5 * 60000);                                       // a newer report, when the PC sends one
   document.addEventListener('visibilitychange', () => { if (!document.hidden) refresh(); });
-  const A = window.AGORA;                                                // pull down to fetch the newest report (olympus/agora-ui.js)
-  if (A && A.pull) A.pull(async () => { try { window.dispatchEvent(new Event('nq-refresh')); } catch (_) { /* the live chart polls by itself */ } await refresh(); if (A.toast) A.toast(S.forced ? 'Demo numbers: nothing to refresh' : 'Up to date'); });
+  let pulled = false;                                                    // pull down to fetch the newest report (olympus/agora-ui.js, loaded after the load event: NQ.lazy)
+  const wirePull = () => { const A = window.AGORA; if (pulled || !A || !A.pull) return; pulled = true; A.pull(async () => { try { window.dispatchEvent(new Event('nq-refresh')); } catch (_) { /* the live chart polls by itself */ } await refresh(); if (A.toast) A.toast(S.forced ? 'Demo numbers: nothing to refresh' : 'Up to date'); }); };
+  wirePull();
+  LAZY.go = () => { wirePull(); if (S.ready) render(); }; if (LAZY.wait) LAZY.go();
 }
-window.NQ = { S, C, D, ready: () => S.ready, render, openSheet, closeSheet, gl: () => ({ owner: GL.owner, want: { ...GL.want }, px: { ...GL.px }, io: !!GL.io }) };   // gl: the one 3D slot (f2-budget), for tests
+const LAZY = { go: null };                                               // nqdeep.js + agora-ui.js arrive after load (index.html): wire + re-render once
+window.NQ = { S, C, D, ready: () => S.ready, render, lazy: () => { if (LAZY.go) LAZY.go(); else LAZY.wait = true; }, openSheet, closeSheet, gl: () => ({ owner: GL.owner, want: { ...GL.want }, px: { ...GL.px }, io: !!GL.io }) };   // gl: the one 3D slot (f2-budget), for tests
 boot().catch((e) => { say('Something went wrong: ' + (e && e.message ? e.message : e)); try { if (O && O.fail) O.fail('NQ could not start'); } catch (_) { /* nothing */ } });
