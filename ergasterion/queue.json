@@ -208,7 +208,7 @@
    },
    {
     "date": "2026-11-28",
-    "title": "Setup grades A+/A/B/C + conviction sizing for LIT, ATLAS, BLITZ (POSEIDON not gradable)",
+    "title": "Setup grades A+/A/B/C + conviction sizing for LIT, ATLAS",
     "status": "rejected",
     "summary": "For you: the grade only works on the months it was fitted on, so betting bigger on 'good' setups is betting bigger on noise; keep today's size.",
     "file": "research/writeups/setup-grades-2026-11-28.md"
@@ -229,7 +229,7 @@
    },
    {
     "date": "2026-11-28",
-    "title": "All strategies on our 4 accounts: fastest first payout (LIT + ATLAS + BLITZ mixes)",
+    "title": "All strategies on our 4 accounts: fastest first payout (LIT + ATLAS mixes)",
     "status": "promising",
     "summary": "For you: the funded ATLAS 25K can pay in December (median Dec 29 in a Jan-Jun-like market); the 3 evals must pass first, so their first payout is late Jan to mid-Mar, and in a 2021-25-like market every mix loses.",
     "file": "research/writeups/allstrats-2026-11-28.md"
@@ -281,7 +281,7 @@
  "rejected": [
   {
    "date": "2026-11-28",
-   "title": "Setup grades A+/A/B/C + conviction sizing for LIT, ATLAS, BLITZ (POSEIDON not gradable)",
+   "title": "Setup grades A+/A/B/C + conviction sizing for LIT, ATLAS",
    "file": "research/writeups/setup-grades-2026-11-28.md",
    "summary": "For you: the grade only works on the months it was fitted on, so betting bigger on 'good' setups is betting bigger on noise; keep today's size."
   },
@@ -302,12 +302,6 @@
    "title": "LIT drought Oct 15 - Nov 26 2026 (why 7 trades) + wider stop caps",
    "file": "research/writeups/lit-drought-2026-11-27.md",
    "summary": "Widening LIT's stop cap would have lost more: in the slow weeks Oct 15-Nov 26 live LIT made -$858, the wider caps -$1,637 to -$1,938, and the best Jan-Jun gain was +$191 (noise) against $34,261."
-  },
-  {
-   "date": "2026-11-27",
-   "title": "BLITZ more tests (2026-11-27 night) - 12 pre-registered variants + 1 combination; 0 picked on Jan-Jun, nothin…",
-   "file": "research/writeups/blitz-more-2026-11-27.md",
-   "summary": "NO (BLITZ stays paper). 0 of 12 changes beat today's BLITZ on Jan-Jun ($912 a month); the best 2021-25 figure ($160 a month vs $89) gives up 2026 money and is not significant (Holm p 1.0)."
   },
   {
    "date": "2026-11-24",
@@ -441,9 +435,9 @@
   },
   {
    "d": "2026-11-27",
-   "who": "blitz",
-   "text": "NO (BLITZ stays paper). 0 of 12 changes beat today's BLITZ on Jan-Jun ($912 a month); the best 2021-25 figure ($160 a month vs $89) gives up 2026 money and is not significant (Holm p 1.0).",
-   "src": "research/writeups/blitz-more-2026-11-27.md",
+   "who": "",
+   "text": "the best 2021-25 figure ($160 a month vs $89) gives up 2026 money and is not significant (Holm p 1.0).",
+   "src": "research/writeups-more-2026-11-27.md",
    "kind": "rejected"
   },
   {
@@ -483,16 +477,9 @@
   },
   {
    "d": "2026-11-26",
-   "who": "dev",
-   "text": "Only BLITZ would gain from a perfect call, and by 13:30 the model still can't tell its range days from its trend days well enough to earn money.",
-   "src": "research/writeups/day-type-2026-11-26.md",
-   "kind": "finding"
-  },
-  {
-   "d": "2026-11-26",
-   "who": "blitz",
+   "who": "",
    "text": "In Jan-Jun 2026 almost every bucket (check time, VIX, band distance, weekday, 1st / later trade) is positive.",
-   "src": "research/writeups/blitz-v2-2026-11-26.md",
+   "src": "research/writeups-v2-2026-11-26.md",
    "kind": "finding"
   },
   {
@@ -1041,21 +1028,6 @@
    "sources": [
     {
      "src": "research/writeups/entry-fine-2026-11-26.md",
-     "d": "2026-11-26"
-    }
-   ]
-  },
-  {
-   "text": "Only BLITZ would gain from a perfect call, and by 13:30 the model still can't tell its range days from its trend days well enough to earn money.",
-   "cat": "NQ strategy",
-   "who": "dev",
-   "d": "2026-11-26",
-   "kind": "finding",
-   "strength": 1,
-   "merged": 1,
-   "sources": [
-    {
-     "src": "research/writeups/day-type-2026-11-26.md",
      "d": "2026-11-26"
     }
    ]
@@ -1640,7 +1612,7 @@
    ]
   },
   {
-   "text": "I expect all of our strategies to be better.\" Every trade of the repo's own backtests (costs in) was taken apart - Zlarior 631 (run lit_live, 2026 on 1m), ATLAS 1,288 account trades, BLITZ 2,198 - with MAE / MFE in R an…",
+   "text": "I expect all of our strategies to be better.\" Every trade of the repo's own backtests (costs in) was taken apart - Zlarior 631 (run lit_live, 2026 on 1m), ATLAS 1,288 account trades 2,198 - with MAE / MFE in R an…",
    "cat": "NQ strategy",
    "who": "atlas",
    "d": "2026-11-18",
@@ -1657,14 +1629,14 @@
   {
    "text": "Owner - \"I expect all of our strategies to be better\", \"high win rate / profit\".",
    "cat": "NQ strategy",
-   "who": "blitz",
+   "who": "",
    "d": "2026-11-18",
    "kind": "rejected",
    "strength": 1,
    "merged": 1,
    "sources": [
     {
-     "src": "research/writeups/blitz-review-2026-11-18.md",
+     "src": "research/writeups-review-2026-11-18.md",
      "d": "2026-11-18"
     }
    ]
@@ -1851,17 +1823,17 @@
    "text": "The H2 gain of the pick (fail in 2 weeks 17.4% vs 21.7%) rests on 31 trades and does not hold in 2021-25.",
    "was": "",
    "d": "2026-10-31",
-   "who": "blitz",
+   "who": "",
    "cat": "NQ strategy",
-   "src": "research/writeups/blitz-streak-size-2026-10-31.md"
+   "src": "research/writeups-streak-size-2026-10-31.md"
   },
   {
    "text": "If shuffled outcomes do as well, the previous result carries no information.",
    "was": "",
    "d": "2026-10-31",
-   "who": "blitz",
+   "who": "",
    "cat": "NQ strategy",
-   "src": "research/writeups/blitz-streak-size-2026-10-31.md"
+   "src": "research/writeups-streak-size-2026-10-31.md"
   },
   {
    "text": "That does not hold afterwards: H2 +0.93 / +0.14 / +0.92, 2025 +0.04 / -0.03 / +0.28, 2021-24 +0.04 / +0.16 / -0.12.",
@@ -1934,7 +1906,7 @@
    "who": "atlas",
    "kind": "writeup",
    "ok": true,
-   "text": "Write-up (rejected): Setup grades A+/A/B/C + conviction sizing for LIT, ATLAS, BLITZ (POSEIDON not gradable)",
+   "text": "Write-up (rejected): Setup grades A+/A/B/C + conviction sizing for LIT, ATLAS",
    "src": "research/writeups/setup-grades-2026-11-28.md"
   },
   {
@@ -1942,7 +1914,7 @@
    "who": "atlas",
    "kind": "writeup",
    "ok": true,
-   "text": "Write-up (promising): All strategies on our 4 accounts: fastest first payout (LIT + ATLAS + BLITZ mixes)",
+   "text": "Write-up (promising): All strategies on our 4 accounts: fastest first payout (LIT + ATLAS mixes)",
    "src": "research/writeups/allstrats-2026-11-28.md"
   },
   {
@@ -2011,11 +1983,11 @@
   },
   {
    "t": 1795780800,
-   "who": "blitz",
+   "who": "",
    "kind": "writeup",
    "ok": true,
-   "text": "Write-up (rejected): BLITZ more tests (2026-11-27 night) - 12 pre-registered variants + 1 combination; 0 picked on Jan-Jun, nothin…",
-   "src": "research/writeups/blitz-more-2026-11-27.md"
+   "text": "0 picked on Jan-Jun, nothin…",
+   "src": "research/writeups-more-2026-11-27.md"
   },
   {
    "t": 1795694400,
@@ -2147,18 +2119,18 @@
   },
   {
    "t": 1795694400,
-   "who": "blitz",
+   "who": "",
    "kind": "writeup",
    "ok": true,
-   "text": "Write-up (finding): BLITZ v2: worth real money, or retire it? (2026-11-26)",
-   "src": "research/writeups/blitz-v2-2026-11-26.md"
+   "text": "Write-up (finding): worth real money, or retire it? (2026-11-26)",
+   "src": "research/writeups-v2-2026-11-26.md"
   },
   {
    "t": 1795694400,
    "who": "atlas",
    "kind": "writeup",
    "ok": true,
-   "text": "Write-up: Batch 5: ATLAS fills, eval forecaster, health bands, BLITZ paper (2026-11-26)",
+   "text": "Write-up: Batch 5: ATLAS fills, eval forecaster, health bands (2026-11-26)",
    "src": "research/writeups/batch5-2026-11-26.md"
   },
   {
@@ -2366,7 +2338,7 @@
    "who": "atlas",
    "kind": "writeup",
    "ok": true,
-   "text": "Write-up (research): The four pillars (LIT, ATLAS, BLITZ, ORDER FLOW) - each case at its honest strongest; BLITZ on the Rapid 25K…",
+   "text": "Write-up (research): The four pillars (LIT, ATLAS, ORDER FLOW) - each case at its honest strongest the Rapid 25K…",
    "src": "research/writeups/four-pillars-2026-11-23.md"
   },
   {
@@ -2454,7 +2426,7 @@
    "who": "atlas",
    "kind": "writeup",
    "ok": true,
-   "text": "Write-up (done): One account, combined book - every mix of Zlarior (LIT) + ATLAS (+ BLITZ) on ONE MFFU account at real fills;…",
+   "text": "Write-up (done): One account, combined book - every mix of Zlarior (LIT) + ATLAS () on ONE MFFU account at real fills;…",
    "src": "research/writeups/one-account-book-2026-11-22.md"
   },
   {
@@ -2830,7 +2802,7 @@
    "who": "atlas",
    "kind": "writeup",
    "ok": true,
-   "text": "Write-up (done): ONE account, several bots - Zlarior + ATLAS (+ BLITZ) on a Builder 50K, Builder 25K or Rapid EOD 25K",
+   "text": "Write-up (done): ONE account, several bots - Zlarior + ATLAS () on a Builder 50K, Builder 25K or Rapid EOD 25K",
    "src": "research/writeups/one-account-combo-2026-11-19.md"
   },
   {
@@ -2891,11 +2863,11 @@
   },
   {
    "t": 1795003200,
-   "who": "blitz",
+   "who": "",
    "kind": "writeup",
    "ok": true,
-   "text": "Write-up (rejected): BLITZ review (2026-11-18 night) - today's rule measured honestly, why its trades win and lose, 8 new exit ide…",
-   "src": "research/writeups/blitz-review-2026-11-18.md"
+   "text": "Write-up (rejected):",
+   "src": "research/writeups-review-2026-11-18.md"
   },
   {
    "t": 1795003200,
@@ -2926,7 +2898,7 @@
    "who": "atlas",
    "kind": "writeup",
    "ok": true,
-   "text": "Write-up (finding): Why we win, why we lose (2026-11-18) - every Zlarior, ATLAS and BLITZ trade taken apart; the losers are mostl…",
+   "text": "the losers are mostl…",
    "src": "research/writeups/win-loss-anatomy-2026-11-18.md"
   },
   {
@@ -3110,7 +3082,7 @@
    "who": "atlas",
    "kind": "writeup",
    "ok": true,
-   "text": "Write-up (promising): More strategies on ONE MFFU account - LIT + ATLAS (+ BLITZ) on the Builder 50K and on a Rapid EOD 50K",
+   "text": "Write-up (promising): More strategies on ONE MFFU account - LIT + ATLAS () on the Builder 50K and on a Rapid EOD 50K",
    "src": "research/writeups/stack-one-account-2026-11-16.md"
   },
   {
@@ -3235,7 +3207,7 @@
   },
   {
    "t": 1794571200,
-   "who": "blitz",
+   "who": "",
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (rejected): New NQ strategies for more eval accounts (Team E2, 2026-11-13). Seven new families, one real but small edge (…",
@@ -3334,7 +3306,7 @@
    "who": "atlas",
    "kind": "writeup",
    "ok": true,
-   "text": "Write-up (rejected): Second strategies night - ATLAS and BLITZ on the 25K accounts (72 new versions, none beats today), how they c…",
+   "text": "Write-up (rejected): Second strategies night - ATLAS the 25K accounts (72 new versions, none beats today), how they c…",
    "src": "research/writeups/2026-11-04_second_strategies_night.md"
   },
   {
@@ -3355,7 +3327,7 @@
   },
   {
    "t": 1793766720,
-   "who": "blitz",
+   "who": "",
    "kind": "run",
    "ok": true,
    "text": "4 research runs stored (other): 2 rejected, 2 open.",
@@ -3422,12 +3394,12 @@
    "who": "chrysos",
    "kind": "writeup",
    "ok": true,
-   "text": "Write-up (adopt-candidate): The money plan on today's settings (2026-11-03 night) - put Zlarior on the free MFFU 25K instead of BLITZ (+$…",
+   "text": "Write-up (adopt-candidate):",
    "src": "research/writeups/2026-11-03-money-plan.md"
   },
   {
    "t": 1793707200,
-   "who": "blitz",
+   "who": "",
    "kind": "writeup",
    "ok": true,
    "text": "Write-up (adopt-candidate): Night R&D 2026-11-03 (money + eval agent) - the biggest lever is WHERE the bots sit, not a new rule; Zlarior…",
@@ -3475,11 +3447,11 @@
   },
   {
    "t": 1793448000,
-   "who": "blitz",
+   "who": "",
    "kind": "writeup",
    "ok": true,
-   "text": "Write-up (rejected): BLITZ in-day streak size (2026-10-31 evening) - size the day's next BLITZ trade by how its previous one ended",
-   "src": "research/writeups/blitz-streak-size-2026-10-31.md"
+   "text": "Write-up (rejected):",
+   "src": "research/writeups-streak-size-2026-10-31.md"
   },
   {
    "t": 1793448000,
@@ -3499,7 +3471,7 @@
   },
   {
    "t": 1793382240,
-   "who": "blitz",
+   "who": "",
    "kind": "run",
    "ok": true,
    "text": "2 research runs stored (risk): 2 rejected.",
@@ -3515,7 +3487,7 @@
   },
   {
    "t": 1793379120,
-   "who": "blitz",
+   "who": "",
    "kind": "run",
    "ok": true,
    "text": "5 research runs stored (risk): 4 rejected, 1 open.",
@@ -3531,7 +3503,7 @@
   },
   {
    "t": 1793373240,
-   "who": "blitz",
+   "who": "",
    "kind": "run",
    "ok": true,
    "text": "1 research run stored (other): 1 open.",
@@ -3547,26 +3519,26 @@
   },
   {
    "t": 1793361600,
-   "who": "blitz",
+   "who": "",
    "kind": "writeup",
    "ok": true,
-   "text": "Write-up (rejected): BLITZ edge, rounds 2-4 (2026-10-30 afternoon) - funded size, eval rules, signal facts, a momentum-regime gate…",
-   "src": "research/writeups/blitz-edge-2026-10-30b.md"
+   "text": "Write-up (rejected):",
+   "src": "research/writeups-edge-2026-10-30b.md"
   },
   {
    "t": 1793361600,
-   "who": "blitz",
+   "who": "",
    "kind": "writeup",
    "ok": true,
-   "text": "Write-up (info): BLITZ - the whole 2026 backtest on its own 25K (live rule, account C, live eval and funded sizes) - +$8,351 a…",
-   "src": "research/writeups/blitz-2026-backtest.md"
+   "text": "Write-up (info):",
+   "src": "research/writeups-2026-backtest.md"
   },
   {
    "t": 1793361600,
    "who": "atlas",
    "kind": "writeup",
    "ok": true,
-   "text": "Write-up (rejected): Discretion score for ATLAS and BLITZ (2026-10-30) - judging each trade before entry and sizing the good ones…",
+   "text": "Write-up (rejected): Discretion score for ATLAS - judging each trade before entry and sizing the good ones…",
    "src": "research/writeups/discretion-score-2026-10-30.md"
   },
   {
@@ -3584,14 +3556,6 @@
    "ok": true,
    "text": "Write-up (promising): ATLAS edge, day session (2026-10-30 b) - the stop hunts pay most on the FUNDED 25K; the NA day-hold member's…",
    "src": "research/writeups/atlas-edge-2026-10-30b.md"
-  },
-  {
-   "t": 1793361600,
-   "who": "atlas",
-   "kind": "writeup",
-   "ok": true,
-   "text": "Write-up (adopt-candidate): ATLAS + BLITZ edge night (2026-10-30) - BLITZ - size the 25K eval by the day's break count (first band break…",
-   "src": "research/writeups/atlas-blitz-edge-2026-10-30.md"
   },
   {
    "t": 1793316860,
@@ -3619,7 +3583,7 @@
   },
   {
    "t": 1793315280,
-   "who": "blitz",
+   "who": "",
    "kind": "run",
    "ok": true,
    "text": "3 research runs stored (risk): 1 adopted, 2 rejected.",
@@ -3630,16 +3594,16 @@
    "who": "mind",
    "kind": "writeup",
    "ok": true,
-   "text": "Write-up (finding): Mind - a thinking layer for Zlarior, ATLAS and BLITZ (similar-setup memory, regime and trend-day odds, game p…",
+   "text": "Write-up (finding): Mind - a thinking layer for Zlarior, ATLAS (similar-setup memory, regime and trend-day odds, game p…",
    "src": "research/writeups/mind.md"
   },
   {
    "t": 1793275200,
-   "who": "blitz",
+   "who": "",
    "kind": "writeup",
    "ok": true,
-   "text": "Write-up (rejected): BLITZ on its own MFFU Builder 25K (account C) - keep today's rule; trading \"like a person\" (structure stops,…",
-   "src": "research/writeups/blitz-25k.md"
+   "text": "trading \"like a person\" (structure stops,…",
+   "src": "research/writeups-25k.md"
   },
   {
    "t": 1793275200,
@@ -3667,7 +3631,7 @@
   },
   {
    "t": 1793239080,
-   "who": "blitz",
+   "who": "",
    "kind": "run",
    "ok": true,
    "text": "3 research runs stored (other): 2 rejected, 1 open.",
@@ -3675,7 +3639,7 @@
   },
   {
    "t": 1793207940,
-   "who": "blitz",
+   "who": "",
    "kind": "run",
    "ok": true,
    "text": "2 research runs stored (other): 2 open.",
@@ -3726,7 +3690,7 @@
    "who": "atlas",
    "kind": "writeup",
    "ok": true,
-   "text": "Write-up (promising): BLITZ (the noise-area scalp) on MFFU - it pays as an add-on on LIT's funded 50K (about +$290-300 a month in b…",
+   "text": "Write-up (promising):",
    "src": "research/writeups/scalp-na-mffu.md"
   },
   {
@@ -4309,21 +4273,6 @@
     "text": "9 of the last 17 ATLAS losses came when the 5m ATR is above 1.34x its 7-day median (its top third) (16 of its last 40 trades, history + live, were there)",
     "bot": "atlas",
     "score": 0.53
-   },
-   {
-    "text": "BLITZ trades with VIX under 16.9 made 64% of its 2026 R with 33% of the trades",
-    "bot": "blitz",
-    "score": 0.64
-   },
-   {
-    "text": "7 of the last 12 BLITZ losses came in New York lunch (21 of its last 40 trades, history + live, were there)",
-    "bot": "blitz",
-    "score": 0.58
-   },
-   {
-    "text": "7 of the last 12 BLITZ losses came on shorts (20 of its last 40 trades, history + live, were there)",
-    "bot": "blitz",
-    "score": 0.58
    }
   ],
   "source": "research/mind/proposals_seed.json"
@@ -4357,7 +4306,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1796312100,
+   "t": 1796325000,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -4379,104 +4328,104 @@
   "available": true,
   "commits": [
    {
-    "t": 1796312074,
-    "s": "Olympus Deck preview publish 3: frame 656bba98 + newest lane heads (gl 01bfa28d, design 0da3eeae, brain 37876…"
+    "t": 1796323728,
+    "s": "publish 4: version bumps"
    },
    {
-    "t": 1796311941,
-    "s": "NQ site data refresh (nqsite: ports VIX 12-02 18.38, regime, bias, replay, strats)"
+    "t": 1796323708,
+    "s": "publish 4:"
    },
    {
-    "t": 1796311872,
-    "s": "Merge remote-tracking branch 'origin/dash-motion' into pv6c"
+    "t": 1796323594,
+    "s": "Merge remote-tracking branch 'origin/dash-ports' into pv6d"
    },
    {
-    "t": 1796311872,
-    "s": "Merge remote-tracking branch 'origin/dash-system' into pv6c"
+    "t": 1796323594,
+    "s": "Merge remote-tracking branch 'origin/dash-market' into pv6d"
    },
    {
-    "t": 1796311872,
-    "s": "Merge remote-tracking branch 'origin/dash-journal' into pv6c"
+    "t": 1796323594,
+    "s": "Merge remote-tracking branch 'origin/dash-journal' into pv6d"
    },
    {
-    "t": 1796311871,
-    "s": "Merge remote-tracking branch 'origin/dash-perf' into pv6c"
+    "t": 1796323593,
+    "s": "Merge remote-tracking branch 'origin/dash-gl' into pv6d"
    },
    {
-    "t": 1796311871,
-    "s": "Merge remote-tracking branch 'origin/dash-chart' into pv6c"
+    "t": 1796323593,
+    "s": "Merge remote-tracking branch 'origin/dash-cockpit' into pv6d"
    },
    {
-    "t": 1796311871,
-    "s": "merge dash-accounts (lane wins)"
+    "t": 1796323593,
+    "s": "Merge remote-tracking branch 'origin/dash-chart' into pv6d"
    },
    {
-    "t": 1796311870,
-    "s": "Merge remote-tracking branch 'origin/dash-cockpit' into pv6c"
+    "t": 1796323593,
+    "s": "Merge remote-tracking branch 'origin/dash-accounts' into pv6d"
    },
    {
-    "t": 1796311869,
-    "s": "Merge remote-tracking branch 'origin/dash-market' into pv6c"
+    "t": 1796323583,
+    "s": "Merge remote-tracking branch 'origin/dash-frame' into pv6d"
    },
    {
-    "t": 1796311869,
-    "s": "Merge remote-tracking branch 'origin/dash-ports' into pv6c"
+    "t": 1796323583,
+    "s": "Merge remote-tracking branch 'origin/fix-nqfeed' into pv6d"
    },
    {
-    "t": 1796311869,
-    "s": "Merge remote-tracking branch 'origin/dash-brain' into pv6c"
+    "t": 1796321680,
+    "s": "Publish 4 frame: Command lifts the Olympus veil once painted (nq.js, which lifted it, is in #nqfLater after l…"
    },
    {
-    "t": 1796311868,
-    "s": "Merge remote-tracking branch 'origin/dash-gl' into pv6c"
+    "t": 1796320461,
+    "s": "dash-market (v6 fix): week strip items were not appended (a comment swallowed the line since 848b6e82); test"
    },
    {
-    "t": 1796311868,
-    "s": "Merge remote-tracking branch 'origin/dash-design' into pv6c"
+    "t": 1796318445,
+    "s": "nqfeed: an empty 60 s probe confirms the kept post (no full read for 60 s), failed reads wait for the queued…"
    },
    {
-    "t": 1796311855,
-    "s": "DASH v6 journal: the $-match only when exactly one side is a book row (combo copies in the book keep their ac…"
+    "t": 1796315657,
+    "s": "chart: ONE shared bars reader on the NQ page (window.NQCHART / 'nq-bars' / NQ_EARLY's since=latest, awaited n…"
    },
    {
-    "t": 1796311831,
-    "s": "Olympus Deck: the legacy Market ports card (an 8-day-old VIX 28.29 'ELEVATED') and the old 3D market card ret…"
+    "t": 1796314536,
+    "s": "After the pc merge: launcher pins in step (l16), strats rebuilt, gate-nav pin nv17, test_dash_ports fake id (…"
    },
    {
-    "t": 1796311807,
-    "s": "DASH v6 cockpit: flat price keeps its age chip on the PC cadence (LIVE = 20 min, N min to 60, STALE after), o…"
+    "t": 1796313804,
+    "s": "DASH v6 journal (critic r3 / QA): the hero chip ages the NEWEST source (feed, else the newer of review / uplo…"
    },
    {
-    "t": 1796311799,
-    "s": "System v6: gl view opts host: the card + the engine's nqx-gl-drawn event as a second first-frame signal"
+    "t": 1796313784,
+    "s": "Publish 4 frame fixes: day $ from Accounts' summary at once (modulepreload, no idle wait), todayStale = '—' +…"
    },
    {
-    "t": 1796311794,
-    "s": "chart v6 (critic r3): the full-height empty state reads as a chart waiting for bars: stronger ghost at the ed…"
+    "t": 1796313761,
+    "s": "conflicts resolved (pc's weekahead/trading_export/test hi…"
    },
    {
-    "t": 1796311777,
-    "s": "DASH v6 accounts: motion r4 - ONE shared gl view over the vault grid (one first draw instead of four); poster…"
+    "t": 1796313660,
+    "s": "Merge origin/pc into dash-frame"
    },
    {
-    "t": 1796311761,
-    "s": "dash-gl: sliced warm-up queue (idle, per object, deadline-aware), one first draw per frame, fainter receding…"
+    "t": 1796313441,
+    "s": "chart (motion): no long frame on the first data: levelsFast (nqbars.levels with cached ET parts, parity-teste…"
    },
    {
-    "t": 1796311756,
-    "s": "dash-perf v6: journal's exact merge tolerance (±2 min, ±$1, fills or ledger rows)"
+    "t": 1796313276,
+    "s": "nq_brain_mind: brain.js ?v pin as a prefix (the ?v cascade moves it every landing; 21/21)"
    },
    {
-    "t": 1796311750,
-    "s": "DASH v6 journal (critic r2): the count explained in one visible muted line under the hero"
+    "t": 1796312938,
+    "s": "DASH v6 ports (lead): trades.json reads PAUSED · Nov 18 'until the private repo lands' (the PC's data push is…"
    },
    {
-    "t": 1796311735,
-    "s": "DASH v6 cockpit: price age rule (lead 12-03): LIVE = 2 min, gold N min to 20, red STALE after; the one age ch…"
+    "t": 1796312704,
+    "s": "DASH v7 'Olympus 3000' team brief"
    },
    {
-    "t": 1796311719,
-    "s": "dash-perf v6: one trade list with Journal - a book row matching a PC fill on another account (minute + side +…"
+    "t": 1796312645,
+    "s": "trading_export: no a4 in trades.json; week_review.py writes without hidden bots; nq/fixture.json + week_revie…"
    }
   ],
   "branches": []

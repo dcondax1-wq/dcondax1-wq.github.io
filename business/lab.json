@@ -21,7 +21,7 @@
  "safety": {
   "light": "GREEN",
   "data_to": "2026-11-06",
-  "line": "Edge health: GREEN \u00b7 last 40 sessions PF 3.84 vs 2026 H1 3.91 \u00b7 data to Nov 6",
+  "line": "Edge health: GREEN · last 40 sessions PF 3.84 vs 2026 H1 3.91 · data to Nov 6",
   "advice": "none",
   "say": "Edge light GREEN: the market still looks like 2026. No change."
  },
@@ -3369,20 +3369,6 @@
    "why": "Needs the structure engine in the Lab runner; the live advisor's trail_15m tally already watches it on real trades."
   },
   {
-   "id": "atlas_hunts_na",
-   "bot": "atlas",
-   "who": "ATLAS",
-   "title": "ATLAS: add the hunts x0.5 + the noise-area day-hold x0.5 as members",
-   "what": "Two more ATLAS members at half size.",
-   "source": "research/writeups/atlas-blitz-edge-2026-10-30.md",
-   "origin": "writeup",
-   "cross_of": null,
-   "registered": "2026-10-30",
-   "status": "parked",
-   "word": "Parked (not built)",
-   "why": "Fails the Jan-Jun 2-week test (62.2 / 5.9 vs 65.5 / 0.8) and 5-6 trades a week (rule: 2-4). Paper lead only."
-  },
-  {
    "id": "atlas_size_real_slip",
    "bot": "atlas",
    "who": "ATLAS",
@@ -3571,7 +3557,7 @@
   "Diversifier search",
   "Payout / eval mechanics",
   "ATLAS funded 25K day limit",
-  "ATLAS + BLITZ edge night",
+  "ATLAS edge night",
   "Rapid EOD levers",
   "ATLAS deep edge",
   "E2 new NQ strategies",

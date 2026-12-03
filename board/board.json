@@ -21,7 +21,6 @@
    "floor": null,
    "to_pass": 3807.22,
    "locked": false,
-   "last4": null,
    "src": "PLAN (owner, Nov 17)",
    "src_t": null,
    "last": null,
@@ -45,7 +44,6 @@
    "floor": null,
    "to_pass": 0.0,
    "locked": true,
-   "last4": null,
    "src": "owner, typed, Nov 17",
    "src_t": 1794951527,
    "last": {
@@ -74,7 +72,6 @@
    "floor": null,
    "to_pass": null,
    "locked": false,
-   "last4": null,
    "src": "PLAN",
    "src_t": null,
    "last": {
@@ -101,7 +98,6 @@
    "floor": null,
    "to_pass": null,
    "locked": false,
-   "last4": null,
    "src": "PLAN",
    "src_t": null,
    "last": null,

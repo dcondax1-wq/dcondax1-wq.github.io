@@ -21,7 +21,6 @@
    "floor": 48850.0,
    "to_pass": 2150.0,
    "locked": false,
-   "last4": null,
    "src": "PC",
    "src_t": 1794951000,
    "last": {
@@ -45,7 +44,6 @@
    "floor": null,
    "to_pass": null,
    "locked": false,
-   "last4": "1234",
    "src": "PC",
    "src_t": 1794955020,
    "last": {
@@ -68,7 +66,6 @@
    "floor": null,
    "to_pass": null,
    "locked": false,
-   "last4": null,
    "src": "PLAN",
    "src_t": null,
    "last": null,
@@ -92,7 +89,6 @@
    "text": "new funded name ends 1234",
    "src": "owner",
    "data": {
-    "last4": "1234",
     "stage": "funded"
    }
   },
