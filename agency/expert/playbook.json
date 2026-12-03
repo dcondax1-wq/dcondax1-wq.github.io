@@ -2,7 +2,7 @@
  "v": 1,
  "updated": "2026-11-20",
  "about": "The website-business playbook (Agency > Expert, team web-expert 2026-11-20): how to position, price, pitch, build and keep local-business website clients, 3D / immersive sites included. One file: agency/expert/ draws it and Jarvis answers from it (jarvis/biz.js 'web'). Offline, no AI service.",
- "honest": "Prices are typical 2025-26 ranges for a solo studio selling to US local businesses (mostly vendor numbers, from the <private> team's brief): say 'about', never promise results. Never invent clients, reviews or results; say it is a sales call; stop when asked; calls and emails by hand only, never cold texts.",
+ "honest": "Prices are typical 2025-26 ranges for a solo studio selling to US local businesses (mostly vendor numbers, from the research team's brief): say 'about', never promise results. Never invent clients, reviews or results; say it is a sales call; stop when asked; calls and emails by hand only, never cold texts.",
  "offers": [
   {
    "id": "starter",
@@ -215,7 +215,7 @@
    "group": "food",
    "three_d": "gimmick",
    "pain": "Menu, hours and ordering on a phone; Google Maps is the real front door.",
-   "hook": "The Google listing fixed and a fast menu page. AR menus look fun but <private> shows little effect: demo only.",
+   "hook": "The Google listing fixed and a fast menu page. AR menus look fun but research shows little effect: demo only.",
    "offer": "gbp",
    "say": "Most of your guests see your Google listing before your website. Yours is missing [photos / hours / menu]. I can fix the listing this week for a flat fee: want me to show you what is missing?"
   },
@@ -667,5 +667,5 @@
    }
   ]
  },
- "sources": "Prices and facts: the <private> team's brief (<private>/handoff/2026-11-20/web/<private>/<private>.md, offers.json; 40+ public sources in <private>/writeups/web-business-2026-11-20.md). Mostly vendor numbers: ranges, say 'about'."
+ "sources": "Prices and facts: the research team's brief (research/handoff/2026-11-20/web/research/RESEARCH.md, offers.json; 40+ public sources in research/writeups/web-business-2026-11-20.md). Mostly vendor numbers: ranges, say 'about'."
 }

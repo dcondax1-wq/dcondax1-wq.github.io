@@ -204,8 +204,8 @@
   "Before ATLAS's first payout: free brokerage + Treasury fund for the tax pot; ask parents about HSA / dependent"
  ],
  "sources": [
-  "<private>/lab/money_plan.json (2026-11-18) + <private>/lab/payday_plan.json (2026-11-23)",
-  "<private>/lab/rapid25.json",
+  "research/lab/money_plan.json (2026-11-18) + research/lab/payday_plan.json (2026-11-23)",
+  "research/lab/rapid25.json",
   "business/accounts.json (2026-11-20)",
   "tools/board.py gather"
  ]

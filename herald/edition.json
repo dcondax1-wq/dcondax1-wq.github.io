@@ -1,13 +1,13 @@
 {
  "v": 1,
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "number": 2,
- "built": "2026-12-02T00:03:24Z",
+ "built": "2026-12-03T00:09:01Z",
  "demo": false,
  "masthead": {
   "title": "The Olympus Herald",
   "motto": "Only what the files say",
-  "date_words": "Wednesday, 2 December 2026"
+  "date_words": "Thursday, 3 December 2026"
  },
  "label": "Some stories rest on sample data and say so.",
  "lead": {
@@ -70,10 +70,10 @@
  },
  "articles": [
   {
-   "id": "kalshi-<private>",
+   "id": "kalshi-research",
    "kicker": "Kalshi desk",
    "headline": "3 Kalshi edge hunts report: no edge found",
-   "standfirst": "The <private> teams' verdicts, one honest sentence each, copied from their write-ups.",
+   "standfirst": "The research teams' verdicts, one honest sentence each, copied from their write-ups.",
    "body": [
     "Kalshi edge, team A (calibration / base rate): NO EDGE FOUND (dated 2026-11-10).",
     "In its own words: No edge found. Out of the 38 cells that were big enough to test (and 7 pre-written textbook ideas), none beat the noise on training data, and none is positive with a confidence interval above zero on the held-out last 14 days.",
@@ -85,60 +85,60 @@
    "facts": [
     {
      "t": "Kalshi edge, team A (calibration / base rate): NO EDGE FOUND",
-     "src": "<private>/writeups/kalshi_edge_A.md",
+     "src": "research/writeups/kalshi_edge_A.md",
      "quote": true
     },
     {
      "t": "2026-11-10",
-     "src": "<private>/writeups/kalshi_edge_A.md",
+     "src": "research/writeups/kalshi_edge_A.md",
      "quote": true
     },
     {
      "t": "No edge found. Out of the 38 cells that were big enough to test (and 7 pre-written textbook ideas), none beat the noise on training data, and none is positive with a confidence interval above zero on the held-out last 14 days.",
-     "src": "<private>/writeups/kalshi_edge_A.md",
+     "src": "research/writeups/kalshi_edge_A.md",
      "quote": true
     },
     {
      "t": "Kalshi edge, team B (structure and behaviour): NO EDGE FOUND",
-     "src": "<private>/writeups/kalshi_edge_B.md",
+     "src": "research/writeups/kalshi_edge_B.md",
      "quote": true
     },
     {
      "t": "2026-11-10",
-     "src": "<private>/writeups/kalshi_edge_B.md",
+     "src": "research/writeups/kalshi_edge_B.md",
      "quote": true
     },
     {
      "t": "None gives an edge that survives fees, a held-out block and a second asset.",
-     "src": "<private>/writeups/kalshi_edge_B.md",
+     "src": "research/writeups/kalshi_edge_B.md",
      "quote": true
     },
     {
      "t": "Kalshi edge, team C (weather, economics, daily index, other daily series): NO EDGE FOUND",
-     "src": "<private>/writeups/kalshi_edge_C.md",
+     "src": "research/writeups/kalshi_edge_C.md",
      "quote": true
     },
     {
      "t": "2026-11-11",
-     "src": "<private>/writeups/kalshi_edge_C.md",
+     "src": "research/writeups/kalshi_edge_C.md",
      "quote": true
     },
     {
      "t": "No edge found. I looked at 262 cells in three families.",
-     "src": "<private>/writeups/kalshi_edge_C.md",
+     "src": "research/writeups/kalshi_edge_C.md",
      "quote": true
     },
     {
      "t": "3",
-     "src": "<private>/writeups/kalshi_edge_A.md",
+     "src": "research/writeups/kalshi_edge_A.md",
      "calc": "count of kalshi_edge_*.md write-ups read",
      "raw": 3
     }
    ],
    "sources": [
-    "<private>/writeups/kalshi_edge_A.md",
-    "<private>/writeups/kalshi_edge_B.md",
-    "<private>/writeups/kalshi_edge_C.md"
+    "research/writeups/kalshi_edge_A.md",
+    "research/writeups/kalshi_edge_B.md",
+    "research/writeups/kalshi_edge_C.md"
    ],
    "sample": false
   },
@@ -149,10 +149,10 @@
    "standfirst": "Who is building what today, straight from the lead's roster.",
    "body": [
     "The roster the lead keeps lists 10 build agents at work on OLYMPUS, each on a branch of its own.",
-    "On the bench today: Ergasterion: The agent factory: watch every worker and what it learned.",
-    "Next to it: Kalshi team C: Hunting for a real Kalshi edge in weather and index markets.",
-    "And a third: Theme finisher: One calm AGORA look in every app; a unique accent per app.",
-    "Between them they cover 9 areas: arena, cities, data, design, factory, jarvis, quality, <private>, trading.",
+    "On the bench today: Jarvis home: A clean, beautiful Jarvis first screen with a golden-hour courtyard.",
+    "Next to it: Ergasterion: The agent factory: watch every worker and what it learned.",
+    "And a third: Kalshi team C: Hunting for a real Kalshi edge in weather and index markets.",
+    "Between them they cover 9 areas: arena, cities, data, design, factory, jarvis, quality, research, trading.",
     "The roster was last updated at 2026-11-11T01:10:00Z."
    ],
    "facts": [
@@ -161,6 +161,16 @@
      "src": "handoff/agents_now.json",
      "calc": "count of agents",
      "raw": 10
+    },
+    {
+     "t": "Jarvis home",
+     "src": "handoff/agents_now.json",
+     "quote": true
+    },
+    {
+     "t": "A clean, beautiful Jarvis first screen with a golden-hour courtyard",
+     "src": "handoff/agents_now.json",
+     "quote": true
     },
     {
      "t": "Ergasterion",
@@ -179,16 +189,6 @@
     },
     {
      "t": "Hunting for a real Kalshi edge in weather and index markets",
-     "src": "handoff/agents_now.json",
-     "quote": true
-    },
-    {
-     "t": "Theme finisher",
-     "src": "handoff/agents_now.json",
-     "quote": true
-    },
-    {
-     "t": "One calm AGORA look in every app; a unique accent per app",
      "src": "handoff/agents_now.json",
      "quote": true
     },
@@ -234,7 +234,7 @@
      "quote": true
     },
     {
-     "t": "<private>",
+     "t": "research",
      "src": "handoff/agents_now.json",
      "quote": true
     },
@@ -461,11 +461,11 @@
   },
   {
    "id": "archive",
-   "kicker": "<private>",
+   "kicker": "Research",
    "headline": "Archive: 98 adopted, 1,712 rejected",
-   "standfirst": "What the <private> library holds and its newest batch.",
+   "standfirst": "What the research library holds and its newest batch.",
    "body": [
-    "The Archive now holds 2,345 <private> runs: 98 adopted, 1,712 rejected and 535 still open.",
+    "The Archive now holds 2,345 research runs: 98 adopted, 1,712 rejected and 535 still open.",
     "The newest batch in the index is stamped 26-11-20: 1 runs kept there, 1 open.",
     "Still open, from the ATLAS family: ATLAS at a fixed $250 a trade, to the newest bars (edge-health input).",
     "On the rejected shelf, so nobody redoes it: Zlarior edge, 5 pre-registered ideas.",
@@ -679,9 +679,9 @@
    "body": [
     "The build queue holds 67 tasks: 67 open and 0 done.",
     "First in line (P0): cities/ renders almost nothing after 30 s (only 160 characters of text, a few dots, no labels, no cards). It is the worst app. Find why (console, fet…",
-    "The <private> shelf now counts 307 write-ups.",
+    "The research shelf now counts 308 write-ups.",
     "The newest lesson on file, dated 2026-11-28, reads: For you: the grade only works on the months it was fitted on, so betting bigger on 'good' setups is betting bigger on noise; keep today's size.",
-    "It was filed under \"rejected\" and comes from <private>/writeups/setup-grades-2026-11-28.md."
+    "It was filed under \"rejected\" and comes from research/writeups/setup-grades-2026-11-28.md."
    ],
    "facts": [
     {
@@ -713,10 +713,10 @@
      "quote": true
     },
     {
-     "t": "307",
+     "t": "308",
      "src": "ergasterion/queue.json",
      "at": "writeups/count",
-     "raw": 307
+     "raw": 308
     },
     {
      "t": "2026-11-28",
@@ -734,7 +734,7 @@
      "quote": true
     },
     {
-     "t": "<private>/writeups/setup-grades-2026-11-28.md",
+     "t": "research/writeups/setup-grades-2026-11-28.md",
      "src": "ergasterion/queue.json",
      "quote": true
     }
@@ -748,7 +748,7 @@
    "id": "mind",
    "kicker": "The Mind",
    "headline": "The Mind's notebook: 14 of the last 20 Zlarior losses came after a buildup level sweep (22…",
-   "standfirst": "What the nightly self-<private> wrote down. Context only.",
+   "standfirst": "What the nightly self-research wrote down. Context only.",
    "body": [
     "The Mind has tested 22 of its own ideas; its notes are dated 2026-10-29.",
     "It noticed: 14 of the last 20 Zlarior losses came after a buildup level sweep (22 of its last 40 trades, history + live, were there).",
@@ -851,8 +851,8 @@
   {
    "value": "3",
    "label": "3 Kalshi edge hunts report: no edge found",
-   "src": "<private>/writeups/kalshi_edge_A.md",
-   "article": "kalshi-<private>"
+   "src": "research/writeups/kalshi_edge_A.md",
+   "article": "kalshi-research"
   },
   {
    "value": "10",
@@ -913,7 +913,7 @@
   {
    "was": "We hoped a Kalshi edge was hiding in the data.",
    "now": "No edge found. Out of the 38 cells that were big enough to test (and 7 pre-written textbook ideas), none beat the noise on training data, and none is positive with a confidence interval above zero on the held-out last 14 days.",
-   "src": "<private>/writeups/kalshi_edge_A.md"
+   "src": "research/writeups/kalshi_edge_A.md"
   }
  ],
  "classifieds": {
@@ -956,47 +956,47 @@
  },
  "quiz": [
   {
-   "id": "z4",
-   "topic": "size",
-   "q": "After three winners you feel hot. The size for the next trade",
-   "o": [
-    "Follows the stop, as always",
-    "Goes up, you are on a roll",
-    "Doubles to finish the week"
-   ],
-   "a": 0,
-   "why": "Size follows the stop and the account room, never your mood or the last result."
-  },
-  {
-   "id": "g2",
+   "id": "g3",
    "topic": "greed",
-   "q": "You lost today and want it back right now. You",
+   "q": "A trade is at 4R and still running. Greed says remove the target. You",
    "o": [
-    "Stop for the day",
-    "Take a revenge trade",
-    "Double the size"
+    "Leave the plan alone",
+    "Remove the target",
+    "Add more size"
    ],
    "a": 0,
-   "why": "One trade a day and a loss is a loss of 1R, not an insult. Revenge trades are how evals end."
+   "why": "The target is set before the entry. Changing it mid-trade is the greedy mistake."
   },
   {
-   "id": "f4",
-   "topic": "flat",
-   "q": "A trade has not moved in 15 minutes. The plan says",
+   "id": "s1",
+   "topic": "stop",
+   "q": "Where does the stop go?",
    "o": [
-    "Cut it (the 15-minute cut)",
-    "Wait all day",
-    "Widen the stop"
+    "1 tick beyond the sweep extreme, the protected high or low",
+    "A fixed 20 points from the entry",
+    "Wherever feels safe"
    ],
    "a": 0,
-   "why": "The 15-minute cut frees you from a trade that is not working."
+   "why": "The stop sits at the protected low or high, one tick beyond the sweep extreme. Never a random or fixed distance."
+  },
+  {
+   "id": "z3",
+   "topic": "size",
+   "q": "What do you decide first?",
+   "o": [
+    "The stop, then the size from it",
+    "The size, then fit a stop to it",
+    "The target, then skip the stop"
+   ],
+   "a": 0,
+   "why": "Stop first. The size is worked out from the stop distance and the dollars you may risk (1R)."
   }
  ],
  "interviews": [
   {
    "id": "mind",
    "name": "The Mind",
-   "title": "Nightly self-<private>",
+   "title": "Nightly self-research",
    "src": "ergasterion/queue.json",
    "qa": [
     {
@@ -1035,22 +1035,22 @@
    ]
   },
   {
-   "id": "builder:a545b014",
-   "name": "NQ bot",
-   "title": "Build agent, trading",
+   "id": "builder:ab25b5ae",
+   "name": "Jarvis brain",
+   "title": "Build agent, jarvis",
    "src": "handoff/agents_now.json",
    "qa": [
     {
      "q": "What are you building?",
-     "a": "The NQ page and the kit that updates the PC's bot folder."
+     "a": "Search everything, follow-up questions, briefings, tours."
     },
     {
      "q": "Where does your work live?",
-     "a": "On my own branch, worktree-agent-a545b014870ea708c. The lead merges it when it is ready."
+     "a": "On my own branch, worktree-agent-ab25b5ae6ac17c255. The lead merges it when it is ready."
     },
     {
      "q": "Which part of OLYMPUS is yours?",
-     "a": "The trading area."
+     "a": "The jarvis area."
     }
    ]
   }
@@ -1067,9 +1067,9 @@
    "money/index.json",
    "money/mercury.json",
    "pythia/events.json",
-   "<private>/writeups/kalshi_edge_A.md",
-   "<private>/writeups/kalshi_edge_B.md",
-   "<private>/writeups/kalshi_edge_C.md"
+   "research/writeups/kalshi_edge_A.md",
+   "research/writeups/kalshi_edge_B.md",
+   "research/writeups/kalshi_edge_C.md"
   ],
   "missing": []
  },

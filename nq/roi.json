@@ -290,7 +290,7 @@
   "REF": "2021-25 mix",
   "Y25": "2025-like"
  },
- "src": "<private>/plans/results.json + <private>/badcase/results.json + <private>/evalroi/rapid50_y25.json (1,000 runs each, real engine)",
+ "src": "research/plans/results.json + research/badcase/results.json + research/evalroi/rapid50_y25.json (1,000 runs each, real engine)",
  "consfix": "Builder runs predate the 2026-11-26 pass-count fix: their pass % / $ are slightly low (0.1-2.2 points, $4-145 a slot)",
  "best": {
   "key": "mffu_rapid_eod_50k",

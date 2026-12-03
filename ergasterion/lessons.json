@@ -1,8 +1,8 @@
 {
  "v": 1,
  "name": "Ergasterion lessons",
- "asof": "2026-11-30",
- "say": "This week we wrote down 21 lessons. The strongest (2 files agree): For you: the funded ATLAS 25K can pay in December (median Dec 29 in a Jan-Jun-like market); the 3 evals must pass first, so their first payout is late Jan to mid-Mar, and in a 2021-25-like market eve… What changed our mind: The coverage map's -$7.0k at 05:00-06:00 / -$6.8k at 06:30 is mostly ATLAS EMA in 2021-24 (the pick found it: -$11.2k), and it does not hold in Jul-Oct 2026.",
+ "asof": "2026-12-02",
+ "say": "This week we wrote down 13 lessons. The strongest (2 files agree): For you: the funded ATLAS 25K can pay in December (median Dec 29 in a Jan-Jun-like market); the 3 evals must pass first, so their first payout is late Jan to mid-Mar, and in a 2021-25-like market eve… What changed our mind: The coverage map's -$7.0k at 05:00-06:00 / -$6.8k at 06:30 is mostly ATLAS EMA in 2021-24 (the pick found it: -$11.2k), and it does not hold in Jul-Oct 2026.",
  "week": [
   {
    "text": "For you: the funded ATLAS 25K can pay in December (median Dec 29 in a Jan-Jun-like market); the 3 evals must pass first, so their first payout is late Jan to mid-Mar, and in a 2021-25-like market every mix loses.",
@@ -10,32 +10,32 @@
    "d": "2026-11-28",
    "strength": 2,
    "sources": [
-    "<private>/writeups/allstrats-2026-11-28.md",
-    "<private>/writeups/eval-game.md"
+    "research/writeups/allstrats-2026-11-28.md",
+    "research/writeups/eval-game.md"
    ]
   },
   {
-   "text": "Tested and rejected: Factory batch multimarket-2026-11-30: vwap_reclaim_am (2026-11-30, <private>/factory/vwap_reclaim_am/CARD.md, pre-registered 4 variants, picked on Jan-Jun): After NQ spends several 5m closes…",
+   "text": "Tested and rejected: 2026-12-02 intermarket / regime brain (research/intermarket-2026-12-02/RESULT.md, hub tools/hubs/build_intermarket.py): walk-forward next-session regime (trend/rotation/shock) 52% vs always…",
    "cat": "NQ strategy",
-   "d": "2026-11-30",
+   "d": "2026-12-02",
    "strength": 1,
    "sources": [
     "docs/TESTED_AND_REJECTED.md"
    ]
   },
   {
-   "text": "Tested and rejected: 2026-11-30 night edge hunt (<private>/night-2026-11-30/, 12 agents, pre-registered, skeptic-verified): ALL NO. Order flow as a LIT/ATLAS filter (12 filters, real ticks Sep 27-Nov 26 only: LI…",
+   "text": "Tested and rejected: 2026-12-02 V1 ATLAS no entries in the Tier-1 release hour (CPI/NFP/PPI 08:25-09:30, FOMC 13:55-15:00) (research/newsday-2026-12-02/RESULT.md, pre-registered DESIGN.md 2c4340c0, 0-mismatch r…",
    "cat": "NQ strategy",
-   "d": "2026-11-30",
+   "d": "2026-12-02",
    "strength": 1,
    "sources": [
     "docs/TESTED_AND_REJECTED.md"
    ]
   },
   {
-   "text": "Tested and rejected: 2026-11-30 ATLAS members on ES (MES) as an extra stream (<private>/multimarket-2026-11-30/, pre-registered DESIGN.md 6b15253ba, ES 5m exists 2025-04-14 - 2026-11-26 only): EMA / MD / SR, k =…",
+   "text": "Tested and rejected: 2026-12-02 Context edge (research/edge-context-2026-12-02/, pre-registered DESIGN.md b90f6db2, 12 rules, Holm 1.0 all; $/mo Jan-Jun / Jul-Nov / 2021-25; LIT live $5,456 / $1,698 / -$85, 50K…",
    "cat": "NQ strategy",
-   "d": "2026-11-30",
+   "d": "2026-12-02",
    "strength": 1,
    "sources": [
     "docs/TESTED_AND_REJECTED.md"
@@ -47,7 +47,7 @@
    "d": "2026-11-28",
    "strength": 1,
    "sources": [
-    "<private>/writeups/setup-grades-2026-11-28.md"
+    "research/writeups/setup-grades-2026-11-28.md"
    ]
   },
   {
@@ -56,7 +56,7 @@
    "d": "2026-11-27",
    "strength": 1,
    "sources": [
-    "<private>/writeups/lit-drought-2026-11-27.md"
+    "research/writeups/lit-drought-2026-11-27.md"
    ]
   },
   {
@@ -65,7 +65,7 @@
    "d": "2026-11-27",
    "strength": 1,
    "sources": [
-    "<private>/writeups/lit-mes-2026-11-27.md"
+    "research/writeups/lit-mes-2026-11-27.md"
    ]
   },
   {
@@ -74,7 +74,7 @@
    "d": "2026-11-27",
    "strength": 1,
    "sources": [
-    "<private>/writeups/orderflow-v5-2026-11-27.md"
+    "research/writeups/orderflow-v5-2026-11-27.md"
    ]
   }
  ],
@@ -85,9 +85,9 @@
    "d": "2026-11-23",
    "strength": 3,
    "sources": [
-    "<private>/writeups/four-pillars-2026-11-23.md",
-    "<private>/writeups/edge-health-2026-11-17.md",
-    "<private>/writeups/atlas-chatgpt-breakouts.md"
+    "research/writeups/four-pillars-2026-11-23.md",
+    "research/writeups/edge-health-2026-11-17.md",
+    "research/writeups/atlas-chatgpt-breakouts.md"
    ]
   },
   {
@@ -96,8 +96,8 @@
    "d": "2026-11-28",
    "strength": 2,
    "sources": [
-    "<private>/writeups/allstrats-2026-11-28.md",
-    "<private>/writeups/eval-game.md"
+    "research/writeups/allstrats-2026-11-28.md",
+    "research/writeups/eval-game.md"
    ]
   },
   {
@@ -106,8 +106,8 @@
    "d": "2026-11-20",
    "strength": 2,
    "sources": [
-    "<private>/writeups/nq-speed-fills-2026-11-20.md",
-    "<private>/writeups/nq-live-reliability-2026-11-20.md"
+    "research/writeups/nq-speed-fills-2026-11-20.md",
+    "research/writeups/nq-live-reliability-2026-11-20.md"
    ]
   },
   {
@@ -116,8 +116,8 @@
    "d": "2026-11-19",
    "strength": 2,
    "sources": [
-    "<private>/writeups/lit-more-money-2026-11-19.md",
-    "<private>/writeups/atlas-more-money-2026-11-19.md"
+    "research/writeups/lit-more-money-2026-11-19.md",
+    "research/writeups/atlas-more-money-2026-11-19.md"
    ]
   },
   {
@@ -126,8 +126,8 @@
    "d": "2026-11-18",
    "strength": 2,
    "sources": [
-    "<private>/writeups/zeus-lab-lit-ideas-2026-11-18.md",
-    "<private>/writeups/second-sr.md"
+    "research/writeups/zeus-lab-lit-ideas-2026-11-18.md",
+    "research/writeups/second-sr.md"
    ]
   },
   {
@@ -136,8 +136,8 @@
    "d": "2026-11-18",
    "strength": 2,
    "sources": [
-    "<private>/writeups/rapid25-lit-lane-2026-11-18.md",
-    "<private>/writeups/builder25k-eval-sizing-2026-11-17.md"
+    "research/writeups/rapid25-lit-lane-2026-11-18.md",
+    "research/writeups/builder25k-eval-sizing-2026-11-17.md"
    ]
   },
   {
@@ -146,8 +146,8 @@
    "d": "2026-11-17",
    "strength": 2,
    "sources": [
-    "<private>/writeups/drift-switch-2026-11-17.md",
-    "<private>/writeups/eval-game.md"
+    "research/writeups/drift-switch-2026-11-17.md",
+    "research/writeups/eval-game.md"
    ]
   },
   {
@@ -156,8 +156,8 @@
    "d": "2026-11-17",
    "strength": 2,
    "sources": [
-    "<private>/writeups/rapid25-lit-lane-2026-11-18.md",
-    "<private>/writeups/builder25k-eval-sizing-2026-11-17.md"
+    "research/writeups/rapid25-lit-lane-2026-11-18.md",
+    "research/writeups/builder25k-eval-sizing-2026-11-17.md"
    ]
   }
  ],
@@ -167,50 +167,50 @@
    "was": "",
    "cat": "NQ strategy",
    "d": "2026-11-24",
-   "source": "<private>/writeups/dead-hours-2026-11-24.md"
+   "source": "research/writeups/dead-hours-2026-11-24.md"
   },
   {
    "text": "This matches the earlier finding that SMT does not mark better LIT trades.",
    "was": "",
    "cat": "NQ strategy",
    "d": "2026-11-20",
-   "source": "<private>/writeups/newstrat-ict-smt-2026-11-20.md"
+   "source": "research/writeups/newstrat-ict-smt-2026-11-20.md"
   },
   {
    "text": "A yes replaces the older funded-only card atlas-on-50k-funded (its exact $500-lane version did not hold in 2021-25 here: +$0).",
    "was": "",
    "cat": "NQ strategy",
    "d": "2026-11-19",
-   "source": "<private>/writeups/one-account-combo-2026-11-19.md"
+   "source": "research/writeups/one-account-combo-2026-11-19.md"
   },
   {
    "text": "Uncorrelated, but it does not hold in 2021-25 and passes evals too slowly.",
    "was": "",
    "cat": "NQ strategy",
    "d": "2026-11-13",
-   "source": "<private>/writeups/es-and-sessions-2026-11-13.md"
+   "source": "research/writeups/es-and-sessions-2026-11-13.md"
   },
   {
    "text": "One pocket looked real (and replicated across two assets) until I ran it on two months of data it had never seen: it vanished.",
    "was": "",
    "cat": "Kalshi",
    "d": "2026-11-10",
-   "source": "<private>/writeups/kalshi_edge_B.md"
+   "source": "research/writeups/kalshi_edge_B.md"
   },
   {
    "text": "The earlier finding \"95c and above is +1.4% per $\" came from the bot's own bets (no market-wide data). On the market-wide data it is +0.1% (train) and -0.6% (test): that pocket is not an edge, it is the bot's entry timing plus luck.",
    "was": "95c and above is +1.4% per $",
    "cat": "Kalshi",
    "d": "2026-11-10",
-   "source": "<private>/writeups/kalshi_edge_A.md"
+   "source": "research/writeups/kalshi_edge_A.md"
   }
  ],
  "counts": {
-  "NQ strategy": 43,
+  "NQ strategy": 44,
   "Kalshi": 0,
   "money": 1,
-  "process": 16,
+  "process": 15,
   "app": 0
  },
- "note": "Every lesson is a sentence lifted from a file in the repo; strength = how many independent files agree. <private> notes, never a trade signal."
+ "note": "Every lesson is a sentence lifted from a file in the repo; strength = how many independent files agree. Research notes, never a trade signal."
 }

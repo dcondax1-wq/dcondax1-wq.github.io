@@ -1,7 +1,7 @@
 {
  "v": 1,
  "date": "2026-11-20",
- "source": "<private>/lab/fleet_months.json (tools/money/fleet_months.py)",
+ "source": "research/lab/fleet_months.json (tools/money/fleet_months.py)",
  "tax": 0.35,
  "tax_note": "35% set aside = the middle of day-taxes' Maryland pot (30% with no day job, 40% with one) until you say which",
  "n": 1000,
@@ -139,7 +139,7 @@
  "ninety": {
   "date": "2026-11-21",
   "tax": 0.3,
-  "source": "<private>/lab/fleet_90day.json (tools/money/fleet_90day.py)",
+  "source": "research/lab/fleet_90day.json (tools/money/fleet_90day.py)",
   "months": [
    {
     "m": "2026-12",

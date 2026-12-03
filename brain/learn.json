@@ -3,14 +3,14 @@
  "kind": "brain-learn",
  "built_from": "2026-11-24 11:49 UTC",
  "sources": [
-  "<private>/learn/journal.json",
-  "<private>/learn/brain_state.json",
-  "<private>/learn/insights.json"
+  "research/learn/journal.json",
+  "research/learn/brain_state.json",
+  "research/learn/insights.json"
  ],
  "journal_landed": true,
  "state_landed": true,
  "paper_only": true,
- "note": "What each brain learned. <private> only: nothing here changes a live rule.",
+ "note": "What each brain learned. Research only: nothing here changes a live rule.",
  "current": {
   "for": "2026-11-21",
   "data_to": "2026-11-20",
@@ -1001,11 +1001,11 @@
  },
  "learning": {
   "sources": [
-   "<private>/forward/forward.json",
-   "<private>/ideamill/summary.json",
-   "<private>/livegap/daily.json",
-   "<private>/health/bands.json",
-   "<private>/evalplan/ladder.json"
+   "research/forward/forward.json",
+   "research/ideamill/summary.json",
+   "research/livegap/daily.json",
+   "research/health/bands.json",
+   "research/evalplan/ladder.json"
   ],
   "forward": {
    "from": "2026-11-23",

@@ -4,7 +4,7 @@
  "bias": "NEUTRAL",
  "conf": 20,
  "placeholder": true,
- "note": "PLACEHOLDER rules (daily trend + overnight direction + overnight liquidity taken). Not <private>ed. Not a trade signal.",
+ "note": "PLACEHOLDER rules (daily trend + overnight direction + overnight liquidity taken). Not researched. Not a trade signal.",
  "reasons": [
   {
    "name": "Daily trend",

@@ -203,7 +203,7 @@
     "href": "../business/taxes.html",
     "label": "Taxes"
    },
-   "src": "business/taxes.html, <private>/writeups/taxes-2026-11-17.md"
+   "src": "business/taxes.html, research/writeups/taxes-2026-11-17.md"
   },
   {
    "id": "holidays",
@@ -405,7 +405,7 @@
    "words": "gold crude russell mgc mcl m2k other markets micro export ninjatrader data test lit",
    "where": "NinjaTrader at the PC, then the bot folder (docs/OTHER_MARKETS.md)",
    "steps": [
-    "Paper <private> only: Zlarior on markets that do not move with NQ could add winning days. Nothing live changes without your yes.",
+    "Paper research only: Zlarior on markets that do not move with NQ could add winning days. Nothing live changes without your yes.",
     "In NinjaTrader export 1-minute history from 01/01/2021 for MGC, MCL and M2K into the bot's data folder (full clicks in docs/OTHER_MARKETS.md, about 10 min each).",
     "Run the line below per market and send Claude the last lines (VERDICT)."
    ],
@@ -451,7 +451,7 @@
     "href": "../agency/index.html#hq",
     "label": "Website business HQ"
    },
-   "src": "agency/hq.js, agency/index.html, <private>/handoff/2026-11-20/web/hub/REPORT.md"
+   "src": "agency/hq.js, agency/index.html, research/handoff/2026-11-20/web/hub/REPORT.md"
   },
   {
    "id": "setup-iphone",

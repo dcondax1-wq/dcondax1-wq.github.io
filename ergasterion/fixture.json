@@ -270,14 +270,14 @@
    {
     "d_ago": 2,
     "title": "Example idea that failed on the check half",
-    "file": "<private>/writeups/example.md",
+    "file": "research/writeups/example.md",
     "summary": "Example."
    }
   ],
   "mind": {
    "tested": 22,
    "ago_h": 20,
-   "source": "<private>/mind/proposals_seed.json",
+   "source": "research/mind/proposals_seed.json",
    "observations": [
     {
      "text": "Example: 14 of the last 20 losses came after one kind of level sweep.",
@@ -328,19 +328,19 @@
     "d_ago": 3,
     "who": "lit",
     "text": "Example: a filter that lowered the trades per week did not hold in both periods.",
-    "src": "<private>/writeups/example.md"
+    "src": "research/writeups/example.md"
    },
    {
     "d_ago": 4,
     "who": "atlas",
     "text": "Example: holding the second account's trade made 2021-25 worse.",
-    "src": "<private>/writeups/example2.md"
+    "src": "research/writeups/example2.md"
    },
    {
     "d_ago": 5,
     "who": "mind",
     "text": "Example: similar-setup memory is context only, not predictive.",
-    "src": "<private>/mind/calibration.json"
+    "src": "research/mind/calibration.json"
    }
   ],
   "events": [
@@ -349,8 +349,8 @@
     "who": "dev",
     "kind": "run",
     "ok": true,
-    "text": "Example: 6 <private> runs stored (filters): 5 rejected, 1 open.",
-    "src": "<private>/runs"
+    "text": "Example: 6 research runs stored (filters): 5 rejected, 1 open.",
+    "src": "research/runs"
    },
    {
     "ago_h": 3,
@@ -358,15 +358,15 @@
     "kind": "writeup",
     "ok": true,
     "text": "Example write-up (rejected): a filter that did not hold",
-    "src": "<private>/writeups/example.md"
+    "src": "research/writeups/example.md"
    },
    {
     "ago_h": 7,
     "who": "atlas",
     "kind": "run",
     "ok": true,
-    "text": "Example: 3 <private> runs stored (ATLAS): 1 adopted, 2 rejected.",
-    "src": "<private>/runs"
+    "text": "Example: 3 research runs stored (ATLAS): 1 adopted, 2 rejected.",
+    "src": "research/runs"
    },
    {
     "ago_h": 14,
@@ -374,15 +374,15 @@
     "kind": "writeup",
     "ok": true,
     "text": "Example write-up (rejected): the favourite pocket did not hold market-wide",
-    "src": "<private>/writeups/example3.md"
+    "src": "research/writeups/example3.md"
    },
    {
     "ago_h": 20,
     "who": "mind",
     "kind": "mind",
     "ok": true,
-    "text": "Example: nightly <private>, 22 ideas tested, 2 notes about recent trades.",
-    "src": "<private>/mind/proposals_seed.json"
+    "text": "Example: nightly research, 22 ideas tested, 2 notes about recent trades.",
+    "src": "research/mind/proposals_seed.json"
    },
    {
     "ago_h": 30,
@@ -397,16 +397,16 @@
     "who": "dev",
     "kind": "run",
     "ok": true,
-    "text": "Example: 12 <private> runs stored (risk): 2 adopted, 10 rejected.",
-    "src": "<private>/runs"
+    "text": "Example: 12 research runs stored (risk): 2 adopted, 10 rejected.",
+    "src": "research/runs"
    },
    {
     "ago_h": 75,
     "who": "blitz",
     "kind": "run",
     "ok": true,
-    "text": "Example: 4 <private> runs stored (other tests): 4 rejected.",
-    "src": "<private>/runs"
+    "text": "Example: 4 research runs stored (other tests): 4 rejected.",
+    "src": "research/runs"
    },
    {
     "ago_h": 100,
@@ -414,15 +414,15 @@
     "kind": "writeup",
     "ok": true,
     "text": "Example write-up (finding): which account to buy first",
-    "src": "<private>/writeups/example4.md"
+    "src": "research/writeups/example4.md"
    },
    {
     "ago_h": 130,
     "who": "dev",
     "kind": "run",
     "ok": true,
-    "text": "Example: 9 <private> runs stored (targets): 9 rejected.",
-    "src": "<private>/runs"
+    "text": "Example: 9 research runs stored (targets): 9 rejected.",
+    "src": "research/runs"
    }
   ],
   "money_runs": [
@@ -455,15 +455,15 @@
     "kind": "rejected",
     "sources": [
      {
-      "src": "<private>/writeups/example3.md",
+      "src": "research/writeups/example3.md",
       "d_ago": 1
      },
      {
-      "src": "<private>/writeups/example5.md",
+      "src": "research/writeups/example5.md",
       "d_ago": 1
      },
      {
-      "src": "<private>/writeups/example6.md",
+      "src": "research/writeups/example6.md",
       "d_ago": 7
      }
     ]
@@ -477,11 +477,11 @@
     "kind": "rejected",
     "sources": [
      {
-      "src": "<private>/writeups/example.md",
+      "src": "research/writeups/example.md",
       "d_ago": 3
      },
      {
-      "src": "<private>/writeups/example7.md",
+      "src": "research/writeups/example7.md",
       "d_ago": 20
      }
     ]
@@ -495,7 +495,7 @@
     "kind": "rejected",
     "sources": [
      {
-      "src": "<private>/writeups/example2.md",
+      "src": "research/writeups/example2.md",
       "d_ago": 4
      }
     ]
@@ -509,7 +509,7 @@
     "kind": "finding",
     "sources": [
      {
-      "src": "<private>/writeups/example4.md",
+      "src": "research/writeups/example4.md",
       "d_ago": 5
      }
     ]
@@ -523,15 +523,15 @@
     "kind": "adopt-candidate",
     "sources": [
      {
-      "src": "<private>/writeups/example8.md",
+      "src": "research/writeups/example8.md",
       "d_ago": 16
      },
      {
-      "src": "<private>/writeups/example9.md",
+      "src": "research/writeups/example9.md",
       "d_ago": 18
      },
      {
-      "src": "<private>/writeups/example10.md",
+      "src": "research/writeups/example10.md",
       "d_ago": 25
      },
      {
@@ -580,7 +580,7 @@
     "d_ago": 1,
     "who": "kalshi",
     "cat": "Kalshi",
-    "src": "<private>/writeups/example3.md"
+    "src": "research/writeups/example3.md"
    },
    {
     "text": "Example: one filter looked real on Jan-Jun until it was run on Jul-Oct: it vanished.",
@@ -588,7 +588,7 @@
     "d_ago": 3,
     "who": "lit",
     "cat": "NQ strategy",
-    "src": "<private>/writeups/example.md"
+    "src": "research/writeups/example.md"
    }
   ],
   "pipeline": {
@@ -602,7 +602,7 @@
    },
    "families": [
     {
-     "name": "LIT <private>",
+     "name": "LIT research",
      "runs": 90,
      "adopted": 6,
      "rejected": 64,
@@ -655,7 +655,7 @@
     {
      "id": "ex_lit_c",
      "title": "Example: a wider 1m window",
-     "family": "LIT <private>",
+     "family": "LIT research",
      "verdict": "adopted",
      "d_ago": 2
     },
@@ -774,7 +774,7 @@
    {
     "branch": "example-3",
     "name": "Example cartographer",
-    "job": "Example: a world of cities from the <private> data",
+    "job": "Example: a world of cities from the research data",
     "area": "cities",
     "live": true,
     "merged": false,
@@ -927,7 +927,7 @@
     "branch": "example-7",
     "name": "Example augur",
     "job": "Example: hunting for an edge in weather markets",
-    "area": "<private>",
+    "area": "research",
     "live": true,
     "merged": false,
     "ahead": 9,

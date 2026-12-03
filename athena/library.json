@@ -11,91 +11,91 @@
   "docs/ZENITH_COMPARISON.md",
   "handoff/ONBOARD.md",
   "handoff/SYNC.md",
-  "<private>/lit/mffu_rules.json",
-  "<private>/writeups/2026-11-03-eval-dp.md",
-  "<private>/writeups/2026-11-03-money-plan.md",
-  "<private>/writeups/2026-11-03-night-rnd.md",
-  "<private>/writeups/2026-11-04_kalshi_edges.md",
-  "<private>/writeups/2026-11-15-atlas-deep.md",
-  "<private>/writeups/2026-11-15-s2-edge.md",
-  "<private>/writeups/account-4-2026-11-14.md",
-  "<private>/writeups/atlas-blitz-edge-2026-10-30.md",
-  "<private>/writeups/atlas-edge-2026-10-30b.md",
-  "<private>/writeups/atlas-fills-2026-11-20.md",
-  "<private>/writeups/atlas-funded.md",
-  "<private>/writeups/atlas-risk-real-fills-2026-11-20.md",
-  "<private>/writeups/atlas-v2.md",
-  "<private>/writeups/atlas.md",
-  "<private>/writeups/bias-filters.md",
-  "<private>/writeups/builder-levers-2026-11-16.md",
-  "<private>/writeups/builder25k-eval-sizing-2026-11-17.md",
-  "<private>/writeups/calendar-effects.md",
-  "<private>/writeups/cross-market-context.md",
-  "<private>/writeups/diversifier-search.md",
-  "<private>/writeups/edge-health-2026-11-17.md",
-  "<private>/writeups/eval-cost.md",
-  "<private>/writeups/eval-game.md",
-  "<private>/writeups/funded-path.md",
-  "<private>/writeups/hq-lit.md",
-  "<private>/writeups/intraday-anatomy.md",
-  "<private>/writeups/leakage-check.md",
-  "<private>/writeups/lit-1m-management.md",
-  "<private>/writeups/lit-ablation.md",
-  "<private>/writeups/lit-builder-25k.md",
-  "<private>/writeups/lit-experiments.md",
-  "<private>/writeups/lit-final.md",
-  "<private>/writeups/lit-funded-combo.md",
-  "<private>/writeups/lit-funded-firms.md",
-  "<private>/writeups/lit-funded-sizing.md",
-  "<private>/writeups/lit-htf-confluences.md",
-  "<private>/writeups/lit-loss-learning.md",
-  "<private>/writeups/lit-losses.md",
-  "<private>/writeups/lit-strategy.md",
-  "<private>/writeups/lit-tight-stops-size.md",
-  "<private>/writeups/lit-trade-selection.md",
-  "<private>/writeups/lit-two-week-eval.md",
-  "<private>/writeups/lit-untested-entries.md",
-  "<private>/writeups/loss-anatomy.md",
-  "<private>/writeups/loss-cut-eval-pass.md",
-  "<private>/writeups/management.md",
-  "<private>/writeups/mffu-rules-audit-2026-11-17.md",
-  "<private>/writeups/millionaire-plan-2026-11-13.md",
-  "<private>/writeups/mind.md",
-  "<private>/writeups/mnq-vs-nq-feed.md",
-  "<private>/writeups/money-ideas-2026-11-20.md",
-  "<private>/writeups/monte-carlo-evals.md",
-  "<private>/writeups/moving-averages.md",
-  "<private>/writeups/nq-live-reliability-2026-11-20.md",
-  "<private>/writeups/nq-speed-fills-2026-11-20.md",
-  "<private>/writeups/parameter-robustness.md",
-  "<private>/writeups/payout-policy-funded25-2026-11-17.md",
-  "<private>/writeups/payout-policy.md",
-  "<private>/writeups/rapid-launch-2026-11-20.md",
-  "<private>/writeups/rapid50-ready-2026-11-20.md",
-  "<private>/writeups/redteam-live-2026-11-20.md",
-  "<private>/writeups/redteam-live2-2026-11-20.md",
-  "<private>/writeups/retail-standalone.md",
-  "<private>/writeups/risk-sizing.md",
-  "<private>/writeups/risk-summary.md",
-  "<private>/writeups/scale-plan.md",
-  "<private>/writeups/scalp-momentum.md",
-  "<private>/writeups/scalp-na-mffu.md",
-  "<private>/writeups/second-account-b.md",
-  "<private>/writeups/second-ema.md",
-  "<private>/writeups/second-md.md",
-  "<private>/writeups/second-mix.md",
-  "<private>/writeups/second-route.md",
-  "<private>/writeups/second-sr.md",
-  "<private>/writeups/sizing-caps.md",
-  "<private>/writeups/stack-one-account-2026-11-16.md",
-  "<private>/writeups/stophunt-audit.md",
-  "<private>/writeups/stophunt.md",
-  "<private>/writeups/trade-construction-summary.md",
-  "<private>/writeups/uprisk.md",
-  "<private>/writeups/vwap-volume-profile.md",
-  "<private>/writeups/what-to-expect.md",
-  "<private>/writeups/win-loss-anatomy-2026-11-18.md",
-  "<private>/writeups/win-rate-and-sessions.md",
+  "research/lit/mffu_rules.json",
+  "research/writeups/2026-11-03-eval-dp.md",
+  "research/writeups/2026-11-03-money-plan.md",
+  "research/writeups/2026-11-03-night-rnd.md",
+  "research/writeups/2026-11-04_kalshi_edges.md",
+  "research/writeups/2026-11-15-atlas-deep.md",
+  "research/writeups/2026-11-15-s2-edge.md",
+  "research/writeups/account-4-2026-11-14.md",
+  "research/writeups/atlas-blitz-edge-2026-10-30.md",
+  "research/writeups/atlas-edge-2026-10-30b.md",
+  "research/writeups/atlas-fills-2026-11-20.md",
+  "research/writeups/atlas-funded.md",
+  "research/writeups/atlas-risk-real-fills-2026-11-20.md",
+  "research/writeups/atlas-v2.md",
+  "research/writeups/atlas.md",
+  "research/writeups/bias-filters.md",
+  "research/writeups/builder-levers-2026-11-16.md",
+  "research/writeups/builder25k-eval-sizing-2026-11-17.md",
+  "research/writeups/calendar-effects.md",
+  "research/writeups/cross-market-context.md",
+  "research/writeups/diversifier-search.md",
+  "research/writeups/edge-health-2026-11-17.md",
+  "research/writeups/eval-cost.md",
+  "research/writeups/eval-game.md",
+  "research/writeups/funded-path.md",
+  "research/writeups/hq-lit.md",
+  "research/writeups/intraday-anatomy.md",
+  "research/writeups/leakage-check.md",
+  "research/writeups/lit-1m-management.md",
+  "research/writeups/lit-ablation.md",
+  "research/writeups/lit-builder-25k.md",
+  "research/writeups/lit-experiments.md",
+  "research/writeups/lit-final.md",
+  "research/writeups/lit-funded-combo.md",
+  "research/writeups/lit-funded-firms.md",
+  "research/writeups/lit-funded-sizing.md",
+  "research/writeups/lit-htf-confluences.md",
+  "research/writeups/lit-loss-learning.md",
+  "research/writeups/lit-losses.md",
+  "research/writeups/lit-strategy.md",
+  "research/writeups/lit-tight-stops-size.md",
+  "research/writeups/lit-trade-selection.md",
+  "research/writeups/lit-two-week-eval.md",
+  "research/writeups/lit-untested-entries.md",
+  "research/writeups/loss-anatomy.md",
+  "research/writeups/loss-cut-eval-pass.md",
+  "research/writeups/management.md",
+  "research/writeups/mffu-rules-audit-2026-11-17.md",
+  "research/writeups/millionaire-plan-2026-11-13.md",
+  "research/writeups/mind.md",
+  "research/writeups/mnq-vs-nq-feed.md",
+  "research/writeups/money-ideas-2026-11-20.md",
+  "research/writeups/monte-carlo-evals.md",
+  "research/writeups/moving-averages.md",
+  "research/writeups/nq-live-reliability-2026-11-20.md",
+  "research/writeups/nq-speed-fills-2026-11-20.md",
+  "research/writeups/parameter-robustness.md",
+  "research/writeups/payout-policy-funded25-2026-11-17.md",
+  "research/writeups/payout-policy.md",
+  "research/writeups/rapid-launch-2026-11-20.md",
+  "research/writeups/rapid50-ready-2026-11-20.md",
+  "research/writeups/redteam-live-2026-11-20.md",
+  "research/writeups/redteam-live2-2026-11-20.md",
+  "research/writeups/retail-standalone.md",
+  "research/writeups/risk-sizing.md",
+  "research/writeups/risk-summary.md",
+  "research/writeups/scale-plan.md",
+  "research/writeups/scalp-momentum.md",
+  "research/writeups/scalp-na-mffu.md",
+  "research/writeups/second-account-b.md",
+  "research/writeups/second-ema.md",
+  "research/writeups/second-md.md",
+  "research/writeups/second-mix.md",
+  "research/writeups/second-route.md",
+  "research/writeups/second-sr.md",
+  "research/writeups/sizing-caps.md",
+  "research/writeups/stack-one-account-2026-11-16.md",
+  "research/writeups/stophunt-audit.md",
+  "research/writeups/stophunt.md",
+  "research/writeups/trade-construction-summary.md",
+  "research/writeups/uprisk.md",
+  "research/writeups/vwap-volume-profile.md",
+  "research/writeups/what-to-expect.md",
+  "research/writeups/win-loss-anatomy-2026-11-18.md",
+  "research/writeups/win-rate-and-sessions.md",
   "tools/web_public/arena/",
   "tools/web_public/ares/",
   "tools/web_public/athena/",
@@ -167,7 +167,7 @@
    "id": "learned",
    "name": "What we learned",
    "color": "#f2a6ff",
-   "blurb": "Every <private> night in two lines: what held up, what did not"
+   "blurb": "Every research night in two lines: what held up, what did not"
   }
  ],
  "entries": [
@@ -419,7 +419,7 @@
    ],
    "src": [
     "STRATEGY.md",
-    "<private>/writeups/uprisk.md"
+    "research/writeups/uprisk.md"
    ]
   },
   {
@@ -498,7 +498,7 @@
    ],
    "src": [
     "CLAUDE.md",
-    "<private>/lit/mffu_rules.json"
+    "research/lit/mffu_rules.json"
    ]
   },
   {
@@ -552,7 +552,7 @@
     "The room to the floor is what the bot sizes against."
    ],
    "src": [
-    "<private>/lit/mffu_rules.json"
+    "research/lit/mffu_rules.json"
    ],
    "quiz": {
     "q": "On the Builder 50K, what happens if your balance touches the floor?",
@@ -578,7 +578,7 @@
     "The Builder 25K limit is $600."
    ],
    "src": [
-    "<private>/lit/mffu_rules.json"
+    "research/lit/mffu_rules.json"
    ]
   },
   {
@@ -593,7 +593,7 @@
     "There is no time limit counting down on the eval. The 7-day inactivity rule still applies."
    ],
    "src": [
-    "<private>/lit/mffu_rules.json"
+    "research/lit/mffu_rules.json"
    ]
   },
   {
@@ -609,7 +609,7 @@
     "A [[micro]] is the small contract."
    ],
    "src": [
-    "<private>/lit/mffu_rules.json"
+    "research/lit/mffu_rules.json"
    ]
   },
   {
@@ -624,7 +624,7 @@
     "The platform closes you at 16:10. Never force orders after it."
    ],
    "src": [
-    "<private>/lit/mffu_rules.json"
+    "research/lit/mffu_rules.json"
    ],
    "quiz": {
     "q": "MFFU needs you flat by what time?",
@@ -648,7 +648,7 @@
     "That is why one strategy always has priority when two want opposite sides."
    ],
    "src": [
-    "<private>/lit/mffu_rules.json"
+    "research/lit/mffu_rules.json"
    ]
   },
   {
@@ -663,7 +663,7 @@
     "MFFU requires you to be present for live trading."
    ],
    "src": [
-    "<private>/lit/mffu_rules.json"
+    "research/lit/mffu_rules.json"
    ]
   },
   {
@@ -676,7 +676,7 @@
    "short": "News is allowed in the eval and on a sim-funded account. On a live account MFFU advises against trading it.",
    "body": [],
    "src": [
-    "<private>/lit/mffu_rules.json"
+    "research/lit/mffu_rules.json"
    ]
   },
   {
@@ -691,7 +691,7 @@
     "The bot normally trades 2 to 4 times a week, so this only matters in a quiet or holiday week."
    ],
    "src": [
-    "<private>/lit/mffu_rules.json"
+    "research/lit/mffu_rules.json"
    ],
    "quiz": {
     "q": "How often must you trade so the account is not closed?",
@@ -717,7 +717,7 @@
     "Check MFFU's own pages before asking for a payout. The rules were last checked on 2026-10-18."
    ],
    "src": [
-    "<private>/lit/mffu_rules.json"
+    "research/lit/mffu_rules.json"
    ],
    "quiz": {
     "q": "What share of each payout is yours?",
@@ -742,7 +742,7 @@
     "List prices are higher. Always use your real price when comparing."
    ],
    "src": [
-    "<private>/lit/mffu_rules.json"
+    "research/lit/mffu_rules.json"
    ]
   },
   {
@@ -1602,7 +1602,7 @@
     "4. A \"feed stale\" message means the bot will not enter. Fix the feed rather than guessing."
    ],
    "src": [
-    "<private>/lit/mffu_rules.json"
+    "research/lit/mffu_rules.json"
    ]
   },
   {
@@ -1623,7 +1623,7 @@
    ],
    "src": [
     "STRATEGY.md",
-    "<private>/lit/mffu_rules.json"
+    "research/lit/mffu_rules.json"
    ]
   },
   {
@@ -1661,7 +1661,7 @@
     "5. After 5 sim payouts the account moves to live, and you must be present to trade it."
    ],
    "src": [
-    "<private>/lit/mffu_rules.json"
+    "research/lit/mffu_rules.json"
    ]
   },
   {
@@ -1679,7 +1679,7 @@
     "3. Come back next session with the normal size."
    ],
    "src": [
-    "<private>/lit/mffu_rules.json"
+    "research/lit/mffu_rules.json"
    ]
   },
   {
@@ -1745,11 +1745,11 @@
     "olympus"
    ],
    "title": "Jarvis modes",
-   "short": "Jarvis has five modes: Auto, Trading, <private>, Business and Life. A mode changes the quick questions, which apps show first and how Jarvis thinks.",
+   "short": "Jarvis has five modes: Auto, Trading, Research, Business and Life. A mode changes the quick questions, which apps show first and how Jarvis thinks.",
    "body": [
-    "Switch with the chips above the quick questions, or say \"switch to <private> mode\".",
+    "Switch with the chips above the quick questions, or say \"switch to research mode\".",
     "Auto (the default) picks the mode from the words of your question.",
-    "Trading = the bots, the room left and the plan. <private> = Data City, Prometheus, DAPHNE and the Mind. Business = money goal, more accounts, Kalshi, to-dos with deadlines. Life = Planner and reminders.",
+    "Trading = the bots, the room left and the plan. Research = Data City, Prometheus, DAPHNE and the Mind. Business = money goal, more accounts, Kalshi, to-dos with deadlines. Life = Planner and reminders.",
     "Open it when: you switch from trading to studying or planning.",
     "The one thing to look at: the quick questions change with the mode."
    ],
@@ -2240,7 +2240,7 @@
     "It buys fairly priced favourites and pays the toll."
    ],
    "src": [
-    "<private>/writeups/2026-11-04_kalshi_edges.md"
+    "research/writeups/2026-11-04_kalshi_edges.md"
    ]
   },
   {
@@ -2256,7 +2256,7 @@
     "Thin, and it is the pay for tail risk (see below). Not proven (see \"how sure\")."
    ],
    "src": [
-    "<private>/writeups/2026-11-04_kalshi_edges.md"
+    "research/writeups/2026-11-04_kalshi_edges.md"
    ],
    "quiz": {
     "q": "Which entry price is the one possibly positive pocket?",
@@ -2281,7 +2281,7 @@
     "15-min favourites: -$89 (95.0% won, needs 96.6%; already OFF). Under 90c: -$20, unproven."
    ],
    "src": [
-    "<private>/writeups/2026-11-04_kalshi_edges.md"
+    "research/writeups/2026-11-04_kalshi_edges.md"
    ]
   },
   {
@@ -2297,7 +2297,7 @@
     "Break-even loss rate is 5.2%, the bot's is 5.5%."
    ],
    "src": [
-    "<private>/writeups/2026-11-04_kalshi_edges.md"
+    "research/writeups/2026-11-04_kalshi_edges.md"
    ],
    "quiz": {
     "q": "Why does a 94% win rate still lose money on the Kalshi bot?",
@@ -2322,7 +2322,7 @@
     "Bets grew with the bankroll ($233 peak on Oct 23) and the worst days came right after (Oct 24: -$102 = -47% in a day)."
    ],
    "src": [
-    "<private>/writeups/2026-11-04_kalshi_edges.md"
+    "research/writeups/2026-11-04_kalshi_edges.md"
    ]
   },
   {
@@ -2338,7 +2338,7 @@
     "If it trades like Sep 23 to Nov 2: 55% to 67% in 90 days."
    ],
    "src": [
-    "<private>/writeups/2026-11-04_kalshi_edges.md"
+    "research/writeups/2026-11-04_kalshi_edges.md"
    ]
   },
   {
@@ -2354,7 +2354,7 @@
     "Details below."
    ],
    "src": [
-    "<private>/writeups/2026-11-04_kalshi_edges.md"
+    "research/writeups/2026-11-04_kalshi_edges.md"
    ]
   },
   {
@@ -2369,7 +2369,7 @@
     "Wins are not independent either (coins move together), so the effective sample is smaller than 1,075. Read it as \"plausible, small, worth a forward paper test\", not as \"proven\". The 90-95c loss is stronger evidence (the whole range is below zero) but part of it is bet size, which is a different cause."
    ],
    "src": [
-    "<private>/writeups/2026-11-04_kalshi_edges.md"
+    "research/writeups/2026-11-04_kalshi_edges.md"
    ]
   },
   {
@@ -2389,7 +2389,7 @@
     "Words used here: [[micro]]."
    ],
    "src": [
-    "<private>/writeups/2026-11-03-eval-dp.md"
+    "research/writeups/2026-11-03-eval-dp.md"
    ]
   },
   {
@@ -2409,7 +2409,7 @@
     "Words used here: [[micro]]."
    ],
    "src": [
-    "<private>/writeups/2026-11-03-money-plan.md"
+    "research/writeups/2026-11-03-money-plan.md"
    ]
   },
   {
@@ -2427,7 +2427,7 @@
     "With LIT 50K copies at other firms, 6 accounts make about $3,900 a month on Jul-Oct trades. (3) Slippage - Zlarior and ATLAS survive +4 ticks a round trip; BLITZ's 2021-25 edge is gone at +2."
    ],
    "src": [
-    "<private>/writeups/2026-11-03-night-rnd.md"
+    "research/writeups/2026-11-03-night-rnd.md"
    ]
   },
   {
@@ -2447,7 +2447,7 @@
     "Words used here: [[atr]], [[micro]]."
    ],
    "src": [
-    "<private>/writeups/2026-11-15-atlas-deep.md"
+    "research/writeups/2026-11-15-atlas-deep.md"
    ]
   },
   {
@@ -2467,7 +2467,7 @@
     "Words used here: [[atr]]."
    ],
    "src": [
-    "<private>/writeups/2026-11-15-s2-edge.md"
+    "research/writeups/2026-11-15-s2-edge.md"
    ]
   },
   {
@@ -2477,7 +2477,7 @@
     "learned"
    ],
    "title": "Account #4 (A4, 2026-11-14)",
-   "short": "Team A4. Lucid's, FundedNext's and Bulenox's rules were re-read from the firms' own help centers (search readings 2026-11-14; their pages are DNS-blocked here) into the guard's data (<private>/props/firm<private>.json, copyprofiles.json).",
+   "short": "Team A4. Lucid's, FundedNext's and Bulenox's rules were re-read from the firms' own help centers (search readings 2026-11-14; their pages are DNS-blocked here) into the guard's data (research/props/firmresearch.json, copyprofiles.json).",
    "body": [
     "Worth adopting (the owner decides), 2026-11-14.",
     "Every rule now maps to a profile field the fleet guard enforces; the missing ones were added OFF by default (contract scaling by profit, a written-yes hold, payout readiness, inactivity, an optional payout best-day cap).",
@@ -2486,7 +2486,7 @@
     "Daily correlation 0.94: one bad week hits both. Keep both on today's live sizing (every alternative tested was worse or within noise). LucidFlex fails the 3-week rule; FundedNext and Bulenox stay on hold until each says yes in writing."
    ],
    "src": [
-    "<private>/writeups/account-4-2026-11-14.md"
+    "research/writeups/account-4-2026-11-14.md"
    ]
   },
   {
@@ -2505,7 +2505,7 @@
     "Rejected - trend-day size from the range so far / first hour / overnight range / gap / VIX change / 2-sigma excursion / VWAP (430 tilts, survivors at chance), the 10:30 check (H1 slot $270 -> $54). BLITZ's 2021-25 edge is gone at +1 tick a side."
    ],
    "src": [
-    "<private>/writeups/atlas-blitz-edge-2026-10-30.md"
+    "research/writeups/atlas-blitz-edge-2026-10-30.md"
    ]
   },
   {
@@ -2524,7 +2524,7 @@
     "The money is in the hunts, and most of it on the funded account - eval = today's ATLAS exactly, once funded + shasia + shtrend at x0.5 - slot $661 / $510 / $23 a month (H1 / H2 / 2021-25) vs today $568 / $382 / -$2; every funded weight 0.4-1.0 passes; 12 random-time twins of the hunts pass 0 times (their H2 slot..."
    ],
    "src": [
-    "<private>/writeups/atlas-edge-2026-10-30b.md"
+    "research/writeups/atlas-edge-2026-10-30b.md"
    ]
   },
   {
@@ -2544,7 +2544,7 @@
     "Words used here: [[pf]], [[micro]]."
    ],
    "src": [
-    "<private>/writeups/atlas-fills-2026-11-20.md"
+    "research/writeups/atlas-fills-2026-11-20.md"
    ]
   },
   {
@@ -2561,7 +2561,7 @@
     "In a 2025 or 2021-24 market it pays only $64 / $39 a month and 89-96% of funded accounts get stuck within 6 months, because ATLAS has almost no edge there. Paper only; nothing is armed."
    ],
    "src": [
-    "<private>/writeups/atlas-funded.md"
+    "research/writeups/atlas-funded.md"
    ]
   },
   {
@@ -2579,7 +2579,7 @@
     "Words used here: [[micro]]."
    ],
    "src": [
-    "<private>/writeups/atlas-risk-real-fills-2026-11-20.md"
+    "research/writeups/atlas-risk-real-fills-2026-11-20.md"
    ]
   },
   {
@@ -2598,7 +2598,7 @@
     "It holds as a plateau (sizes 0.4-0.75 all better in both 2026 halves and in 2021-24), it beats 20 random-time placebo members in H2 and 2021-24 (p 0.0-0.1), its flipped twin is worse everywhere, and without each member's 3 best trades it keeps H2 at 24.6% / +$819 where today falls to 11.6% / -$326."
    ],
    "src": [
-    "<private>/writeups/atlas-v2.md"
+    "research/writeups/atlas-v2.md"
    ]
   },
   {
@@ -2608,7 +2608,7 @@
     "learned"
    ],
    "title": "ATLAS - account B (EMA + MACD + S/R) tuned as a whole for the Builder 25K...",
-   "short": "ATLAS was scored under the REAL account-B rules, now including the one the <private> lacked (no ATLAS entry while LIT has an ARMED setup the other way).",
+   "short": "ATLAS was scored under the REAL account-B rules, now including the one the research lacked (no ATLAS entry while LIT has an ARMED setup the other way).",
    "body": [
     "Worth adopting (the owner decides), 2026-10-22.",
     "With it, today's ATLAS on a Builder 25K passes 72.3% of evals within 2 weeks in 2026 H1 (0.0% fail, 5.0% stuck) and 43.5% in H2 (0.0 / 0.0), eval-path +$19,737 ($3,238/mo) and +$5,448 ($1,467/mo), about $1,840 paid out in the first 3 funded months (H1 starts), +$1,549 per $63 eval bought.",
@@ -2617,7 +2617,7 @@
     "The confluence job's 2 hand-off candidates (EMA big-range-day skip, EMA 15-minute check) fail this rule too. Fixed on the way - account B's size now never lets one stop-out exceed the rest of the soft daily loss (no change on the 25K)."
    ],
    "src": [
-    "<private>/writeups/atlas.md"
+    "research/writeups/atlas.md"
    ]
   },
   {
@@ -2634,7 +2634,7 @@
     "Words used here: [[pf]]."
    ],
    "src": [
-    "<private>/writeups/bias-filters.md"
+    "research/writeups/bias-filters.md"
    ]
   },
   {
@@ -2653,7 +2653,7 @@
     "2) The second Builder 25K - LIT eval then LIT + ATLAS $250 funded gives the first payout in 33 / 34 sessions and $553 / $456 a month vs the LIT 25K copy's 45 / 44 and $346 / $298, daily correlation with ATLAS's own 25K 0.52 / 0.36; ATLAS + BLITZ is as rich in H1 but 0.82-0.84 alike to ATLAS's 25K and fails 37% of..."
    ],
    "src": [
-    "<private>/writeups/builder-levers-2026-11-16.md"
+    "research/writeups/builder-levers-2026-11-16.md"
    ]
   },
   {
@@ -2670,7 +2670,7 @@
     "$ caps $150-$400 are all slower. First-hit does nothing (the first trade is already sized by \"one winner covers $1,500\"). The 20-micro cap never binds (0 of ~68,000 LIT trades sized); the room share and the \"one winner\" size bind."
    ],
    "src": [
-    "<private>/writeups/builder25k-eval-sizing-2026-11-17.md"
+    "research/writeups/builder25k-eval-sizing-2026-11-17.md"
    ]
   },
   {
@@ -2686,7 +2686,7 @@
     "The only rule that is better in both periods, half size the day after NFP, gains $748 over 5 years and $256 in 2026 on 3 trades; a random group of the same size does as well 15% of the time. Keep trading every day at the normal size."
    ],
    "src": [
-    "<private>/writeups/calendar-effects.md"
+    "research/writeups/calendar-effects.md"
    ]
   },
   {
@@ -2704,7 +2704,7 @@
     "Words used here: [[pf]]."
    ],
    "src": [
-    "<private>/writeups/cross-market-context.md"
+    "research/writeups/cross-market-context.md"
    ]
   },
   {
@@ -2724,7 +2724,7 @@
     "Words used here: [[pf]]."
    ],
    "src": [
-    "<private>/writeups/diversifier-search.md"
+    "research/writeups/diversifier-search.md"
    ]
   },
   {
@@ -2734,14 +2734,14 @@
     "learned"
    ],
    "title": "Edge health, 2026-11-17",
-   "short": "tools/edgehealth.py -> <private>/lab/edgehealth.json: a GREEN / AMBER / RED light from LIT's last 40 sessions against the 2026 Jan-Jun and 2021-25 spreads.",
+   "short": "tools/edgehealth.py -> research/lab/edgehealth.json: a GREEN / AMBER / RED light from LIT's last 40 sessions against the 2026 Jan-Jun and 2021-25 spreads.",
    "body": [
     "A finding, nothing changed, 2026-11-17.",
     "GREEN on Nov 17 on data 11 days old (TradingView to Oct 16, NinjaTrader bars to Nov 6, 6 sessions missing); the 3 newest weeks made about -1R to -1.8R. No market-weather feature predicts the edge; on Jul-Oct the light was RED 8.6% of days and that RED was a false alarm.",
     "Buy rule: GREEN buy, AMBER wait for the next payout, RED do not buy. The bots trade the same whatever the light says."
    ],
    "src": [
-    "<private>/writeups/edge-health-2026-11-17.md"
+    "research/writeups/edge-health-2026-11-17.md"
    ]
   },
   {
@@ -2760,7 +2760,7 @@
     "The 2-week pass/fail is unchanged (52.9 / 17.8, 58.6 / 20.9), slow passes fall (H2 13.8% -> 8.8%), fails within 20 sessions rise 3-4 points. Resets (a new eval at session 10 / 15 / 20) are no better and lose in 2021-25 - keep \"no reset\". Paper only; nothing live changed."
    ],
    "src": [
-    "<private>/writeups/eval-cost.md"
+    "research/writeups/eval-cost.md"
    ]
   },
   {
@@ -2776,7 +2776,7 @@
     "A second account on the same trades buys no speed, after a fail the next pass takes a median 3.3 months, and once funded the first payout takes 3.3 (2026) / 7.7 (2021-25) months if MFFU's 50% best-day rule applies at payout (1.3 / 1.7 months if not) while 21% / 58% of funded accounts hit the trailing loss before..."
    ],
    "src": [
-    "<private>/writeups/eval-game.md"
+    "research/writeups/eval-game.md"
    ]
   },
   {
@@ -2789,14 +2789,14 @@
    "short": "Once an MFFU Builder eval passes, the funded account is where the money is.",
    "body": [
     "Worth adopting (the owner decides), 2026-10-25.",
-    "Replayed on the 2026 trades (costs in, $1.90 a micro) through the new sim funded tracker (engine/fundedlife.py) and the <private> funded sizing, a funded Builder 50K trading Zlarior (LIT) pays you about $835 a month on the Jul-Oct check half ($889 Jan-Jun), loses 0% of accounts in 6 months, and its first payout...",
+    "Replayed on the 2026 trades (costs in, $1.90 a micro) through the new sim funded tracker (engine/fundedlife.py) and the research funded sizing, a funded Builder 50K trading Zlarior (LIT) pays you about $835 a month on the Jul-Oct check half ($889 Jan-Jun), loses 0% of accounts in 6 months, and its first payout...",
     "ATLAS on a funded 25K pays $318 / $622 a month but loses 13.6% of accounts in 6 months on Jul-Oct. Zlarior on a second 25K pays $389 / $329. All three together: about $1,540 a month (Jul-Oct) to $1,840 (Jan-Jun) for $217.80 of evals.",
     "A consistency-aware size (shrink a day's winner to stay under the 50% rule) was built and tested: it cuts the days the money waits on the 50% rule from 37 to 13 but pays $76 a month less on Jan-Jun, so it stays OFF.",
     "Nothing live changed: a passed eval still stops and tells the owner; funded trading starts only with the owner's command.",
     "Words used here: [[consistency]], [[micro]]."
    ],
    "src": [
-    "<private>/writeups/funded-path.md"
+    "research/writeups/funded-path.md"
    ]
   },
   {
@@ -2816,7 +2816,7 @@
     "Words used here: [[breakeven]], [[micro]]."
    ],
    "src": [
-    "<private>/writeups/hq-lit.md"
+    "research/writeups/hq-lit.md"
    ]
   },
   {
@@ -2834,7 +2834,7 @@
     "Words used here: [[cisd]], [[ifvg]], [[pf]]."
    ],
    "src": [
-    "<private>/writeups/intraday-anatomy.md"
+    "research/writeups/intraday-anatomy.md"
    ]
   },
   {
@@ -2844,12 +2844,12 @@
     "learned"
    ],
    "title": "Leakage check: does the backtest peek at the future?",
-   "short": "No leak. Switching off the trade memory (memoryseed) and the exit learner (exitlearn) gives exactly the same 768 trades as the live strategy, so every result in this <private> is leak-free as it stands.",
+   "short": "No leak. Switching off the trade memory (memoryseed) and the exit learner (exitlearn) gives exactly the same 768 trades as the live strategy, so every result in this research is leak-free as it stands.",
    "body": [
     "A finding, nothing changed, 2026-10-17."
    ],
    "src": [
-    "<private>/writeups/leakage-check.md"
+    "research/writeups/leakage-check.md"
    ]
   },
   {
@@ -2869,7 +2869,7 @@
     "Words used here: [[cisd]], [[inducement]], [[displacement]], [[sweep]]."
    ],
    "src": [
-    "<private>/writeups/lit-1m-management.md"
+    "research/writeups/lit-1m-management.md"
    ]
   },
   {
@@ -2889,7 +2889,7 @@
     "Words used here: [[cisd]], [[inducement]], [[displacement]]."
    ],
    "src": [
-    "<private>/writeups/lit-ablation.md"
+    "research/writeups/lit-ablation.md"
    ]
   },
   {
@@ -2909,7 +2909,7 @@
     "Words used here: [[consistency]], [[micro]]."
    ],
    "src": [
-    "<private>/writeups/lit-builder-25k.md"
+    "research/writeups/lit-builder-25k.md"
    ]
   },
   {
@@ -2928,7 +2928,7 @@
     "Words used here: [[breakeven]]."
    ],
    "src": [
-    "<private>/writeups/lit-experiments.md"
+    "research/writeups/lit-experiments.md"
    ]
   },
   {
@@ -2947,7 +2947,7 @@
     "Words used here: [[cisd]], [[pf]]."
    ],
    "src": [
-    "<private>/writeups/lit-final.md"
+    "research/writeups/lit-final.md"
    ]
   },
   {
@@ -2967,7 +2967,7 @@
     "Words used here: [[breakeven]]."
    ],
    "src": [
-    "<private>/writeups/lit-funded-combo.md"
+    "research/writeups/lit-funded-combo.md"
    ]
   },
   {
@@ -2986,7 +2986,7 @@
     "A Tradeify account is ruled out because Tradeify bans running the same bot at another firm. Apex, Take Profit Trader, Alpha and Elite ban full automation or NinjaTrader."
    ],
    "src": [
-    "<private>/writeups/lit-funded-firms.md"
+    "research/writeups/lit-funded-firms.md"
    ]
   },
   {
@@ -3006,7 +3006,7 @@
     "Words used here: [[micro]]."
    ],
    "src": [
-    "<private>/writeups/lit-funded-sizing.md"
+    "research/writeups/lit-funded-sizing.md"
    ]
   },
   {
@@ -3025,7 +3025,7 @@
     "It is the only rule that raises the 2-week pass in both halves (H1 37.5% -> 42.2%, H2 29.5% -> 34.6%; cost per 2-week pass $245 -> $218 and $311 -> $265), but Jul-Oct 1-month fails go from 0% to 10.3%. (2) The fresh trap times a clear HTF path: H1 2-week pass 52.3%, H2 unchanged at 29.5%, +$10.3k / +$1.5k."
    ],
    "src": [
-    "<private>/writeups/lit-htf-confluences.md"
+    "research/writeups/lit-htf-confluences.md"
    ]
   },
   {
@@ -3044,7 +3044,7 @@
     "Everything else failed: wider stops (stop-outs are not stop hunts), tightening the stop with time, scratching after a small profit, sequence memory (after a loss in the same direction, the same level type or the day before), and a walk-forward context model (no skill out of sample)."
    ],
    "src": [
-    "<private>/writeups/lit-loss-learning.md"
+    "research/writeups/lit-loss-learning.md"
    ]
   },
   {
@@ -3063,7 +3063,7 @@
     "Words used here: [[inducement]], [[pf]], [[sweep]]."
    ],
    "src": [
-    "<private>/writeups/lit-losses.md"
+    "research/writeups/lit-losses.md"
    ]
   },
   {
@@ -3081,7 +3081,7 @@
     "Words used here: [[inducement]], [[displacement]], [[pf]], [[sweep]]."
    ],
    "src": [
-    "<private>/writeups/lit-strategy.md"
+    "research/writeups/lit-strategy.md"
    ]
   },
   {
@@ -3101,7 +3101,7 @@
     "Words used here: [[breakeven]], [[sweep]]."
    ],
    "src": [
-    "<private>/writeups/lit-tight-stops-size.md"
+    "research/writeups/lit-tight-stops-size.md"
    ]
   },
   {
@@ -3121,7 +3121,7 @@
     "Words used here: [[inducement]]."
    ],
    "src": [
-    "<private>/writeups/lit-trade-selection.md"
+    "research/writeups/lit-trade-selection.md"
    ]
   },
   {
@@ -3141,7 +3141,7 @@
     "Words used here: [[micro]]."
    ],
    "src": [
-    "<private>/writeups/lit-two-week-eval.md"
+    "research/writeups/lit-two-week-eval.md"
    ]
   },
   {
@@ -3161,7 +3161,7 @@
     "Words used here: [[cisd]], [[inducement]], [[sweep]]."
    ],
    "src": [
-    "<private>/writeups/lit-untested-entries.md"
+    "research/writeups/lit-untested-entries.md"
    ]
   },
   {
@@ -3177,7 +3177,7 @@
     "The leaks are long cold streaks, not big single losses (the worst day is -$875). Full stop-outs are 80% of the money lost, and trades taken in a cold streak lost money in both periods."
    ],
    "src": [
-    "<private>/writeups/loss-anatomy.md"
+    "research/writeups/loss-anatomy.md"
    ]
   },
   {
@@ -3196,7 +3196,7 @@
     "Words used here: [[cisd]]."
    ],
    "src": [
-    "<private>/writeups/loss-cut-eval-pass.md"
+    "research/writeups/loss-cut-eval-pass.md"
    ]
   },
   {
@@ -3209,11 +3209,11 @@
    "short": "Today's management is at its sweet spot on all-days rules, with one exception: on trending days (10-day efficiency above 0.45) waiting until +3R to move to breakeven adds +$4.7k to 2021-25 (PF 1.09 to 1.15) and leaves 2026 net unchanged (+$20.1k).",
    "body": [
     "A finding, nothing changed, 2026-10-17.",
-    "On today's sizing it adds some late-May 2026 eval fails (beyond 1 month); with the sizing <private>'s quarter size in cold streaks it is clean (+$4.8k in 2021-25). Profit locks, other time stops and giveback levels all lose.",
+    "On today's sizing it adds some late-May 2026 eval fails (beyond 1 month); with the sizing research's quarter size in cold streaks it is clean (+$4.8k in 2021-25). Profit locks, other time stops and giveback levels all lose.",
     "Words used here: [[breakeven]], [[pf]]."
    ],
    "src": [
-    "<private>/writeups/management.md"
+    "research/writeups/management.md"
    ]
   },
   {
@@ -3223,7 +3223,7 @@
     "learned"
    ],
    "title": "MFFU rules audit (2026-11-17)",
-   "short": "78 MFFU help-center articles and the plan pages checked against what the bots do (values in <private>/lit/mffurules.json).",
+   "short": "78 MFFU help-center articles and the plan pages checked against what the bots do (values in research/lit/mffurules.json).",
    "body": [
     "A finding, nothing changed, 2026-11-17.",
     "Hedging across accounts, max contracts, EOD trailing max loss, daily loss, flat time, holiday half-days, Rapid eval consistency, payouts and account limits are enforced.",
@@ -3231,7 +3231,7 @@
     "Words used here: [[consistency]]."
    ],
    "src": [
-    "<private>/writeups/mffu-rules-audit-2026-11-17.md"
+    "research/writeups/mffu-rules-audit-2026-11-17.md"
    ]
   },
   {
@@ -3250,7 +3250,7 @@
     "Firm prices and codes checked on the web 2026-11-13 (sources below; the firms' own pages cannot be opened from this machine, so every price is unconfirmed until checkout)."
    ],
    "src": [
-    "<private>/writeups/millionaire-plan-2026-11-13.md"
+    "research/writeups/millionaire-plan-2026-11-13.md"
    ]
   },
   {
@@ -3266,10 +3266,10 @@
     "Tested honestly (fit on 2026 H1, checked on 2026 H2 and 2021-25), similarity does not predict the outcome for any bot (2026 H2 rank correlation of predicted vs real R: Zlarior +0.00 - the setups it rated best made 0.30R less than those it rated worst -, ATLAS -0.25, BLITZ -0.05), so the dashboards show it as...",
     "With 5 years as memory (fit 2021-25) ATLAS similarity did separate 2026 (top third +1.7R / +1.8R vs bottom +0.5R / +0.2R, p 0.03 in each half), but the same check a year earlier (fit 2021-24, check 2025) shows nothing (+0.23R / +0.24R): not confirmed.",
     "A small logistic model gives the trend-day odds at 10:30 ET: AUC 0.66 on 2026 H2 and 0.63 on 2021-25; when it said >= 60%, 51% of 2021-25 days were trend days (base rate 33%).",
-    "Mind writes an if-then game plan per bot at 01:45 / 10:45 ET, reviews every closed trade (grade, right / wrong, lesson, luck or skill) and runs a nightly self-<private> job that tests its own ideas on 2026 H1 (pick) / H2 (check) / 2021-25: the first run noticed 9 patterns, tested 22 size / skip rules (with its..."
+    "Mind writes an if-then game plan per bot at 01:45 / 10:45 ET, reviews every closed trade (grade, right / wrong, lesson, luck or skill) and runs a nightly self-research job that tests its own ideas on 2026 H1 (pick) / H2 (check) / 2021-25: the first run noticed 9 patterns, tested 22 size / skip rules (with its..."
    ],
    "src": [
-    "<private>/writeups/mind.md"
+    "research/writeups/mind.md"
    ]
   },
   {
@@ -3287,7 +3287,7 @@
     "Built OFF - signalroot NQ reads an NQ chart's LEBarFeed files for every decision, orders / stops / targets / size stay MNQ. Paper only; nothing live changed."
    ],
    "src": [
-    "<private>/writeups/mnq-vs-nq-feed.md"
+    "research/writeups/mnq-vs-nq-feed.md"
    ]
   },
   {
@@ -3303,7 +3303,7 @@
     "Built: tools/money/moneybook.py, kalshibankroll.py."
    ],
    "src": [
-    "<private>/writeups/money-ideas-2026-11-20.md"
+    "research/writeups/money-ideas-2026-11-20.md"
    ]
   },
   {
@@ -3319,7 +3319,7 @@
     "Starting the eval during a cold streak cuts the 1-month pass odds from 22% to 4%, so time the purchase to the filter. The fast press gets funded in a median 9.8 weeks for 3.7 months of fees but fails half of its evals."
    ],
    "src": [
-    "<private>/writeups/monte-carlo-evals.md"
+    "research/writeups/monte-carlo-evals.md"
    ]
   },
   {
@@ -3336,7 +3336,7 @@
     "Words used here: [[pf]]."
    ],
    "src": [
-    "<private>/writeups/moving-averages.md"
+    "research/writeups/moving-averages.md"
    ]
   },
   {
@@ -3354,7 +3354,7 @@
     "Timing - the order leaves 3-5 s after the fill bar opens (2 s is the poll offset); a built-OFF switch polls on NinjaTrader's first tick instead. Fills - Zlarior 3 ticks worse than its open (1 trade), ATLAS 9 / 11 / 15 ticks worse (3 trades) vs 1 tick in the backtests."
    ],
    "src": [
-    "<private>/writeups/nq-live-reliability-2026-11-20.md"
+    "research/writeups/nq-live-reliability-2026-11-20.md"
    ]
   },
   {
@@ -3371,7 +3371,7 @@
     "Fast entry ON - same trades, order 2 s earlier; worth $0 to ~$160 a month depending on the unknown price path in the first seconds, so no card. Fills - ATLAS 10 / 12 / 16 ticks past the open, Zlarior 4: almost all of it timing, ~1 tick spread."
    ],
    "src": [
-    "<private>/writeups/nq-speed-fills-2026-11-20.md"
+    "research/writeups/nq-speed-fills-2026-11-20.md"
    ]
   },
   {
@@ -3389,7 +3389,7 @@
     "Words used here: [[breakeven]]."
    ],
    "src": [
-    "<private>/writeups/parameter-robustness.md"
+    "research/writeups/parameter-robustness.md"
    ]
   },
   {
@@ -3402,12 +3402,12 @@
    "short": "ATLAS's 25K eval passed; the funded 25K comes this week.",
    "body": [
     "Worth adopting (the owner decides), 2026-11-17.",
-    "8 request policies on the SAME 600 Monte Carlo paths of 126 sessions (tools/money/funded25.py tooling, builderlevers seeds, costs in, the live one-account rule), MFFU Builder 25K sim funded rules (<private>/lit/mffurules.json - $1,000 EOD trailing, floor locks at start + $100 and sits there after the 1st payout...",
+    "8 request policies on the SAME 600 Monte Carlo paths of 126 sessions (tools/money/funded25.py tooling, builderlevers seeds, costs in, the live one-account rule), MFFU Builder 25K sim funded rules (research/lit/mffurules.json - $1,000 EOD trailing, floor locks at start + $100 and sits there after the 1st payout...",
     "Picked on H1 (2026 Jan-Jun), checked on H2 (Jul-Oct 2026). Ask at the $1,000 max - ATLAS alone $594 / $498 a month vs $592 / $497 with today's $750 line, lost 5.3 / 6.3% vs 5.7 / 7.3%; LIT + ATLAS $250 $602 / $535 vs $599 / $529, lost 8.5 / 14.5% vs 8.8 / 15.3%; 2021-25 a wash ($47 vs $48, $35 vs $35).",
     "Asap ($250) gets the first payout 1-2 sessions sooner but $4-14 a month less than today's line; a $300 / $500 cushion costs $11-39 a month for at most 1.8 points less lost; waiting for best day <= 40% is the worst ($24-74 a month less)."
    ],
    "src": [
-    "<private>/writeups/payout-policy-funded25-2026-11-17.md"
+    "research/writeups/payout-policy-funded25-2026-11-17.md"
    ]
   },
   {
@@ -3425,7 +3425,7 @@
     "Paper only; nothing live changed."
    ],
    "src": [
-    "<private>/writeups/payout-policy.md"
+    "research/writeups/payout-policy.md"
    ]
   },
   {
@@ -3444,7 +3444,7 @@
     "Words used here: [[micro]]."
    ],
    "src": [
-    "<private>/writeups/rapid-launch-2026-11-20.md"
+    "research/writeups/rapid-launch-2026-11-20.md"
    ]
   },
   {
@@ -3462,7 +3462,7 @@
     "MFFU 50K rules (help center 2026-11-20) = engine presets: $3,000, $2,000 EOD locking at +$100, 3 / 30, 30% eval, 4 days, funded T1 ban, $2,100 buffer, $500 since the last, $500 min, 90%, DLL version $1,000 soft pause = the bot's own day stop. The plan page shows 4 / 40 funded in one row: the code keeps 30 (safe)."
    ],
    "src": [
-    "<private>/writeups/rapid50-ready-2026-11-20.md"
+    "research/writeups/rapid50-ready-2026-11-20.md"
    ]
   },
   {
@@ -3479,7 +3479,7 @@
     "Nothing found that stops the bot, blocks a poll or slows an order."
    ],
    "src": [
-    "<private>/writeups/redteam-live-2026-11-20.md"
+    "research/writeups/redteam-live-2026-11-20.md"
    ]
   },
   {
@@ -3496,7 +3496,7 @@
     "Christmas / New Year closures, every MFFU rule (16:10, contracts, Rapid $500 DLL, news, best day, floor) and the day-kalshi diff checked fine."
    ],
    "src": [
-    "<private>/writeups/redteam-live2-2026-11-20.md"
+    "research/writeups/redteam-live2-2026-11-20.md"
    ]
   },
   {
@@ -3516,7 +3516,7 @@
     "Words used here: [[pf]], [[micro]]."
    ],
    "src": [
-    "<private>/writeups/retail-standalone.md"
+    "research/writeups/retail-standalone.md"
    ]
   },
   {
@@ -3532,7 +3532,7 @@
     "More risk ($1,000-1,200, or no wide-stop scaling) makes more in 2026 but doubles eval fails; less risk drops below 2 setups a week. The changes that help both periods size down specific losing trades: quarter size in cold streaks, half size on late entries."
    ],
    "src": [
-    "<private>/writeups/risk-sizing.md"
+    "research/writeups/risk-sizing.md"
    ]
   },
   {
@@ -3550,7 +3550,7 @@
     "Words used here: [[pf]]."
    ],
    "src": [
-    "<private>/writeups/risk-summary.md"
+    "research/writeups/risk-summary.md"
    ]
   },
   {
@@ -3569,7 +3569,7 @@
     "On 2025 trades the same steps pay $90-560 a month and the payout triggers stop the ladder by themselves - only 13% of 2025-like paths reach 10 accounts in 24 months, and the 24-month result is about break-even (median +$100, 1 in 10 -$1,660)."
    ],
    "src": [
-    "<private>/writeups/scale-plan.md"
+    "research/writeups/scale-plan.md"
    ]
   },
   {
@@ -3589,7 +3589,7 @@
     "Words used here: [[cisd]], [[atr]], [[pf]], [[micro]]."
    ],
    "src": [
-    "<private>/writeups/scalp-momentum.md"
+    "research/writeups/scalp-momentum.md"
    ]
   },
   {
@@ -3609,7 +3609,7 @@
     "Words used here: [[pf]], [[micro]]."
    ],
    "src": [
-    "<private>/writeups/scalp-na-mffu.md"
+    "research/writeups/scalp-na-mffu.md"
    ]
   },
   {
@@ -3628,7 +3628,7 @@
     "Verdict - buy a Builder 25K ($63) for account B; switch to a 50K only if MFFU confirms in writing that two funded 50Ks are fine. Honest catch - a 2026 bet; in 2025 and 2021-24 a third of account B evals die within 2 weeks (mostly stuck under $100 of room) and $ per eval bought is about $0-60."
    ],
    "src": [
-    "<private>/writeups/second-account-b.md"
+    "research/writeups/second-account-b.md"
    ]
   },
   {
@@ -3648,7 +3648,7 @@
     "Words used here: [[cisd]], [[vix-band]], [[pf]], [[micro]], [[sweep]]."
    ],
    "src": [
-    "<private>/writeups/second-ema.md"
+    "research/writeups/second-ema.md"
    ]
   },
   {
@@ -3667,7 +3667,7 @@
     "Words used here: [[cisd]], [[pf]], [[micro]], [[sweep]]."
    ],
    "src": [
-    "<private>/writeups/second-md.md"
+    "research/writeups/second-md.md"
    ]
   },
   {
@@ -3686,7 +3686,7 @@
     "The better setup is two accounts - LIT alone on its eval, and EMA + MACD + S/R together on a second Builder 50K ($91.80) at LIT's two-week \"need\" size with a no-hedge guard - 2-week pass/fail 72.3/4.2 in H1 and 53.6/0.0 in H2, both accounts together +$76k / +$17k on the eval paths vs +$34k / +$9k."
    ],
    "src": [
-    "<private>/writeups/second-mix.md"
+    "research/writeups/second-mix.md"
    ]
   },
   {
@@ -3700,12 +3700,12 @@
    "body": [
     "A finding, nothing changed, 2026-10-22.",
     "Account rules - one position at a time, LIT first (no second entry while LIT is in a trade, entering, has a limit armed or waits for its 1m CISD; an open second trade is closed at market when LIT enters), max 2 trades a day with one slot always LIT's, eval-safe size ($500 capped at 60% of the room and the shared...",
-    "Under these rules the EMA's eval-path gain shrinks a lot - H2 path +$11.2k instead of the <private>'s +$23.0k (LIT alone +$9.1k), H2 2-week pass/fail 69.6/0.0 (<private> 69.6/2.9, LIT alone 52.2/0.0) - and H1 gets worse than LIT alone (2-week fail 10.9% vs 5.9%).",
+    "Under these rules the EMA's eval-path gain shrinks a lot - H2 path +$11.2k instead of the research's +$23.0k (LIT alone +$9.1k), H2 2-week pass/fail 69.6/0.0 (research 69.6/2.9, LIT alone 52.2/0.0) - and H1 gets worse than LIT alone (2-week fail 10.9% vs 5.9%).",
     "The main cost is the owner's \"no entry while LIT is armed\" rule (17 of 71 EMA trades, incl. 4 targets); the LIT-priority close adds the H1 fails. Keep the switch off on the eval; second-mix.md's two-account plan stays the better setup.",
     "Words used here: [[cisd]], [[sweep]]."
    ],
    "src": [
-    "<private>/writeups/second-route.md"
+    "research/writeups/second-route.md"
    ]
   },
   {
@@ -3725,7 +3725,7 @@
     "Words used here: [[inducement]], [[atr]], [[pf]], [[micro]], [[sweep]]."
    ],
    "src": [
-    "<private>/writeups/second-sr.md"
+    "research/writeups/second-sr.md"
    ]
   },
   {
@@ -3745,7 +3745,7 @@
     "Words used here: [[micro]]."
    ],
    "src": [
-    "<private>/writeups/sizing-caps.md"
+    "research/writeups/sizing-caps.md"
    ]
   },
   {
@@ -3764,7 +3764,7 @@
     "The account pays $5,022 / $2,301 a month instead of $815 / $799. In 2021-25 every mix makes about $0 a month."
    ],
    "src": [
-    "<private>/writeups/stack-one-account-2026-11-16.md"
+    "research/writeups/stack-one-account-2026-11-16.md"
    ]
   },
   {
@@ -3780,11 +3780,11 @@
     "The code is honest. An independent rewrite reproduces every trade (558/558 Asia, 467/467 trend, every field), there is no look-ahead (30/30 trades per lead re-derived on data cut at the signal), and costs hurt only a little (+1 tick plus 1 extra night tick keeps 78-99% of the money).",
     "Both leads are positive in every year 2022-2026 and in 95-98% of the one-step neighbours. The proof is weak. The leads are NOT the pick rule's own top choices: the trend hunt was number 10 of its 12-pick shortlist and had the best H2 of the 12; the Asia hunt was number 9 and had the 2nd best H2.",
     "So 2026 H2 was not really untouched. On H2 alone the Asia hunt is not significant (t 0.8, p 0.21, 3 best trades = all its H2 money). The trend hunt looks significant (p 0.03-0.05), but that drops to p 0.3-0.4 once you allow for picking the best of 12. Deflated Sharpe is about 0 for both against the size of the search.",
-    "True out-of-sample test - the <private>er's own search re-run on 2021-11..2024-12 only. The generic grid's picks lose in 2025 and 2026. Inside the trend family every pre-2025 shortlist pick loses in 2025 (0/12) and in H2 (0/12), and the trend lead itself would not even have been eligible (2024 PF 1.11).",
+    "True out-of-sample test - the researcher's own search re-run on 2021-11..2024-12 only. The generic grid's picks lose in 2025 and 2026. Inside the trend family every pre-2025 shortlist pick loses in 2025 (0/12) and in H2 (0/12), and the trend lead itself would not even have been eligible (2024 PF 1.11).",
     "Words used here: [[pf]]."
    ],
    "src": [
-    "<private>/writeups/stophunt-audit.md"
+    "research/writeups/stophunt-audit.md"
    ]
   },
   {
@@ -3804,7 +3804,7 @@
     "Words used here: [[inducement]], [[atr]], [[pf]], [[micro]]."
    ],
    "src": [
-    "<private>/writeups/stophunt.md"
+    "research/writeups/stophunt.md"
    ]
   },
   {
@@ -3821,7 +3821,7 @@
     "Words used here: [[breakeven]], [[pf]]."
    ],
    "src": [
-    "<private>/writeups/trade-construction-summary.md"
+    "research/writeups/trade-construction-summary.md"
    ]
   },
   {
@@ -3840,7 +3840,7 @@
     "A more aggressive eval (roomf 0.8, weekly loss stop off) adds about $20-30 a month per account and fails about 1 eval in 5 within 2 weeks (today about 1 in 35). The real multiplier is the number of accounts, because each one pays about the same and they add up."
    ],
    "src": [
-    "<private>/writeups/uprisk.md"
+    "research/writeups/uprisk.md"
    ]
   },
   {
@@ -3857,7 +3857,7 @@
     "Words used here: [[pf]]."
    ],
    "src": [
-    "<private>/writeups/vwap-volume-profile.md"
+    "research/writeups/vwap-volume-profile.md"
    ]
   },
   {
@@ -3874,7 +3874,7 @@
     "Most months lose a little (median month -$184 over 5 years, 40% of months positive; 2026 median +$1,162, 50% positive); 13 trades made the whole 5-year profit. In a 2-week eval expect 4+ non-winners in a row in about half of the starts (2021-25 58%, 2026 27%), a $1,000 dip in 12% (2026 1%), a $2,000 dip in 1%."
    ],
    "src": [
-    "<private>/writeups/what-to-expect.md"
+    "research/writeups/what-to-expect.md"
    ]
   },
   {
@@ -3893,7 +3893,7 @@
     "Words used here: [[vix-band]]."
    ],
    "src": [
-    "<private>/writeups/win-loss-anatomy-2026-11-18.md"
+    "research/writeups/win-loss-anatomy-2026-11-18.md"
    ]
   },
   {
@@ -3911,7 +3911,7 @@
     "Words used here: [[atr]], [[pf]], [[sweep]]."
    ],
    "src": [
-    "<private>/writeups/win-rate-and-sessions.md"
+    "research/writeups/win-rate-and-sessions.md"
    ]
   }
  ],

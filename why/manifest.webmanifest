@@ -1,7 +1,7 @@
 {
   "name": "Why we win / why we lose",
   "short_name": "Why",
-  "description": "Why our trades win and lose: every Zlarior and ATLAS trade taken apart, in $. <private> only.",
+  "description": "Why our trades win and lose: every Zlarior and ATLAS trade taken apart, in $. Research only.",
   "id": "./",
   "start_url": "./",
   "scope": "./",

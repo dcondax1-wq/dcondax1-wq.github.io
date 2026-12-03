@@ -524,7 +524,7 @@
   }
  ],
  "forecast_made": "2026-11-27 05:37 UTC",
- "forecast_engine": "<private>/plans/rank.py (two_week eval sizing, ATLAS lane at 10 ticks a side, MFFU funded payout rules)",
+ "forecast_engine": "research/plans/rank.py (two_week eval sizing, ATLAS lane at 10 ticks a side, MFFU funded payout rules)",
  "atlas_payout": {
   "profit_now": 401.38,
   "min_route": "MFFU's first-payout minimum: profit $1,350 (buffer $1,100 + $250) -> ask $250 ($200 to you); $949 more profit needed",
@@ -537,16 +537,16 @@
  "taxes": {
   "rule": "Move 30% of every payout into the tax pot the day it lands.",
   "dec_vs_jan": "A payout that LANDS in December is 2026 income (paid with the Jan 15, 2027 quarterly 1040-ES for Sep-Dec); one that lands in January is 2027 income (first 2027 quarterly due Apr 15, 2027). Same tax either way, only the year and the due date move. Eval fees paid in 2026 lower 2026's profit.",
-  "source": "<private>/writeups/taxes-2026-11-17.md (not tax advice: ask a pro for your own case)"
+  "source": "research/writeups/taxes-2026-11-17.md (not tax advice: ask a pro for your own case)"
  },
  "sources": [
   "engine/cme_calendar.py",
   "data/news/events.csv",
   "engine/roll_watch.py",
   "PC k7 block (board.fetch_lite)",
-  "<private>/forecast/forecast.json",
+  "research/forecast/forecast.json",
   "docs/ACCOUNT_RULES.md",
   "STRATEGY.md",
-  "<private>/writeups/taxes-2026-11-17.md (not tax advice: ask a pro for your own case)"
+  "research/writeups/taxes-2026-11-17.md (not tax advice: ask a pro for your own case)"
  ]
 }

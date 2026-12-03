@@ -1,7 +1,7 @@
 {
  "built": "2026-10-17 21:25",
  "study": "cal",
- "writeup": "<private>/writeups/calendar-effects.md",
+ "writeup": "research/writeups/calendar-effects.md",
  "method": "exact live-loop replay of the locked strategy, live sizing, costs included; flags known before entry",
  "live": {
   "2026": {

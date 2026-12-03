@@ -31,6 +31,9 @@ export const FILES = {
   payday: '../business/payday.json', steps: '../hub/steps.json', decisions: '../business/decisions.json', news: '../nq/news_week.json',
   events: '../pythia/events.json', status: '../status_feed.json', dash: '../business/dash.json', playbook: '../agency/expert/playbook.json',
 };
+// the Market Brain hubs (brain-page 2026-12-02, nq/market.html): nq/hubs/index.json + one small file per hub
+export const HUB_IDS = ['dayplan', 'news', 'liquidity', 'twins', 'intermarket', 'orderflow', 'edge'];
+FILES.hubs = '../nq/hubs/index.json'; HUB_IDS.forEach((id) => { FILES['hub_' + id] = '../nq/hubs/' + id + '.json'; });
 export const CHIPS = [
   { id: 'accounts', label: 'My accounts', q: 'How are my accounts?' },
   { id: 'intrade', label: 'In a trade?', q: 'Is ATLAS in a trade?' },
@@ -109,6 +112,7 @@ const RX = [
   ['intrade', /\b(in a trade|in trade|any trades? open|open (trade|position)s?|positions?|holding|in the market right now|trade on now)\b/],
   ['room', /\b(how much room|room do i|lose today|can i lose|daily loss( limit)?|max(imum)? loss|floor|how close am i to)\b|\b(zlarior|atlas|lit)\b.*\b(room|drawdown|cushion|buffer|lose)\b|\b(room|drawdown|cushion|buffer)\b.*\b(zlarior|atlas|lit|all (my )?accounts|each account|left)\b/],
   ['payout', /\b(pay ?outs?|pay ?day|get paid|paid out|withdraw(al)?|cash out|first check)\b/],
+  ['market', /\b(what (should|do|can|will) (i|we) expect|what to expect|expect(ed)? (today|this morning)|what'?s the (day )?bias|what is the (day )?bias|(today'?s|the day'?s|day) bias|bias (today|for today|this morning)|market brain|expected range|which way (is|will) (the )?(market|nq) (go|going|head)|what (is|will) (the )?(market|nq) (do|doing|going to do) today)\b/],   // brain-page 2026-12-02: the Market Brain hubs
   ['news', /\b(news|economic calendar|econ(omic)? (data|news|calendar)|cpi|fomc|nfp|payrolls|data (today|release)|big releases?|market movers?)\b/],
   ['steps', /\b(what should i do|what do i (need to )?do|my (to-?do|steps)|to-?do list|my list|anything for me|need(s)? me|waiting on me)\b/],
   ['kalshi', /\b(kalshi|k8)\b/],
@@ -175,13 +179,27 @@ async function freshLive(deps) {
   if ((!L || L.cached) && deps.refreshLive) { try { await Promise.race([deps.refreshLive(), new Promise((ok) => setTimeout(ok, 8000))]); } catch (_) { /* offline */ } L = liveOf(deps) || L; }
   return L;
 }
+// the open trade's $ of a card: the position's own $ (now_usd / pnl_usd), else its fill x the report's price (MNQ $2 a point), else the
+// PC glance's position (../pc_feed.js openUsd when the page has it). null = no open trade or no price.
+function openOf(L, c, key) {
+  const p = isObj(c) && isObj(c.position) ? c.position : null;
+  if (p) {
+    const own = num(p.now_usd) != null ? num(p.now_usd) : num(p.pnl_usd);
+    if (own != null) return own;
+    const px = num(L && L.price), e = num(p.entry), q = num(p.qty), dir = /^s/i.test(String(p.side || '')) ? -1 : 1;
+    if (px != null && e && q) return Math.round((px - e) * dir * q * 2 * 100) / 100;
+  }
+  try { const F = globalThis.PC_FEED; return F && F.openUsd ? F.openUsd(L, key) : null; } catch (_) { return null; }
+}
 // every real account on the PC report, in one shape: Zlarior 50K (lit), ATLAS (atlas), then the extras (Zlarior 25K #2 ...). BLITZ never.
 export function accountsOf(L) {
   if (!L) return [];
   const out = [], card = (c, key, name) => {
     if (!isObj(c) || c.error || num(c.balance) == null) return;
     const stage = /funded/i.test(`${c.status || ''} ${c.plan || ''} ${c.stage || ''}`) ? 'funded' : 'eval';
-    out.push({ key, name, plan: txt(c.plan, 40), stage, balance: num(c.balance), room: num(c.room), mll: num(c.mll), toTarget: stage === 'eval' ? num(c.to_target) : null,
+    // find-site-openroom2 2026-12-02: an open LOSING trade counts against the room (MFFU's floor counts open $ intraday; every NQ page's rule)
+    const open = openOf(L, c, key), room0 = num(c.room), room = room0 != null && open != null && open < 0 ? Math.round((room0 + open) * 100) / 100 : room0;
+    out.push({ key, name, plan: txt(c.plan, 40), stage, balance: num(c.balance), room, roomClosed: room0, openLoss: room !== room0 ? open : null, mll: num(c.mll), toTarget: stage === 'eval' ? num(c.to_target) : null,
       today: num(c.today_pnl), week: num(c.week_pnl), dll: num(c.dll), dllUsed: num(c.dll_used), position: isObj(c.position) ? c.position : null,
       window: isObj(c.window) ? c.window : null, waiting: txt(c.waiting, 120), trades: num(c.trades_today), status: txt(c.status, 20) });
   };
@@ -307,7 +325,7 @@ A.room = async (deps, nowD, text) => {
       const v = fundedView(a);
       if (v) return `${a.name} funded: ${usd(v.room)} above its floor (the floor is ${v.floor < 0 ? '-' + usd(-v.floor) : usd(v.floor)} in MFFU terms, ${usd(v.profit)} now; it rises with new highs and stops at +$100)${dllLeft != null ? `; today it can still lose ${usd(dllLeft)} before the daily limit (a pause, never a fail)` : ''}.`;
     }
-    return `${a.name}: ${usd(a.room)} of ${usd(a.mll)} drawdown left${pct != null ? ` (${pct}%)` : ''}${dllLeft != null ? `; today it can still lose ${usd(dllLeft)} before the daily limit (a pause, never a fail)` : ''}.${warn}`;
+    return `${a.name}: ${usd(a.room)} of ${usd(a.mll)} drawdown left${a.openLoss != null ? ` (the open trade's -${usd(-a.openLoss)} counted; ${usd(a.roomClosed)} when flat)` : ''}${pct != null ? ` (${pct}%)` : ''}${dllLeft != null ? `; today it can still lose ${usd(dllLeft)} before the daily limit (a pause, never a fail)` : ''}.${warn}`;
   });
   return { text: rows.join('\n'), src: liveSrc(L, +nowD) };
 };
@@ -685,6 +703,24 @@ A.web = async (deps, nowD, text) => {
   const st = offerOf('starter'), gr = offerOf('growth'), im = offerOf('immersive'), ca = offerOf('care');
   return { text: [`The three offers: Starter ${range(st)}, Growth ${range(gr)}, 3D / immersive ${range(im)}; a care plan ${range(ca)} on every site.`,
     'Ask me "what do I say to a roofer", "how do I price a 3D site", "best niche for 3D", or diagnose a prospect in 5 taps on Agency > Expert.'].join('\n'), src };
+};
+
+// ------------------------------------------------------------------------------------------------ the Market Brain ('market', brain-page 2026-12-02)
+// "what should I expect today" / "what's the bias": 2-3 sentences from nq/hubs/*.json through the same core as the page (nq/marketcore.js)
+async function marketCore(deps) {
+  if (deps && deps.market) return deps.market;
+  if (globalThis.MarketCore) return globalThis.MarketCore;
+  try { const m = await import(new URL('../nq/marketcore.js?v=2', import.meta.url).href); return globalThis.MarketCore || (m && (m.default || m)) || null; } catch (_) { return null; }
+}
+A.market = async (deps, nowD) => {
+  const [M, ix] = await Promise.all([marketCore(deps), getFile('hubs', deps)]);
+  const ids = HUB_IDS.slice(), files = await Promise.all(ids.map((id) => getFile('hub_' + id, deps)));
+  const hubs = {}; ids.forEach((id, i) => { hubs[id] = files[i] && files[i].j; });
+  const got = files.filter(Boolean), src = got.length ? srcLine(`the Market Brain (nq/hubs, ${got.length} of ${ids.length} hubs)`, got.sort((a, b) => a.at - b.at)[0], +nowD) + ' Open NQ > Market Brain for all of it.'
+    : 'Source: nq/hubs: no hub files yet.';
+  if (!M || typeof M.view !== 'function') return { text: 'I cannot load the Market Brain right now.', src };
+  const v = M.view(ix && ix.j, hubs, { now: Math.floor(+nowD / 1000) });
+  return { text: M.say(v), src };
 };
 
 export async function answer(id, deps = {}, text = '') {
