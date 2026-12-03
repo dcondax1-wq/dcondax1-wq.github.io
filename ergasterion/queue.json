@@ -4357,7 +4357,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1796307180,
+   "t": 1796310780,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -4379,104 +4379,104 @@
   "available": true,
   "commits": [
    {
-    "t": 1796306850,
-    "s": "privacy (landing 12-03): leak ledger masks account ids in evidence; real last-4 out of research/leaks/ledger.…"
+    "t": 1796310658,
+    "s": "Olympus Deck v6 preview (nq/v5.html): 13 lanes + design v6 + shared 3D engine; index.html untouched; bump ver…"
    },
    {
-    "t": 1796306789,
-    "s": "DASH v5 journal lane (squash of dash-journal 0d39f735, test account digits faked to 1111; lab page nq/lab-jou…"
+    "t": 1796310480,
+    "s": "Merge pc a89658d33 into the Olympus Deck preview (index.html = pc; lane files = v6 heads)"
    },
    {
-    "t": 1796306484,
-    "s": "run_area: DASH v5 lane suites in nq; main guard moved to the end (lines appended after it never ran); duplica…"
+    "t": 1796310469,
+    "s": "Olympus Deck preview: lead wiring (design v6 tokens, x-gl css, icons, Space Grotesk)"
    },
    {
-    "t": 1796306466,
-    "s": "DASH v5 system lane (squash of dash-system b73d36ad: final tree only, fake ids; lab page nq/lab-system.html)"
+    "t": 1796310402,
+    "s": "Merge remote-tracking branch 'origin/dash-motion' into pv6-1506"
    },
    {
-    "t": 1796306452,
-    "s": "Merge dash-cockpit (DASH v5 lane, lab page only; 12-03 round 1)"
+    "t": 1796310387,
+    "s": "Merge remote-tracking branch 'origin/dash-system' into pv6-1506"
    },
    {
-    "t": 1796306452,
-    "s": "Merge dash-accounts (DASH v5 lane, lab page only; 12-03 round 1)"
+    "t": 1796310387,
+    "s": "Merge remote-tracking branch 'origin/dash-journal' into pv6-1506"
    },
    {
-    "t": 1796306452,
-    "s": "Merge dash-perf (DASH v5 lane, lab page only; 12-03 round 1)"
+    "t": 1796310386,
+    "s": "Merge remote-tracking branch 'origin/dash-perf' into pv6-1506"
    },
    {
-    "t": 1796306452,
-    "s": "Merge dash-chart (DASH v5 lane, lab page only; 12-03 round 1)"
+    "t": 1796310386,
+    "s": "Merge remote-tracking branch 'origin/dash-chart' into pv6-1506"
    },
    {
-    "t": 1796306451,
-    "s": "Merge dash-design (DASH v5 lane, lab page only; 12-03 round 1)"
+    "t": 1796310386,
+    "s": "Merge remote-tracking branch 'origin/dash-accounts' into pv6-1506"
    },
    {
-    "t": 1796306242,
-    "s": "Landing 12-03 round 1: bump_versions --apply (le-public-v244, jarvis-v110, kalshi-k67; ?v cascade from pc_fee…"
+    "t": 1796310386,
+    "s": "Merge remote-tracking branch 'origin/dash-cockpit' into pv6-1506"
    },
    {
-    "t": 1796306158,
-    "s": "Landing 12-03 round 1 wiring: jarvis sw sheets.css in SHELL; CLAUDE.md first payout at MFFU's minimum (owner…"
+    "t": 1796310385,
+    "s": "Merge remote-tracking branch 'origin/dash-market' into pv6-1506"
    },
    {
-    "t": 1796306074,
-    "s": "Merge research-smallroom (12-03 round 1)"
+    "t": 1796310385,
+    "s": "Merge remote-tracking branch 'origin/dash-ports' into pv6-1506"
    },
    {
-    "t": 1796306073,
-    "s": "Merge day-supercore (12-03 round 1)"
+    "t": 1796310385,
+    "s": "Merge remote-tracking branch 'origin/dash-brain' into pv6-1506"
    },
    {
-    "t": 1796306073,
-    "s": "Merge e6-walk (12-03 round 1)"
+    "t": 1796310385,
+    "s": "Merge remote-tracking branch 'origin/dash-gl' into pv6-1506"
    },
    {
-    "t": 1796306055,
-    "s": "Merge e6-rapid23 (12-03 round 1)"
+    "t": 1796310384,
+    "s": "Merge remote-tracking branch 'origin/dash-design' into pv6-1506"
    },
    {
-    "t": 1796306045,
-    "s": "Merge e6-prop (12-03 round 1)"
+    "t": 1796310370,
+    "s": "DASH v6 motion: follow x-design v6 (--x- tokens, html.x-calm + x-lowpower in Low), frame's call shapes sectio…"
    },
    {
-    "t": 1796306038,
-    "s": "Merge e6-hideblitz (12-03 round 1)"
+    "t": 1796310314,
+    "s": "dash-gl: direct draw mode (auto when 2D copies are slow), ambient-only first-frame fix, mode tests"
    },
    {
-    "t": 1796306038,
-    "s": "Merge f2-budget (12-03 round 1)"
+    "t": 1796310308,
+    "s": "dash-market v6: x-design v6 (sechead, icons, tilt, age-chip markup, --x tokens, no per-card blur, type roles)…"
    },
    {
-    "t": 1796306030,
-    "s": "Merge f2-pcreds (12-03 round 1)"
+    "t": 1796310306,
+    "s": "DASH v6 journal (motion r1): the list builds 10 rows now + idle chunks of 6 (no long task at 4x), trades.json…"
    },
    {
-    "t": 1796306029,
-    "s": "Merge f2-nqpage (12-03 round 1)"
+    "t": 1796310302,
+    "s": "DASH v6 ports (motion round 1): honour NQX.motion.low() / x-lowpower (no SVG pulses, still 3D frame), redraw…"
    },
    {
-    "t": 1796306017,
-    "s": "Merge f2-command (12-03 round 1)"
+    "t": 1796310256,
+    "s": "DASH v6 cockpit: the price ladder in x-gl's shared WebGL context (still view, planes + bead + rail fill), CSS…"
    },
    {
-    "t": 1796306017,
-    "s": "Merge f1-roomtext (12-03 round 1)"
+    "t": 1796310241,
+    "s": "DASH v6 ports on x-design v6: sechead, glass cards (tilt), odometer score, design pills + the ONE age chip fo…"
    },
    {
-    "t": 1796306017,
-    "s": "Merge f1-srvflag (12-03 round 1)"
+    "t": 1796310235,
+    "s": "chart v6: design v6 glass card ('NQ · 5 min', trade icon, source + the shared age chip with chart thresholds)…"
    },
    {
-    "t": 1796306016,
-    "s": "Merge e2-payout50k (12-03 round 1)"
+    "t": 1796310232,
+    "s": "System v6: the real shared engine (NQX.gl.view + poster, 1 context), a 3D Auto/High/Low/Off switch, design v6…"
    },
    {
-    "t": 1796306016,
-    "s": "Merge e2-bestday (12-03 round 1)"
+    "t": 1796310218,
+    "s": "test_dash_perf: the x-gl ambient makes the body transparent (allowed with the shared view)"
    }
   ],
   "branches": []

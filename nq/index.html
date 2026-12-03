@@ -65,7 +65,8 @@
        bar, the next entry window per bot, the Market Brain's range + 2 likeliest levels + next news (with their hit rate), one "what to do" line.
        GET only, textContent only; loaded after the page's load event with marketcore.js (off the eager-JS budget). -->
   <link rel="stylesheet" href="todaycard.css?v=1" media="print" onload="this.media='all'"><!-- not render-blocking: the card itself draws after load -->
-  <section class="tdc" id="todayCard" aria-labelledby="tdcH" data-todo="wait" hidden><div class="tdc-h"><h2 id="tdcH">Today</h2><span class="tdc-age" id="tdcAge">loading</span></div></section>
+  <style>#todayCard{display:block;box-sizing:border-box;min-height:600px}@media (min-width:900px){#todayCard{min-height:540px}}</style><!-- landing 12-03: the Today card's space is held from the first paint (it draws after load; CLS < 0.05) -->
+  <section class="tdc" id="todayCard" aria-labelledby="tdcH" data-todo="wait"><div class="tdc-h"><h2 id="tdcH">Today</h2><span class="tdc-age" id="tdcAge">loading</span></div></section>
   <!-- night-nq-main 2026-11-27: the hero (nqdesk.js hero / drawHero / heroScene; nqhero.css) -->
   <section class="hx" id="hero" aria-labelledby="hxTitle" data-tone="none">
     <canvas class="hx-scene" id="heroScene" aria-hidden="true"></canvas>
@@ -286,12 +287,12 @@
   <div class="sheetbody" id="sheetBody"></div>
 </section>
 <script src="../nqdeep.js?v=1" defer></script>
-<script type="module" src="nq.js?v=r53e6"></script>
+<script type="module" src="nq.js?v=r53e6m"></script>
 <script type="module" src="nqchartfeed.js?v=2e6"></script>
 <!-- QA round 6: the 3D loads after the first paint, and not at all on LITE (olympus/lazy3d.js) -->
 <script src="../olympus/lazy3d.js?v=l2" data-src="nqscene.js?v=q9" data-near="#sceneCard" data-skip="lite" data-event="nq3d" defer></script>
 <script src="../olympus/lazy3d.js?v=l2" data-src="nqland.js?v=4" data-near="#landCard" data-skip="lite" data-event="nqland" defer></script>
-<script>addEventListener('load',function(){setTimeout(function(){import('../pillars/hero.js?v=c12e6').catch(function(){})},400)})</script>
+<script>addEventListener('load',function(){setTimeout(function(){import('../pillars/hero.js?v=c12e6m').catch(function(){})},400)})</script>
 <script src="nqnav.js?v=7e6" defer></script><link rel="stylesheet" href="weekahead.css?v=1" media="print" onload="this.media='all'"><script src="weekahead.js?v=2" defer></script>
 <link rel="stylesheet" href="biascard.css?v=2" media="print" onload="this.media='all'"><script defer src="biascard.js?v=2"></script><!-- team-biascard: bias card under the chart; "not a trade signal" (research rejected 11-28) -->
 </body>
