@@ -1,7 +1,7 @@
 {
  "v": 1,
  "title": "ZEUS this week",
- "built": "2026-12-03 17:30 ET",
+ "built": "2026-12-03 19:03 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-11-30",
@@ -10,17 +10,17 @@
   "complete": false,
   "sessions_done": 4
  },
- "pc": "PC last reported Dec 3 17:28 ET",
+ "pc": "PC last reported Dec 3 19:01 ET",
  "accounts": [
   {
    "key": "zlarior",
    "name": "Zlarior",
    "plan": "MFFU Builder 50K",
    "stage": "eval",
-   "end": 51867.34,
-   "src": "PC live, Dec 3 17:28 ET",
-   "room": 1788.24,
-   "to_pass": 1132.66,
+   "end": 49193.0,
+   "src": "PC board, Dec 3 19:01 ET",
+   "room": 1025.0,
+   "to_pass": 3807.0,
    "trades": 4,
    "win_pct": 50,
    "usd_week": 556.01,
@@ -29,27 +29,27 @@
     "usd": 1014.3
    },
    "strat": "Zlarior",
-   "start": 51311.33,
+   "start": 48636.99,
    "wins": 2,
    "losses": 2,
    "r_week": 6.02,
-   "room_start": 1232.23,
-   "to_pass_start": 1688.67,
+   "room_start": 468.99,
+   "to_pass_start": 4363.01,
    "consistency": {
     "rule": "Builder eval: no best-day rule",
     "line": "best day 12-02 +$1,014: fine (no rule in the eval)."
    },
-   "status_line": "$1,133 to pass, $1,788 of room above the floor"
+   "status_line": "$3,807 to pass, $1,025 of room above the floor"
   },
   {
    "key": "atlas",
    "name": "ATLAS",
    "plan": "MFFU Builder 25K (funded)",
-   "stage": "funded",
-   "end": 25882.96,
-   "src": "PC live, Dec 3 17:28 ET",
-   "room": 1000.0,
-   "to_pass": null,
+   "stage": "PASSED",
+   "end": 26946.0,
+   "src": "PC board, Dec 3 19:01 ET",
+   "room": null,
+   "to_pass": 0.0,
    "trades": 1,
    "win_pct": 100,
    "usd_week": 676.2,
@@ -58,54 +58,26 @@
     "usd": 676.2
    },
    "strat": "ATLAS",
-   "start": 25206.76,
+   "start": 26269.8,
    "wins": 1,
    "losses": 0,
    "r_week": 7.96,
-   "room_start": 323.8,
+   "to_pass_start": 676.2,
    "consistency": {
-    "rule": "funded: best day at most 50% of the cycle profit",
-    "line": "best day 12-02 +$676 = 77% of the cycle profit (over 50%: payout waits for more days)."
+    "rule": "Builder eval: no best-day rule",
+    "line": "best day 12-02 +$676: fine (no rule in the eval)."
    },
-   "status_line": "Payout: Not yet: need $469 more."
-  },
-  {
-   "key": "rapid1",
-   "name": "Rapid EOD 25K",
-   "plan": "MFFU Rapid EOD 25K",
-   "stage": "eval",
-   "end": 25368.72,
-   "src": "PC live, Dec 3 17:28 ET",
-   "room": null,
-   "to_pass": 1131.28,
-   "trades": 3,
-   "win_pct": 33,
-   "usd_week": 95.8,
-   "best_day": {
-    "day": "2026-12-02",
-    "usd": 338.1
-   },
-   "strat": "Zlarior",
-   "start": 25272.92,
-   "wins": 1,
-   "losses": 2,
-   "r_week": null,
-   "to_pass_start": 1227.08,
-   "consistency": {
-    "rule": "Rapid EOD eval: best day at most 30% of the profit",
-    "line": "best day 12-02 +$338 = 92% of the profit (over 30%: more small days needed to pass)."
-   },
-   "status_line": "$1,131 to pass"
+   "status_line": "Passed. Locked until MFFU issues the funded account."
   },
   {
    "key": "fresh25",
    "name": "Zlarior 25K #2",
    "plan": "MFFU Builder 25K",
    "stage": "eval",
-   "end": 25669.84,
-   "src": "PC live, Dec 3 17:28 ET",
+   "end": null,
+   "src": "PC board, Dec 3 19:01 ET",
    "room": null,
-   "to_pass": 830.16,
+   "to_pass": null,
    "trades": 4,
    "win_pct": 50,
    "usd_week": 43.5,
@@ -114,16 +86,15 @@
     "usd": 338.1
    },
    "strat": "Zlarior",
-   "start": 25626.34,
+   "start": null,
    "wins": 2,
    "losses": 2,
    "r_week": null,
-   "to_pass_start": 873.66,
    "consistency": {
     "rule": "Builder eval: no best-day rule",
     "line": "best day 12-02 +$338: fine (no rule in the eval)."
    },
-   "status_line": "$830 to pass"
+   "status_line": "Pass: $1,500 profit, $1,000 max loss. Started Nov 18"
   }
  ],
  "strategies": [
@@ -160,7 +131,7 @@
     4.38
    ],
    "exp_pf": [
-    2.73,
+    2.77,
     2.75
    ],
    "exp_src": "edge_health.json (40-session medians, 2026)",
@@ -171,20 +142,20 @@
   }
  ],
  "light": {
-  "light": "GREEN",
-  "line": "Edge health: GREEN · last 40 sessions PF 4.62 vs 2026 H1 3.91 · data to Nov 19"
+  "light": "AMBER",
+  "line": "Edge health: AMBER · last 40 sessions PF 2.27 vs 2026 H1 3.91 · data to Dec 3"
  },
  "changes": {
   "n": 200,
   "items": [
-   "v7 landing: test pins follow the version bumps",
-   "v7 landing: frame/market tests read version-bumped asset tags (nqnav v9, lab-market)",
-   "v7 landing: version bumps (le-public-v251)",
-   "v7 landing: payfan + core data rebuilt",
-   "nq budget: agora-ui stays eager (its shell adds the header back link; late = layout jump, 1440 tap...",
-   "nq budget: intro film loads only when it will play; nqdeep + agora-ui after load (NQ.lazy...",
-   "DASH v7 cockpit (CLS fix on 5c727cf4): the height reserve lives in a CSS variable (--xc-hold), not...",
-   "journal v7 hotfix: the 3D replay draws in blit mode"
+   "v8 landing: bumps",
+   "v8 landing: lab-accounts from its lane",
+   "brain v8 r2 (critic): no post = one dim row of names + ONE 'No PC report yet' line (no per-card...",
+   "accounts v8 (critic r2): hero caption clear of the glow line, soft no-report banner = 36 px holo...",
+   "Stale public files: ATLAS edge light + trades.json refreshed, nightly now keeps them fresh",
+   "dash8-worlds: critic v8 r2 - every 3D label (district / pool plates, trade P&L) stays 12 px inside...",
+   "System + Updates (critic v8 r2): no field names on screen: each blade says how often it is checked...",
+   "dash8-core (critic v8 r2): bigger tower tags (11/12 px mono), 'Grade Dec 2 · 4 of 13 right',..."
   ]
  },
  "next": {
@@ -223,11 +194,12 @@
   "basis": "this week"
  },
  "twins": {
-  "to": "2026-12-02",
+  "to": "2026-12-03",
   "days": [
    "2026-11-30",
    "2026-12-01",
-   "2026-12-02"
+   "2026-12-02",
+   "2026-12-03"
   ],
   "bots": [
    {
@@ -287,18 +259,29 @@
       "status": "missed",
       "live_r": null,
       "live_usd": null
+     },
+     {
+      "day": "2026-12-03",
+      "time": "04:29",
+      "side": "LONG",
+      "who": "LIT",
+      "twin_exit": "STOP",
+      "twin_r": -1.02,
+      "status": "matched",
+      "live_r": -1.02,
+      "live_usd": -212.8
      }
     ],
     "n": {
-     "matched": 0,
+     "matched": 1,
      "missed": 2,
      "extra": 3,
      "not live yet": 0
     },
-    "twin_r": -1.01,
-    "live_r": 7.04,
+    "twin_r": -2.03,
+    "live_r": 6.02,
     "verdict": "differs from the twin",
-    "line": "twin 2 trades -1.01R, live 3 trades +7.04R; 2 missed; 3 extra (no twin)."
+    "line": "twin 3 trades -2.03R, live 4 trades +6.02R; 2 missed; 3 extra (no twin)."
    },
    {
     "name": "ATLAS",
@@ -479,6 +462,6 @@
  "sources": {
   "trades": "PC status post",
   "plan_updated": "2026-11-20",
-  "board_pc": "Dec 3 17:28 ET"
+  "board_pc": "Dec 3 19:01 ET"
  }
 }

@@ -1,13 +1,13 @@
 {
  "v": 1,
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "number": 2,
- "built": "2026-12-03T22:30:26Z",
+ "built": "2026-12-04T00:03:14Z",
  "demo": false,
  "masthead": {
   "title": "The Olympus Herald",
   "motto": "Only what the files say",
-  "date_words": "Thursday, 3 December 2026"
+  "date_words": "Friday, 4 December 2026"
  },
  "label": "Some stories rest on sample data and say so.",
  "lead": {
@@ -149,9 +149,9 @@
    "standfirst": "Who is building what today, straight from the lead's roster.",
    "body": [
     "The roster the lead keeps lists 10 build agents at work on OLYMPUS, each on a branch of its own.",
-    "On the bench today: Jarvis home: A clean, beautiful Jarvis first screen with a golden-hour courtyard.",
-    "Next to it: Ergasterion: The agent factory: watch every worker and what it learned.",
-    "And a third: Kalshi team C: Hunting for a real Kalshi edge in weather and index markets.",
+    "On the bench today: Colosseum: A 3D arena where two strategies duel on real numbers.",
+    "Next to it: Jarvis home: A clean, beautiful Jarvis first screen with a golden-hour courtyard.",
+    "And a third: Ergasterion: The agent factory: watch every worker and what it learned.",
     "Between them they cover 9 areas: arena, cities, data, design, factory, jarvis, quality, research, trading.",
     "The roster was last updated at 2026-11-11T01:10:00Z."
    ],
@@ -161,6 +161,16 @@
      "src": "handoff/agents_now.json",
      "calc": "count of agents",
      "raw": 10
+    },
+    {
+     "t": "Colosseum",
+     "src": "handoff/agents_now.json",
+     "quote": true
+    },
+    {
+     "t": "A 3D arena where two strategies duel on real numbers",
+     "src": "handoff/agents_now.json",
+     "quote": true
     },
     {
      "t": "Jarvis home",
@@ -179,16 +189,6 @@
     },
     {
      "t": "The agent factory: watch every worker and what it learned",
-     "src": "handoff/agents_now.json",
-     "quote": true
-    },
-    {
-     "t": "Kalshi team C",
-     "src": "handoff/agents_now.json",
-     "quote": true
-    },
-    {
-     "t": "Hunting for a real Kalshi edge in weather and index markets",
      "src": "handoff/agents_now.json",
      "quote": true
     },
@@ -948,48 +948,54 @@
   "note": "Savings are estimates. Sample offers, not real ones."
  },
  "weather": {
-  "level": "calm",
-  "text": "Calm: nothing rated medium or high is on today's calendar.",
+  "level": "careful",
+  "text": "Careful: a high-impact release is on today's calendar. Size down around it.",
   "src": "pythia/events.json",
-  "events": [],
+  "events": [
+   {
+    "time": "08:30",
+    "title": "Jobs report (NFP, November data)",
+    "impact": "high"
+   }
+  ],
   "note": "From the saved calendar. It is not a forecast of price."
  },
  "quiz": [
   {
-   "id": "g3",
-   "topic": "greed",
-   "q": "A trade is at 4R and still running. Greed says remove the target. You",
-   "o": [
-    "Leave the plan alone",
-    "Remove the target",
-    "Add more size"
-   ],
-   "a": 0,
-   "why": "The target is set before the entry. Changing it mid-trade is the greedy mistake."
-  },
-  {
-   "id": "s1",
+   "id": "s2",
    "topic": "stop",
-   "q": "Where does the stop go?",
+   "q": "You are long. The sweep made its low at 21,480.00. The stop goes at",
    "o": [
-    "1 tick beyond the sweep extreme, the protected high or low",
-    "A fixed 20 points from the entry",
-    "Wherever feels safe"
+    "21,479.75, one tick below it",
+    "21,500.00, closer to the entry",
+    "The entry price"
    ],
    "a": 0,
-   "why": "The stop sits at the protected low or high, one tick beyond the sweep extreme. Never a random or fixed distance."
+   "why": "One tick (0.25) beyond the sweep extreme. If price takes that low, the idea was wrong."
   },
   {
-   "id": "z3",
+   "id": "z4",
    "topic": "size",
-   "q": "What do you decide first?",
+   "q": "After three winners you feel hot. The size for the next trade",
    "o": [
-    "The stop, then the size from it",
-    "The size, then fit a stop to it",
-    "The target, then skip the stop"
+    "Follows the stop, as always",
+    "Goes up, you are on a roll",
+    "Doubles to finish the week"
    ],
    "a": 0,
-   "why": "Stop first. The size is worked out from the stop distance and the dollars you may risk (1R)."
+   "why": "Size follows the stop and the account room, never your mood or the last result."
+  },
+  {
+   "id": "g2",
+   "topic": "greed",
+   "q": "You lost today and want it back right now. You",
+   "o": [
+    "Stop for the day",
+    "Take a revenge trade",
+    "Double the size"
+   ],
+   "a": 0,
+   "why": "One trade a day and a loss is a loss of 1R, not an insult. Revenge trades are how evals end."
   }
  ],
  "interviews": [
@@ -1035,22 +1041,22 @@
    ]
   },
   {
-   "id": "builder:ab25b5ae",
-   "name": "Jarvis brain",
-   "title": "Build agent, jarvis",
+   "id": "builder:aa54c210",
+   "name": "Fixer",
+   "title": "Build agent, quality",
    "src": "handoff/agents_now.json",
    "qa": [
     {
      "q": "What are you building?",
-     "a": "Search everything, follow-up questions, briefings, tours."
+     "a": "Fixing the broken tests and phone-layout bugs in old apps."
     },
     {
      "q": "Where does your work live?",
-     "a": "On my own branch, worktree-agent-ab25b5ae6ac17c255. The lead merges it when it is ready."
+     "a": "On my own branch, worktree-agent-aa54c21090a103d33. The lead merges it when it is ready."
     },
     {
      "q": "Which part of OLYMPUS is yours?",
-     "a": "The jarvis area."
+     "a": "The quality area."
     }
    ]
   }

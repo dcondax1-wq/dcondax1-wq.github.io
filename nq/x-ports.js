@@ -408,7 +408,7 @@
     if (viewP) return viewP;
     viewP = new Promise(function (res, rej) {
       var s = D.createElement('script'); s.async = true;
-      s.src = ME ? ME.replace(/x-ports\.js(\?.*)?$/, 'x-ports-view.js?v=4') : 'x-ports-view.js?v=4';
+      s.src = ME ? ME.replace(/x-ports\.js(\?.*)?$/, 'x-ports-view.js?v=5') : 'x-ports-view.js?v=5';
       s.onload = function () { NQX.ports && NQX.ports._view ? res(NQX.ports._view) : rej(new Error('x-ports-view')); };
       s.onerror = function () { viewP = null; rej(new Error('load x-ports-view')); };
       (D.body || D.head).appendChild(s);
@@ -427,7 +427,8 @@
     return {
       refresh: function () { if (inner) inner.refresh(); },
       stop: function () { stopped = true; if (inner) inner.stop(); },
-      ports: function () { return inner ? inner.ports() : null; }
+      ports: function () { return inner ? inner.ports() : null; },
+      fire: function (keys) { if (inner && inner.fire) inner.fire(keys); }
     };
   }
 
