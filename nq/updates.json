@@ -1,89 +1,89 @@
 {
  "v": 1,
- "t": 1796395312,
+ "t": 1796398912,
  "items": [
   {
-   "t": 1796395312,
+   "t": 1796398912,
    "lvl": "warn",
    "k": "watch",
-   "txt": "Claude checked at 9:41 AM ET: 3 things to look at",
+   "txt": "Claude checked at 10:41 AM ET: 3 things to look at",
    "src": "claude"
   },
   {
-   "t": 1796395312,
+   "t": 1796398912,
    "lvl": "warn",
    "k": "feed:PC status post|Rapid EOD K is not in the PC's report",
    "txt": "Rapid EOD 25K #2: not in the PC's report yet",
    "src": "claude"
   },
   {
-   "t": 1796395312,
+   "t": 1796398912,
    "lvl": "warn",
    "k": "feed:home.json live.eval|the K eval block (read by older ap",
-   "txt": "Site file home.json shows Zlarior 50K at $49,900, the PC says $51,867 (pages using the PC report are right)",
+   "txt": "Site file home.json shows Zlarior 50K at $49,900, the PC says $51,865 (pages using the PC report are right)",
    "src": "claude"
   },
   {
-   "t": 1796395312,
+   "t": 1796398912,
    "lvl": "warn",
    "k": "feed:stale",
-   "txt": "3 site files not refreshed: home, payday, fleet plan (oldest 13.6 days)",
+   "txt": "3 site files not refreshed: home, payday, fleet plan (oldest 13.7 days)",
    "src": "claude"
   },
   {
-   "t": 1796395312,
+   "t": 1796398912,
    "lvl": "info",
    "k": "acct:z50k",
-   "txt": "Zlarior 50K: $1,133 to pass, room $1,788",
+   "txt": "Zlarior 50K: $1,135 to pass, room $1,786, today -$2",
    "src": "claude"
   },
   {
-   "t": 1796395312,
+   "t": 1796398912,
    "lvl": "info",
    "k": "acct:atlas",
-   "txt": "ATLAS 25K: $467 to payout, room $1,000",
+   "txt": "ATLAS 25K: $468 to payout, room $999, today -$1",
    "src": "claude"
   },
   {
-   "t": 1796395312,
+   "t": 1796398912,
    "lvl": "info",
    "k": "acct:rapid1",
-   "txt": "Rapid EOD 25K: $1,131 to pass",
+   "txt": "Rapid EOD 25K: $1,132 to pass",
    "src": "claude"
   },
   {
-   "t": 1796395312,
+   "t": 1796398912,
    "lvl": "info",
    "k": "acct:fresh25",
-   "txt": "Zlarior 25K #2: $830 to pass",
+   "txt": "Zlarior 25K #2: $831 to pass",
    "src": "claude"
   },
   {
-   "t": 1796395312,
+   "t": 1796398912,
    "lvl": "info",
    "k": "acct:rapid2",
-   "txt": "Rapid EOD 25K (#2): $1,500 to pass",
+   "txt": "Rapid EOD 25K (#2): $1,501 to pass",
    "src": "claude"
   },
   {
-   "t": 1796395312,
+   "t": 1796398912,
    "lvl": "info",
    "k": "acct:rapid3",
    "txt": "Rapid EOD 50K (#3): $3,000 to pass",
    "src": "claude"
   },
   {
-   "t": 1796395312,
+   "t": 1796398912,
    "lvl": "ok",
    "k": "pc",
-   "txt": "PC report 5 min old: fine",
+   "txt": "PC report 2 min old: fine",
    "src": "claude"
   },
   {
-   "t": 1796395312,
+   "t": 1796398912,
    "lvl": "ok",
    "k": "k7",
-   "txt": "7-day clocks: all OK, next Dec 9",
+   "txt": "7-day clocks: all OK, next Dec 10",
    "src": "claude"
   },
   {
