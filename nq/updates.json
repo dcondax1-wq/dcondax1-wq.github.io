@@ -1,89 +1,82 @@
 {
  "v": 1,
- "t": 1796366580,
+ "t": 1796373712,
  "items": [
   {
-   "t": 1796366580,
+   "t": 1796373712,
    "lvl": "warn",
    "k": "watch",
-   "txt": "Claude checked at 1:43 AM ET: 3 things to look at",
+   "txt": "Claude checked at 3:41 AM ET: 3 things to look at",
    "src": "claude"
   },
   {
-   "t": 1796366580,
+   "t": 1796373712,
    "lvl": "warn",
    "k": "feed:PC status post|Rapid EOD K is not in the PC's report",
    "txt": "Rapid EOD 25K #2: not in the PC's report yet",
    "src": "claude"
   },
   {
-   "t": 1796366580,
+   "t": 1796373712,
    "lvl": "warn",
    "k": "feed:home.json live.eval|the K eval block (read by older ap",
    "txt": "Site file home.json shows Zlarior 50K at $49,900, the PC says $51,867 (pages using the PC report are right)",
    "src": "claude"
   },
   {
-   "t": 1796366580,
+   "t": 1796373712,
    "lvl": "warn",
    "k": "feed:stale",
-   "txt": "3 site files not refreshed: home, payday, fleet plan (oldest 13.3 days)",
+   "txt": "2 site files not refreshed: payday, fleet plan (oldest 13.4 days)",
    "src": "claude"
   },
   {
-   "t": 1796366580,
+   "t": 1796373712,
    "lvl": "info",
    "k": "acct:z50k",
    "txt": "Zlarior 50K: $1,133 to pass, room $1,788",
    "src": "claude"
   },
   {
-   "t": 1796366580,
+   "t": 1796373712,
    "lvl": "info",
    "k": "acct:atlas",
-   "txt": "ATLAS 25K: $467 to payout, room $1,000",
+   "txt": "ATLAS 25K: funded, room $1,000",
    "src": "claude"
   },
   {
-   "t": 1796366580,
+   "t": 1796373712,
    "lvl": "info",
    "k": "acct:rapid1",
    "txt": "Rapid EOD 25K: $1,131 to pass",
    "src": "claude"
   },
   {
-   "t": 1796366580,
+   "t": 1796373712,
    "lvl": "info",
    "k": "acct:fresh25",
    "txt": "Zlarior 25K #2: $830 to pass",
    "src": "claude"
   },
   {
-   "t": 1796366580,
+   "t": 1796373712,
    "lvl": "info",
    "k": "acct:rapid2",
    "txt": "Rapid EOD 25K (#2): $1,500 to pass",
    "src": "claude"
   },
   {
-   "t": 1796366580,
+   "t": 1796373712,
    "lvl": "info",
    "k": "acct:rapid3",
    "txt": "Rapid EOD 50K (#3): $3,000 to pass",
    "src": "claude"
   },
   {
-   "t": 1796366580,
+   "t": 1796373712,
    "lvl": "ok",
    "k": "pc",
-   "txt": "PC report 5 min old: fine",
-   "src": "claude"
-  },
-  {
-   "t": 1796366580,
-   "lvl": "ok",
-   "k": "k7",
-   "txt": "7-day clocks: all OK, next Dec 9",
+   "txt": "PC report 14 min old: fine",
    "src": "claude"
   },
   {
