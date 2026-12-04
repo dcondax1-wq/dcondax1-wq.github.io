@@ -4306,7 +4306,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1796373180,
+   "t": 1796403000,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -4327,6 +4327,14 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1796402952,
+    "s": "hand-close cost: Business card + sw le-public-v254"
+   },
+   {
+    "t": 1796402819,
+    "s": "handclose cost tracker"
+   },
    {
     "t": 1796373154,
     "s": "sw le-public-v253: phones refresh the v8 morning fixes"
@@ -4418,14 +4426,6 @@
    {
     "t": 1796341961,
     "s": "Merge remote-tracking branch 'lane/dash8-worlds' into pv8"
-   },
-   {
-    "t": 1796341960,
-    "s": "Merge remote-tracking branch 'lane/dash8-core' into pv8"
-   },
-   {
-    "t": 1796341772,
-    "s": "accounts v8 (critic r2): hero caption clear of the glow line, soft no-report banner = 36 px holo chip, gold s…"
    }
   ],
   "branches": []
