@@ -4306,7 +4306,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1796342580,
+   "t": 1796372640,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -4327,6 +4327,58 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1796372295,
+    "s": "Morning landing: night-nocmd + dash8 worlds/accounts/cockpit/journal fixes, version bumps"
+   },
+   {
+    "t": 1796372163,
+    "s": "Merge remote-tracking branch 'lane/dash8-journal' into night-nocmd"
+   },
+   {
+    "t": 1796372029,
+    "s": "Merge remote-tracking branch 'lane/dash8-cockpit' into night-nocmd"
+   },
+   {
+    "t": 1796372029,
+    "s": "Merge remote-tracking branch 'lane/dash8-accounts' into night-nocmd"
+   },
+   {
+    "t": 1796372029,
+    "s": "Merge remote-tracking branch 'lane/dash8-worlds' into night-nocmd"
+   },
+   {
+    "t": 1796354714,
+    "s": "NO-CMD: /accounts, /remove (+confirm), /keepalive, /alerts, /clock on Telegram; Remove + Control list on /add…"
+   },
+   {
+    "t": 1796351638,
+    "s": "LEDGER: 12-03 evening finder (board paper-twin balance, Remote Control not_available)"
+   },
+   {
+    "t": 1796348002,
+    "s": "STATE: 12-03 evening owner to-do (bot stopped, NT connect on startup, one Rapid add, MFFU question)"
+   },
+   {
+    "t": 1796344904,
+    "s": "No black console flashes: engine/nowindow.py gives background children CREATE_NO_WINDOW on Windows"
+   },
+   {
+    "t": 1796344818,
+    "s": "journal: key upload rows by the account in their id (Dec 2 $338 double)"
+   },
+   {
+    "t": 1796344707,
+    "s": "cockpit: ATLAS/LIT ring says 'armed · off now' when the PC bot is stopped (pc.running false) or ar[id][0] = 0…"
+   },
+   {
+    "t": 1796344642,
+    "s": "accounts (qa live): ar [on, armed] read right: armed but not running ([0,1] or pc.running false) = 'ARMED · O…"
+   },
+   {
+    "t": 1796344601,
+    "s": "dash8-worlds: critic live r3 - the City's price axis spans the 2nd-98th percentile of the closes (a stray pri…"
+   },
    {
     "t": 1796342401,
     "s": "v8 landing: bumps"
@@ -4374,58 +4426,6 @@
    {
     "t": 1796341756,
     "s": "dash8-worlds: critic v8 r2 - every 3D label (district / pool plates, trade P&L) stays 12 px inside the card o…"
-   },
-   {
-    "t": 1796341753,
-    "s": "System + Updates (critic v8 r2): no field names on screen: each blade says how often it is checked ('every 15…"
-   },
-   {
-    "t": 1796341735,
-    "s": "dash8-core (critic v8 r2): bigger tower tags (11/12 px mono), 'Grade Dec 2 · 4 of 13 right', colour legend (g…"
-   },
-   {
-    "t": 1796341556,
-    "s": "v8 landing: version bumps"
-   },
-   {
-    "t": 1796341552,
-    "s": "v8 landing: rebuild dashboard data"
-   },
-   {
-    "t": 1796341545,
-    "s": "claude_watch: the PC's own BOT DOWN verdict is a bad Updates line even on a fresh report"
-   },
-   {
-    "t": 1796341540,
-    "s": "v8 landing: each lane's own lab page; data files from pc"
-   },
-   {
-    "t": 1796341539,
-    "s": "Merge remote-tracking branch 'lane/fix-kitscroll' into pv8"
-   },
-   {
-    "t": 1796341539,
-    "s": "Merge remote-tracking branch 'lane/dash8-chart' into pv8"
-   },
-   {
-    "t": 1796341539,
-    "s": "Merge remote-tracking branch 'lane/dash8-accounts' into pv8"
-   },
-   {
-    "t": 1796341539,
-    "s": "Merge remote-tracking branch 'lane/dash8-features' into pv8"
-   },
-   {
-    "t": 1796341538,
-    "s": "Merge remote-tracking branch 'lane/dash8-perf' into pv8"
-   },
-   {
-    "t": 1796341538,
-    "s": "Merge remote-tracking branch 'lane/dash8-system' into pv8"
-   },
-   {
-    "t": 1796341537,
-    "s": "Merge remote-tracking branch 'lane/dash8-journal' into pv8"
    }
   ],
   "branches": []

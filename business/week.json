@@ -1,7 +1,7 @@
 {
  "v": 1,
  "title": "ZEUS this week",
- "built": "2026-12-03 19:03 ET",
+ "built": "2026-12-04 03:19 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-11-30",
@@ -10,17 +10,17 @@
   "complete": false,
   "sessions_done": 4
  },
- "pc": "PC last reported Dec 3 19:01 ET",
+ "pc": "PC last reported Dec 4 3:11 ET",
  "accounts": [
   {
    "key": "zlarior",
    "name": "Zlarior",
    "plan": "MFFU Builder 50K",
    "stage": "eval",
-   "end": 49193.0,
-   "src": "PC board, Dec 3 19:01 ET",
-   "room": 1025.0,
-   "to_pass": 3807.0,
+   "end": 51867.34,
+   "src": "PC live, Dec 4 3:11 ET",
+   "room": 1788.24,
+   "to_pass": 1132.66,
    "trades": 4,
    "win_pct": 50,
    "usd_week": 556.01,
@@ -29,27 +29,27 @@
     "usd": 1014.3
    },
    "strat": "Zlarior",
-   "start": 48636.99,
+   "start": 51311.33,
    "wins": 2,
    "losses": 2,
    "r_week": 6.02,
-   "room_start": 468.99,
-   "to_pass_start": 4363.01,
+   "room_start": 1232.23,
+   "to_pass_start": 1688.67,
    "consistency": {
     "rule": "Builder eval: no best-day rule",
     "line": "best day 12-02 +$1,014: fine (no rule in the eval)."
    },
-   "status_line": "$3,807 to pass, $1,025 of room above the floor"
+   "status_line": "$1,133 to pass, $1,788 of room above the floor"
   },
   {
    "key": "atlas",
    "name": "ATLAS",
    "plan": "MFFU Builder 25K (funded)",
-   "stage": "PASSED",
-   "end": 26946.0,
-   "src": "PC board, Dec 3 19:01 ET",
-   "room": null,
-   "to_pass": 0.0,
+   "stage": "funded",
+   "end": 25882.96,
+   "src": "PC live, Dec 4 3:11 ET",
+   "room": 1000.0,
+   "to_pass": null,
    "trades": 1,
    "win_pct": 100,
    "usd_week": 676.2,
@@ -58,26 +58,54 @@
     "usd": 676.2
    },
    "strat": "ATLAS",
-   "start": 26269.8,
+   "start": 25206.76,
    "wins": 1,
    "losses": 0,
    "r_week": 7.96,
-   "to_pass_start": 676.2,
+   "room_start": 323.8,
    "consistency": {
-    "rule": "Builder eval: no best-day rule",
-    "line": "best day 12-02 +$676: fine (no rule in the eval)."
+    "rule": "funded: best day at most 50% of the cycle profit",
+    "line": "best day 12-02 +$676 = 77% of the cycle profit (over 50%: payout waits for more days)."
    },
-   "status_line": "Passed. Locked until MFFU issues the funded account."
+   "status_line": "Payout: Not yet: need $469 more."
+  },
+  {
+   "key": "rapid1",
+   "name": "Rapid EOD 25K",
+   "plan": "MFFU Rapid EOD 25K",
+   "stage": "eval",
+   "end": 25368.72,
+   "src": "PC live, Dec 4 3:11 ET",
+   "room": null,
+   "to_pass": 1131.28,
+   "trades": 3,
+   "win_pct": 33,
+   "usd_week": 95.8,
+   "best_day": {
+    "day": "2026-12-02",
+    "usd": 338.1
+   },
+   "strat": "Zlarior",
+   "start": 25272.92,
+   "wins": 1,
+   "losses": 2,
+   "r_week": null,
+   "to_pass_start": 1227.08,
+   "consistency": {
+    "rule": "Rapid EOD eval: best day at most 30% of the profit",
+    "line": "best day 12-02 +$338 = 92% of the profit (over 30%: more small days needed to pass)."
+   },
+   "status_line": "$1,131 to pass"
   },
   {
    "key": "fresh25",
    "name": "Zlarior 25K #2",
    "plan": "MFFU Builder 25K",
    "stage": "eval",
-   "end": null,
-   "src": "PC board, Dec 3 19:01 ET",
+   "end": 25669.84,
+   "src": "PC live, Dec 4 3:11 ET",
    "room": null,
-   "to_pass": null,
+   "to_pass": 830.16,
    "trades": 4,
    "win_pct": 50,
    "usd_week": 43.5,
@@ -86,15 +114,66 @@
     "usd": 338.1
    },
    "strat": "Zlarior",
-   "start": null,
+   "start": 25626.34,
    "wins": 2,
    "losses": 2,
    "r_week": null,
+   "to_pass_start": 873.66,
    "consistency": {
     "rule": "Builder eval: no best-day rule",
     "line": "best day 12-02 +$338: fine (no rule in the eval)."
    },
-   "status_line": "Pass: $1,500 profit, $1,000 max loss. Started Nov 18"
+   "status_line": "$830 to pass"
+  },
+  {
+   "key": "rapid2",
+   "name": "Rapid EOD 25K (#2)",
+   "plan": "",
+   "stage": "eval",
+   "end": 25000.0,
+   "src": "PC live, Dec 4 3:11 ET",
+   "room": null,
+   "to_pass": 1500.0,
+   "trades": 0,
+   "win_pct": null,
+   "usd_week": 0,
+   "best_day": null,
+   "strat": "Zlarior",
+   "start": 25000.0,
+   "wins": 0,
+   "losses": 0,
+   "r_week": null,
+   "to_pass_start": 1500.0,
+   "consistency": {
+    "rule": "Builder eval: no best-day rule",
+    "line": "No trading day this week."
+   },
+   "status_line": "$1,500 to pass"
+  },
+  {
+   "key": "rapid3",
+   "name": "Rapid EOD 50K (#3)",
+   "plan": "",
+   "stage": "eval",
+   "end": 50000.0,
+   "src": "PC live, Dec 4 3:11 ET",
+   "room": null,
+   "to_pass": 3000.0,
+   "trades": 0,
+   "win_pct": null,
+   "usd_week": 0,
+   "best_day": null,
+   "strat": "Zlarior",
+   "start": 50000.0,
+   "wins": 0,
+   "losses": 0,
+   "r_week": null,
+   "to_pass_start": 3000.0,
+   "consistency": {
+    "rule": "Builder eval: no best-day rule",
+    "line": "No trading day this week."
+   },
+   "status_line": "$3,000 to pass"
   }
  ],
  "strategies": [
@@ -148,14 +227,14 @@
  "changes": {
   "n": 200,
   "items": [
-   "v8 landing: bumps",
-   "v8 landing: lab-accounts from its lane",
-   "brain v8 r2 (critic): no post = one dim row of names + ONE 'No PC report yet' line (no per-card...",
-   "accounts v8 (critic r2): hero caption clear of the glow line, soft no-report banner = 36 px holo...",
-   "Stale public files: ATLAS edge light + trades.json refreshed, nightly now keeps them fresh",
-   "dash8-worlds: critic v8 r2 - every 3D label (district / pool plates, trade P&L) stays 12 px inside...",
-   "System + Updates (critic v8 r2): no field names on screen: each blade says how often it is checked...",
-   "dash8-core (critic v8 r2): bigger tower tags (11/12 px mono), 'Grade Dec 2 · 4 of 13 right',..."
+   "Morning landing: night-nocmd + dash8 worlds/accounts/cockpit/journal fixes, version bumps",
+   "NO-CMD: /accounts, /remove (+confirm), /keepalive, /alerts, /clock on Telegram; Remove + Control...",
+   "LEDGER: 12-03 evening finder (board paper-twin balance, Remote Control not_available)",
+   "No black console flashes: engine/nowindow.py gives background children CREATE_NO_WINDOW on Windows",
+   "journal: key upload rows by the account in their id (Dec 2 $338 double)",
+   "cockpit: ATLAS/LIT ring says 'armed · off now' when the PC bot is stopped (pc.running false) or...",
+   "accounts (qa live): ar [on, armed] read right: armed but not running ([0,1] or pc.running false) =...",
+   "dash8-worlds: critic live r3 - the City's price axis spans the 2nd-98th percentile of the closes..."
   ]
  },
  "next": {
@@ -462,6 +541,6 @@
  "sources": {
   "trades": "PC status post",
   "plan_updated": "2026-11-20",
-  "board_pc": "Dec 3 19:01 ET"
+  "board_pc": "Dec 4 3:11 ET"
  }
 }
