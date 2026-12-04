@@ -4306,7 +4306,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1796372640,
+   "t": 1796373180,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -4327,6 +4327,14 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1796373154,
+    "s": "sw le-public-v253: phones refresh the v8 morning fixes"
+   },
+   {
+    "t": 1796372831,
+    "s": "STATE: 12-04 morning landing + owner to-do"
+   },
    {
     "t": 1796372295,
     "s": "Morning landing: night-nocmd + dash8 worlds/accounts/cockpit/journal fixes, version bumps"
@@ -4418,14 +4426,6 @@
    {
     "t": 1796341772,
     "s": "accounts v8 (critic r2): hero caption clear of the glow line, soft no-report banner = 36 px holo chip, gold s…"
-   },
-   {
-    "t": 1796341770,
-    "s": "Stale public files: ATLAS edge light + trades.json refreshed, nightly now keeps them fresh"
-   },
-   {
-    "t": 1796341756,
-    "s": "dash8-worlds: critic v8 r2 - every 3D label (district / pool plates, trade P&L) stays 12 px inside the card o…"
    }
   ],
   "branches": []
