@@ -1,51 +1,51 @@
 {
  "v": 1,
- "t": 1796463748,
+ "t": 1796470953,
  "items": [
   {
-   "t": 1796463748,
+   "t": 1796470953,
    "lvl": "bad",
    "k": "watch",
-   "txt": "Claude checked at 4:42 AM ET: 5 things to look at",
+   "txt": "Claude checked at 6:42 AM ET: 5 things to look at",
    "src": "claude"
   },
   {
-   "t": 1796463748,
+   "t": 1796470953,
    "lvl": "bad",
    "k": "pc",
    "txt": "No PC report in the last 70 min: is the PC on and the bot running?",
    "src": "claude"
   },
   {
-   "t": 1796463748,
+   "t": 1796470953,
    "lvl": "warn",
    "k": "feed:PC status post|Zlarior K is not in the PC's report (pl",
    "txt": "Zlarior 50K: not in the PC's report yet",
    "src": "claude"
   },
   {
-   "t": 1796463748,
+   "t": 1796470953,
    "lvl": "warn",
    "k": "feed:PC status post|ATLAS K is not in the PC's report (plan",
    "txt": "ATLAS 25K: not in the PC's report yet",
    "src": "claude"
   },
   {
-   "t": 1796463748,
+   "t": 1796470953,
    "lvl": "warn",
    "k": "feed:PC status post|Rapid EOD K is not in the PC's report",
    "txt": "Rapid EOD 25K #2: not in the PC's report yet",
    "src": "claude"
   },
   {
-   "t": 1796463748,
+   "t": 1796470953,
    "lvl": "warn",
    "k": "feed:stale",
-   "txt": "2 site files not refreshed: edge, fleet plan (oldest 14.4 days)",
+   "txt": "3 site files not refreshed: home, edge, fleet plan (oldest 14.5 days)",
    "src": "claude"
   },
   {
-   "t": 1796463748,
+   "t": 1796470953,
    "lvl": "info",
    "k": "acct:atlas",
    "txt": "ATLAS: passed",
