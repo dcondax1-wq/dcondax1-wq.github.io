@@ -4306,7 +4306,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1796434860,
+   "t": 1796447160,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -4327,6 +4327,14 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1796447063,
+    "s": "night-hygiene: board prefers last PC-reported balance when stopped+stale; payday plan rebuilt for Dec 4 board…"
+   },
+   {
+    "t": 1796437939,
+    "s": "ledger: buy plan + weekend PC note"
+   },
    {
     "t": 1796434807,
     "s": "shadow: Business card, sw le-public-v255, PC site carries handclose + shadow cards"
@@ -4418,14 +4426,6 @@
    {
     "t": 1796342399,
     "s": "Merge remote-tracking branch 'lane/dash8-brain' into pv8"
-   },
-   {
-    "t": 1796342399,
-    "s": "v8 landing: lab-accounts from its lane"
-   },
-   {
-    "t": 1796342387,
-    "s": "v8 landing: accounts eb64563d + brain ba22f660; bumps"
    }
   ],
   "branches": []
