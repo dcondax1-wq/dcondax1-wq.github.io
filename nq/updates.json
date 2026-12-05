@@ -1,86 +1,86 @@
 {
  "v": 1,
- "t": 1796424097,
+ "t": 1796449302,
  "items": [
   {
-   "t": 1796424097,
+   "t": 1796449302,
    "lvl": "bad",
    "k": "watch",
-   "txt": "Claude checked at 5:41 PM ET: 5 things to look at",
+   "txt": "Claude checked at 12:41 AM ET: 5 things to look at",
    "src": "claude"
   },
   {
-   "t": 1796424097,
+   "t": 1796449302,
    "lvl": "bad",
    "k": "pc",
-   "txt": "PC report 1.3 h old (heartbeat): the PC is quiet, check it is on",
+   "txt": "PC report 8.3 h old (heartbeat): the PC is quiet, check it is on",
    "src": "claude"
   },
   {
-   "t": 1796424097,
+   "t": 1796449302,
    "lvl": "warn",
    "k": "feed:PC status post|Zlarior K is not in the PC's report (pl",
    "txt": "Zlarior 50K: not in the PC's report yet",
    "src": "claude"
   },
   {
-   "t": 1796424097,
+   "t": 1796449302,
    "lvl": "warn",
    "k": "feed:PC status post|ATLAS K is not in the PC's report (plan",
    "txt": "ATLAS 25K: not in the PC's report yet",
    "src": "claude"
   },
   {
-   "t": 1796424097,
+   "t": 1796449302,
    "lvl": "warn",
    "k": "feed:PC status post|Rapid EOD K is not in the PC's report",
    "txt": "Rapid EOD 25K #2: not in the PC's report yet",
    "src": "claude"
   },
   {
-   "t": 1796424097,
+   "t": 1796449302,
    "lvl": "warn",
    "k": "feed:stale",
-   "txt": "2 site files not refreshed: payday, fleet plan (oldest 13.9 days)",
+   "txt": "2 site files not refreshed: edge, fleet plan (oldest 14.2 days)",
    "src": "claude"
   },
   {
-   "t": 1796424097,
+   "t": 1796449302,
    "lvl": "info",
    "k": "acct:zlarior",
    "txt": "Zlarior: $1,073 to pass, room $1,847",
    "src": "claude"
   },
   {
-   "t": 1796424097,
+   "t": 1796449302,
    "lvl": "info",
    "k": "acct:atlas",
    "txt": "ATLAS: funded, room $984",
    "src": "claude"
   },
   {
-   "t": 1796424097,
+   "t": 1796449302,
    "lvl": "info",
    "k": "acct:rapid1",
    "txt": "Rapid EOD 25K: $1,114 to pass",
    "src": "claude"
   },
   {
-   "t": 1796424097,
+   "t": 1796449302,
    "lvl": "info",
    "k": "acct:fresh25",
    "txt": "Zlarior 25K #2: $803 to pass",
    "src": "claude"
   },
   {
-   "t": 1796424097,
+   "t": 1796449302,
    "lvl": "info",
    "k": "acct:rapid2",
    "txt": "Rapid EOD 25K (#2): $1,481 to pass",
    "src": "claude"
   },
   {
-   "t": 1796424097,
+   "t": 1796449302,
    "lvl": "info",
    "k": "acct:rapid3",
    "txt": "Rapid EOD 50K (#3): $3,000 to pass",
@@ -91,13 +91,6 @@
    "lvl": "ok",
    "k": "fixed:feed:home.json live.eval|the K eval block (read by older ap",
    "txt": "Fixed: Site file home.json shows Zlarior 50K at $49,900, the PC says $51,927 (pages using the PC report are right)",
-   "src": "claude"
-  },
-  {
-   "t": 1796344916,
-   "lvl": "ok",
-   "k": "fixed:feed:edge.json eh.a|ATLAS's edge light uses data to ( days",
-   "txt": "Fixed: ATLAS edge light on the site uses old data (to Nov 19)",
    "src": "claude"
   }
  ]
