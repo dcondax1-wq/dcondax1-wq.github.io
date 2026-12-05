@@ -1,44 +1,15 @@
 {
  "v": 1,
  "kind": "olympus-polis",
- "date": "2026-12-04",
- "built": "2026-12-04T16:50:48Z",
+ "date": "2026-12-05",
+ "built": "2026-12-05T01:41:08Z",
  "demo": false,
  "paper": true,
  "label": "Written from the published files. Nothing is invented. Paper only.",
  "herald": [
   {
-   "kind": "festival",
-   "day": "2026-12-04",
-   "cry": "The Thesmophoria comes today! The Jobs report (NFP) at 08:30 ET.",
-   "plain": "Jobs report (NFP, November data) today at 08:30 ET.",
-   "usd": null,
-   "r": null,
-   "src": "pythia/events.json",
-   "by": {
-    "id": "villager:herald",
-    "name": "Hero"
-   },
-   "facts": [
-    {
-     "t": "today at 08:30 ET",
-     "src": "pythia/events.json",
-     "at": "events/2026-12-04"
-    },
-    {
-     "t": "Jobs report (NFP, November data)",
-     "src": "pythia/events.json",
-     "at": "events/2026-12-04/title"
-    }
-   ],
-   "crier": {
-    "id": "villager:herald",
-    "name": "Hero"
-   }
-  },
-  {
    "kind": "money",
-   "day": "2026-12-04",
+   "day": "2026-12-05",
    "cry": "The 5 money machines reckon about $1,493.81 a month. An estimate, not a promise.",
    "plain": "Money machines (paper): an estimate of about $1,493.81 a month. Not a promise.",
    "usd": 1493.81,
@@ -141,23 +112,6 @@
   "label": "From the published calendar (pythia/events.json). Confirm times on the official page.",
   "items": [
    {
-    "id": "nfp:2026-12-04",
-    "kind": "nfp",
-    "festival": "Thesmophoria",
-    "god": "Demeter",
-    "glyph": "wheat",
-    "meaning": "Demeter's harvest feast. The jobs count shows how the fields of work are growing.",
-    "event": "Jobs report (NFP)",
-    "title": "Jobs report (NFP, November data)",
-    "date": "2026-12-04",
-    "date_words": "Fri 4 Dec",
-    "time": "08:30",
-    "days_left": 0,
-    "when": "today",
-    "verify": true,
-    "week_of": null
-   },
-   {
     "id": "fomc:2026-12-09",
     "kind": "fomc",
     "festival": "Panathenaia",
@@ -169,8 +123,8 @@
     "date": "2026-12-09",
     "date_words": "Wed 9 Dec",
     "time": "14:00",
-    "days_left": 5,
-    "when": "in 5 days",
+    "days_left": 4,
+    "when": "in 4 days",
     "verify": true,
     "week_of": null
    },
@@ -186,8 +140,8 @@
     "date": "2026-12-09",
     "date_words": "Wed 9 Dec",
     "time": "16:00",
-    "days_left": 5,
-    "when": "in 5 days",
+    "days_left": 4,
+    "when": "in 4 days",
     "verify": false,
     "week_of": "2026-12-07"
    },
@@ -203,8 +157,8 @@
     "date": "2027-01-27",
     "date_words": "Wed 27 Jan",
     "time": "14:00",
-    "days_left": 54,
-    "when": "in 54 days",
+    "days_left": 53,
+    "when": "in 53 days",
     "verify": true,
     "week_of": null
    },
@@ -220,8 +174,8 @@
     "date": "2027-02-05",
     "date_words": "Fri 5 Feb",
     "time": "08:30",
-    "days_left": 63,
-    "when": "in 63 days",
+    "days_left": 62,
+    "when": "in 62 days",
     "verify": true,
     "week_of": null
    },
@@ -237,8 +191,8 @@
     "date": "2027-03-05",
     "date_words": "Fri 5 Mar",
     "time": "08:30",
-    "days_left": 91,
-    "when": "in 91 days",
+    "days_left": 90,
+    "when": "in 90 days",
     "verify": true,
     "week_of": null
    },
@@ -254,8 +208,8 @@
     "date": "2027-03-10",
     "date_words": "Wed 10 Mar",
     "time": "16:00",
-    "days_left": 96,
-    "when": "in 96 days",
+    "days_left": 95,
+    "when": "in 95 days",
     "verify": false,
     "week_of": "2027-03-08"
    },
@@ -271,8 +225,8 @@
     "date": "2027-03-17",
     "date_words": "Wed 17 Mar",
     "time": "14:00",
-    "days_left": 103,
-    "when": "in 103 days",
+    "days_left": 102,
+    "when": "in 102 days",
     "verify": true,
     "week_of": null
    }
@@ -373,11 +327,11 @@
   "rule": "The best winning trades (biggest $ first; the first is the record) and every eval pass and payout stand in the hall."
  },
  "stoic": {
-  "mood": "storm",
-  "why": "A big release is today or tomorrow: a line on staying calm.",
-  "text": "We are more often frightened than hurt; and we suffer more from imagination than from reality.",
+  "mood": "quiet",
+  "why": "A quiet day with no fresh trade: a line on today's task.",
+  "text": "Everywhere means nowhere.",
   "author": "Seneca",
-  "work": "Moral Letters 13",
+  "work": "Moral Letters 2",
   "translator": "R. M. Gummere",
   "public_domain": true
  },

@@ -1,13 +1,13 @@
 {
  "v": 1,
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "number": 2,
- "built": "2026-12-04T16:50:48Z",
+ "built": "2026-12-05T01:41:08Z",
  "demo": false,
  "masthead": {
   "title": "The Olympus Herald",
   "motto": "Only what the files say",
-  "date_words": "Friday, 4 December 2026"
+  "date_words": "Saturday, 5 December 2026"
  },
  "label": "Some stories rest on sample data and say so.",
  "lead": {
@@ -149,9 +149,9 @@
    "standfirst": "Who is building what today, straight from the lead's roster.",
    "body": [
     "The roster the lead keeps lists 10 build agents at work on OLYMPUS, each on a branch of its own.",
-    "On the bench today: Colosseum: A 3D arena where two strategies duel on real numbers.",
-    "Next to it: Jarvis home: A clean, beautiful Jarvis first screen with a golden-hour courtyard.",
-    "And a third: Ergasterion: The agent factory: watch every worker and what it learned.",
+    "On the bench today: NQ bot: The NQ page and the kit that updates the PC's bot folder.",
+    "Next to it: Colosseum: A 3D arena where two strategies duel on real numbers.",
+    "And a third: Jarvis home: A clean, beautiful Jarvis first screen with a golden-hour courtyard.",
     "Between them they cover 9 areas: arena, cities, data, design, factory, jarvis, quality, research, trading.",
     "The roster was last updated at 2026-11-11T01:10:00Z."
    ],
@@ -161,6 +161,16 @@
      "src": "handoff/agents_now.json",
      "calc": "count of agents",
      "raw": 10
+    },
+    {
+     "t": "NQ bot",
+     "src": "handoff/agents_now.json",
+     "quote": true
+    },
+    {
+     "t": "The NQ page and the kit that updates the PC's bot folder",
+     "src": "handoff/agents_now.json",
+     "quote": true
     },
     {
      "t": "Colosseum",
@@ -179,16 +189,6 @@
     },
     {
      "t": "A clean, beautiful Jarvis first screen with a golden-hour courtyard",
-     "src": "handoff/agents_now.json",
-     "quote": true
-    },
-    {
-     "t": "Ergasterion",
-     "src": "handoff/agents_now.json",
-     "quote": true
-    },
-    {
-     "t": "The agent factory: watch every worker and what it learned",
      "src": "handoff/agents_now.json",
      "quote": true
     },
@@ -555,39 +555,17 @@
   {
    "id": "calendar",
    "kicker": "Market calendar",
-   "headline": "Next on the calendar: Jobs report (NFP, November data)",
+   "headline": "Next on the calendar: FOMC decision 2:00 PM with projections, press conference 2:…",
    "standfirst": "The next dated market events, from Pythia's calendar.",
    "body": [
-    "Jobs report (NFP, November data): 2026-12-04 at 08:30 New York time, impact high, to be confirmed on the official page.",
     "FOMC decision 2:00 PM with projections, press conference 2:30 PM: 2026-12-09 at 14:00 New York time, impact high, to be confirmed on the official page.",
     "Your roll step: switch the NinjaTrader chart to MNQ 03-27: 2026-12-09 at 16:00 New York time, impact med.",
     "NQ roll: orders switch to MNQ 03-27 (8 days before expiry): 2026-12-10 at 00:00 New York time, impact med.",
+    "Quad witching and December NQ expiry: 2026-12-18 at 09:30 New York time, impact med.",
     "A high-impact release is on the list: size down around it.",
     "The calendar was last rebuilt on 2026-11-10; agencies move dates, so check the official page."
    ],
    "facts": [
-    {
-     "t": "Jobs report (NFP, November data)",
-     "src": "pythia/events.json",
-     "quote": true
-    },
-    {
-     "t": "2026-12-04",
-     "src": "pythia/events.json",
-     "at": "events/21/date",
-     "raw": "2026-12-04"
-    },
-    {
-     "t": "08:30",
-     "src": "pythia/events.json",
-     "at": "events/21/time",
-     "raw": "08:30"
-    },
-    {
-     "t": "high",
-     "src": "pythia/events.json",
-     "quote": true
-    },
     {
      "t": "FOMC decision 2:00 PM with projections, press conference 2:30 PM",
      "src": "pythia/events.json",
@@ -655,13 +633,35 @@
      "quote": true
     },
     {
+     "t": "Quad witching and December NQ expiry",
+     "src": "pythia/events.json",
+     "quote": true
+    },
+    {
+     "t": "2026-12-18",
+     "src": "pythia/events.json",
+     "at": "events/25/date",
+     "raw": "2026-12-18"
+    },
+    {
+     "t": "09:30",
+     "src": "pythia/events.json",
+     "at": "events/25/time",
+     "raw": "09:30"
+    },
+    {
+     "t": "med",
+     "src": "pythia/events.json",
+     "quote": true
+    },
+    {
      "t": "2026-11-10",
      "src": "pythia/events.json",
      "at": "updated",
      "raw": "2026-11-10"
     },
     {
-     "t": "Jobs report (NFP, November data)",
+     "t": "FOMC decision 2:00 PM with projections, press conference 2:…",
      "src": "pythia/events.json",
      "quote": true
     }
@@ -879,8 +879,8 @@
    "article": "archive"
   },
   {
-   "value": "2026-12-04",
-   "label": "Next on the calendar: Jobs report (NFP, November data)",
+   "value": "2026-12-09",
+   "label": "Next on the calendar: FOMC decision 2:00 PM with projections, press conference 2:…",
    "src": "pythia/events.json",
    "article": "calendar"
   }
@@ -948,54 +948,48 @@
   "note": "Savings are estimates. Sample offers, not real ones."
  },
  "weather": {
-  "level": "careful",
-  "text": "Careful: a high-impact release is on today's calendar. Size down around it.",
+  "level": "calm",
+  "text": "Calm: nothing rated medium or high is on today's calendar.",
   "src": "pythia/events.json",
-  "events": [
-   {
-    "time": "08:30",
-    "title": "Jobs report (NFP, November data)",
-    "impact": "high"
-   }
-  ],
+  "events": [],
   "note": "From the saved calendar. It is not a forecast of price."
  },
  "quiz": [
   {
-   "id": "s2",
-   "topic": "stop",
-   "q": "You are long. The sweep made its low at 21,480.00. The stop goes at",
+   "id": "t1",
+   "topic": "target",
+   "q": "How many targets does the plan have?",
    "o": [
-    "21,479.75, one tick below it",
-    "21,500.00, closer to the entry",
-    "The entry price"
+    "One: the VIX-band objective, banked at 8R",
+    "Two or three, scaling out",
+    "None, I trail by feel"
    ],
    "a": 0,
-   "why": "One tick (0.25) beyond the sweep extreme. If price takes that low, the idea was wrong."
+   "why": "One clear target, banked. No greed, no scaling by feel."
   },
   {
-   "id": "z4",
-   "topic": "size",
-   "q": "After three winners you feel hot. The size for the next trade",
-   "o": [
-    "Follows the stop, as always",
-    "Goes up, you are on a roll",
-    "Doubles to finish the week"
-   ],
-   "a": 0,
-   "why": "Size follows the stop and the account room, never your mood or the last result."
-  },
-  {
-   "id": "g2",
+   "id": "g3",
    "topic": "greed",
-   "q": "You lost today and want it back right now. You",
+   "q": "A trade is at 4R and still running. Greed says remove the target. You",
    "o": [
-    "Stop for the day",
-    "Take a revenge trade",
-    "Double the size"
+    "Leave the plan alone",
+    "Remove the target",
+    "Add more size"
    ],
    "a": 0,
-   "why": "One trade a day and a loss is a loss of 1R, not an insult. Revenge trades are how evals end."
+   "why": "The target is set before the entry. Changing it mid-trade is the greedy mistake."
+  },
+  {
+   "id": "s1",
+   "topic": "stop",
+   "q": "Where does the stop go?",
+   "o": [
+    "1 tick beyond the sweep extreme, the protected high or low",
+    "A fixed 20 points from the entry",
+    "Wherever feels safe"
+   ],
+   "a": 0,
+   "why": "The stop sits at the protected low or high, one tick beyond the sweep extreme. Never a random or fixed distance."
   }
  ],
  "interviews": [
@@ -1041,22 +1035,22 @@
    ]
   },
   {
-   "id": "builder:aa54c210",
-   "name": "Fixer",
-   "title": "Build agent, quality",
+   "id": "builder:afc68d30",
+   "name": "Pinakes",
+   "title": "Build agent, data",
    "src": "handoff/agents_now.json",
    "qa": [
     {
      "q": "What are you building?",
-     "a": "Fixing the broken tests and phone-layout bugs in old apps."
+     "a": "A browser for every table of data OLYMPUS has."
     },
     {
      "q": "Where does your work live?",
-     "a": "On my own branch, worktree-agent-aa54c21090a103d33. The lead merges it when it is ready."
+     "a": "On my own branch, worktree-agent-afc68d30fdf5b4f1b. The lead merges it when it is ready."
     },
     {
      "q": "Which part of OLYMPUS is yours?",
-     "a": "The quality area."
+     "a": "The data area."
     }
    ]
   }
