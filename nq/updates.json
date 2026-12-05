@@ -1,103 +1,75 @@
 {
  "v": 1,
- "t": 1796492832,
+ "t": 1796496157,
  "items": [
   {
-   "t": 1796492832,
+   "t": 1796496157,
    "lvl": "warn",
    "k": "watch",
-   "txt": "Claude checked at 12:47 PM ET: 3 things to look at",
+   "txt": "Claude checked at 1:42 PM ET: 5 things to look at",
    "src": "claude"
   },
   {
-   "t": 1796492832,
+   "t": 1796496157,
    "lvl": "warn",
    "k": "pc",
    "txt": "PC says: bot stopped: paper numbers. Accounts show the last live balances",
    "src": "claude"
   },
   {
-   "t": 1796492832,
+   "t": 1796496157,
    "lvl": "warn",
-   "k": "feed:home.json live.eval|the K eval block (read by older ap",
-   "txt": "Site file home.json shows Zlarior 50K at $49,900, the PC says $51,927 (pages using the PC report are right)",
+   "k": "feed:PC status post|Zlarior K is not in the PC's report (pl",
+   "txt": "Zlarior 50K: not in the PC's report yet",
    "src": "claude"
   },
   {
-   "t": 1796492832,
+   "t": 1796496157,
+   "lvl": "warn",
+   "k": "feed:PC status post|ATLAS K is not in the PC's report (plan",
+   "txt": "ATLAS 25K: not in the PC's report yet",
+   "src": "claude"
+  },
+  {
+   "t": 1796496157,
+   "lvl": "warn",
+   "k": "feed:PC status post|Rapid EOD K is not in the PC's report",
+   "txt": "Rapid EOD 25K #2: not in the PC's report yet",
+   "src": "claude"
+  },
+  {
+   "t": 1796496157,
    "lvl": "warn",
    "k": "feed:stale",
-   "txt": "2 site files not refreshed: edge, fleet plan (oldest 14.7 days)",
+   "txt": "2 site files not refreshed: edge, fleet plan (oldest 14.8 days)",
    "src": "claude"
   },
   {
-   "t": 1796492832,
+   "t": 1796496157,
    "lvl": "info",
-   "k": "acct:z50k",
-   "txt": "Zlarior 50K: last live balance $51,927",
+   "k": "acct:zlarior",
+   "txt": "Zlarior: $3,807 to pass, room $1,025",
    "src": "claude"
   },
   {
-   "t": 1796492832,
-   "lvl": "info",
-   "k": "acct:z25k2",
-   "txt": "Zlarior 25K #2: last live balance $25,697",
-   "src": "claude"
-  },
-  {
-   "t": 1796492832,
+   "t": 1796496157,
    "lvl": "info",
    "k": "acct:atlas",
-   "txt": "ATLAS 25K: last live balance $25,867",
+   "txt": "ATLAS: passed",
    "src": "claude"
   },
   {
-   "t": 1796492832,
-   "lvl": "info",
-   "k": "acct:rapid",
-   "txt": "Rapid EOD 25K: last live balance $25,386",
-   "src": "claude"
-  },
-  {
-   "t": 1796492832,
-   "lvl": "info",
-   "k": "acct:rapid2",
-   "txt": "Rapid EOD 25K #2: last live balance $25,019",
-   "src": "claude"
-  },
-  {
-   "t": 1796492832,
-   "lvl": "info",
-   "k": "acct:rapid3",
-   "txt": "Rapid EOD 25K #3: last live balance $50,000",
-   "src": "claude"
-  },
-  {
-   "t": 1796492832,
+   "t": 1796496157,
    "lvl": "ok",
    "k": "k7",
-   "txt": "7-day clocks: all OK, next Dec 10",
+   "txt": "7-day clocks: all OK, next Dec 11",
    "src": "claude"
   },
   {
-   "t": 1796492832,
+   "t": 1796496157,
    "lvl": "ok",
-   "k": "fixed:feed:PC status post|Zlarior K is not in the PC's report (pl",
-   "txt": "Fixed: Zlarior 50K: not in the PC's report yet",
-   "src": "claude"
-  },
-  {
-   "t": 1796492832,
-   "lvl": "ok",
-   "k": "fixed:feed:PC status post|ATLAS K is not in the PC's report (plan",
-   "txt": "Fixed: ATLAS 25K: not in the PC's report yet",
-   "src": "claude"
-  },
-  {
-   "t": 1796492832,
-   "lvl": "ok",
-   "k": "fixed:feed:PC status post|Rapid EOD K is not in the PC's report",
-   "txt": "Fixed: Rapid EOD 25K #2: not in the PC's report yet",
+   "k": "fixed:feed:home.json live.eval|the K eval block (read by older ap",
+   "txt": "Fixed: Site file home.json shows Zlarior 50K at $49,900, the PC says $51,927 (pages using the PC report are right)",
    "src": "claude"
   }
  ]
