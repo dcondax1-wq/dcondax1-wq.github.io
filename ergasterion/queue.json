@@ -4306,7 +4306,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1796447160,
+   "t": 1796492700,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -4327,6 +4327,34 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1796492300,
+    "s": "land night-dash9: Today 3D deck on NQ + kit deep/depth; caches le-public-v257 / jarvis-v113"
+   },
+   {
+    "t": 1796492291,
+    "s": "Merge branch 'night-dash9' into land-dash9"
+   },
+   {
+    "t": 1796492272,
+    "s": "dash9: NQ first screen = the 3D Today deck; dashfx kit gets deep + depth"
+   },
+   {
+    "t": 1796490787,
+    "s": "Merge branch 'night-noflash' into night-tgsimple"
+   },
+   {
+    "t": 1796490775,
+    "s": "noflash 2/2: our scheduled tasks repair themselves to a hidden launch + Telegram /flash"
+   },
+   {
+    "t": 1796490662,
+    "s": "night-tgsimple: Telegram = one entry + one result per signal, daily recap, Friday weekly (each a picture)"
+   },
+   {
+    "t": 1796490425,
+    "s": "noflash 1/2: git.exe console flashes gone for every background python process + NO_FLASH.bat one-shot task re…"
+   },
    {
     "t": 1796447063,
     "s": "night-hygiene: board prefers last PC-reported balance when stopped+stale; payday plan rebuilt for Dec 4 board…"
@@ -4398,34 +4426,6 @@
    {
     "t": 1796348002,
     "s": "STATE: 12-03 evening owner to-do (bot stopped, NT connect on startup, one Rapid add, MFFU question)"
-   },
-   {
-    "t": 1796344904,
-    "s": "No black console flashes: engine/nowindow.py gives background children CREATE_NO_WINDOW on Windows"
-   },
-   {
-    "t": 1796344818,
-    "s": "journal: key upload rows by the account in their id (Dec 2 $338 double)"
-   },
-   {
-    "t": 1796344707,
-    "s": "cockpit: ATLAS/LIT ring says 'armed · off now' when the PC bot is stopped (pc.running false) or ar[id][0] = 0…"
-   },
-   {
-    "t": 1796344642,
-    "s": "accounts (qa live): ar [on, armed] read right: armed but not running ([0,1] or pc.running false) = 'ARMED · O…"
-   },
-   {
-    "t": 1796344601,
-    "s": "dash8-worlds: critic live r3 - the City's price axis spans the 2nd-98th percentile of the closes (a stray pri…"
-   },
-   {
-    "t": 1796342401,
-    "s": "v8 landing: bumps"
-   },
-   {
-    "t": 1796342399,
-    "s": "Merge remote-tracking branch 'lane/dash8-brain' into pv8"
    }
   ],
   "branches": []
