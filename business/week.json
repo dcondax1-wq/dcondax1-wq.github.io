@@ -1,7 +1,7 @@
 {
  "v": 1,
  "title": "ZEUS this week",
- "built": "2026-12-05 12:45 ET",
+ "built": "2026-12-05 16:36 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-11-30",
@@ -10,7 +10,7 @@
   "complete": true,
   "sessions_done": 5
  },
- "pc": "PC last reported Dec 5 12:32 ET",
+ "pc": "PC last reported Dec 5 14:33 ET",
  "accounts": [
   {
    "key": "zlarior",
@@ -18,7 +18,7 @@
    "plan": "MFFU Builder 50K",
    "stage": "eval",
    "end": 49193.0,
-   "src": "PC board, Dec 5 11:59 ET",
+   "src": "PC board, Dec 5 14:02 ET",
    "room": 1025.0,
    "to_pass": 3807.0,
    "trades": 1,
@@ -47,25 +47,22 @@
    "plan": "MFFU Builder 25K (funded)",
    "stage": "PASSED",
    "end": 26946.0,
-   "src": "PC board, Dec 5 11:59 ET",
+   "src": "PC board, Dec 5 14:02 ET",
    "room": null,
    "to_pass": 0.0,
-   "trades": 2,
-   "win_pct": 50,
-   "usd_week": 660.3,
-   "best_day": {
-    "day": "2026-12-02",
-    "usd": 676.2
-   },
+   "trades": 0,
+   "win_pct": null,
+   "usd_week": 0,
+   "best_day": null,
    "strat": "ATLAS",
-   "start": 26285.7,
-   "wins": 1,
-   "losses": 1,
-   "r_week": 9.95,
-   "to_pass_start": 660.3,
+   "start": 26946.0,
+   "wins": 0,
+   "losses": 0,
+   "r_week": null,
+   "to_pass_start": 0.0,
    "consistency": {
     "rule": "Builder eval: no best-day rule",
-    "line": "best day 12-02 +$676: fine (no rule in the eval)."
+    "line": "No trading day this week."
    },
    "status_line": "Passed. Locked until MFFU issues the funded account."
   },
@@ -75,12 +72,12 @@
    "plan": "MFFU Builder 25K",
    "stage": "eval",
    "end": null,
-   "src": "PC board, Dec 5 11:59 ET",
+   "src": "PC board, Dec 5 14:02 ET",
    "room": null,
    "to_pass": null,
    "trades": 4,
    "win_pct": 75,
-   "usd_week": 153.96,
+   "usd_week": 284.86,
    "best_day": {
     "day": "2026-12-02",
     "usd": 338.1
@@ -100,11 +97,11 @@
  "strategies": [
   {
    "name": "Zlarior",
-   "trades": 10,
+   "trades": 9,
    "target": "2-4 a week",
-   "pf": 1.11,
-   "usd": 74.58,
-   "win_pct": 60,
+   "pf": 1.71,
+   "usd": 307.38,
+   "win_pct": 67,
    "exp_tpw": [
     2.56,
     3.12
@@ -117,15 +114,15 @@
    "exp_usd_week": 382.0,
    "plan_usd_month": 1656.0,
    "verdict": "on track",
-   "why": "+$75 vs about $382 expected; 10 trades is above 4 a week"
+   "why": "+$307 vs about $382 expected; 9 trades is above 4 a week"
   },
   {
    "name": "ATLAS",
-   "trades": 2,
+   "trades": 0,
    "target": "2-4 a week",
-   "pf": 42.53,
-   "usd": 660.3,
-   "win_pct": 50,
+   "pf": null,
+   "usd": 0,
+   "win_pct": null,
    "exp_tpw": [
     3.12,
     4.38
@@ -137,8 +134,8 @@
    "exp_src": "edge_health.json (40-session medians, 2026)",
    "exp_usd_week": 115.0,
    "plan_usd_month": 500.0,
-   "verdict": "ahead",
-   "why": "+$660 vs about $115 expected"
+   "verdict": "behind",
+   "why": "0 trades (target 2-4)"
   }
  ],
  "light": {
@@ -148,14 +145,14 @@
  "changes": {
   "n": 200,
   "items": [
+   "land night-fx10: 3D zoom team (zoomnav, scroll3d, hero3d, acct3d, num3d, chartzoom, homeworld,...",
+   "fx10 QA: zoom sheet hero row padding, Home islands edge clip, hero3d quiet WebGL fallback, chart...",
+   "fx10: 3D + zoom effects wired into NQ, NQ accounts and Olympus Home",
    "land night-dash9: Today 3D deck on NQ + kit deep/depth; caches le-public-v257 / jarvis-v113",
    "dash9: NQ first screen = the 3D Today deck; dashfx kit gets deep + depth",
    "noflash 2/2: our scheduled tasks repair themselves to a hidden launch + Telegram /flash",
    "Telegram = one entry + one result per signal, daily recap, Friday weekly (each a picture)",
-   "noflash 1/2: git.exe console flashes gone for every background python process + NO_FLASH.bat...",
-   "board prefers last PC-reported balance when stopped+stale; payday plan rebuilt for Dec 4 board;...",
-   "ledger: buy plan + weekend PC note",
-   "shadow: Business card, sw le-public-v255, PC site carries handclose + shadow cards"
+   "noflash 1/2: git.exe console flashes gone for every background python process + NO_FLASH.bat..."
   ]
  },
  "next": {
@@ -189,8 +186,8 @@
   "steps": []
  },
  "pace": {
-  "usd_month": 3180.0,
-  "line": "On pace for $3,180 a month (estimate: this week's +$735 x 4.3; one week is noise, the plan says about $2,156). Eval $ is not cash until the account passes and pays out.",
+  "usd_month": 1330.0,
+  "line": "On pace for $1,330 a month (estimate: this week's +$307 x 4.3; one week is noise, the plan says about $2,156). Eval $ is not cash until the account passes and pays out.",
   "basis": "this week"
  },
  "twins": {
@@ -293,33 +290,33 @@
       "who": "MACD",
       "twin_exit": "TARGET",
       "twin_r": 7.96,
-      "status": "matched",
-      "live_r": 7.96,
-      "live_usd": 676.2
+      "status": "missed",
+      "live_r": null,
+      "live_usd": null
      }
     ],
     "n": {
-     "matched": 1,
-     "missed": 3,
+     "matched": 0,
+     "missed": 4,
      "extra": 0,
      "not live yet": 0
     },
     "twin_r": 5.91,
-    "live_r": 7.96,
+    "live_r": 0,
     "verdict": "differs from the twin",
-    "line": "twin 4 trades +5.91R, live 1 trades +7.96R; 3 missed."
+    "line": "twin 4 trades +5.91R, live 0 trades +0.00R; 4 missed."
    }
   ],
   "note": "R only (the twin's $ is at the research size). Days after the cloud's last bars are not compared."
  },
  "best": {
-  "acct": "atlas",
-  "bot": "ATLAS",
+  "acct": "fresh25",
+  "bot": "Zlarior",
   "day": "2026-12-02",
   "time": "02:30",
   "side": "LONG",
-  "usd": 676.2,
-  "r": 7.96,
+  "usd": 338.1,
+  "r": null,
   "exit": "TARGET",
   "mfe_r": 8.73,
   "cause": "target",
@@ -338,7 +335,16 @@
   "cause": "wick",
   "lesson": "Shaken out, then price went on to the target. The stop sits 1 tick past the sweep by rule; wider stops were tested and lose more. It happens; nothing to change."
  },
- "kalshi": null,
+ "kalshi": {
+  "src": "PC status post (card)",
+  "mode": "paper",
+  "loss_used": 3.4,
+  "loss_stop": 13.75,
+  "last": "LLWWLWLLWL",
+  "bets_total": 26,
+  "won_pct": 65,
+  "line": "K8 (paper): $3.40 of the $13.75 weekly loss stop used; last 10 bets LLWWLWLLWL; 26 bets so far, 65% won."
+ },
  "calendar": [
   {
    "date": "2026-12-07",
@@ -425,10 +431,12 @@
    "src": "Decide card"
   }
  ],
- "missing": [],
+ "missing": [
+  "PC live numbers: last report Dec 5 14:33 ET (2 h ago)"
+ ],
  "sources": {
   "trades": "PC status post",
   "plan_updated": "2026-11-20",
-  "board_pc": "Dec 5 12:32 ET"
+  "board_pc": "Dec 5 14:33 ET"
  }
 }

@@ -4306,7 +4306,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1796492700,
+   "t": 1796506560,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -4327,6 +4327,18 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1796506136,
+    "s": "land night-fx10: 3D zoom team (zoomnav, scroll3d, hero3d, acct3d, num3d, chartzoom, homeworld, atmos); cache…"
+   },
+   {
+    "t": 1796506101,
+    "s": "fx10 QA: zoom sheet hero row padding, Home islands edge clip, hero3d quiet WebGL fallback, chart subtitle wrap"
+   },
+   {
+    "t": 1796505383,
+    "s": "fx10: 3D + zoom effects wired into NQ, NQ accounts and Olympus Home"
+   },
    {
     "t": 1796492300,
     "s": "land night-dash9: Today 3D deck on NQ + kit deep/depth; caches le-public-v257 / jarvis-v113"
@@ -4414,18 +4426,6 @@
    {
     "t": 1796372029,
     "s": "Merge remote-tracking branch 'lane/dash8-worlds' into night-nocmd"
-   },
-   {
-    "t": 1796354714,
-    "s": "NO-CMD: /accounts, /remove (+confirm), /keepalive, /alerts, /clock on Telegram; Remove + Control list on /add…"
-   },
-   {
-    "t": 1796351638,
-    "s": "LEDGER: 12-03 evening finder (board paper-twin balance, Remote Control not_available)"
-   },
-   {
-    "t": 1796348002,
-    "s": "STATE: 12-03 evening owner to-do (bot stopped, NT connect on startup, one Rapid add, MFFU question)"
    }
   ],
   "branches": []
