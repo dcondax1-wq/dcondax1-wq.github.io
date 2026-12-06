@@ -1,58 +1,58 @@
 {
  "v": 1,
- "t": 1796566091,
+ "t": 1796578911,
  "items": [
   {
-   "t": 1796566091,
+   "t": 1796578911,
    "lvl": "bad",
    "k": "watch",
-   "txt": "Claude checked at 9:08 AM ET: 5 things to look at",
+   "txt": "Claude checked at 12:41 PM ET: 5 things to look at",
    "src": "claude"
   },
   {
-   "t": 1796566091,
+   "t": 1796578911,
    "lvl": "bad",
    "k": "pc",
-   "txt": "PC report 8.1 h old (heartbeat): the PC is quiet, check it is on",
+   "txt": "PC report 11.7 h old (heartbeat): the PC is quiet, check it is on",
    "src": "claude"
   },
   {
-   "t": 1796566091,
+   "t": 1796578911,
    "lvl": "warn",
    "k": "feed:PC status post|Zlarior K is not in the PC's report (pl",
    "txt": "Zlarior 50K: not in the PC's report yet",
    "src": "claude"
   },
   {
-   "t": 1796566091,
+   "t": 1796578911,
    "lvl": "warn",
    "k": "feed:PC status post|ATLAS K is not in the PC's report (plan",
    "txt": "ATLAS 25K: not in the PC's report yet",
    "src": "claude"
   },
   {
-   "t": 1796566091,
+   "t": 1796578911,
    "lvl": "warn",
    "k": "feed:PC status post|Rapid EOD K is not in the PC's report",
    "txt": "Rapid EOD 25K #2: not in the PC's report yet",
    "src": "claude"
   },
   {
-   "t": 1796566091,
+   "t": 1796578911,
    "lvl": "warn",
    "k": "feed:stale",
-   "txt": "2 site files not refreshed: edge, fleet plan (oldest 15.6 days)",
+   "txt": "2 site files not refreshed: edge, fleet plan (oldest 15.7 days)",
    "src": "claude"
   },
   {
-   "t": 1796566091,
+   "t": 1796578911,
    "lvl": "info",
    "k": "acct:zlarior",
-   "txt": "Zlarior: $3,807 to pass, room $1,025",
+   "txt": "Zlarior: $2,308 to pass, room $1,848",
    "src": "claude"
   },
   {
-   "t": 1796566091,
+   "t": 1796578911,
    "lvl": "info",
    "k": "acct:atlas",
    "txt": "ATLAS: passed",
