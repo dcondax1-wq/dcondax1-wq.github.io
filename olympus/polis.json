@@ -1,15 +1,15 @@
 {
  "v": 1,
  "kind": "olympus-polis",
- "date": "2026-12-05",
- "built": "2026-12-05T21:36:36Z",
+ "date": "2026-12-06",
+ "built": "2026-12-06T06:41:32Z",
  "demo": false,
  "paper": true,
  "label": "Written from the published files. Nothing is invented. Paper only.",
  "herald": [
   {
    "kind": "money",
-   "day": "2026-12-05",
+   "day": "2026-12-06",
    "cry": "The 5 money machines reckon about $1,493.81 a month. An estimate, not a promise.",
    "plain": "Money machines (paper): an estimate of about $1,493.81 a month. Not a promise.",
    "usd": 1493.81,
@@ -123,8 +123,8 @@
     "date": "2026-12-09",
     "date_words": "Wed 9 Dec",
     "time": "14:00",
-    "days_left": 4,
-    "when": "in 4 days",
+    "days_left": 3,
+    "when": "in 3 days",
     "verify": true,
     "week_of": null
    },
@@ -140,8 +140,8 @@
     "date": "2026-12-09",
     "date_words": "Wed 9 Dec",
     "time": "16:00",
-    "days_left": 4,
-    "when": "in 4 days",
+    "days_left": 3,
+    "when": "in 3 days",
     "verify": false,
     "week_of": "2026-12-07"
    },
@@ -157,8 +157,8 @@
     "date": "2027-01-27",
     "date_words": "Wed 27 Jan",
     "time": "14:00",
-    "days_left": 53,
-    "when": "in 53 days",
+    "days_left": 52,
+    "when": "in 52 days",
     "verify": true,
     "week_of": null
    },
@@ -174,8 +174,8 @@
     "date": "2027-02-05",
     "date_words": "Fri 5 Feb",
     "time": "08:30",
-    "days_left": 62,
-    "when": "in 62 days",
+    "days_left": 61,
+    "when": "in 61 days",
     "verify": true,
     "week_of": null
    },
@@ -191,8 +191,8 @@
     "date": "2027-03-05",
     "date_words": "Fri 5 Mar",
     "time": "08:30",
-    "days_left": 90,
-    "when": "in 90 days",
+    "days_left": 89,
+    "when": "in 89 days",
     "verify": true,
     "week_of": null
    },
@@ -208,8 +208,8 @@
     "date": "2027-03-10",
     "date_words": "Wed 10 Mar",
     "time": "16:00",
-    "days_left": 95,
-    "when": "in 95 days",
+    "days_left": 94,
+    "when": "in 94 days",
     "verify": false,
     "week_of": "2027-03-08"
    },
@@ -225,8 +225,8 @@
     "date": "2027-03-17",
     "date_words": "Wed 17 Mar",
     "time": "14:00",
-    "days_left": 102,
-    "when": "in 102 days",
+    "days_left": 101,
+    "when": "in 101 days",
     "verify": true,
     "week_of": null
    }
@@ -329,9 +329,9 @@
  "stoic": {
   "mood": "quiet",
   "why": "A quiet day with no fresh trade: a line on today's task.",
-  "text": "Everywhere means nowhere.",
+  "text": "Hold every hour in your grasp. Lay hold of to-day's task, and you will not need to depend so much upon to-morrow's.",
   "author": "Seneca",
-  "work": "Moral Letters 2",
+  "work": "Moral Letters 1",
   "translator": "R. M. Gummere",
   "public_domain": true
  },

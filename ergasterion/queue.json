@@ -4306,7 +4306,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1796506560,
+   "t": 1796539260,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -4327,6 +4327,14 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1796539086,
+    "s": "cache le-public-v259 (nq cinema)"
+   },
+   {
+    "t": 1796539080,
+    "s": "nq: cinema Today screen (owner picked look A): 3D NQ ribbon, trade light planes, account towers, fly-to camer…"
+   },
    {
     "t": 1796506136,
     "s": "land night-fx10: 3D zoom team (zoomnav, scroll3d, hero3d, acct3d, num3d, chartzoom, homeworld, atmos); cache…"
@@ -4418,14 +4426,6 @@
    {
     "t": 1796372029,
     "s": "Merge remote-tracking branch 'lane/dash8-cockpit' into night-nocmd"
-   },
-   {
-    "t": 1796372029,
-    "s": "Merge remote-tracking branch 'lane/dash8-accounts' into night-nocmd"
-   },
-   {
-    "t": 1796372029,
-    "s": "Merge remote-tracking branch 'lane/dash8-worlds' into night-nocmd"
    }
   ],
   "branches": []
