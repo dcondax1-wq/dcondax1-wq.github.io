@@ -4306,7 +4306,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1796539260,
+   "t": 1796565900,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -4327,6 +4327,38 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1796565871,
+    "s": "test_jarvis_hub: wait for the NQ card to fill (3D globe slows the software-GL browser)"
+   },
+   {
+    "t": 1796563619,
+    "s": "Olympus: new 3D gold-temple icon on every app, cache bumps (jarvis-v116, push-sw p2)"
+   },
+   {
+    "t": 1796563483,
+    "s": "Merge branch 'night-globe' into land-x"
+   },
+   {
+    "t": 1796563445,
+    "s": "jarvis: 3D market globe on the home + a 3D gold-temple Home Screen icon"
+   },
+   {
+    "t": 1796562433,
+    "s": "Merge branch 'night-brain4' into land-x"
+   },
+   {
+    "t": 1796562405,
+    "s": "brain: rebuilt 3D scene - 64k-particle anatomical brain (noise gyri, fissure, cerebellum, stem), synapse ligh…"
+   },
+   {
+    "t": 1796562243,
+    "s": "no red while the market is quiet (owner 12-06 'those red messages off'): PC-quiet todo only in Globex hours,…"
+   },
+   {
+    "t": 1796539422,
+    "s": "STATE: NQ cinema screen live (v259)"
+   },
    {
     "t": 1796539086,
     "s": "cache le-public-v259 (nq cinema)"
@@ -4394,38 +4426,6 @@
    {
     "t": 1796411184,
     "s": "research: strategy hunt 12-04 ranking"
-   },
-   {
-    "t": 1796405486,
-    "s": "ledger: strategy hunt 12-04 summary"
-   },
-   {
-    "t": 1796402952,
-    "s": "hand-close cost: Business card + sw le-public-v254"
-   },
-   {
-    "t": 1796402819,
-    "s": "handclose cost tracker"
-   },
-   {
-    "t": 1796373154,
-    "s": "sw le-public-v253: phones refresh the v8 morning fixes"
-   },
-   {
-    "t": 1796372831,
-    "s": "STATE: 12-04 morning landing + owner to-do"
-   },
-   {
-    "t": 1796372295,
-    "s": "Morning landing: night-nocmd + dash8 worlds/accounts/cockpit/journal fixes, version bumps"
-   },
-   {
-    "t": 1796372163,
-    "s": "Merge remote-tracking branch 'lane/dash8-journal' into night-nocmd"
-   },
-   {
-    "t": 1796372029,
-    "s": "Merge remote-tracking branch 'lane/dash8-cockpit' into night-nocmd"
    }
   ],
   "branches": []

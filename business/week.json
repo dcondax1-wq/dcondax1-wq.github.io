@@ -1,7 +1,7 @@
 {
  "v": 1,
  "title": "ZEUS this week",
- "built": "2026-12-06 01:41 ET",
+ "built": "2026-12-06 09:05 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-11-30",
@@ -145,14 +145,14 @@
  "changes": {
   "n": 200,
   "items": [
+   "jarvis: 3D market globe on the home + a 3D gold-temple Home Screen icon",
+   "brain: rebuilt 3D scene - 64k-particle anatomical brain (noise gyri, fissure, cerebellum, stem),...",
+   "no red while the market is quiet (owner 12-06 'those red messages off'): PC-quiet todo only in...",
    "cache le-public-v259 (nq cinema)",
    "nq: cinema Today screen (owner picked look A): 3D NQ ribbon, trade light planes, account towers,...",
    "land night-fx10: 3D zoom team (zoomnav, scroll3d, hero3d, acct3d, num3d, chartzoom, homeworld,...",
    "fx10 QA: zoom sheet hero row padding, Home islands edge clip, hero3d quiet WebGL fallback, chart...",
-   "fx10: 3D + zoom effects wired into NQ, NQ accounts and Olympus Home",
-   "land night-dash9: Today 3D deck on NQ + kit deep/depth; caches le-public-v257 / jarvis-v113",
-   "dash9: NQ first screen = the 3D Today deck; dashfx kit gets deep + depth",
-   "noflash 2/2: our scheduled tasks repair themselves to a hidden launch + Telegram /flash"
+   "fx10: 3D + zoom effects wired into NQ, NQ accounts and Olympus Home"
   ]
  },
  "next": {
@@ -432,7 +432,7 @@
   }
  ],
  "missing": [
-  "PC live numbers: last report Dec 6 1:00 ET (41 min ago)"
+  "PC live numbers: last report Dec 6 1:00 ET (8 h ago)"
  ],
  "sources": {
   "trades": "PC status post",
