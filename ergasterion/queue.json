@@ -4302,7 +4302,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1796681340,
+   "t": 1796681760,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -4323,6 +4323,10 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1796681775,
+    "s": "Olympus HQ in the catalog (search, A-Z, its hub) + its pages keep their own Home button (data-ag-nonav); gate…"
+   },
    {
     "t": 1796681349,
     "s": "test_olympus_render: the 'high' GPU case forces OlyPerf full (?oly-tier=full); p3 calls a 4-core non-Apple te…"
@@ -4418,10 +4422,6 @@
    {
     "t": 1796677552,
     "s": "perf.js p3: btn3d's idle coin (.b3d-spin) rests on lite/off: on nq/live it repainted every frame (~300 ms/s G…"
-   },
-   {
-    "t": 1796677268,
-    "s": "Merge pc (the 16:00 lag hotfix) into day-art"
    }
   ],
   "branches": []

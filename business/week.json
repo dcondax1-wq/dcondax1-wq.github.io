@@ -1,7 +1,7 @@
 {
  "v": 1,
  "title": "ZEUS this week",
- "built": "2026-12-07 17:09 ET",
+ "built": "2026-12-07 17:16 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-12-07",
@@ -213,16 +213,16 @@
   "line": "Edge health: AMBER · last 40 sessions PF 2.27 vs 2026 H1 3.91 · data to Dec 3"
  },
  "changes": {
-  "n": 95,
+  "n": 96,
   "items": [
+   "Olympus HQ in the catalog (search, A-Z, its hub) + its pages keep their own Home button...",
    "history_scan: import engine so its git calls never flash a console on the PC",
    "LEAD_WIRES day-ascB: test results",
    "perf.js p3: shorter comments so NQ's eager JS stays inside its 640 KB budget (was 640.1)",
    "Landing bumps: le-public-v267, jarvis-v120, kalshi-k73, perf.js p3 everywhere",
    "Landing wires: Home = art look + money line loader + as-of stamps + hero opens HQ; NQ page loads...",
    "PERF_AFTER.md: nq/live re-measure medians without the hiccup run",
-   "PERF_AFTER.md: before - after for 15 pages, the hotfix gate (pc vs land-x), nq/live lite...",
-   "Landing wires: world/ published + Home HQ link, run_area kit/registry/pc/olyworld, gate-nav coin..."
+   "PERF_AFTER.md: before - after for 15 pages, the hotfix gate (pc vs land-x), nq/live lite..."
   ]
  },
  "next": {
