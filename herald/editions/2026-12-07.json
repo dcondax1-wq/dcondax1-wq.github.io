@@ -1,13 +1,13 @@
 {
  "v": 1,
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "number": 2,
- "built": "2026-12-06T14:05:48Z",
+ "built": "2026-12-07T05:04:31Z",
  "demo": false,
  "masthead": {
   "title": "The Olympus Herald",
   "motto": "Only what the files say",
-  "date_words": "Sunday, 6 December 2026"
+  "date_words": "Monday, 7 December 2026"
  },
  "label": "Some stories rest on sample data and say so.",
  "lead": {
@@ -149,9 +149,9 @@
    "standfirst": "Who is building what today, straight from the lead's roster.",
    "body": [
     "The roster the lead keeps lists 10 build agents at work on OLYMPUS, each on a branch of its own.",
-    "On the bench today: Jarvis brain: Search everything, follow-up questions, briefings, tours.",
-    "Next to it: NQ bot: The NQ page and the kit that updates the PC's bot folder.",
-    "And a third: Colosseum: A 3D arena where two strategies duel on real numbers.",
+    "On the bench today: Fixer: Fixing the broken tests and phone-layout bugs in old apps.",
+    "Next to it: Jarvis brain: Search everything, follow-up questions, briefings, tours.",
+    "And a third: NQ bot: The NQ page and the kit that updates the PC's bot folder.",
     "Between them they cover 9 areas: arena, cities, data, design, factory, jarvis, quality, research, trading.",
     "The roster was last updated at 2026-11-11T01:10:00Z."
    ],
@@ -161,6 +161,16 @@
      "src": "handoff/agents_now.json",
      "calc": "count of agents",
      "raw": 10
+    },
+    {
+     "t": "Fixer",
+     "src": "handoff/agents_now.json",
+     "quote": true
+    },
+    {
+     "t": "Fixing the broken tests and phone-layout bugs in old apps",
+     "src": "handoff/agents_now.json",
+     "quote": true
     },
     {
      "t": "Jarvis brain",
@@ -179,16 +189,6 @@
     },
     {
      "t": "The NQ page and the kit that updates the PC's bot folder",
-     "src": "handoff/agents_now.json",
-     "quote": true
-    },
-    {
-     "t": "Colosseum",
-     "src": "handoff/agents_now.json",
-     "quote": true
-    },
-    {
-     "t": "A 3D arena where two strategies duel on real numbers",
      "src": "handoff/agents_now.json",
      "quote": true
     },
@@ -679,7 +679,7 @@
    "body": [
     "The build queue holds 67 tasks: 67 open and 0 done.",
     "First in line (P0): cities/ renders almost nothing after 30 s (only 160 characters of text, a few dots, no labels, no cards). It is the worst app. Find why (console, fet…",
-    "The research shelf now counts 308 write-ups.",
+    "The research shelf now counts 309 write-ups.",
     "The newest lesson on file, dated 2026-11-28, reads: For you: the grade only works on the months it was fitted on, so betting bigger on 'good' setups is betting bigger on noise; keep today's size.",
     "It was filed under \"rejected\" and comes from research/writeups/setup-grades-2026-11-28.md."
    ],
@@ -713,10 +713,10 @@
      "quote": true
     },
     {
-     "t": "308",
+     "t": "309",
      "src": "ergasterion/queue.json",
      "at": "writeups/count",
-     "raw": 308
+     "raw": 309
     },
     {
      "t": "2026-11-28",
@@ -954,40 +954,40 @@
  },
  "quiz": [
   {
-   "id": "g4",
-   "topic": "greed",
-   "q": "You missed a big move and feel FOMO. You",
-   "o": [
-    "Let it go: no chase outside the plan",
-    "Chase it",
-    "Chase it with bigger size"
-   ],
-   "a": 0,
-   "why": "No setup, no trade. The next valid setup comes; chasing costs money."
-  },
-  {
-   "id": "s2",
+   "id": "s3",
    "topic": "stop",
-   "q": "You are long. The sweep made its low at 21,480.00. The stop goes at",
+   "q": "Price is close to your stop and you feel sure it will turn. Move the stop further away?",
    "o": [
-    "21,479.75, one tick below it",
-    "21,500.00, closer to the entry",
-    "The entry price"
+    "No. A stop never moves away from price",
+    "Yes, give the trade room",
+    "Yes, but only by a few points"
    ],
    "a": 0,
-   "why": "One tick (0.25) beyond the sweep extreme. If price takes that low, the idea was wrong."
+   "why": "The stop only ever moves toward safety: to break-even at 1R. Widening it turns a small loss into a big one."
   },
   {
-   "id": "z4",
-   "topic": "size",
-   "q": "After three winners you feel hot. The size for the next trade",
+   "id": "t1",
+   "topic": "target",
+   "q": "How many targets does the plan have?",
    "o": [
-    "Follows the stop, as always",
-    "Goes up, you are on a roll",
-    "Doubles to finish the week"
+    "One: the VIX-band objective, banked at 8R",
+    "Two or three, scaling out",
+    "None, I trail by feel"
    ],
    "a": 0,
-   "why": "Size follows the stop and the account room, never your mood or the last result."
+   "why": "One clear target, banked. No greed, no scaling by feel."
+  },
+  {
+   "id": "g3",
+   "topic": "greed",
+   "q": "A trade is at 4R and still running. Greed says remove the target. You",
+   "o": [
+    "Leave the plan alone",
+    "Remove the target",
+    "Add more size"
+   ],
+   "a": 0,
+   "why": "The target is set before the entry. Changing it mid-trade is the greedy mistake."
   }
  ],
  "interviews": [
@@ -1033,22 +1033,22 @@
    ]
   },
   {
-   "id": "builder:a802da40",
-   "name": "Hellas",
-   "title": "Build agent, cities",
+   "id": "builder:a8fa04fb",
+   "name": "Theme finisher",
+   "title": "Build agent, design",
    "src": "handoff/agents_now.json",
    "qa": [
     {
      "q": "What are you building?",
-     "a": "A world of 200+ cities built from the real research data."
+     "a": "One calm AGORA look in every app; a unique accent per app."
     },
     {
      "q": "Where does your work live?",
-     "a": "On my own branch, worktree-agent-a802da4078c305b1b. The lead merges it when it is ready."
+     "a": "On my own branch, worktree-agent-a8fa04fb59e01df25. The lead merges it when it is ready."
     },
     {
      "q": "Which part of OLYMPUS is yours?",
-     "a": "The cities area."
+     "a": "The design area."
     }
    ]
   }

@@ -1,6 +1,6 @@
 {
  "v": 2,
- "asof": "2026-12-02",
+ "asof": "2026-12-07",
  "note": "Built from handoff/QUEUE.md, research/writeups, research/runs, the Archive index, the Mind's proposals and git (when present) by tools/ergasterion_build.py. Plain text only; nothing here is a trade.",
  "queue": {
   "total": 67,
@@ -190,8 +190,15 @@
   ]
  },
  "writeups": {
-  "count": 308,
+  "count": 309,
   "latest": [
+   {
+    "date": "2026-12-07",
+    "title": "K8 on its most profitable conditions (2026-12-07): the live set already is; nothing narrower won in both halv…",
+    "status": "",
+    "summary": "",
+    "file": "research/writeups/kalshi-k8-conditions-2026-12-07.md"
+   },
    {
     "date": "2026-12-02",
     "title": "Tier-1 news days: skip the release hour / RTH / whole day (ATLAS, LIT). RESULT 2026-12-02",
@@ -268,13 +275,6 @@
     "status": "finding",
     "summary": "On Fri Nov 20 03:45 ET ATLAS's EMA member went short and hit its +6.6R target.",
     "file": "research/writeups/missed-trades-2026-11-27.md"
-   },
-   {
-    "date": "2026-11-27",
-    "title": "LIT wide-stop setups on MES (2026-11-27 night) - 3 pre-registered variants, all REJECTED; the wide setups los…",
-    "status": "rejected",
-    "summary": "Taking LIT's too-wide setups on MES instead of skipping them loses money: those setups net -$447 (Jan-Jun) and -$810 (Jul-Nov), and in the slow weeks the idea made -$1,344 vs -$858 live.",
-    "file": "research/writeups/lit-mes-2026-11-27.md"
    }
   ]
  },
@@ -347,6 +347,12 @@
   }
  ],
  "rejected_ref": [
+  "2026-12-07 Quant hunt, 66 textbook ideas in 8 lanes, all REJECTED (research/handoff/2026-12-07/quant/FINAL_REPORT.md; literature defaults, 4 periods + placebo + DSR): trend (Turtle/Donchian…",
+  "2026-12-07 Order flow as a LIT/ATLAS filter (research/handoff/2026-12-07/of2/REPORT.md, 44 sessions): REJECTED again; LIT wins when flow is AGAINST it (+2.19R vs -0.29R), filters cost $3.7-…",
+  "2026-12-07 Factory batch weird-2026-12-07 (night-weird, owner: \"weird days, we need more\"; research/handoff/2026-12-07/weird/REPORT.md, specs pre-registered in 0d960a7f2, 4 variants each, H…",
+  "2026-12-07 Factory batch weird-2026-12-07: wide_overnight_mid_revert (overnight range = k x ATR, 09:30 open in its top/bottom quarter, 09:45-11:00 first 5m close back through the 09:30 open…",
+  "2026-12-07 Drive-T honest re-pick (research/handoff/2026-12-07/orb/REPORT.md, pre-registered c5823239c, 50 variants picked on Jan-Jun 2026 only): the blind pick (skip drives retraced 25% +…",
+  "2026-12-07 15-minute drive (09:30-09:45 move = 0.15 ATR, market 09:45, stop 0.4 ATR, out 15:55; same study, 6 variants, Jan-Jun pick): PF 1.41 / 1.35 / 1.31, $464 / $585 / $291 a month, but…",
   "2026-12-02 intermarket / regime brain (research/intermarket-2026-12-02/RESULT.md, hub tools/hubs/build_intermarket.py): walk-forward next-session regime (trend/rotation/shock) 52% vs always…",
   "2026-12-02 Context edge (research/edge-context-2026-12-02/, pre-registered DESIGN.md b90f6db2, 12 rules, Holm 1.0 all; $/mo Jan-Jun / Jul-Nov / 2021-25; LIT live $5,456 / $1,698 / -$85, 50K…",
   "2026-12-02 Context edge (research/edge-context-2026-12-02/, pre-registered DESIGN.md b90f6db2, 12 rules, Holm 1.0 all; $/mo Jan-Jun / Jul-Nov / 2021-25; LIT live $5,456 / $1,698 / -$85, 50K…",
@@ -354,13 +360,7 @@
   "2026-12-02 Context edge (research/edge-context-2026-12-02/, pre-registered DESIGN.md b90f6db2, 12 rules, Holm 1.0 all; $/mo Jan-Jun / Jul-Nov / 2021-25; LIT live $5,456 / $1,698 / -$85, 50K…",
   "2026-12-02 Context edge (research/edge-context-2026-12-02/, pre-registered DESIGN.md b90f6db2, 12 rules, Holm 1.0 all; $/mo Jan-Jun / Jul-Nov / 2021-25; LIT live $5,456 / $1,698 / -$85, 50K…",
   "2026-12-02 Context edge (research/edge-context-2026-12-02/, pre-registered DESIGN.md b90f6db2, 12 rules, Holm 1.0 all; $/mo Jan-Jun / Jul-Nov / 2021-25; LIT live $5,456 / $1,698 / -$85, 50K…",
-  "2026-12-02 Context edge (research/edge-context-2026-12-02/, pre-registered DESIGN.md b90f6db2, 12 rules, Holm 1.0 all; $/mo Jan-Jun / Jul-Nov / 2021-25; ATLAS all 3 at $500 live $7,705 / $3…",
-  "2026-12-02 Context edge (research/edge-context-2026-12-02/, pre-registered DESIGN.md b90f6db2, 12 rules, Holm 1.0 all; $/mo Jan-Jun / Jul-Nov / 2021-25; ATLAS all 3 at $500 live $7,705 / $3…",
-  "2026-12-02 Context edge (research/edge-context-2026-12-02/, pre-registered DESIGN.md b90f6db2, 12 rules, Holm 1.0 all; $/mo Jan-Jun / Jul-Nov / 2021-25; ATLAS all 3 at $500 live $7,705 / $3…",
-  "2026-12-02 Context edge (research/edge-context-2026-12-02/, pre-registered DESIGN.md b90f6db2, 12 rules, Holm 1.0 all; $/mo Jan-Jun / Jul-Nov / 2021-25; ATLAS all 3 at $500 live $7,705 / $3…",
-  "2026-12-02 Context edge (research/edge-context-2026-12-02/, pre-registered DESIGN.md b90f6db2, 12 rules, Holm 1.0 all; $/mo Jan-Jun / Jul-Nov / 2021-25; ATLAS all 3 at $500 live $7,705 / $3…",
-  "2026-12-02 Context edge (research/edge-context-2026-12-02/, pre-registered DESIGN.md b90f6db2, 12 rules, Holm 1.0 all; $/mo Jan-Jun / Jul-Nov / 2021-25; ATLAS all 3 at $500 live $7,705 / $3…",
-  "2026-12-02 V1 ATLAS no entries in the Tier-1 release hour (CPI/NFP/PPI 08:25-09:30, FOMC 13:55-15:00) (research/newsday-2026-12-02/RESULT.md, pre-registered DESIGN.md 2c4340c0, 0-mismatch r…"
+  "2026-12-02 Context edge (research/edge-context-2026-12-02/, pre-registered DESIGN.md b90f6db2, 12 rules, Holm 1.0 all; $/mo Jan-Jun / Jul-Nov / 2021-25; ATLAS all 3 at $500 live $7,705 / $3…"
  ],
  "learnings": [
   {
@@ -849,24 +849,99 @@
  ],
  "lessons": [
   {
-   "text": "Tested and rejected: 2026-12-02 intermarket / regime brain (research/intermarket-2026-12-02/RESULT.md, hub tools/hubs/build_intermarket.py): walk-forward next-session regime (trend/rotation/shock) 52% vs always…",
-   "cat": "NQ strategy",
+   "text": "Tested and rejected: 2026-12-07 Quant hunt, 66 textbook ideas in 8 lanes, all REJECTED (research/handoff/2026-12-07/quant/FINAL_REPORT.md; literature defaults, 4 periods + placebo + DSR): trend (Turtle/Donchian…",
+   "cat": "process",
    "who": "dev",
-   "d": "2026-12-02",
+   "d": "2026-12-07",
    "kind": "rejected",
    "strength": 1,
    "merged": 1,
    "sources": [
     {
      "src": "docs/TESTED_AND_REJECTED.md",
-     "d": "2026-12-02"
+     "d": "2026-12-07"
     }
    ]
   },
   {
-   "text": "Tested and rejected: 2026-12-02 V1 ATLAS no entries in the Tier-1 release hour (CPI/NFP/PPI 08:25-09:30, FOMC 13:55-15:00) (research/newsday-2026-12-02/RESULT.md, pre-registered DESIGN.md 2c4340c0, 0-mismatch r…",
+   "text": "Tested and rejected: 2026-12-07 Order flow as a LIT/ATLAS filter (research/handoff/2026-12-07/of2/REPORT.md, 44 sessions): REJECTED again; LIT wins when flow is AGAINST it (+2.19R vs -0.29R), filters cost $3.7-…",
    "cat": "NQ strategy",
    "who": "atlas",
+   "d": "2026-12-07",
+   "kind": "rejected",
+   "strength": 1,
+   "merged": 1,
+   "sources": [
+    {
+     "src": "docs/TESTED_AND_REJECTED.md",
+     "d": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "text": "Tested and rejected: 2026-12-07 Factory batch weird-2026-12-07: wide_overnight_mid_revert (overnight range = k x ATR, 09:30 open in its top/bottom quarter, 09:45-11:00 first 5m close back through the 09:30 open…",
+   "cat": "process",
+   "who": "dev",
+   "d": "2026-12-07",
+   "kind": "rejected",
+   "strength": 1,
+   "merged": 1,
+   "sources": [
+    {
+     "src": "docs/TESTED_AND_REJECTED.md",
+     "d": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "text": "Tested and rejected: 2026-12-07 Factory batch weird-2026-12-07 (night-weird, owner: \"weird days, we need more\"; research/handoff/2026-12-07/weird/REPORT.md, specs pre-registered in 0d960a7f2, 4 variants each, H…",
+   "cat": "process",
+   "who": "dev",
+   "d": "2026-12-07",
+   "kind": "rejected",
+   "strength": 1,
+   "merged": 1,
+   "sources": [
+    {
+     "src": "docs/TESTED_AND_REJECTED.md",
+     "d": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "text": "Tested and rejected: 2026-12-07 Drive-T honest re-pick (research/handoff/2026-12-07/orb/REPORT.md, pre-registered c5823239c, 50 variants picked on Jan-Jun 2026 only): the blind pick (skip drives retraced 25% +…",
+   "cat": "process",
+   "who": "dev",
+   "d": "2026-12-07",
+   "kind": "rejected",
+   "strength": 1,
+   "merged": 1,
+   "sources": [
+    {
+     "src": "docs/TESTED_AND_REJECTED.md",
+     "d": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "text": "Tested and rejected: 2026-12-07 15-minute drive (09:30-09:45 move = 0.15 ATR, market 09:45, stop 0.4 ATR, out 15:55; same study, 6 variants, Jan-Jun pick): PF 1.41 / 1.35 / 1.31, $464 / $585 / $291 a month, but…",
+   "cat": "NQ strategy",
+   "who": "dev",
+   "d": "2026-12-07",
+   "kind": "rejected",
+   "strength": 1,
+   "merged": 1,
+   "sources": [
+    {
+     "src": "docs/TESTED_AND_REJECTED.md",
+     "d": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "text": "Tested and rejected: 2026-12-02 intermarket / regime brain (research/intermarket-2026-12-02/RESULT.md, hub tools/hubs/build_intermarket.py): walk-forward next-session regime (trend/rotation/shock) 52% vs always…",
+   "cat": "NQ strategy",
+   "who": "dev",
    "d": "2026-12-02",
    "kind": "rejected",
    "strength": 1,
@@ -885,7 +960,7 @@
    "d": "2026-12-02",
    "kind": "rejected",
    "strength": 1,
-   "merged": 12,
+   "merged": 7,
    "sources": [
     {
      "src": "docs/TESTED_AND_REJECTED.md",
@@ -1693,81 +1768,6 @@
      "d": "2026-10-17"
     }
    ]
-  },
-  {
-   "text": "The four that look best on paper (pre-FOMC, RSI(2), 12-month trend, overnight drift) all hold positions overnight, which MFFU does not allow (flat by 16:10 ET), and every one of them lost money in 2026 H2 or in 2021-25.",
-   "cat": "process",
-   "who": "dev",
-   "d": "2026-11-17",
-   "kind": "rejected",
-   "strength": 1,
-   "merged": 1,
-   "sources": [
-    {
-     "src": "research/writeups/public-strategies-2026-11-17.md",
-     "d": "2026-11-17"
-    }
-   ]
-  },
-  {
-   "text": "Four new families on CME NQ1! 5m RTH (costs in, stops 1 tick beyond structure, $500 a trade, one trade a day), 354 cells counted, hypotheses fixed before the run - LSQ lunch-range squeeze - PM break (with / against / an…",
-   "cat": "process",
-   "who": "dev",
-   "d": "2026-11-17",
-   "kind": "rejected",
-   "strength": 1,
-   "merged": 1,
-   "sources": [
-    {
-     "src": "research/writeups/new-strategy-hunt-2026-11-17.md",
-     "d": "2026-11-17"
-    }
-   ]
-  },
-  {
-   "text": "78 MFFU help-center articles and the plan pages checked against what the bots do (values in research/lit/mffu_rules.json).",
-   "cat": "NQ strategy",
-   "who": "dev",
-   "d": "2026-11-17",
-   "kind": "finding",
-   "strength": 1,
-   "merged": 1,
-   "sources": [
-    {
-     "src": "research/writeups/mffu-rules-audit-2026-11-17.md",
-     "d": "2026-11-17"
-    }
-   ]
-  },
-  {
-   "text": "None is better in both halves.",
-   "cat": "NQ strategy",
-   "who": "lit",
-   "d": "2026-11-17",
-   "kind": "rejected",
-   "strength": 1,
-   "merged": 1,
-   "sources": [
-    {
-     "src": "research/writeups/lit-smart-entries-2026-11-17.md",
-     "d": "2026-11-17"
-    }
-   ]
-  },
-  {
-   "text": "Re-buy = the research slot logic (a failed eval is bought again at once, a lost funded starts a fresh eval). 6-month cash after fees, splits and 30% tax pot (mean, 5 accounts) $28,568 Jul-Oct-like / $54,349 Jan-Jun-like…",
-   "cat": "NQ strategy",
-   "who": "dev",
-   "d": "2026-11-17",
-   "kind": "plan",
-   "strength": 1,
-   "merged": 1,
-   "sources": [
-    {
-     "src": "research/writeups/fleet-plan-2026-11-17.md",
-     "d": "2026-11-17"
-    }
-   ]
   }
  ],
  "changed": [
@@ -1869,6 +1869,14 @@
   }
  ],
  "events": [
+  {
+   "t": 1796644800,
+   "who": "kalshi",
+   "kind": "writeup",
+   "ok": true,
+   "text": "Write-up: K8 on its most profitable conditions (2026-12-07): the live set already is; nothing narrower won in both halv…",
+   "src": "research/writeups/kalshi-k8-conditions-2026-12-07.md"
+  },
   {
    "t": 1796340960,
    "who": "dev",
@@ -3932,14 +3940,6 @@
    "ok": true,
    "text": "2 research runs stored (other): 2 open.",
    "src": "research/runs"
-  },
-  {
-   "t": 1792792080,
-   "who": "dev",
-   "kind": "run",
-   "ok": true,
-   "text": "31 research runs stored (other): 31 open.",
-   "src": "research/runs"
   }
  ],
  "pipeline": {
@@ -4198,49 +4198,49 @@
   {
    "name": "CBOE_vol_1d.csv",
    "last": "2026-09-17",
-   "days": 76,
+   "days": 81,
    "file": "data/CBOE_vol_1d.csv"
   },
   {
    "name": "ES_15m.csv",
    "last": "2026-10-16",
-   "days": 47,
+   "days": 52,
    "file": "data/ES_15m.csv"
   },
   {
    "name": "ES_1d.csv",
    "last": "2026-10-16",
-   "days": 47,
+   "days": 52,
    "file": "data/ES_1d.csv"
   },
   {
    "name": "ES_1h.csv",
    "last": "2026-10-16",
-   "days": 47,
+   "days": 52,
    "file": "data/ES_1h.csv"
   },
   {
    "name": "ES_5m.csv",
    "last": "2026-10-16",
-   "days": 47,
+   "days": 52,
    "file": "data/ES_5m.csv"
   },
   {
    "name": "GEX_1d.csv",
    "last": "2026-10-16",
-   "days": 47,
+   "days": 52,
    "file": "data/GEX_1d.csv"
   },
   {
    "name": "NQ_1d.csv",
    "last": "2026-10-16",
-   "days": 47,
+   "days": 52,
    "file": "data/NQ_1d.csv"
   },
   {
    "name": "tv_mnq_5m_2026-10-16.csv",
    "last": "2026-10-16",
-   "days": 47,
+   "days": 52,
    "file": "data/tv_mnq_5m_2026-10-16.csv"
   }
  ],
@@ -4306,7 +4306,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1796565900,
+   "t": 1796619840,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -4328,104 +4328,104 @@
   "available": true,
   "commits": [
    {
-    "t": 1796565871,
-    "s": "test_jarvis_hub: wait for the NQ card to fill (3D globe slows the software-GL browser)"
+    "t": 1796615598,
+    "s": "Merge branch 'night-kalshi9' into land-x"
    },
    {
-    "t": 1796563619,
-    "s": "Olympus: new 3D gold-temple icon on every app, cache bumps (jarvis-v116, push-sw p2)"
+    "t": 1796615577,
+    "s": "night-kalshi9: K8 most profitable conditions - 66 variants (legs, weekday, price band, vol, trend, holidays)…"
    },
    {
-    "t": 1796563483,
-    "s": "Merge branch 'night-globe' into land-x"
+    "t": 1796615333,
+    "s": "pillars…"
    },
    {
-    "t": 1796563445,
-    "s": "jarvis: 3D market globe on the home + a 3D gold-temple Home Screen icon"
+    "t": 1796614688,
+    "s": "land 12-07 night: research handoffs (quant 66 ideas, of2, payodds), rejected list, STATE/LEDGER, no-BL…"
    },
    {
-    "t": 1796562433,
-    "s": "Merge branch 'night-brain4' into land-x"
+    "t": 1796614622,
+    "s": "lead wires 12-07: kalshi-k70, jarvis-v117 + btn3d precache, le-public-v263, a11y a9, gate-nav g16"
    },
    {
-    "t": 1796562405,
-    "s": "brain: rebuilt 3D scene - 64k-particle anatomical brain (noise gyri, fissure, cerebellum, stem), synapse ligh…"
+    "t": 1796614599,
+    "s": "Merge branch 'night-dash3dA' into land-x (its 3D test renamed test_stage3d; dash3dB keeps test_dash3d)"
    },
    {
-    "t": 1796562243,
-    "s": "no red while the market is quiet (owner 12-06 'those red messages off'): PC-quiet todo only in Globex hours,…"
+    "t": 1796614590,
+    "s": "Merge branch 'night-dash3dB' into land-x"
    },
    {
-    "t": 1796539422,
-    "s": "STATE: NQ cinema screen live (v259)"
+    "t": 1796614590,
+    "s": "Merge branch 'night-fx3d' into land-x"
    },
    {
-    "t": 1796539086,
-    "s": "cache le-public-v259 (nq cinema)"
+    "t": 1796614590,
+    "s": ""
    },
    {
-    "t": 1796539080,
-    "s": "nq: cinema Today screen (owner picked look A): 3D NQ ribbon, trade light planes, account towers, fly-to camer…"
+    "t": 1796614590,
+    "s": "Merge branch 'night-holdclose' into land-x"
    },
    {
-    "t": 1796506136,
-    "s": "land night-fx10: 3D zoom team (zoomnav, scroll3d, hero3d, acct3d, num3d, chartzoom, homeworld, atmos); cache…"
+    "t": 1796614590,
+    "s": "Merge branch 'night-orb' into land-x"
    },
    {
-    "t": 1796506101,
-    "s": "fx10 QA: zoom sheet hero row padding, Home islands edge clip, hero3d quiet WebGL fallback, chart subtitle wrap"
+    "t": 1796614582,
+    "s": "Merge branch 'night-weird' into land-x"
    },
    {
-    "t": 1796505383,
-    "s": "fx10: 3D + zoom effects wired into NQ, NQ accounts and Olympus Home"
+    "t": 1796614582,
+    "s": "Merge branch 'night-firms' into land-x"
    },
    {
-    "t": 1796492300,
-    "s": "land night-dash9: Today 3D deck on NQ + kit deep/depth; caches le-public-v257 / jarvis-v113"
+    "t": 1796614582,
+    "s": "Merge branch 'night-payodds' into land-x"
    },
    {
-    "t": 1796492291,
-    "s": "Merge branch 'night-dash9' into land-dash9"
+    "t": 1796614117,
+    "s": "sound graduation gate g3 (default), full-history replay says do not graduate, 0-trade days explained"
    },
    {
-    "t": 1796492272,
-    "s": "dash9: NQ first screen = the 3D Today deck; dashfx kit gets deep + depth"
+    "t": 1796613707,
+    "s": "a11y.js: drop the redundant async flag on code-added scripts (ES5 check green again)"
    },
    {
-    "t": 1796490787,
-    "s": "Merge branch 'night-noflash' into night-tgsimple"
+    "t": 1796613631,
+    "s": "FX3D: global 3D layer for every button, chip and card + nebula ambient (olympus/btn3d.js)"
    },
    {
-    "t": 1796490775,
-    "s": "noflash 2/2: our scheduled tasks repair themselves to a hidden launch + Telegram /flash"
+    "t": 1796613622,
+    "s": "dash3d: 3D scenes on Home, Money, Kalshi and NQ (olympus/stage3d.js kit)"
    },
    {
-    "t": 1796490662,
-    "s": "night-tgsimple: Telegram = one entry + one result per signal, daily recap, Friday weekly (each a picture)"
+    "t": 1796613598,
+    "s": "dash3dB: 3D dashboards - Data City, Websites funnel, arena ring / A-Z constellation, header emblem, Jarvis ho…"
    },
    {
-    "t": 1796490425,
-    "s": "noflash 1/2: git.exe console flashes gone for every background python process + NO_FLASH.bat one-shot task re…"
+    "t": 1796612475,
+    "s": "night-holdclose: Hold or close? cockpit, Missed $ card, payout countdown rings"
    },
    {
-    "t": 1796447063,
-    "s": "night-hygiene: board prefers last PC-reported balance when stopped+stale; payday plan rebuilt for Dec 4 board…"
+    "t": 1796611954,
+    "s": "night-of: POSEIDON drive-stack lane, PC-side full-year verdict, OF transport diagnosis"
    },
    {
-    "t": 1796437939,
-    "s": "ledger: buy plan + weekend PC note"
+    "t": 1796611880,
+    "s": "research(orb): Drive-T honest re-test, product fit, 15-min drive (rejected)"
    },
    {
-    "t": 1796434807,
-    "s": "shadow: Business card, sw le-public-v255, PC site carries handclose + shadow cards"
+    "t": 1796611654,
+    "s": "night-weird: live vs backtest Nov 1 - Dec 4 (leaks ranked), weird-days stats, 2 new factory ideas (both NO)"
    },
    {
-    "t": 1796434704,
-    "s": "shadow: land paper-shadow engine as read-only research tool (tools/shadow), phone card page, daily hook"
+    "t": 1796611502,
+    "s": "night-weird: pre-register 2 factory specs (bigday_failed_extension, wide_overnight_mid_revert) before any run"
    },
    {
-    "t": 1796411184,
-    "s": "research: strategy hunt 12-04 ranking"
+    "t": 1796611466,
+    "s": "research(payodds): week odds, fleet stagger, payout schedule, eval size per fee (paper only)"
    }
   ],
   "branches": []

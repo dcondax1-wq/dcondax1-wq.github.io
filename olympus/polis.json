@@ -1,15 +1,44 @@
 {
  "v": 1,
  "kind": "olympus-polis",
- "date": "2026-12-06",
- "built": "2026-12-06T14:05:48Z",
+ "date": "2026-12-07",
+ "built": "2026-12-07T05:04:31Z",
  "demo": false,
  "paper": true,
  "label": "Written from the published files. Nothing is invented. Paper only.",
  "herald": [
   {
+   "kind": "festival",
+   "day": "2026-12-09",
+   "cry": "The Panathenaia comes in 2 days! The FOMC rate decision at 14:00 ET.",
+   "plain": "FOMC decision 2:00 PM with projections, press conference 2:30 PM in 2 days at 14:00 ET.",
+   "usd": null,
+   "r": null,
+   "src": "pythia/events.json",
+   "by": {
+    "id": "villager:herald",
+    "name": "Hero"
+   },
+   "facts": [
+    {
+     "t": "in 2 days at 14:00 ET",
+     "src": "pythia/events.json",
+     "at": "events/2026-12-09"
+    },
+    {
+     "t": "FOMC decision 2:00 PM with projections, press conference 2:30 PM",
+     "src": "pythia/events.json",
+     "at": "events/2026-12-09/title"
+    }
+   ],
+   "crier": {
+    "id": "villager:herald",
+    "name": "Hero"
+   }
+  },
+  {
    "kind": "money",
-   "day": "2026-12-06",
+   "day": "2026-12-07",
    "cry": "The 5 money machines reckon about $1,493.81 a month. An estimate, not a promise.",
    "plain": "Money machines (paper): an estimate of about $1,493.81 a month. Not a promise.",
    "usd": 1493.81,
@@ -123,8 +152,8 @@
     "date": "2026-12-09",
     "date_words": "Wed 9 Dec",
     "time": "14:00",
-    "days_left": 3,
-    "when": "in 3 days",
+    "days_left": 2,
+    "when": "in 2 days",
     "verify": true,
     "week_of": null
    },
@@ -140,8 +169,8 @@
     "date": "2026-12-09",
     "date_words": "Wed 9 Dec",
     "time": "16:00",
-    "days_left": 3,
-    "when": "in 3 days",
+    "days_left": 2,
+    "when": "in 2 days",
     "verify": false,
     "week_of": "2026-12-07"
    },
@@ -157,8 +186,8 @@
     "date": "2027-01-27",
     "date_words": "Wed 27 Jan",
     "time": "14:00",
-    "days_left": 52,
-    "when": "in 52 days",
+    "days_left": 51,
+    "when": "in 51 days",
     "verify": true,
     "week_of": null
    },
@@ -174,8 +203,8 @@
     "date": "2027-02-05",
     "date_words": "Fri 5 Feb",
     "time": "08:30",
-    "days_left": 61,
-    "when": "in 61 days",
+    "days_left": 60,
+    "when": "in 60 days",
     "verify": true,
     "week_of": null
    },
@@ -191,8 +220,8 @@
     "date": "2027-03-05",
     "date_words": "Fri 5 Mar",
     "time": "08:30",
-    "days_left": 89,
-    "when": "in 89 days",
+    "days_left": 88,
+    "when": "in 88 days",
     "verify": true,
     "week_of": null
    },
@@ -208,8 +237,8 @@
     "date": "2027-03-10",
     "date_words": "Wed 10 Mar",
     "time": "16:00",
-    "days_left": 94,
-    "when": "in 94 days",
+    "days_left": 93,
+    "when": "in 93 days",
     "verify": false,
     "week_of": "2027-03-08"
    },
@@ -225,8 +254,8 @@
     "date": "2027-03-17",
     "date_words": "Wed 17 Mar",
     "time": "14:00",
-    "days_left": 101,
-    "when": "in 101 days",
+    "days_left": 100,
+    "when": "in 100 days",
     "verify": true,
     "week_of": null
    }
@@ -329,10 +358,10 @@
  "stoic": {
   "mood": "quiet",
   "why": "A quiet day with no fresh trade: a line on today's task.",
-  "text": "Hold every hour in your grasp. Lay hold of to-day's task, and you will not need to depend so much upon to-morrow's.",
-  "author": "Seneca",
-  "work": "Moral Letters 1",
-  "translator": "R. M. Gummere",
+  "text": "Don't demand that things happen as you wish, but wish that they happen as they do happen, and you will go on well.",
+  "author": "Epictetus",
+  "work": "Enchiridion 8",
+  "translator": "T. W. Higginson",
   "public_domain": true
  },
  "sources": {

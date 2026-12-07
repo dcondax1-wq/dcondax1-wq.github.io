@@ -1,30 +1,65 @@
 {
  "v": 1,
  "name": "Ergasterion lessons",
- "asof": "2026-12-02",
- "say": "This week we wrote down 13 lessons. The strongest (2 files agree): For you: the funded ATLAS 25K can pay in December (median Dec 29 in a Jan-Jun-like market); the 3 evals must pass first, so their first payout is late Jan to mid-Mar, and in a 2021-25-like market eve… What changed our mind: The coverage map's -$7.0k at 05:00-06:00 / -$6.8k at 06:30 is mostly ATLAS EMA in 2021-24 (the pick found it: -$11.2k), and it does not hold in Jul-Oct 2026.",
+ "asof": "2026-12-07",
+ "say": "This week we wrote down 8 lessons. The strongest (1 file agree): Tested and rejected: 2026-12-07 Quant hunt, 66 textbook ideas in 8 lanes, all REJECTED (research/handoff/2026-12-07/quant/FINAL_REPORT.md; literature defaults, 4 periods + placebo + DSR): trend (Turt… What changed our mind: The coverage map's -$7.0k at 05:00-06:00 / -$6.8k at 06:30 is mostly ATLAS EMA in 2021-24 (the pick found it: -$11.2k), and it does not hold in Jul-Oct 2026.",
  "week": [
   {
-   "text": "For you: the funded ATLAS 25K can pay in December (median Dec 29 in a Jan-Jun-like market); the 3 evals must pass first, so their first payout is late Jan to mid-Mar, and in a 2021-25-like market every mix loses.",
-   "cat": "NQ strategy",
-   "d": "2026-11-28",
-   "strength": 2,
-   "sources": [
-    "research/writeups/allstrats-2026-11-28.md",
-    "research/writeups/eval-game.md"
-   ]
-  },
-  {
-   "text": "Tested and rejected: 2026-12-02 intermarket / regime brain (research/intermarket-2026-12-02/RESULT.md, hub tools/hubs/build_intermarket.py): walk-forward next-session regime (trend/rotation/shock) 52% vs always…",
-   "cat": "NQ strategy",
-   "d": "2026-12-02",
+   "text": "Tested and rejected: 2026-12-07 Quant hunt, 66 textbook ideas in 8 lanes, all REJECTED (research/handoff/2026-12-07/quant/FINAL_REPORT.md; literature defaults, 4 periods + placebo + DSR): trend (Turtle/Donchian…",
+   "cat": "process",
+   "d": "2026-12-07",
    "strength": 1,
    "sources": [
     "docs/TESTED_AND_REJECTED.md"
    ]
   },
   {
-   "text": "Tested and rejected: 2026-12-02 V1 ATLAS no entries in the Tier-1 release hour (CPI/NFP/PPI 08:25-09:30, FOMC 13:55-15:00) (research/newsday-2026-12-02/RESULT.md, pre-registered DESIGN.md 2c4340c0, 0-mismatch r…",
+   "text": "Tested and rejected: 2026-12-07 Order flow as a LIT/ATLAS filter (research/handoff/2026-12-07/of2/REPORT.md, 44 sessions): REJECTED again; LIT wins when flow is AGAINST it (+2.19R vs -0.29R), filters cost $3.7-…",
+   "cat": "NQ strategy",
+   "d": "2026-12-07",
+   "strength": 1,
+   "sources": [
+    "docs/TESTED_AND_REJECTED.md"
+   ]
+  },
+  {
+   "text": "Tested and rejected: 2026-12-07 Factory batch weird-2026-12-07: wide_overnight_mid_revert (overnight range = k x ATR, 09:30 open in its top/bottom quarter, 09:45-11:00 first 5m close back through the 09:30 open…",
+   "cat": "process",
+   "d": "2026-12-07",
+   "strength": 1,
+   "sources": [
+    "docs/TESTED_AND_REJECTED.md"
+   ]
+  },
+  {
+   "text": "Tested and rejected: 2026-12-07 Factory batch weird-2026-12-07 (night-weird, owner: \"weird days, we need more\"; research/handoff/2026-12-07/weird/REPORT.md, specs pre-registered in 0d960a7f2, 4 variants each, H…",
+   "cat": "process",
+   "d": "2026-12-07",
+   "strength": 1,
+   "sources": [
+    "docs/TESTED_AND_REJECTED.md"
+   ]
+  },
+  {
+   "text": "Tested and rejected: 2026-12-07 Drive-T honest re-pick (research/handoff/2026-12-07/orb/REPORT.md, pre-registered c5823239c, 50 variants picked on Jan-Jun 2026 only): the blind pick (skip drives retraced 25% +…",
+   "cat": "process",
+   "d": "2026-12-07",
+   "strength": 1,
+   "sources": [
+    "docs/TESTED_AND_REJECTED.md"
+   ]
+  },
+  {
+   "text": "Tested and rejected: 2026-12-07 15-minute drive (09:30-09:45 move = 0.15 ATR, market 09:45, stop 0.4 ATR, out 15:55; same study, 6 variants, Jan-Jun pick): PF 1.41 / 1.35 / 1.31, $464 / $585 / $291 a month, but…",
+   "cat": "NQ strategy",
+   "d": "2026-12-07",
+   "strength": 1,
+   "sources": [
+    "docs/TESTED_AND_REJECTED.md"
+   ]
+  },
+  {
+   "text": "Tested and rejected: 2026-12-02 intermarket / regime brain (research/intermarket-2026-12-02/RESULT.md, hub tools/hubs/build_intermarket.py): walk-forward next-session regime (trend/rotation/shock) 52% vs always…",
    "cat": "NQ strategy",
    "d": "2026-12-02",
    "strength": 1,
@@ -39,42 +74,6 @@
    "strength": 1,
    "sources": [
     "docs/TESTED_AND_REJECTED.md"
-   ]
-  },
-  {
-   "text": "For you: the grade only works on the months it was fitted on, so betting bigger on 'good' setups is betting bigger on noise; keep today's size.",
-   "cat": "NQ strategy",
-   "d": "2026-11-28",
-   "strength": 1,
-   "sources": [
-    "research/writeups/setup-grades-2026-11-28.md"
-   ]
-  },
-  {
-   "text": "Widening LIT's stop cap would have lost more: in the slow weeks Oct 15-Nov 26 live LIT made -$858, the wider caps -$1,637 to -$1,938, and the best Jan-Jun gain was +$191 (noise) against $34,261.",
-   "cat": "NQ strategy",
-   "d": "2026-11-27",
-   "strength": 1,
-   "sources": [
-    "research/writeups/lit-drought-2026-11-27.md"
-   ]
-  },
-  {
-   "text": "Taking LIT's too-wide setups on MES instead of skipping them loses money: those setups net -$447 (Jan-Jun) and -$810 (Jul-Nov), and in the slow weeks the idea made -$1,344 vs -$858 live.",
-   "cat": "NQ strategy",
-   "d": "2026-11-27",
-   "strength": 1,
-   "sources": [
-    "research/writeups/lit-mes-2026-11-27.md"
-   ]
-  },
-  {
-   "text": "None of 8 order-flow families has a YES after review; only lane A's own idea (fade a known level when the bar is absorbed) works: 63 trades, +$2,648 at 1 micro, +0.30R.",
-   "cat": "NQ strategy",
-   "d": "2026-11-27",
-   "strength": 1,
-   "sources": [
-    "research/writeups/orderflow-v5-2026-11-27.md"
    ]
   }
  ],
@@ -206,10 +205,10 @@
   }
  ],
  "counts": {
-  "NQ strategy": 44,
+  "NQ strategy": 42,
   "Kalshi": 0,
   "money": 1,
-  "process": 15,
+  "process": 17,
   "app": 0
  },
  "note": "Every lesson is a sentence lifted from a file in the repo; strength = how many independent files agree. Research notes, never a trade signal."

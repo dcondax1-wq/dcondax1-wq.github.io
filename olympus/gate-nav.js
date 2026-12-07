@@ -1,6 +1,6 @@
 /* OLYMPUS gate-nav (2026-11-12; v2 2026-11-14, docs/OLYMPUS_IA_V2.md): breadcrumbs back home and a "Go to..." sheet, on any app. One line in the app's <head>,
  * after agora-ui.js (agora-ui.js also adds it by itself to every AGORA-shell app):
- *     <script src="../olympus/gate-nav.js?v=g15" defer></script>
+ *     <script src="../olympus/gate-nav.js?v=g16" defer></script>
  * - Breadcrumbs: Home > Hub > app. The app's existing back link ("< Olympus" from the AGORA shell, or an own "Olympus" link) becomes "< Home" and opens the
  *   home (gate/); then the app's hub (a link to hub/?h=<hub>&t=<its tab>) and the app's plain name. A page with no back link gets a slim row (crumbs on the
  *   left, Go to on the right) above its header: in the page flow, never floating over its content. On a hub page (hub/?h=...): Home > Hub.
@@ -368,4 +368,17 @@
 
   var go = function () { try { place(); } catch (e) { /* the app works without it */ } };
   if (d.readyState === 'loading') d.addEventListener('DOMContentLoaded', go); else go();
+
+  // FX3D (night-fx3d 2026-12-07): pages that load gate-nav but not a11y.js (a11y.js loads it there) get olympus/btn3d.js too, after load, on idle
+  (function () {
+    try {
+      if (!me || !me.src || d.querySelector('script[src*="a11y.js"]') || d.documentElement.getAttribute('data-btn3d') === 'off') return;
+      var add = function () {
+        if (w.OLYMPUS_BTN3D || d.querySelector('script[src*="btn3d.js"]')) return;
+        var s = el('script', ''); s.src = new w.URL('btn3d.js?v=b1', me.src).href; s.async = true; (d.head || d.documentElement).appendChild(s);
+      };
+      var later = function () { if (w.requestIdleCallback) w.requestIdleCallback(add, { timeout: 1500 }); else setTimeout(add, 200); };
+      if (d.readyState === 'complete') later(); else w.addEventListener('load', later, { once: true });
+    } catch (e) { /* the app works without it */ }
+  })();
 })();
