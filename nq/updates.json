@@ -1,96 +1,89 @@
 {
  "v": 1,
- "t": 1796643809,
+ "t": 1796650919,
  "items": [
   {
-   "t": 1796643809,
-   "lvl": "warn",
+   "t": 1796650919,
+   "lvl": "bad",
    "k": "watch",
-   "txt": "Claude checked at 6:43 AM ET: 4 things to look at",
+   "txt": "Claude checked at 8:41 AM ET: 5 things to look at",
    "src": "claude"
   },
   {
-   "t": 1796643809,
+   "t": 1796650919,
+   "lvl": "bad",
+   "k": "pc",
+   "txt": "PC says FEED STALE (flat, no open trade): restart the bot on the PC (GO_LIVE_EVAL.bat + your phrase)",
+   "src": "claude"
+  },
+  {
+   "t": 1796650919,
    "lvl": "warn",
    "k": "k7",
    "txt": "7-day clock: Rapid EOD 50K last day Dec 10 (in 3 days), keep-alive ON",
    "src": "claude"
   },
   {
-   "t": 1796643809,
+   "t": 1796650919,
    "lvl": "warn",
    "k": "feed:PC status post|Rapid EOD K is not in the PC's report",
    "txt": "Rapid EOD 25K #2: not in the PC's report yet",
    "src": "claude"
   },
   {
-   "t": 1796643809,
+   "t": 1796650919,
    "lvl": "warn",
    "k": "feed:home.json live.eval|the K eval block (read by older ap",
    "txt": "Site file home.json shows Zlarior 50K at $49,900, the PC says $51,927 (pages using the PC report are right)",
    "src": "claude"
   },
   {
-   "t": 1796643809,
+   "t": 1796650919,
    "lvl": "warn",
    "k": "feed:stale",
-   "txt": "3 site files not refreshed: home, edge, fleet plan (oldest 16.5 days)",
+   "txt": "3 site files not refreshed: home, edge, fleet plan (oldest 16.6 days)",
    "src": "claude"
   },
   {
-   "t": 1796643809,
+   "t": 1796650919,
    "lvl": "info",
    "k": "acct:z50k",
    "txt": "Zlarior 50K: $1,073 to pass, room $1,847",
    "src": "claude"
   },
   {
-   "t": 1796643809,
+   "t": 1796650919,
    "lvl": "info",
    "k": "acct:atlas",
    "txt": "ATLAS 25K: $483 to payout, room $984",
    "src": "claude"
   },
   {
-   "t": 1796643809,
+   "t": 1796650919,
    "lvl": "info",
    "k": "acct:rapid1",
    "txt": "Rapid EOD 25K: $1,114 to pass",
    "src": "claude"
   },
   {
-   "t": 1796643809,
+   "t": 1796650919,
    "lvl": "info",
    "k": "acct:fresh25",
    "txt": "Zlarior 25K #2: $803 to pass",
    "src": "claude"
   },
   {
-   "t": 1796643809,
+   "t": 1796650919,
    "lvl": "info",
    "k": "acct:rapid2",
    "txt": "Rapid EOD 25K (#2): $1,481 to pass",
    "src": "claude"
   },
   {
-   "t": 1796643809,
+   "t": 1796650919,
    "lvl": "info",
    "k": "acct:rapid3",
    "txt": "Rapid EOD 50K (#3): $3,000 to pass",
-   "src": "claude"
-  },
-  {
-   "t": 1796643809,
-   "lvl": "ok",
-   "k": "pc",
-   "txt": "PC report 13 min old: fine",
-   "src": "claude"
-  },
-  {
-   "t": 1796629358,
-   "lvl": "ok",
-   "k": "fixed:pc",
-   "txt": "Fixed: PC says FEED STALE (flat, no open trade): restart the bot on the PC (GO_LIVE_EVAL.bat + your phrase)",
    "src": "claude"
   },
   {
