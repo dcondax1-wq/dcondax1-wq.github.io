@@ -1,5 +1,5 @@
 /* PANEL FX (day-a11y 2026-11-20, owner: "It needs some 3D, it needs some effects"): one small effects layer for Trading, Business and Planner.
- *   <script src="../trading/panelfx.js?v=1" data-look="night" data-burst="1" defer></script>   (it adds panelfx.css itself, after the paint)
+ *   <script src="../trading/panelfx.js?v=3" data-look="night" data-burst="1" defer></script>   (it adds panelfx.css itself, after the paint)
  * What it adds, all AFTER the page has painted (first paint unchanged, nothing changes size: no layout shift):
  *   aurora    a soft particle aurora behind the cards (2D canvas, fixed, 1/3 resolution, ~24 fps, pauses in a hidden tab) once the page has loaded
  *             and the phone is idle; reduced motion / Save-Data / a slow line / small memory = one still frame
@@ -20,7 +20,7 @@
   // OLYMPUS NIGHT (owner 2026-11-20, the Jarvis switcher's colours, every dashboard): violet glow, lavender light, a few bright-gold motes
   var COLS = ['157,89,238', '218,203,240', '125,70,200', '241,193,75'];
   var st = { aurora: 'none', rolled: 0, revealed: 0, charts: 0, burst: false, stopped: false, frames: 0 };
-  var raf = 0, cv = null, io = null, rio = null, mo = null;
+  var raf = 0, cv = null, io = null, rio = null, mo = null, stopAur = null;
 
   function reduced() { try { return W.matchMedia('(prefers-reduced-motion: reduce)').matches || (W.OLYMPUS && W.OLYMPUS.reduced && W.OLYMPUS.reduced()); } catch (e) { return false; } }
   function weak() {
@@ -70,7 +70,11 @@
     draw(performance.now());
     requestAnimationFrame(function () { cv.classList.add('on'); });
     if (still) { st.aurora = 'still'; return; }
-    st.aurora = 'live'; raf = requestAnimationFrame(frame);
+    st.aurora = 'live';
+    // day-olyperf: on OlyPerf's ONE shared loop (24 fps, no callback at all while hidden); its own rAF without olympus/perf.js
+    var PF = W.OlyPerf;
+    if (PF && PF.raf) { stopAur = PF.raf(function (t) { if (st.stopped) return false; last = t; st.frames += 1; draw(t); }, { fps: 24 }); return; }
+    raf = requestAnimationFrame(frame);
   }
 
   // ---------------------------------------------------------------- charts: glow every line, a light trail on the first
@@ -148,8 +152,11 @@
   }
   W.PANELFX = {
     state: function () { return { aurora: st.aurora, rolled: st.rolled, revealed: st.revealed, charts: st.charts, burst: st.burst, frames: st.frames, look: LOOK }; },
-    stop: function () { st.stopped = true; cancelAnimationFrame(raf); if (mo) mo.disconnect(); if (io) io.disconnect(); if (rio) rio.disconnect(); }
+    stop: function () { st.stopped = true; cancelAnimationFrame(raf); if (stopAur) stopAur(); if (mo) mo.disconnect(); if (io) io.disconnect(); if (rio) rio.disconnect(); }
   };
   W.addEventListener('pagehide', function () { W.PANELFX.stop(); });
   later(start);
+  // day-olyfx 2026-12-07: the shared MOTION3D kit (olympus/motion3d.js: cards, bars, system log) on the panelfx pages, after load
+  W.addEventListener('load', function () { setTimeout(function () { if (W.OlyM3 || D.querySelector('script[src*="olympus/motion3d.js"]') || !me || !me.src) return;
+    var s = D.createElement('script'); s.src = me.src.replace(/trading\/panelfx\.js[^\/]*$/, 'olympus/motion3d.js?v=1'); s.setAttribute('data-ox', 'noamb'); D.body.appendChild(s); }, 450); });
 })();

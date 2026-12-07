@@ -4302,7 +4302,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1796654220,
+   "t": 1796668800,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -4324,6 +4324,94 @@
   "available": true,
   "commits": [
    {
+    "t": 1796668753,
+    "s": "Land fixes: gate-nav pin any g-version (stale g15 pin), hub tabs 46px (43px under FX), motion3d hidden-bot fi…"
+   },
+   {
+    "t": 1796667961,
+    "s": "STATE: 14:00 Olympus organize/perf/fx/ascension landing"
+   },
+   {
+    "t": 1796667934,
+    "s": "Land wires: home-fx x5, fx10 data-v p1, dash3d d2 on hub, jarvis.css j26 in SHELL, bump_versions, oly_perf/ol…"
+   },
+   {
+    "t": 1796667774,
+    "s": "Merge day-olyorg into land-x (keep both loaders; gate-nav g17, dash3d d2, agora-ui 15)"
+   },
+   {
+    "t": 1796667641,
+    "s": "olyorg: Home spacing: 'Every group' heading clear of the band's bleed (was hidden under it), the Pillars chip…"
+   },
+   {
+    "t": 1796667231,
+    "s": "olyorg: Home follows the chosen look (Ivory): Right now, shortcuts and map buttons on tokens; group names rea…"
+   },
+   {
+    "t": 1796666760,
+    "s": "olyorg: FX kit loader on Home / hub / group / map pages, Market Brain gets Home Markets & Brain + Go to, brea…"
+   },
+   {
+    "t": 1796666126,
+    "s": "Merge branch 'day-ascension' into land-x"
+   },
+   {
+    "t": 1796666126,
+    "s": "Merge day-olyfx into land-x (keep both: perf.js from olyperf, panelfx p1f3, loaders from both)"
+   },
+   {
+    "t": 1796666071,
+    "s": "ascension: Olympus audit, concept map (25 owner + 36 new concepts), backlog of 213 objectives with check/rend…"
+   },
+   {
+    "t": 1796666062,
+    "s": "day-olyfx: LEAD_WIRES (one bump_versions --apply at landing; perf.js identical to day-olyperf)"
+   },
+   {
+    "t": 1796666035,
+    "s": "day-olyfx: no-lag pass (iPhone 13, CPU 4x: Live -2 fps, Market 0, Accounts within noise): card sweeps / bar s…"
+   },
+   {
+    "t": 1796665848,
+    "s": "olyorg: supercomputer Home (OLYMPUS OS boot with real bot states, core reactor + bot cores follow the bots, s…"
+   },
+   {
+    "t": 1796665705,
+    "s": "perf.js: a loop's element is observed once (frame() no longer observes/unobserves it every frame); detached e…"
+   },
+   {
+    "t": 1796665502,
+    "s": "perf: brain funnel on the shared loop (baked static layer, glow sprites, 30 fps on lite, off screen = no fram…"
+   },
+   {
+    "t": 1796664816,
+    "s": "olyperf: perf_lag counts blur boxes + running CSS animations; test_oly_perf c. reads the committed sweep and…"
+   },
+   {
+    "t": 1796664674,
+    "s": "olyperf: lag fixes on the shared loop (cinema, atmos3d, stage3d, dash3d, homeworld, home-fx, panelfx, kalshi…"
+   },
+   {
+    "t": 1796664497,
+    "s": "day-olyfx: super computer widgets on the shared kit: PC heartbeat EKG (Live, PC), session clock ring (Live),…"
+   },
+   {
+    "t": 1796664460,
+    "s": "olyorg: version bumps for gate-nav g17 (agora-ui v15, a11y a10), perf.js first in hub/index.html, LEAD_WIRES…"
+   },
+   {
+    "t": 1796664375,
+    "s": "olyorg: Olympus in 8 plain groups, Home = search + Right now + 6 shortcuts + group cards, 'Where is everythin…"
+   },
+   {
+    "t": 1796664150,
+    "s": "day-olyfx: shared MOTION3D kit (olympus/motion3d.js/.css) on 18 main pages: 3D count-up numbers, depth cards…"
+   },
+   {
+    "t": 1796663553,
+    "s": "olyperf: OlyPerf governor (olympus/perf.js: tier full/lite/off, one shared rAF loop, visible(), dpr cap, gl()…"
+   },
+   {
     "t": 1796654219,
     "s": "land 12-07 day: wsbrain (Market Brain brief, LE_DepthRec, Wall Street pack), olymp3d (NQ Home motion + row fi…"
    },
@@ -4334,94 +4422,6 @@
    {
     "t": 1796652368,
     "s": "Merge branch 'day-orbres' into land-x"
-   },
-   {
-    "t": 1796651814,
-    "s": "day-olymp3d: chart last-known in memory only (the chart stores only its 2D/3D choice); shorter index comments"
-   },
-   {
-    "t": 1796651535,
-    "s": "day-wsbrain: Wall Street pack, order-book recorder, Market Brain brief (data / display only)"
-   },
-   {
-    "t": 1796651332,
-    "s": "day-olymp3d: MOTION3D on the NQ home (3D count-up numbers, glass sweep, bar shimmer + glowing head, LIVE ring…"
-   },
-   {
-    "t": 1796650793,
-    "s": "orbres: REPORT.md (lead saved helper text)"
-   },
-   {
-    "t": 1796650721,
-    "s": "orbres: ORB grid (47) + ATLAS member angles (15), results + rejected line; paper only"
-   },
-   {
-    "t": 1796650359,
-    "s": "orbres: pre-registration DESIGN.md (62 variants, before any run)"
-   },
-   {
-    "t": 1796615598,
-    "s": "Merge branch 'night-kalshi9' into land-x"
-   },
-   {
-    "t": 1796615577,
-    "s": "night-kalshi9: K8 most profitable conditions - 66 variants (legs, weekday, price band, vol, trend, holidays)…"
-   },
-   {
-    "t": 1796615333,
-    "s": "pillars…"
-   },
-   {
-    "t": 1796614688,
-    "s": "land 12-07 night: research handoffs (quant 66 ideas, of2, payodds), rejected list, STATE/LEDGER, no-BL…"
-   },
-   {
-    "t": 1796614622,
-    "s": "lead wires 12-07: kalshi-k70, jarvis-v117 + btn3d precache, le-public-v263, a11y a9, gate-nav g16"
-   },
-   {
-    "t": 1796614599,
-    "s": "Merge branch 'night-dash3dA' into land-x (its 3D test renamed test_stage3d; dash3dB keeps test_dash3d)"
-   },
-   {
-    "t": 1796614590,
-    "s": "Merge branch 'night-dash3dB' into land-x"
-   },
-   {
-    "t": 1796614590,
-    "s": "Merge branch 'night-fx3d' into land-x"
-   },
-   {
-    "t": 1796614590,
-    "s": ""
-   },
-   {
-    "t": 1796614590,
-    "s": "Merge branch 'night-holdclose' into land-x"
-   },
-   {
-    "t": 1796614590,
-    "s": "Merge branch 'night-orb' into land-x"
-   },
-   {
-    "t": 1796614582,
-    "s": "Merge branch 'night-weird' into land-x"
-   },
-   {
-    "t": 1796614582,
-    "s": "Merge branch 'night-firms' into land-x"
-   },
-   {
-    "t": 1796614582,
-    "s": "Merge branch 'night-payodds' into land-x"
-   },
-   {
-    "t": 1796614117,
-    "s": "sound graduation gate g3 (default), full-history replay says do not graduate, 0-trade days explained"
-   },
-   {
-    "t": 1796613707,
-    "s": "a11y.js: drop the redundant async flag on code-added scripts (ES5 check green again)"
    }
   ],
   "branches": []
