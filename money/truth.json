@@ -1,0 +1,190 @@
+{
+ "v": 1,
+ "kind": "olympus-money-truth",
+ "built": 1796681390,
+ "asof": "2026-12-07T17:09:50-05:00",
+ "stale_after_h": 36,
+ "rule": "Four buckets, never added together: paid (realized), spent (purchases), open (sim, not money), projections (ESTIMATES).",
+ "realized": {
+  "label": "Paid to you: money that reached your bank",
+  "state": "ok",
+  "total": 0,
+  "n": 0,
+  "items": [],
+  "source": "research/business/payouts.csv",
+  "asof": "2026-12-03"
+ },
+ "spent": {
+  "label": "Spent on evals: purchases you made",
+  "state": "ok",
+  "total": 91.8,
+  "confirmed_total": 91.8,
+  "n": 1,
+  "items": [
+   {
+    "date": "2026-10-19",
+    "what": "Builder 50K eval, one-time",
+    "type": "Eval purchase",
+    "usd": 91.8,
+    "status": "confirmed"
+   }
+  ],
+  "draft_total": 300.4,
+  "drafts": [
+   {
+    "date": "2026-10-26",
+    "what": "ATLAS: Builder 25K eval, one-time",
+    "type": "Eval purchase",
+    "usd": 43.0,
+    "status": "draft: owner to confirm",
+    "note": "date + price from CLAUDE_REFERENCE ('the ATLAS 25K of 2026-10-26 $43'); passed Nov 17, funded $0 activation"
+   },
+   {
+    "date": "2026-11-18",
+    "what": "Zlarior 25K #2: Builder 25K eval, one-time",
+    "type": "Eval purchase",
+    "usd": 63.0,
+    "status": "draft: owner to confirm",
+    "note": "STATE: started Nov 18 (bought Nov 17 or 18?); $63 CLUB or the $43 deal?"
+   },
+   {
+    "date": "2026-11-19",
+    "what": "Rapid EOD 25K #1 (daily-loss version), one-time",
+    "type": "Eval purchase",
+    "usd": 97.2,
+    "status": "draft: owner to confirm",
+    "note": "STATE_HISTORY: owner bought it 2026-11-19 20:15 ET, the DLL version ('get its $ amount from him': may be under $97.20)"
+   },
+   {
+    "date": "2026-12-03",
+    "what": "Rapid EOD 25K #2, one-time",
+    "type": "Eval purchase",
+    "usd": 97.2,
+    "status": "draft: owner to confirm",
+    "note": "STATE 12-03 20:32 ET: 'Owner buying ONE Rapid EOD 25K tonight ($97.20 CLUB)'; on the PC since then"
+   }
+  ],
+  "questions": [
+   {
+    "date": null,
+    "what": "Rapid EOD 50K #3 (only if bought), one-time",
+    "type": "Eval purchase",
+    "usd": 165.0,
+    "status": "unknown: owner to say if bought",
+    "note": "the PC shows a Rapid EOD 50K slot at $50,000 with no trades; STATE calls it an empty slot to switch off. Bought or not?"
+   }
+  ],
+  "source": "research/business/expenses.csv",
+  "draft_source": "research/business/expenses_draft.csv",
+  "asof": "2026-12-03",
+  "note": "Only confirmed purchases are in the total. Drafts wait for your yes (research/business/expenses_draft.csv)."
+ },
+ "open": {
+  "label": "Open account profit (sim / eval): NOT money until a payout reaches your bank",
+  "sim": true,
+  "state": "ok",
+  "total": 3896,
+  "items": [
+   {
+    "name": "Zlarior",
+    "plan": "MFFU Builder 50K",
+    "stage": "eval",
+    "start": 50000.0,
+    "balance": 51926.58,
+    "profit": 1926.58,
+    "asof": "2026-12-07T17:05:50-05:00"
+   },
+   {
+    "name": "ATLAS",
+    "plan": "MFFU Builder 25K (funded)",
+    "stage": "funded",
+    "start": 25000.0,
+    "balance": 25867.08,
+    "profit": 867.08,
+    "asof": "2026-12-07T17:05:50-05:00"
+   },
+   {
+    "name": "Rapid EOD 25K",
+    "plan": "MFFU Rapid EOD 25K",
+    "stage": "eval",
+    "start": 25000.0,
+    "balance": 25385.84,
+    "profit": 385.84,
+    "asof": "2026-12-07T17:05:51-05:00"
+   },
+   {
+    "name": "Zlarior 25K #2",
+    "plan": "MFFU Builder 25K",
+    "stage": "eval",
+    "start": 25000.0,
+    "balance": 25697.46,
+    "profit": 697.46,
+    "asof": "2026-12-07T17:05:51-05:00"
+   },
+   {
+    "name": "Rapid EOD 25K (#2)",
+    "plan": null,
+    "stage": "eval",
+    "start": 25000.0,
+    "balance": 25018.62,
+    "profit": 18.62,
+    "asof": "2026-12-07T17:05:51-05:00"
+   },
+   {
+    "name": "Rapid EOD 50K (#3)",
+    "plan": null,
+    "stage": "eval",
+    "start": 50000.0,
+    "balance": 50000.0,
+    "profit": 0.0,
+    "asof": "2026-12-07T17:05:51-05:00"
+   }
+  ],
+  "asof": "2026-12-07T17:05:50-05:00",
+  "source": "the PC's status report (tools/board.py: heartbeat + signed ntfy post)",
+  "note": "Balances on MFFU's sim and eval accounts. A payout turns part of it into real money; a lost account turns it into $0."
+ },
+ "projections": [
+  {
+   "id": "atlas_6m_a",
+   "label": "ESTIMATE: ATLAS paid to you in the next 6 months, first payout at $1,350 (today's rule)",
+   "usd": 2441,
+   "range": {
+    "bad_market": 268,
+    "good_market": 2583
+   },
+   "basis": "Monte Carlo, 1000 paths of real 2026 Jul-Oct days (bad market = 2021-25, good = 2026 Jan-Jun), after MFFU's 80% split, before taxes. Not a promise.",
+   "source": "research/handoff/2026-12-07/payout1/payout1.json",
+   "asof": "2026-12-07"
+  },
+  {
+   "id": "atlas_6m_b",
+   "label": "ESTIMATE: ATLAS paid to you in the next 6 months, first payout at $1,600",
+   "usd": 2528,
+   "range": {
+    "bad_market": 281,
+    "good_market": 2731
+   },
+   "basis": "Monte Carlo, 1000 paths of real 2026 Jul-Oct days (bad market = 2021-25, good = 2026 Jan-Jun), after MFFU's 80% split, before taxes. Not a promise.",
+   "source": "research/handoff/2026-12-07/payout1/payout1.json",
+   "asof": "2026-12-07"
+  },
+  {
+   "id": "atlas_month",
+   "label": "ESTIMATE: ATLAS $ a month once it pays (Jul-Oct-like market)",
+   "usd": 382.0,
+   "range": {
+    "bad_market": -2.0,
+    "good_market": 568.0
+   },
+   "basis": "money plan Monte Carlo (tools/money/payout_plan.py), after fees and MFFU's cut. Not a promise.",
+   "source": "research/lab/payout_plan.json",
+   "asof": "2026-11-16"
+  }
+ ],
+ "net": {
+  "label": "Net real money = paid - spent (confirmed). Open profit and estimates are not in it.",
+  "state": "ok",
+  "usd": -91.8
+ }
+}

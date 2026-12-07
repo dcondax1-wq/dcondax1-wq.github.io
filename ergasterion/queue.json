@@ -4302,7 +4302,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1796677140,
+   "t": 1796681340,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -4324,104 +4324,104 @@
   "available": true,
   "commits": [
    {
-    "t": 1796676213,
-    "s": "Home reactor reads the one armed count (olyfx LEAD_WIRES item 2), home3.js?v=2"
+    "t": 1796681349,
+    "s": "test_olympus_render: the 'high' GPU case forces OlyPerf full (?oly-tier=full); p3 calls a 4-core non-Apple te…"
    },
    {
-    "t": 1796676158,
-    "s": "Land lag hotfix: day-olyperf + day-olyfx + day-olyorg, version bumps (le-public-v266, jarvis-v119, kalshi-k72)"
+    "t": 1796679799,
+    "s": "history_scan: import engine so its git calls never flash a console on the PC (test_no_flash)"
    },
    {
-    "t": 1796676131,
-    "s": "Merge branch 'day-olyorg' into land-x"
+    "t": 1796679638,
+    "s": "test_zenith_mode: sw.js OTHER_APPS now includes world/ (Olympus HQ)"
    },
    {
-    "t": 1796676130,
-    "s": "Merge branch 'day-olyfx' into land-x"
+    "t": 1796679379,
+    "s": "Merge branch 'day-ascB' into land-y"
    },
    {
-    "t": 1796676130,
-    "s": "Merge branch 'day-olyperf' into land-x"
+    "t": 1796679233,
+    "s": "LEAD_WIRES day-ascB: test results"
    },
    {
-    "t": 1796675516,
-    "s": "day-olyfx: one armed count on every screen (the PC post's \"ar\"), floaters in one rail above the dock, vault b…"
+    "t": 1796678815,
+    "s": "perf.js p3: shorter comments so NQ's eager JS stays inside its 640 KB budget (was 640.1)"
    },
    {
-    "t": 1796672158,
-    "s": "olyorg: one trail per page, no half words in the breadcrumb (gate-nav fit test without the 1 px slack); bumps…"
+    "t": 1796678049,
+    "s": "STATE: 17:05 ASCENSION landing; owner list trimmed to 4 (older moved to docs/STATE_HISTORY.md); LEDGER: 15:30…"
    },
    {
-    "t": 1796671884,
-    "s": "day-olyfx: lag: the Market globe turns 3 s after its first read and 8 s when a market's direction changes, th…"
+    "t": 1796677986,
+    "s": "Merge branch 'day-olyperf' into land-y"
    },
    {
-    "t": 1796671377,
-    "s": "day-olyfx: lag hotfix in the FX kit (PERF on pc 044a7f543): widget loops (globe, neural net, header stream) r…"
+    "t": 1796677986,
+    "s": "Landing bumps: le-public-v267, jarvis-v120, kalshi-k73, perf.js p3 everywhere"
    },
    {
-    "t": 1796671121,
-    "s": "olyorg: LEAD_WIRES for the second landing (one wire: root sw.js le-public-v265 - v266); War Room row comments…"
+    "t": 1796677924,
+    "s": "Merge branch 'day-ofstrat' into land-y"
    },
    {
-    "t": 1796671068,
-    "s": "LEAD_WIRES: market.html perf.js + the blur twins (p2), only gate/ hub/ hub/map still on p1; hub/map scroll la…"
+    "t": 1796677924,
+    "s": "Landing wires: Home = art look + money line loader + as-of stamps + hero opens HQ; NQ page loads perf/themes…"
    },
    {
-    "t": 1796670816,
-    "s": "olyorg: every Olympus page has the way home (Home group page + Go to); the 27 NQ design labs opt out on purpo…"
+    "t": 1796677856,
+    "s": "PERF_AFTER.md: nq/live re-measure medians without the hiccup run"
    },
    {
-    "t": 1796670805,
-    "s": "olyorg: gate.css?v=g31 past the 13:20 landing (the Ivory + spacing fixes reach phones), LEAD_WIRES for the se…"
+    "t": 1796677844,
+    "s": "PERF_AFTER.md: before - after for 15 pages, the hotfix gate (pc vs land-x), nq/live lite re-measured after p3"
    },
    {
-    "t": 1796670187,
-    "s": "perf.js: no universal , ::before rule (it made every element compute pseudo styles on every recalc, even on f…"
+    "t": 1796677747,
+    "s": "Merge branch 'day-ascA' into land-y"
    },
    {
-    "t": 1796669793,
-    "s": "perf: Market Brain loads perf.js (deferred): the FX kit's widgets there now ride the shared loop + tiers inst…"
+    "t": 1796677747,
+    "s": "Merge branch 'day-art' into land-y"
    },
    {
-    "t": 1796669270,
-    "s": "day-olyfx: vault shows no dial for an account goal the page marks as waiting on the PC (even from another bar…"
+    "t": 1796677746,
+    "s": "Merge branch 'day-ascB' into land-y"
    },
    {
-    "t": 1796669097,
-    "s": "day-olyfx: kit ?v=1 - ?v=2 in every loader + panelfx.js (v=1 already landed at 14:00), panelfx.js ?v=3 - ?v=4…"
+    "t": 1796677745,
+    "s": "Landing wires: world/ published + Home HQ link, run_area kit/registry/pc/olyworld, gate-nav coin turns once,…"
    },
    {
-    "t": 1796669048,
-    "s": "day-olyfx: NQ Today price chips stay off the trade card (flip above its top edge, never on each other; card c…"
+    "t": 1796677743,
+    "s": "Perf budget baseline (5 of 10 pages measured on a loaded machine, rest 'not measured'); registered in run_area"
    },
    {
-    "t": 1796668902,
-    "s": "LEAD_WIRES: the Jarvis worker's backdrop entry is a hand edit (verified on a trial merge with land-x)"
+    "t": 1796677592,
+    "s": "Merge branch 'day-olyworld' into land-y"
    },
    {
-    "t": 1796668833,
-    "s": "perf: leave btn3d alone (its tag cascades through gate-nav); Jarvis sky tag b9 to match the worker bump; hidd…"
+    "t": 1796677592,
+    "s": "Merge branch 'day-ascD' into land-y"
    },
    {
-    "t": 1796668753,
-    "s": "Land fixes: gate-nav pin any g-version (stale g15 pin), hub tabs 46px (43px under FX), motion3d hidden-bot fi…"
+    "t": 1796677591,
+    "s": "Merge branch 'day-ascC' into land-y"
    },
    {
-    "t": 1796668590,
-    "s": "perf.js p2: slow frames count (a 2-7 fps page now goes lite: the 3 s window kept full, gaps up to 1 s); btn3d…"
+    "t": 1796677590,
+    "s": "Merge branch 'day-olyfx' into land-y"
    },
    {
-    "t": 1796668185,
-    "s": "perf: Jarvis sky follows OlyPerf (off = still, lite = 15 fps); account card sheen rests on lite/off; sky test…"
+    "t": 1796677589,
+    "s": "Merge branch 'day-olyperf' into land-y"
    },
    {
-    "t": 1796667961,
-    "s": "STATE: 14:00 Olympus organize/perf/fx/ascension landing"
+    "t": 1796677552,
+    "s": "perf.js p3: btn3d's idle coin (.b3d-spin) rests on lite/off: on nq/live it repainted every frame (~300 ms/s G…"
    },
    {
-    "t": 1796667934,
-    "s": "Land wires: home-fx x5, fx10 data-v p1, dash3d d2 on hub, jarvis.css j26 in SHELL, bump_versions, oly_perf/ol…"
+    "t": 1796677268,
+    "s": "Merge pc (the 16:00 lag hotfix) into day-art"
    }
   ],
   "branches": []
