@@ -2,7 +2,7 @@
  "v": 1,
  "name": "Ergasterion lessons",
  "asof": "2026-12-07",
- "say": "This week we wrote down 8 lessons. The strongest (1 file agree): Tested and rejected: 2026-12-07 Quant hunt, 66 textbook ideas in 8 lanes, all REJECTED (research/handoff/2026-12-07/quant/FINAL_REPORT.md; literature defaults, 4 periods + placebo + DSR): trend (Turt… What changed our mind: The coverage map's -$7.0k at 05:00-06:00 / -$6.8k at 06:30 is mostly ATLAS EMA in 2021-24 (the pick found it: -$11.2k), and it does not hold in Jul-Oct 2026.",
+ "say": "This week we wrote down 9 lessons. The strongest (1 file agree): Tested and rejected: 2026-12-07 Quant hunt, 66 textbook ideas in 8 lanes, all REJECTED (research/handoff/2026-12-07/quant/FINAL_REPORT.md; literature defaults, 4 periods + placebo + DSR): trend (Turt… What changed our mind: The coverage map's -$7.0k at 05:00-06:00 / -$6.8k at 06:30 is mostly ATLAS EMA in 2021-24 (the pick found it: -$11.2k), and it does not hold in Jul-Oct 2026.",
  "week": [
   {
    "text": "Tested and rejected: 2026-12-07 Quant hunt, 66 textbook ideas in 8 lanes, all REJECTED (research/handoff/2026-12-07/quant/FINAL_REPORT.md; literature defaults, 4 periods + placebo + DSR): trend (Turtle/Donchian…",
@@ -15,6 +15,15 @@
   },
   {
    "text": "Tested and rejected: 2026-12-07 Order flow as a LIT/ATLAS filter (research/handoff/2026-12-07/of2/REPORT.md, 44 sessions): REJECTED again; LIT wins when flow is AGAINST it (+2.19R vs -0.29R), filters cost $3.7-…",
+   "cat": "NQ strategy",
+   "d": "2026-12-07",
+   "strength": 1,
+   "sources": [
+    "docs/TESTED_AND_REJECTED.md"
+   ]
+  },
+  {
+   "text": "Tested and rejected: 2026-12-07 ORB grid + ATLAS member angles (research/handoff/2026-12-07/orbres/, pre-registered DESIGN.md 1fce2ebe0, 62 variants, Jan-Jun pick): ORB 47 (OR 5/15/30 x stop-order / 5m close /…",
    "cat": "NQ strategy",
    "d": "2026-12-07",
    "strength": 1,
@@ -60,15 +69,6 @@
   },
   {
    "text": "Tested and rejected: 2026-12-02 intermarket / regime brain (research/intermarket-2026-12-02/RESULT.md, hub tools/hubs/build_intermarket.py): walk-forward next-session regime (trend/rotation/shock) 52% vs always…",
-   "cat": "NQ strategy",
-   "d": "2026-12-02",
-   "strength": 1,
-   "sources": [
-    "docs/TESTED_AND_REJECTED.md"
-   ]
-  },
-  {
-   "text": "Tested and rejected: 2026-12-02 Context edge (research/edge-context-2026-12-02/, pre-registered DESIGN.md b90f6db2, 12 rules, Holm 1.0 all; $/mo Jan-Jun / Jul-Nov / 2021-25; LIT live $5,456 / $1,698 / -$85, 50K…",
    "cat": "NQ strategy",
    "d": "2026-12-02",
    "strength": 1,
@@ -140,16 +140,6 @@
    ]
   },
   {
-   "text": "In 2021-25 they halve the failed Builder evals (55% - 28% within 60 sessions) and cut fees ($212 - $166 per 6 months), but the payouts fall by the same amount: the Builder still makes -$7 instead of -$9 a m…",
-   "cat": "NQ strategy",
-   "d": "2026-11-17",
-   "strength": 2,
-   "sources": [
-    "research/writeups/drift-switch-2026-11-17.md",
-    "research/writeups/eval-game.md"
-   ]
-  },
-  {
    "text": "Bigger room shares (45-60%) pass 1-3 sessions sooner but 60-session fails jump to 7-21%. $ caps $150-$400 are all slower.",
    "cat": "NQ strategy",
    "d": "2026-11-17",
@@ -157,6 +147,15 @@
    "sources": [
     "research/writeups/rapid25-lit-lane-2026-11-18.md",
     "research/writeups/builder25k-eval-sizing-2026-11-17.md"
+   ]
+  },
+  {
+   "text": "Tested and rejected: 2026-12-07 Quant hunt, 66 textbook ideas in 8 lanes, all REJECTED (research/handoff/2026-12-07/quant/FINAL_REPORT.md; literature defaults, 4 periods + placebo + DSR): trend (Turtle/Donchian…",
+   "cat": "process",
+   "d": "2026-12-07",
+   "strength": 1,
+   "sources": [
+    "docs/TESTED_AND_REJECTED.md"
    ]
   }
  ],
