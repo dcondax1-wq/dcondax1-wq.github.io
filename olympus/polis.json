@@ -1,8 +1,8 @@
 {
  "v": 1,
  "kind": "olympus-polis",
- "date": "2026-12-07",
- "built": "2026-12-07T22:16:41Z",
+ "date": "2026-12-08",
+ "built": "2026-12-08T00:02:07Z",
  "demo": false,
  "paper": true,
  "label": "Written from the published files. Nothing is invented. Paper only.",
@@ -10,8 +10,8 @@
   {
    "kind": "festival",
    "day": "2026-12-09",
-   "cry": "The Panathenaia comes in 2 days! The FOMC rate decision at 14:00 ET.",
-   "plain": "FOMC decision 2:00 PM with projections, press conference 2:30 PM in 2 days at 14:00 ET.",
+   "cry": "The Panathenaia comes tomorrow! The FOMC rate decision at 14:00 ET.",
+   "plain": "FOMC decision 2:00 PM with projections, press conference 2:30 PM tomorrow at 14:00 ET.",
    "usd": null,
    "r": null,
    "src": "pythia/events.json",
@@ -21,7 +21,7 @@
    },
    "facts": [
     {
-     "t": "in 2 days at 14:00 ET",
+     "t": "tomorrow at 14:00 ET",
      "src": "pythia/events.json",
      "at": "events/2026-12-09"
     },
@@ -38,7 +38,7 @@
   },
   {
    "kind": "money",
-   "day": "2026-12-07",
+   "day": "2026-12-08",
    "cry": "The 5 money machines reckon about $1,493.81 a month. An estimate, not a promise.",
    "plain": "Money machines (paper): an estimate of about $1,493.81 a month. Not a promise.",
    "usd": 1493.81,
@@ -152,8 +152,8 @@
     "date": "2026-12-09",
     "date_words": "Wed 9 Dec",
     "time": "14:00",
-    "days_left": 2,
-    "when": "in 2 days",
+    "days_left": 1,
+    "when": "tomorrow",
     "verify": true,
     "week_of": null
    },
@@ -169,8 +169,8 @@
     "date": "2026-12-09",
     "date_words": "Wed 9 Dec",
     "time": "16:00",
-    "days_left": 2,
-    "when": "in 2 days",
+    "days_left": 1,
+    "when": "tomorrow",
     "verify": false,
     "week_of": "2026-12-07"
    },
@@ -186,8 +186,8 @@
     "date": "2027-01-27",
     "date_words": "Wed 27 Jan",
     "time": "14:00",
-    "days_left": 51,
-    "when": "in 51 days",
+    "days_left": 50,
+    "when": "in 50 days",
     "verify": true,
     "week_of": null
    },
@@ -203,8 +203,8 @@
     "date": "2027-02-05",
     "date_words": "Fri 5 Feb",
     "time": "08:30",
-    "days_left": 60,
-    "when": "in 60 days",
+    "days_left": 59,
+    "when": "in 59 days",
     "verify": true,
     "week_of": null
    },
@@ -220,8 +220,8 @@
     "date": "2027-03-05",
     "date_words": "Fri 5 Mar",
     "time": "08:30",
-    "days_left": 88,
-    "when": "in 88 days",
+    "days_left": 87,
+    "when": "in 87 days",
     "verify": true,
     "week_of": null
    },
@@ -237,8 +237,8 @@
     "date": "2027-03-10",
     "date_words": "Wed 10 Mar",
     "time": "16:00",
-    "days_left": 93,
-    "when": "in 93 days",
+    "days_left": 92,
+    "when": "in 92 days",
     "verify": false,
     "week_of": "2027-03-08"
    },
@@ -254,8 +254,8 @@
     "date": "2027-03-17",
     "date_words": "Wed 17 Mar",
     "time": "14:00",
-    "days_left": 100,
-    "when": "in 100 days",
+    "days_left": 99,
+    "when": "in 99 days",
     "verify": true,
     "week_of": null
    }
@@ -356,11 +356,11 @@
   "rule": "The best winning trades (biggest $ first; the first is the record) and every eval pass and payout stand in the hall."
  },
  "stoic": {
-  "mood": "quiet",
-  "why": "A quiet day with no fresh trade: a line on today's task.",
-  "text": "Don't demand that things happen as you wish, but wish that they happen as they do happen, and you will go on well.",
+  "mood": "storm",
+  "why": "A big release is today or tomorrow: a line on staying calm.",
+  "text": "Men are disturbed not by things, but by the principles and notions which they form concerning things.",
   "author": "Epictetus",
-  "work": "Enchiridion 8",
+  "work": "Enchiridion 5",
   "translator": "T. W. Higginson",
   "public_domain": true
  },

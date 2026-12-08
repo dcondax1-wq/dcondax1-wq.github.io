@@ -4302,7 +4302,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1796681760,
+   "t": 1796688120,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -4324,8 +4324,32 @@
   "available": true,
   "commits": [
    {
+    "t": 1796686272,
+    "s": "LEDGER: 18:30 finder round skipped (landing in flight)"
+   },
+   {
+    "t": 1796682627,
+    "s": "ART phase 2 live: Olympus HQ City (world/hq.html) + 6 rooms + Money Truth hall; art_pages in the olympus area…"
+   },
+   {
+    "t": 1796682151,
+    "s": "Merge branch 'day-art' into land-y"
+   },
+   {
+    "t": 1796682111,
+    "s": "day-art phase 2: Home's painted hero opens Olympus HQ City; Money Truth wears the money hall"
+   },
+   {
     "t": 1796681775,
     "s": "Olympus HQ in the catalog (search, A-Z, its hub) + its pages keep their own Home button (data-ag-nonav); gate…"
+   },
+   {
+    "t": 1796681443,
+    "s": "Merge pc (the 17:05 landing with day-art phase 1, day-olyworld, day-ascB) into day-art"
+   },
+   {
+    "t": 1796681427,
+    "s": "day-art phase 2 (work in progress): Olympus HQ City painted, 6 rooms, the Money Truth skin"
    },
    {
     "t": 1796681349,
@@ -4398,30 +4422,6 @@
    {
     "t": 1796677743,
     "s": "Perf budget baseline (5 of 10 pages measured on a loaded machine, rest 'not measured'); registered in run_area"
-   },
-   {
-    "t": 1796677592,
-    "s": "Merge branch 'day-olyworld' into land-y"
-   },
-   {
-    "t": 1796677592,
-    "s": "Merge branch 'day-ascD' into land-y"
-   },
-   {
-    "t": 1796677591,
-    "s": "Merge branch 'day-ascC' into land-y"
-   },
-   {
-    "t": 1796677590,
-    "s": "Merge branch 'day-olyfx' into land-y"
-   },
-   {
-    "t": 1796677589,
-    "s": "Merge branch 'day-olyperf' into land-y"
-   },
-   {
-    "t": 1796677552,
-    "s": "perf.js p3: btn3d's idle coin (.b3d-spin) rests on lite/off: on nq/live it repainted every frame (~300 ms/s G…"
    }
   ],
   "branches": []

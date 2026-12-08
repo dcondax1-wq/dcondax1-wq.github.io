@@ -1,13 +1,13 @@
 {
  "v": 1,
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "number": 2,
- "built": "2026-12-07T22:16:41Z",
+ "built": "2026-12-08T00:02:07Z",
  "demo": false,
  "masthead": {
   "title": "The Olympus Herald",
   "motto": "Only what the files say",
-  "date_words": "Monday, 7 December 2026"
+  "date_words": "Tuesday, 8 December 2026"
  },
  "label": "Some stories rest on sample data and say so.",
  "lead": {
@@ -149,9 +149,9 @@
    "standfirst": "Who is building what today, straight from the lead's roster.",
    "body": [
     "The roster the lead keeps lists 10 build agents at work on OLYMPUS, each on a branch of its own.",
-    "On the bench today: Fixer: Fixing the broken tests and phone-layout bugs in old apps.",
-    "Next to it: Jarvis brain: Search everything, follow-up questions, briefings, tours.",
-    "And a third: NQ bot: The NQ page and the kit that updates the PC's bot folder.",
+    "On the bench today: Pinakes: A browser for every table of data OLYMPUS has.",
+    "Next to it: Fixer: Fixing the broken tests and phone-layout bugs in old apps.",
+    "And a third: Jarvis brain: Search everything, follow-up questions, briefings, tours.",
     "Between them they cover 9 areas: arena, cities, data, design, factory, jarvis, quality, research, trading.",
     "The roster was last updated at 2026-11-11T01:10:00Z."
    ],
@@ -161,6 +161,16 @@
      "src": "handoff/agents_now.json",
      "calc": "count of agents",
      "raw": 10
+    },
+    {
+     "t": "Pinakes",
+     "src": "handoff/agents_now.json",
+     "quote": true
+    },
+    {
+     "t": "A browser for every table of data OLYMPUS has",
+     "src": "handoff/agents_now.json",
+     "quote": true
     },
     {
      "t": "Fixer",
@@ -179,16 +189,6 @@
     },
     {
      "t": "Search everything, follow-up questions, briefings, tours",
-     "src": "handoff/agents_now.json",
-     "quote": true
-    },
-    {
-     "t": "NQ bot",
-     "src": "handoff/agents_now.json",
-     "quote": true
-    },
-    {
-     "t": "The NQ page and the kit that updates the PC's bot folder",
      "src": "handoff/agents_now.json",
      "quote": true
     },
@@ -954,40 +954,40 @@
  },
  "quiz": [
   {
-   "id": "s3",
-   "topic": "stop",
-   "q": "Price is close to your stop and you feel sure it will turn. Move the stop further away?",
-   "o": [
-    "No. A stop never moves away from price",
-    "Yes, give the trade room",
-    "Yes, but only by a few points"
-   ],
-   "a": 0,
-   "why": "The stop only ever moves toward safety: to break-even at 1R. Widening it turns a small loss into a big one."
-  },
-  {
-   "id": "t1",
+   "id": "t2",
    "topic": "target",
-   "q": "How many targets does the plan have?",
+   "q": "Price reaches the target. You",
    "o": [
-    "One: the VIX-band objective, banked at 8R",
-    "Two or three, scaling out",
-    "None, I trail by feel"
+    "Bank it",
+    "Wait for a bit more",
+    "Move the target up"
    ],
    "a": 0,
-   "why": "One clear target, banked. No greed, no scaling by feel."
+   "why": "The target is the plan. Bank it and the trade is done."
   },
   {
-   "id": "g3",
+   "id": "g4",
    "topic": "greed",
-   "q": "A trade is at 4R and still running. Greed says remove the target. You",
+   "q": "You missed a big move and feel FOMO. You",
    "o": [
-    "Leave the plan alone",
-    "Remove the target",
-    "Add more size"
+    "Let it go: no chase outside the plan",
+    "Chase it",
+    "Chase it with bigger size"
    ],
    "a": 0,
-   "why": "The target is set before the entry. Changing it mid-trade is the greedy mistake."
+   "why": "No setup, no trade. The next valid setup comes; chasing costs money."
+  },
+  {
+   "id": "s2",
+   "topic": "stop",
+   "q": "You are long. The sweep made its low at 21,480.00. The stop goes at",
+   "o": [
+    "21,479.75, one tick below it",
+    "21,500.00, closer to the entry",
+    "The entry price"
+   ],
+   "a": 0,
+   "why": "One tick (0.25) beyond the sweep extreme. If price takes that low, the idea was wrong."
   }
  ],
  "interviews": [
@@ -1033,22 +1033,22 @@
    ]
   },
   {
-   "id": "builder:a8fa04fb",
-   "name": "Theme finisher",
-   "title": "Build agent, design",
+   "id": "builder:aa29a7de",
+   "name": "Kalshi team C",
+   "title": "Build agent, research",
    "src": "handoff/agents_now.json",
    "qa": [
     {
      "q": "What are you building?",
-     "a": "One calm AGORA look in every app; a unique accent per app."
+     "a": "Hunting for a real Kalshi edge in weather and index markets."
     },
     {
      "q": "Where does your work live?",
-     "a": "On my own branch, worktree-agent-a8fa04fb59e01df25. The lead merges it when it is ready."
+     "a": "On my own branch, worktree-agent-aa29a7ded798881ae. The lead merges it when it is ready."
     },
     {
      "q": "Which part of OLYMPUS is yours?",
-     "a": "The design area."
+     "a": "The research area."
     }
    ]
   }
