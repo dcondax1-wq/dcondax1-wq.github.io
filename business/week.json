@@ -1,16 +1,16 @@
 {
  "v": 1,
  "title": "ZEUS this week",
- "built": "2026-12-07 21:23 ET",
+ "built": "2026-12-08 02:57 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-12-07",
   "to": "2026-12-11",
   "label": "Dec 7 - Dec 11",
   "complete": false,
-  "sessions_done": 1
+  "sessions_done": 2
  },
- "pc": "PC last reported Dec 7 21:15 ET",
+ "pc": "PC last reported Dec 8 2:45 ET",
  "accounts": [
   {
    "key": "zlarior",
@@ -18,7 +18,7 @@
    "plan": "MFFU Builder 50K",
    "stage": "eval",
    "end": 51926.58,
-   "src": "PC live, Dec 7 21:14 ET",
+   "src": "PC live, Dec 8 2:45 ET",
    "room": 1847.48,
    "to_pass": 1073.42,
    "trades": 0,
@@ -44,7 +44,7 @@
    "plan": "MFFU Builder 25K (funded)",
    "stage": "funded",
    "end": 25867.08,
-   "src": "PC live, Dec 7 21:14 ET",
+   "src": "PC live, Dec 8 2:45 ET",
    "room": 984.12,
    "to_pass": null,
    "trades": 0,
@@ -69,7 +69,7 @@
    "plan": "MFFU Rapid EOD 25K",
    "stage": "eval",
    "end": 25385.84,
-   "src": "PC live, Dec 7 21:14 ET",
+   "src": "PC live, Dec 8 2:45 ET",
    "room": null,
    "to_pass": 1114.16,
    "trades": 0,
@@ -94,7 +94,7 @@
    "plan": "MFFU Builder 25K",
    "stage": "eval",
    "end": 25697.46,
-   "src": "PC live, Dec 7 21:14 ET",
+   "src": "PC live, Dec 8 2:45 ET",
    "room": null,
    "to_pass": 802.54,
    "trades": 0,
@@ -119,7 +119,7 @@
    "plan": "",
    "stage": "eval",
    "end": 25018.62,
-   "src": "PC live, Dec 7 21:14 ET",
+   "src": "PC live, Dec 8 2:45 ET",
    "room": null,
    "to_pass": 1481.38,
    "trades": 0,
@@ -144,7 +144,7 @@
    "plan": "",
    "stage": "eval",
    "end": 50000.0,
-   "src": "PC live, Dec 7 21:14 ET",
+   "src": "PC live, Dec 8 2:45 ET",
    "room": null,
    "to_pass": 3000.0,
    "trades": 0,
@@ -181,10 +181,10 @@
     4.98
    ],
    "exp_src": "backtest_live.json (2026 Jul-Oct / Jan-Jun)",
-   "exp_usd_week": 76.0,
+   "exp_usd_week": 153.0,
    "plan_usd_month": 1656.0,
    "verdict": "on track",
-   "why": "$0 vs about $76 expected"
+   "why": "$0 vs about $153 expected"
   },
   {
    "name": "ATLAS",
@@ -202,10 +202,10 @@
     2.75
    ],
    "exp_src": "edge_health.json (40-session medians, 2026)",
-   "exp_usd_week": 23.0,
+   "exp_usd_week": 46.0,
    "plan_usd_month": 500.0,
    "verdict": "on track",
-   "why": "$0 vs about $23 expected"
+   "why": "$0 vs about $46 expected"
   }
  ],
  "light": {
@@ -213,16 +213,16 @@
   "line": "Edge health: AMBER · last 40 sessions PF 2.69 vs 2026 H1 3.91 · data to Dec 7"
  },
  "changes": {
-  "n": 102,
+  "n": 158,
   "items": [
-   "edge light: rebuilt on the PC's bars to 2026-12-08",
-   "Health watch: only real money risk is a warn (owner 12-07: \"fix it without me\")",
-   "LEDGER: 18:30 finder round skipped (landing in flight)",
-   "ART phase 2 live: Olympus HQ City (world/hq.html) + 6 rooms + Money Truth hall; art_pages in the...",
-   "day-art phase 2: Home's painted hero opens Olympus HQ City; Money Truth wears the money hall",
-   "Olympus HQ in the catalog (search, A-Z, its hub) + its pages keep their own Home button...",
-   "day-art phase 2 (work in progress): Olympus HQ City painted, 6 rooms, the Money Truth skin",
-   "history_scan: import engine so its git calls never flash a console on the PC"
+   "athena: library.json a10 / athena.js a13",
+   "STATE + LEDGER: 02:30 QA vs base; 5 phone bugs fixed",
+   "fates: on a 390 x 844 phone Spin again / Next 10 / Lab sat below the screen and could not be...",
+   "phone 390: Hephaestus title + Go to were pushed off-screen by the nav row (row now on its own...",
+   "hub: stop asking for status cards that do not exist (pillars, brain, warroom, kalshi were 404s on...",
+   "module_map: tag the 3 order-flow modules (of_candidates, of_cands: pc-report; of_strat: research)...",
+   "truth_check: the unbought Rapid 50K #3 missing from the PC report is info, not warn",
+   "athena: library rebuilt (python tools/athena_build.py): the dead-ends list count 149 - 159 after..."
   ]
  },
  "next": {
@@ -331,6 +331,6 @@
  "sources": {
   "trades": "PC status post",
   "plan_updated": "2026-11-20",
-  "board_pc": "Dec 7 21:15 ET"
+  "board_pc": "Dec 8 2:45 ET"
  }
 }

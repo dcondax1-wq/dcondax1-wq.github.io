@@ -475,7 +475,25 @@
     ['spot-sos', 'hub/manual.html#sos', 'Emergency steps', 'PC off, stuck trade, disconnected: 3 steps each', 'else', 'emergency sos stuck broken'],
     ['spot-setup', 'hub/setup.html', 'Set up your iPhone', 'Home Screen icons, the widget, notifications', 'else', 'setup iphone widget'],
     ['spot-new', 'hub/whatsnew.html', 'What’s new', 'What changed, newest first', 'else', 'new changes updates'],
-    ['spot-steps', 'hub/steps.html', 'Your steps', 'What you still have to do, in order', 'else', 'steps todo']
+    ['spot-steps', 'hub/steps.html', 'Your steps', 'What you still have to do, in order', 'else', 'steps todo'],
+    // Project Omega (2026-12-08): the Immersive screens (omega/ kit; Terminal mode = the same numbers as plain rows)
+    ['spot-gateway', 'omega/gateway.html', 'Gateway (More)', 'Search every Omega world and every app; favorites and recent', 'else', 'gateway more search worlds portal omega favorites'],
+    ['spot-devcenter', 'omega/omega.html', 'Development Center', 'The 500-item Omega plan: every item, its status and evidence', 'data', 'development center plan backlog omega roadmap items'],
+    ['spot-titan', 'omega/titan.html', 'Titan cockpit', 'The NQ cockpit: the live chart, the bots and each account’s room', 'nq', 'titan cockpit omega chart live bots room immersive'],
+    ['spot-capital', 'omega/capital.html', 'Capital District', 'Every account as a tower: balance, room left, today', 'nq', 'capital district towers accounts balance room omega'],
+    ['spot-wall', 'omega/wall.html', 'Wall of Screens', 'Every live number on one wall, each with its age', 'nq', 'wall screens monitors everything live omega'],
+    ['spot-hades', 'omega/hades.html', 'Hades stress lab', 'How tough are the bots: worse fills, late entries, missed trades', 'nq', 'hades stress test robust overfitting pbo nemesis omega'],
+    ['spot-aegis', 'omega/aegis.html', 'Aegis risk', 'Room to each max-loss floor, exposure, open trades', 'nq', 'aegis risk room drawdown exposure omega'],
+    ['spot-autopsy', 'omega/autopsy.html', 'Trade autopsy', 'Every finished real trade, opened up', 'nq', 'autopsy trades trade review entries exits omega'],
+    ['spot-mirror', 'omega/mirror.html', 'Mirror: live vs twin', 'Real trades next to the backtest twin on the same days', 'nq', 'mirror twin live backtest missed slippage omega'],
+    ['spot-midas', 'omega/midas.html', 'Midas vault', 'Real money in separate boxes: paid, spent, net, open sim profit', 'money', 'midas vault money paid spent net cash omega'],
+    ['spot-zenith', 'omega/briefing.html', 'Zenith briefing', 'The morning briefing in one screen', 'markets', 'zenith briefing morning brief today omega'],
+    ['spot-equinox', 'omega/equinox.html', 'Equinox sessions', 'Asia, London, New York and the news calendar in NY time', 'markets', 'equinox sessions calendar asia london new york news omega'],
+    ['spot-athena', 'omega/athena.html', 'Athena archive', 'Every research finding, decision and rejected idea', 'data', 'athena archive research findings knowledge omega'],
+    ['spot-prometheus', 'omega/prometheus.html', 'Prometheus brain', 'The central brain in 3D: each part lit only by a fresh file', 'markets', 'prometheus brain 3d intelligence regions omega'],
+    ['spot-poseidon', 'omega/poseidon.html', 'Poseidon ocean', 'Order flow as an ocean: volume pools, delta, the daily tide', 'nq', 'poseidon order flow footprint delta volume profile omega'],
+    ['spot-genesis', 'omega/genesis.html', 'Genesis lab', 'Every experiment as a map: what was tried and what it found', 'data', 'genesis discovery lab experiments ideas inventions omega'],
+    ['spot-reactor', 'omega/reactor.html', 'Reactor', 'The research engine: what ran overnight and what each job made', 'data', 'reactor research engine jobs overnight learning cronos omega']
   ].map(function (r, i) { return Object.freeze({ kind: 'spot', id: r[0], path: r[1], label: r[2], name: r[2], line: r[3], arena: r[4], words: r[5], rank: 1000 + i }); });
   var SP = {}; SPOTS.forEach(function (x) { SP[x.id] = x; });
   /* the owner's TEN most-used places (lead 2026-12-07): bots / accounts now, the NQ chart, trades, payouts / MFFU accounts, Market Brain,
