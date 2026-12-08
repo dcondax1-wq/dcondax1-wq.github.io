@@ -1,75 +1,68 @@
 {
  "v": 1,
- "t": 1796701296,
+ "t": 1796708495,
  "items": [
   {
-   "t": 1796701296,
-   "lvl": "ok",
+   "t": 1796708495,
+   "lvl": "warn",
    "k": "watch",
-   "txt": "Claude checked at 10:41 PM ET: all fine",
+   "txt": "Claude checked at 12:41 AM ET: 2 things to look at",
    "src": "claude"
   },
   {
-   "t": 1796701296,
+   "t": 1796708495,
+   "lvl": "warn",
+   "k": "feed:PC status post|Rapid EOD K is not in the PC's report",
+   "txt": "Rapid EOD 50K #3: not in the PC's report yet",
+   "src": "claude"
+  },
+  {
+   "t": 1796708495,
+   "lvl": "warn",
+   "k": "feed:stale",
+   "txt": "Site file not refreshed: trades (oldest 3.2 days)",
+   "src": "claude"
+  },
+  {
+   "t": 1796708495,
    "lvl": "info",
    "k": "acct:z50k",
    "txt": "Zlarior 50K: $1,073 to pass, room $1,847",
    "src": "claude"
   },
   {
-   "t": 1796701296,
+   "t": 1796708495,
    "lvl": "info",
    "k": "acct:atlas",
-   "txt": "ATLAS 25K: $483 to payout, room $984",
+   "txt": "ATLAS 25K: funded, room $984",
    "src": "claude"
   },
   {
-   "t": 1796701296,
+   "t": 1796708495,
    "lvl": "info",
    "k": "acct:rapid1",
    "txt": "Rapid EOD 25K: $1,114 to pass",
    "src": "claude"
   },
   {
-   "t": 1796701296,
+   "t": 1796708495,
    "lvl": "info",
    "k": "acct:fresh25",
    "txt": "Zlarior 25K #2: $803 to pass",
    "src": "claude"
   },
   {
-   "t": 1796701296,
+   "t": 1796708495,
    "lvl": "info",
    "k": "acct:rapid2",
    "txt": "Rapid EOD 25K (#2): $1,481 to pass",
    "src": "claude"
   },
   {
-   "t": 1796701296,
-   "lvl": "info",
-   "k": "acct:rapid3",
-   "txt": "Rapid EOD 50K (#3): $3,000 to pass",
-   "src": "claude"
-  },
-  {
-   "t": 1796701296,
-   "lvl": "info",
-   "k": "k7",
-   "txt": "7-day clock: ATLAS 25K funded last day Dec 11 (in 3 days) (+4 more), keep-alive ON: it trades 1 micro Dec 10 3:30-4 P...",
-   "src": "claude"
-  },
-  {
-   "t": 1796701296,
-   "lvl": "info",
-   "k": "slot:notbought",
-   "txt": "Rapid EOD 50K: not bought (you said so 12-07). Its PC slot is still set up, so its keep-alive may ask for a hand trad...",
-   "src": "claude"
-  },
-  {
-   "t": 1796701296,
+   "t": 1796708495,
    "lvl": "ok",
    "k": "pc",
-   "txt": "PC report 11 min old: fine",
+   "txt": "PC report 12 min old: fine",
    "src": "claude"
   },
   {
@@ -82,22 +75,8 @@
   {
    "t": 1796697057,
    "lvl": "ok",
-   "k": "fixed:feed:PC status post|Rapid EOD K is not in the PC's report",
-   "txt": "Fixed: Rapid EOD 25K #2: not in the PC's report yet",
-   "src": "claude"
-  },
-  {
-   "t": 1796697057,
-   "lvl": "ok",
    "k": "fixed:feed:home.json live.eval|the K eval block (read by older ap",
    "txt": "Fixed: Site file home.json shows Zlarior 50K at $49,900, the PC says $51,927 (pages using the PC report are right)",
-   "src": "claude"
-  },
-  {
-   "t": 1796697057,
-   "lvl": "ok",
-   "k": "fixed:feed:stale",
-   "txt": "Fixed: 3 site files not refreshed: edge, trades, fleet plan (oldest 17.0 days)",
    "src": "claude"
   },
   {
