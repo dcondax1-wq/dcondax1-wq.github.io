@@ -4298,7 +4298,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1796741940,
+   "t": 1796742240,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -4319,6 +4319,10 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1796742220,
+    "s": "Renaissance: NQ price shows the newer of the PC report and the last live bar (sw le-public-v272)"
+   },
    {
     "t": 1796741962,
     "s": "Site build: copy renaissance/ (the new Olympus pages were missing from the published site)"
@@ -4414,10 +4418,6 @@
    {
     "t": 1796704217,
     "s": "omega wiring: sw v270 (omega/ + research/ own folders), build publishes omega/ + research/ (hub.json was 404)…"
-   },
-   {
-    "t": 1796703605,
-    "s": "omega brain: LEAD_WIRES_brain.md says where the (gitignored) shots are"
    }
   ],
   "branches": []
