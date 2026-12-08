@@ -4298,7 +4298,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1796744460,
+   "t": 1796762100,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -4319,6 +4319,18 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1796762011,
+    "s": "New Olympus: bot-down advice says BOTS_BACK.bat (Telegram /restart cannot reach a stopped server)"
+   },
+   {
+    "t": 1796751138,
+    "s": "LEDGER: 12-08 finder round (bot down in market hours, ATLAS keep-alive risk)"
+   },
+   {
+    "t": 1796744705,
+    "s": "STATE: new Olympus is the only front door (le-public-v273)"
+   },
    {
     "t": 1796744383,
     "s": "The new Olympus is everything: every old front door opens /renaissance/"
@@ -4406,18 +4418,6 @@
    {
     "t": 1796704492,
     "s": "omega landing: Gateway + Development Center in the catalog, run_area += omega_home, shipped.json (9 landings,…"
-   },
-   {
-    "t": 1796704414,
-    "s": "Merge branch 'night-omega-home' into omega"
-   },
-   {
-    "t": 1796704380,
-    "s": "omega home: LEAD_WIRES_home.md: test results, merge check against omega, wiring left (run_area += omega_home)"
-   },
-   {
-    "t": 1796704373,
-    "s": "omega: catalog spots for Prometheus/Poseidon/Genesis/Reactor, run_area += omega_brain; Reactor says 'next nig…"
    }
   ],
   "branches": []
