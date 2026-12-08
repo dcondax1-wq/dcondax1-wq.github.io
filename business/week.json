@@ -1,7 +1,7 @@
 {
  "v": 1,
  "title": "ZEUS this week",
- "built": "2026-12-08 10:04 ET",
+ "built": "2026-12-08 10:40 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-12-07",
@@ -10,7 +10,7 @@
   "complete": false,
   "sessions_done": 2
  },
- "pc": "PC last reported Dec 8 10:00 ET",
+ "pc": "PC last reported Dec 8 10:30 ET",
  "accounts": [
   {
    "key": "zlarior",
@@ -213,16 +213,16 @@
   "line": "Edge health: AMBER · last 40 sessions PF 2.69 vs 2026 H1 3.91 · data to Dec 7"
  },
  "changes": {
-  "n": 164,
+  "n": 166,
   "items": [
+   "The new Olympus is everything: every old front door opens /renaissance/",
    "Renaissance: NQ price shows the newer of the PC report and the last live bar",
    "Site build: copy renaissance/ (the new Olympus pages were missing from the published site)",
    "Renaissance live: the new Olympus on live PC data + Home entry",
    "Renaissance preview: Olympus opener, HQ, NQ (Galaxy), Planner (Zen), Mercury (Modern Light), JARVIS",
    "athena: library.json a10 / athena.js a13",
    "STATE + LEDGER: 02:30 QA vs base; 5 phone bugs fixed",
-   "fates: on a 390 x 844 phone Spin again / Next 10 / Lab sat below the screen and could not be...",
-   "phone 390: Hephaestus title + Go to were pushed off-screen by the nav row (row now on its own..."
+   "fates: on a 390 x 844 phone Spin again / Next 10 / Lab sat below the screen and could not be..."
   ]
  },
  "next": {
@@ -331,6 +331,6 @@
  "sources": {
   "trades": "PC status post",
   "plan_updated": "2026-11-20",
-  "board_pc": "Dec 8 10:00 ET"
+  "board_pc": "Dec 8 10:30 ET"
  }
 }

@@ -4298,7 +4298,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1796742240,
+   "t": 1796744460,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -4319,6 +4319,14 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1796744383,
+    "s": "The new Olympus is everything: every old front door opens /renaissance/"
+   },
+   {
+    "t": 1796742309,
+    "s": "STATE: Renaissance live (le-public-v272)"
+   },
    {
     "t": 1796742220,
     "s": "Renaissance: NQ price shows the newer of the PC report and the last live bar (sw le-public-v272)"
@@ -4410,14 +4418,6 @@
    {
     "t": 1796704373,
     "s": "omega: catalog spots for Prometheus/Poseidon/Genesis/Reactor, run_area += omega_brain; Reactor says 'next nig…"
-   },
-   {
-    "t": 1796704280,
-    "s": "Merge branch 'night-omega-brain' into omega"
-   },
-   {
-    "t": 1796704217,
-    "s": "omega wiring: sw v270 (omega/ + research/ own folders), build publishes omega/ + research/ (hub.json was 404)…"
    }
   ],
   "branches": []
