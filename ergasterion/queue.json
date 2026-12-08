@@ -4298,7 +4298,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1796716620,
+   "t": 1796741820,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -4319,6 +4319,26 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1796741538,
+    "s": "Renaissance live: the new Olympus on live PC data + Home entry"
+   },
+   {
+    "t": 1796739221,
+    "s": "Merge branch 'pc' of https://github.com/dcondax1-wq/Olympus into renaissance"
+   },
+   {
+    "t": 1796736234,
+    "s": "STATE: Renaissance preview ready for the owner (not live)"
+   },
+   {
+    "t": 1796736205,
+    "s": "Renaissance preview: Olympus opener, HQ, NQ (Galaxy), Planner (Zen), Mercury (Modern Light), JARVIS"
+   },
+   {
+    "t": 1796716792,
+    "s": "STATE: Omega LIVE 02:58 ET (le-public-v270, pc 17338d4e2)"
+   },
    {
     "t": 1796716611,
     "s": "athena: library.json a10 / athena.js a13 (the library was rebuilt tonight; phones kept the old copy)"
@@ -4398,26 +4418,6 @@
    {
     "t": 1796703597,
     "s": "omega brain: Reactor state colour key (output on time / late / old / no file)"
-   },
-   {
-    "t": 1796703579,
-    "s": "Merge branch 'night-omega-trade2' into omega"
-   },
-   {
-    "t": 1796703488,
-    "s": "omega trade2: LEAD_WIRES_trade2.md; Hades size note shorter (sizes from ROUND2.md, named), fills line robust…"
-   },
-   {
-    "t": 1796703464,
-    "s": "Merge branch 'night-omega-vault2' into omega"
-   },
-   {
-    "t": 1796703443,
-    "s": "OMEGA round 2: AEGIS risk, AUTOPSY trade forensics, MIRROR live vs twin"
-   },
-   {
-    "t": 1796703379,
-    "s": "omega trade2: Titan's optional 3D market ribbon (ribbon3d.js: real OHLC candles + a band through the closes,…"
    }
   ],
   "branches": []
