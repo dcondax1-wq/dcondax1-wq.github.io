@@ -1,0 +1,143 @@
+<!doctype html>
+<html data-ag-nonav lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#090A0C">
+<title>Olympus HQ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="obsidian.css">
+</head>
+<body class="t-obsidian">
+<main class="page wide">
+  <header class="hq-top span">
+    <a class="brand" href="index.html" aria-label="Olympus opener">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3 21 20H3z" stroke="#C7CDD6" stroke-width="1.4" stroke-linejoin="round"/><path d="M12 3 9.2 12.5 12 11l2.8 1.5z" fill="#F4F5F7"/><path d="M7.6 12.8 12 20l4.4-7.2" stroke="#C7CDD6" stroke-opacity=".45" stroke-width="1"/></svg>
+      <span class="wordmark silver">OLYMPUS</span>
+    </a>
+    <div class="row" style="gap:8px">
+      <a class="iconbtn" href="../hub/map.html" aria-label="Where is everything"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></a>
+      <a class="iconbtn" href="../nq/alerts.html" aria-label="Alerts"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 16.5V11a6 6 0 0 1 12 0v5.5l1.5 1.5h-15z"/><path d="M10 20.5a2 2 0 0 0 4 0"/></svg></a>
+      <a class="avatar" href="more.html#settings" aria-label="Your settings" data-me-initial>O</a>
+    </div>
+  </header>
+
+  <section class="stack span rise" style="gap:6px">
+    <div class="row" style="gap:8px;flex-wrap:wrap">
+      <span class="pill status" data-tone="pc.state"><i class="live"></i><span data-live="pc.label">Checking the PC…</span></span>
+      <span class="t-small muted" id="today"></span>
+    </div>
+    <h1 class="t-display" data-greet>Good day</h1>
+    <p class="t-body muted" style="margin:0" data-live="headline">Loading the latest from your PC…</p>
+  </section>
+
+  <!-- left column -->
+  <div class="stack" style="gap:24px">
+    <section class="card money pad rise" aria-labelledby="mh">
+      <div class="bgart" aria-hidden="true"></div>
+      <div class="stack" style="gap:16px;position:relative">
+        <div class="between">
+          <h2 class="t-h2" id="mh">Financial overview</h2>
+          <span class="tag real">Real money</span>
+        </div>
+        <div class="kpi big"><span class="t-cap muted">Net so far (paid − spent)</span><b data-live="money.net" data-tone="money.net">—</b></div>
+        <div class="row3">
+          <div class="kpi"><span class="t-cap muted">Paid to you</span><b class="tnum" data-live="money.paid">—</b></div>
+          <div class="kpi"><span class="t-cap muted">Spent</span><b class="tnum" data-live="money.spent">—</b></div>
+          <div class="kpi"><span class="t-cap muted">Recurring</span><b class="tnum"><span data-live="money.recurring">$0</span><span class="t-small muted">/mo</span></b></div>
+        </div>
+        <hr class="hair">
+        <div class="stack" style="gap:2px"><span class="t-cap muted">Next trading payout</span><span class="t-body">ATLAS is <b class="tnum" data-live="atlas.toGo">—</b> from its first payout ($250 at $1,350)</span></div>
+        <div class="meter" aria-label="ATLAS first payout progress"><i data-meter="atlas" style="width:0%"></i></div>
+        <div class="chip-sim">
+          <div class="stack" style="gap:2px"><span class="t-small" style="font-weight:600">Eval &amp; sim profit</span><span class="t-cap muted">Prop-firm practice balances · not money until paid out</span></div>
+          <span class="tnum" style="font-weight:600;color:#C7CDD6" data-live="money.sim">—</span>
+        </div>
+        <div class="between">
+          <span class="t-small muted" data-live="money.drafts">—</span>
+          <a class="btn-ghost" href="../ledger/" data-live="money.draftsBtn">Open ledger</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="stack rise" aria-labelledby="dh">
+      <h2 class="t-h2" id="dh">Departments</h2>
+      <div class="tiles">
+        <a class="card tile" href="trading.html">
+          <div class="hd"><span class="lbl">NQ Trading</span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><path d="M7 3.5v3M7 15.5v5"/><rect x="5" y="6.5" width="4" height="9" rx="1"/><path d="M17 5v4M17 17v3"/><rect x="15" y="9" width="4" height="8" rx="1"/></svg></span></div>
+          <div class="v tnum" data-live="nq.price">—</div>
+          <div class="s"><span data-live="pc.label">—</span> · today <span class="tnum" data-live="today" data-tone="today">—</span></div>
+          <svg id="spNQ" class="sp" viewBox="0 0 160 40" preserveAspectRatio="none" aria-hidden="true"></svg>
+        </a>
+        <a class="card tile" href="agency.html">
+          <div class="hd"><span class="lbl" data-agency-name>Agency</span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="7" width="17" height="12.5" rx="2.5"/><path d="M9 7V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5V7M3.5 12.5h17"/></svg></span></div>
+          <div class="v tnum">$0<span class="t-small muted"> / mo</span></div>
+          <div class="s">Pre-launch · 5 demo sites ready</div>
+          <div class="meter" style="margin-top:auto"><i style="width:2%"></i></div>
+        </a>
+        <a class="card tile" href="planner.html">
+          <div class="hd"><span class="lbl">Planner</span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M8 3v4M16 3v4M3.5 10h17"/></svg></span></div>
+          <div class="v" id="tileWeek">This week</div>
+          <div class="s" id="tileNext">Loading…</div>
+        </a>
+        <a class="card tile" href="../ledger/">
+          <div class="hd"><span class="lbl">Money</span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M14.8 9.2c-.5-.9-1.5-1.4-2.8-1.4-1.6 0-2.8.8-2.8 2.1 0 3 5.8 1.5 5.8 4.3 0 1.3-1.2 2.1-2.9 2.1-1.4 0-2.5-.6-3-1.6M12 6v1.8M12 16.3V18"/></svg></span></div>
+          <div class="v tnum" data-live="money.net" data-tone="money.net">—</div>
+          <div class="s">Payouts, costs, taxes</div>
+        </a>
+      </div>
+    </section>
+  </div>
+
+  <!-- right column -->
+  <div class="stack" style="gap:24px">
+    <section class="stack rise" aria-labelledby="ph">
+      <div class="sechead"><h2 class="t-h2" id="ph">Needs you</h2><a href="../business/plan.html#decide">Decide&nbsp;·&nbsp;<span data-live="dec.n">—</span></a></div>
+      <div class="card list prio" id="rnPriorities"><p class="empty t-small muted">Loading…</p></div>
+    </section>
+
+    <section class="stack rise" aria-labelledby="bh">
+      <div class="sechead"><h2 class="t-h2" id="bh">Intelligence briefing</h2><span class="t-cap muted" data-live="pc.heard">—</span></div>
+      <div class="card list brief" id="rnBrief"><p class="empty t-small muted">Loading…</p></div>
+    </section>
+
+    <section class="stack rise" aria-labelledby="ah">
+      <div class="sechead"><h2 class="t-h2" id="ah">Recent trades</h2><a href="../journal/">Journal</a></div>
+      <div class="card" id="rnTrades"><p class="empty t-small muted">Loading…</p></div>
+    </section>
+
+    <p class="t-cap muted span" style="margin:0">Live from your PC's report, the money file and the bot's calendar. <a href="../gate/" class="muted">Classic Home</a></p>
+  </div>
+</main>
+
+<nav class="tabbar" aria-label="Departments">
+  <ul>
+    <li><a href="home.html" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 10.5 12 3.5l8.5 7"/><path d="M5.5 9v10.5h13V9"/><path d="M10 19.5v-5h4v5"/></svg><span>Home</span><i class="dot"></i></a></li>
+    <li><a href="trading.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3.5v3M7 15.5v5"/><rect x="5" y="6.5" width="4" height="9" rx="1"/><path d="M17 3.5v5M17 15.5v5"/><rect x="15" y="8.5" width="4" height="7" rx="1"/></svg><span>Trading</span><i class="dot"></i></a></li>
+    <li><a href="planner.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/><path d="M8.5 14.5l2 2 4-4"/></svg><span>Planner</span><i class="dot"></i></a></li>
+    <li><a href="agency.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="7" width="17" height="13" rx="3"/><path d="M9 7V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5V7"/><path d="M3.5 12.5h17"/></svg><span>Agency</span><i class="dot"></i></a></li>
+    <li><a href="more.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="3.2"/></svg><span>JARVIS</span><i class="dot"></i></a></li>
+  </ul>
+</nav>
+<script src="names.js"></script>
+<script src="chart.js"></script>
+<script type="module" src="ren-live.js"></script>
+<script>
+(function () {
+  try { document.getElementById("today").textContent = new Date().toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric" }); } catch (e) {}
+  var M = null;
+  function spark() { var b = M && M.nq.bars; if (b && b.length > 4) RenChart.spark(document.getElementById("spNQ"), b.slice(-78).map(function (x) { return x[4]; }), { stroke: "#C7CDD6", fill: "#C7CDD6", width: 1.5 }); }
+  addEventListener("ren:data", function (e) {
+    M = e.detail; spark();
+    var ev = M.events, nx = ev[0];
+    document.getElementById("tileWeek").textContent = ev.length + " event" + (ev.length === 1 ? "" : "s") + " ahead";
+    document.getElementById("tileNext").textContent = nx ? "Next: " + nx.title.replace(/\s*\(.*\)$/, "") + " · " + nx.dayWord + " " + nx.at : "Nothing high-impact this week";
+  });
+  addEventListener("resize", spark);
+})();
+</script>
+</body>
+</html>

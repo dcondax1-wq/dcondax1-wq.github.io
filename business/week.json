@@ -1,7 +1,7 @@
 {
  "v": 1,
  "title": "ZEUS this week",
- "built": "2026-12-08 09:53 ET",
+ "built": "2026-12-08 09:59 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-12-07",
@@ -213,16 +213,16 @@
   "line": "Edge health: AMBER · last 40 sessions PF 2.69 vs 2026 H1 3.91 · data to Dec 7"
  },
  "changes": {
-  "n": 162,
+  "n": 163,
   "items": [
+   "Site build: copy renaissance/ (the new Olympus pages were missing from the published site)",
    "Renaissance live: the new Olympus on live PC data + Home entry",
    "Renaissance preview: Olympus opener, HQ, NQ (Galaxy), Planner (Zen), Mercury (Modern Light), JARVIS",
    "athena: library.json a10 / athena.js a13",
    "STATE + LEDGER: 02:30 QA vs base; 5 phone bugs fixed",
    "fates: on a 390 x 844 phone Spin again / Next 10 / Lab sat below the screen and could not be...",
    "phone 390: Hephaestus title + Go to were pushed off-screen by the nav row (row now on its own...",
-   "hub: stop asking for status cards that do not exist (pillars, brain, warroom, kalshi were 404s on...",
-   "module_map: tag the 3 order-flow modules (of_candidates, of_cands: pc-report; of_strat: research)..."
+   "hub: stop asking for status cards that do not exist (pillars, brain, warroom, kalshi were 404s on..."
   ]
  },
  "next": {

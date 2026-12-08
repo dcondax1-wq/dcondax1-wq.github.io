@@ -4298,7 +4298,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1796741820,
+   "t": 1796741940,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -4319,6 +4319,10 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1796741962,
+    "s": "Site build: copy renaissance/ (the new Olympus pages were missing from the published site)"
+   },
    {
     "t": 1796741538,
     "s": "Renaissance live: the new Olympus on live PC data + Home entry"
@@ -4414,10 +4418,6 @@
    {
     "t": 1796703605,
     "s": "omega brain: LEAD_WIRES_brain.md says where the (gitignored) shots are"
-   },
-   {
-    "t": 1796703597,
-    "s": "omega brain: Reactor state colour key (output on time / late / old / no file)"
    }
   ],
   "branches": []
