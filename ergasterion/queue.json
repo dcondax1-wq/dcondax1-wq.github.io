@@ -4302,7 +4302,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1796688120,
+   "t": 1796696580,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -4323,6 +4323,14 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1796696555,
+    "s": "edge light: rebuilt on the PC's bars to 2026-12-08 (data pull answered 21:20 ET; LIT edge AMBER, ATLAS GREEN)"
+   },
+   {
+    "t": 1796696408,
+    "s": "Health watch: only real money risk is a warn (owner 12-07: \"fix it without me\")"
+   },
    {
     "t": 1796686272,
     "s": "LEDGER: 18:30 finder round skipped (landing in flight)"
@@ -4414,14 +4422,6 @@
    {
     "t": 1796677746,
     "s": "Merge branch 'day-ascB' into land-y"
-   },
-   {
-    "t": 1796677745,
-    "s": "Landing wires: world/ published + Home HQ link, run_area kit/registry/pc/olyworld, gate-nav coin turns once,…"
-   },
-   {
-    "t": 1796677743,
-    "s": "Perf budget baseline (5 of 10 pages measured on a loaded machine, rest 'not measured'); registered in run_area"
    }
   ],
   "branches": []
