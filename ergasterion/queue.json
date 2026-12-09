@@ -4302,7 +4302,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1796795460,
+   "t": 1796797800,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -4323,6 +4323,22 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1796797585,
+    "s": "Land ASCEND Markets + POSEIDON lab (nq/markets.html, nq/poseidon-lab.html; private-link depth/markets endpoin…"
+   },
+   {
+    "t": 1796797133,
+    "s": "Merge branch 'day-ascend-mkt' into land-asc-mkt"
+   },
+   {
+    "t": 1796797040,
+    "s": "ASCEND 3.4 Markets + 3.5 POSEIDON lab (nq/markets.html, nq/poseidon-lab.html; PC book stream + markets snapsh…"
+   },
+   {
+    "t": 1796795620,
+    "s": "STATE: Project Ascend wave 1 + order-flow results; owner to-do"
+   },
    {
     "t": 1796795483,
     "s": "Land ASCEND Planner (Project Momentum: today, tasks, calendar, scheduler, goals, projects, focus, habits, rev…"
@@ -4406,22 +4422,6 @@
    {
     "t": 1796772680,
     "s": "LEDGER: 12-08 18:31 finder round (bot back, deadman landed, feed_stale after reopen)"
-   },
-   {
-    "t": 1796769148,
-    "s": "Merge day-smartmm: money-management study (16 tests, 0 new rules; Monte Carlo pass% corrected for live target…"
-   },
-   {
-    "t": 1796769129,
-    "s": "smartmm: money-management study result: 15 of 16 cells rejected; V4 target-reach size passes on ATLAS 25K but…"
-   },
-   {
-    "t": 1796768772,
-    "s": "smartmm: pre-register money-management study (6 variants, 16 cells, Holm) before any variant run"
-   },
-   {
-    "t": 1796768744,
-    "s": "STATE: day-deadman landed (bot dead-man restart + frozen-port clear + crash 'why' line)"
    }
   ],
   "branches": []
