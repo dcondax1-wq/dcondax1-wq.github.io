@@ -347,20 +347,20 @@
   }
  ],
  "rejected_ref": [
+  "2026-12-09 Order-flow HC first-hour CVD continuation, change C1 breakeven at +1R (research/hcmaster-2026-12-09/RESULT.md, pre-registered DESIGN.md 4bef93a09, HP on NQ1! 5m 2021-10..2026-12-…",
+  "2026-12-09 Order-flow HC change C2 skip quiet overnights, overnight range 0.50 x ATR14 (research/hcmaster-2026-12-09/RESULT.md, pre-registered DESIGN.md 4bef93a09, HP on NQ1! 5m 2021-10..20…",
+  "2026-12-09 Order-flow HC change C3 strong first-hour close, last first-hour bar closes in the outer third of the first-hour range (research/hcmaster-2026-12-09/RESULT.md, pre-registered DES…",
+  "2026-12-09 Order-flow HC2 = HC + C1 + C2 + C3 (research/hcmaster-2026-12-09/RESULT.md, pre-registered DESIGN.md 4bef93a09, HP on NQ1! 5m 2021-10..2026-12-03, pick 2021-24, check 2025 / 2026…",
+  "2026-12-08 Money management V1 equity-curve gate (research/smartmm-2026-12-08/RESULT.md, pre-registered DESIGN.md 410c04c, 16 cells Holm, 12-07 golden trades + kit mc.py paths, pass % Jan-J…",
+  "2026-12-08 Money management V2 3 losses in a row - half risk until a win (research/smartmm-2026-12-08/RESULT.md, pre-registered DESIGN.md 410c04c, 16 cells Holm, 12-07 golden trades + kit m…",
+  "2026-12-08 Money management V3 day profit lock (no new entry once the day is up 40% of the daily limit, $400 50K / $240 25K) (research/smartmm-2026-12-08/RESULT.md, pre-registered DESIGN.md…",
+  "2026-12-08 Money management V4 target-reach size on the eval (size down so one winner lands on the pass line) (research/smartmm-2026-12-08/RESULT.md, pre-registered DESIGN.md 410c04c, 16 ce…",
+  "2026-12-08 Money management V5 cross-bot heat cap on one 50K (second bot's entry at half risk while the other is in a trade) (research/smartmm-2026-12-08/RESULT.md, pre-registered DESIGN.md…",
+  "2026-12-08 Money management V6 funded half risk from the payout line until the request (research/smartmm-2026-12-08/RESULT.md, pre-registered DESIGN.md 410c04c, 16 cells Holm, 12-07 golden…",
   "2026-12-08 Atomic Edge round 2 (research/atomic/ROUND2.md; python -X utf8 research/atomic/nemesis.py then round2.py; 553 configurations / 22 tests, BH within the round and across both round…",
   "2026-12-07 Atomic Edge round 1, LIT taken apart (research/atomic/RESULTS.md, python -X utf8 research/atomic/experiments.py, pre-registered PREREG in experiments.py, 204 configurations / 159…",
   "2026-12-07 ORB grid + ATLAS member angles (research/handoff/2026-12-07/orbres/, pre-registered DESIGN.md 1fce2ebe0, 62 variants, Jan-Jun pick): ORB 47 (OR 5/15/30 x stop-order / 5m close /…",
-  "2026-12-07 Quant hunt, 66 textbook ideas in 8 lanes, all REJECTED (research/handoff/2026-12-07/quant/FINAL_REPORT.md; literature defaults, 4 periods + placebo + DSR): trend (Turtle/Donchian…",
-  "2026-12-07 Order flow as a LIT/ATLAS filter (research/handoff/2026-12-07/of2/REPORT.md, 44 sessions): REJECTED again; LIT wins when flow is AGAINST it (+2.19R vs -0.29R), filters cost $3.7-…",
-  "2026-12-07 Factory batch weird-2026-12-07 (night-weird, owner: \"weird days, we need more\"; research/handoff/2026-12-07/weird/REPORT.md, specs pre-registered in 0d960a7f2, 4 variants each, H…",
-  "2026-12-07 Factory batch weird-2026-12-07: wide_overnight_mid_revert (overnight range = k x ATR, 09:30 open in its top/bottom quarter, 09:45-11:00 first 5m close back through the 09:30 open…",
-  "2026-12-07 Drive-T honest re-pick (research/handoff/2026-12-07/orb/REPORT.md, pre-registered c5823239c, 50 variants picked on Jan-Jun 2026 only): the blind pick (skip drives retraced 25% +…",
-  "2026-12-07 15-minute drive (09:30-09:45 move = 0.15 ATR, market 09:45, stop 0.4 ATR, out 15:55; same study, 6 variants, Jan-Jun pick): PF 1.41 / 1.35 / 1.31, $464 / $585 / $291 a month, but…",
-  "2026-12-02 intermarket / regime brain (research/intermarket-2026-12-02/RESULT.md, hub tools/hubs/build_intermarket.py): walk-forward next-session regime (trend/rotation/shock) 52% vs always…",
-  "2026-12-02 Context edge (research/edge-context-2026-12-02/, pre-registered DESIGN.md b90f6db2, 12 rules, Holm 1.0 all; $/mo Jan-Jun / Jul-Nov / 2021-25; LIT live $5,456 / $1,698 / -$85, 50K…",
-  "2026-12-02 Context edge (research/edge-context-2026-12-02/, pre-registered DESIGN.md b90f6db2, 12 rules, Holm 1.0 all; $/mo Jan-Jun / Jul-Nov / 2021-25; LIT live $5,456 / $1,698 / -$85, 50K…",
-  "2026-12-02 Context edge (research/edge-context-2026-12-02/, pre-registered DESIGN.md b90f6db2, 12 rules, Holm 1.0 all; $/mo Jan-Jun / Jul-Nov / 2021-25; LIT live $5,456 / $1,698 / -$85, 50K…",
-  "2026-12-02 Context edge (research/edge-context-2026-12-02/, pre-registered DESIGN.md b90f6db2, 12 rules, Holm 1.0 all; $/mo Jan-Jun / Jul-Nov / 2021-25; LIT live $5,456 / $1,698 / -$85, 50K…"
+  "2026-12-07 Quant hunt, 66 textbook ideas in 8 lanes, all REJECTED (research/handoff/2026-12-07/quant/FINAL_REPORT.md; literature defaults, 4 periods + placebo + DSR): trend (Turtle/Donchian…"
  ],
  "learnings": [
   {
@@ -849,6 +849,66 @@
  ],
  "lessons": [
   {
+   "text": "Tested and rejected: 2026-12-09 Order-flow HC2 = HC + C1 + C2 + C3 (research/hcmaster-2026-12-09/RESULT.md, pre-registered DESIGN.md 4bef93a09, HP on NQ1! 5m 2021-10..2026-12-03, pick 2021-24, check 2025 / 2026…",
+   "cat": "process",
+   "who": "dev",
+   "d": "2026-12-09",
+   "kind": "rejected",
+   "strength": 1,
+   "merged": 3,
+   "sources": [
+    {
+     "src": "docs/TESTED_AND_REJECTED.md",
+     "d": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "text": "Tested and rejected: 2026-12-09 Order-flow HC change C3 strong first-hour close, last first-hour bar closes in the outer third of the first-hour range (research/hcmaster-2026-12-09/RESULT.md, pre-registered DES…",
+   "cat": "process",
+   "who": "dev",
+   "d": "2026-12-09",
+   "kind": "rejected",
+   "strength": 1,
+   "merged": 1,
+   "sources": [
+    {
+     "src": "docs/TESTED_AND_REJECTED.md",
+     "d": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "text": "Tested and rejected: 2026-12-08 Money management V6 funded half risk from the payout line until the request (research/smartmm-2026-12-08/RESULT.md, pre-registered DESIGN.md 410c04c, 16 cells Holm, 12-07 golden…",
+   "cat": "process",
+   "who": "dev",
+   "d": "2026-12-08",
+   "kind": "rejected",
+   "strength": 1,
+   "merged": 5,
+   "sources": [
+    {
+     "src": "docs/TESTED_AND_REJECTED.md",
+     "d": "2026-12-08"
+    }
+   ]
+  },
+  {
+   "text": "Tested and rejected: 2026-12-08 Money management V3 day profit lock (no new entry once the day is up 40% of the daily limit, $400 50K / $240 25K) (research/smartmm-2026-12-08/RESULT.md, pre-registered DESIGN.md…",
+   "cat": "process",
+   "who": "dev",
+   "d": "2026-12-08",
+   "kind": "rejected",
+   "strength": 1,
+   "merged": 1,
+   "sources": [
+    {
+     "src": "docs/TESTED_AND_REJECTED.md",
+     "d": "2026-12-08"
+    }
+   ]
+  },
+  {
    "text": "Tested and rejected: 2026-12-08 Atomic Edge round 2 (research/atomic/ROUND2.md; python -X utf8 research/atomic/nemesis.py then round2.py; 553 configurations / 22 tests, BH within the round and across both round…",
    "cat": "process",
    "who": "dev",
@@ -879,21 +939,6 @@
    ]
   },
   {
-   "text": "Tested and rejected: 2026-12-07 Order flow as a LIT/ATLAS filter (research/handoff/2026-12-07/of2/REPORT.md, 44 sessions): REJECTED again; LIT wins when flow is AGAINST it (+2.19R vs -0.29R), filters cost $3.7-…",
-   "cat": "NQ strategy",
-   "who": "atlas",
-   "d": "2026-12-07",
-   "kind": "rejected",
-   "strength": 1,
-   "merged": 1,
-   "sources": [
-    {
-     "src": "docs/TESTED_AND_REJECTED.md",
-     "d": "2026-12-07"
-    }
-   ]
-  },
-  {
    "text": "Tested and rejected: 2026-12-07 ORB grid + ATLAS member angles (research/handoff/2026-12-07/orbres/, pre-registered DESIGN.md 1fce2ebe0, 62 variants, Jan-Jun pick): ORB 47 (OR 5/15/30 x stop-order / 5m close /…",
    "cat": "NQ strategy",
    "who": "atlas",
@@ -909,115 +954,6 @@
    ]
   },
   {
-   "text": "Tested and rejected: 2026-12-07 Factory batch weird-2026-12-07: wide_overnight_mid_revert (overnight range = k x ATR, 09:30 open in its top/bottom quarter, 09:45-11:00 first 5m close back through the 09:30 open…",
-   "cat": "process",
-   "who": "dev",
-   "d": "2026-12-07",
-   "kind": "rejected",
-   "strength": 1,
-   "merged": 1,
-   "sources": [
-    {
-     "src": "docs/TESTED_AND_REJECTED.md",
-     "d": "2026-12-07"
-    }
-   ]
-  },
-  {
-   "text": "Tested and rejected: 2026-12-07 Factory batch weird-2026-12-07 (night-weird, owner: \"weird days, we need more\"; research/handoff/2026-12-07/weird/REPORT.md, specs pre-registered in 0d960a7f2, 4 variants each, H…",
-   "cat": "process",
-   "who": "dev",
-   "d": "2026-12-07",
-   "kind": "rejected",
-   "strength": 1,
-   "merged": 1,
-   "sources": [
-    {
-     "src": "docs/TESTED_AND_REJECTED.md",
-     "d": "2026-12-07"
-    }
-   ]
-  },
-  {
-   "text": "Tested and rejected: 2026-12-07 Drive-T honest re-pick (research/handoff/2026-12-07/orb/REPORT.md, pre-registered c5823239c, 50 variants picked on Jan-Jun 2026 only): the blind pick (skip drives retraced 25% +…",
-   "cat": "process",
-   "who": "dev",
-   "d": "2026-12-07",
-   "kind": "rejected",
-   "strength": 1,
-   "merged": 1,
-   "sources": [
-    {
-     "src": "docs/TESTED_AND_REJECTED.md",
-     "d": "2026-12-07"
-    }
-   ]
-  },
-  {
-   "text": "Tested and rejected: 2026-12-07 15-minute drive (09:30-09:45 move = 0.15 ATR, market 09:45, stop 0.4 ATR, out 15:55; same study, 6 variants, Jan-Jun pick): PF 1.41 / 1.35 / 1.31, $464 / $585 / $291 a month, but…",
-   "cat": "NQ strategy",
-   "who": "dev",
-   "d": "2026-12-07",
-   "kind": "rejected",
-   "strength": 1,
-   "merged": 1,
-   "sources": [
-    {
-     "src": "docs/TESTED_AND_REJECTED.md",
-     "d": "2026-12-07"
-    }
-   ]
-  },
-  {
-   "text": "Tested and rejected: 2026-12-02 intermarket / regime brain (research/intermarket-2026-12-02/RESULT.md, hub tools/hubs/build_intermarket.py): walk-forward next-session regime (trend/rotation/shock) 52% vs always…",
-   "cat": "NQ strategy",
-   "who": "dev",
-   "d": "2026-12-02",
-   "kind": "rejected",
-   "strength": 1,
-   "merged": 1,
-   "sources": [
-    {
-     "src": "docs/TESTED_AND_REJECTED.md",
-     "d": "2026-12-02"
-    }
-   ]
-  },
-  {
-   "text": "Tested and rejected: 2026-12-02 Context edge (research/edge-context-2026-12-02/, pre-registered DESIGN.md b90f6db2, 12 rules, Holm 1.0 all; $/mo Jan-Jun / Jul-Nov / 2021-25; LIT live $5,456 / $1,698 / -$85, 50K…",
-   "cat": "NQ strategy",
-   "who": "dev",
-   "d": "2026-12-02",
-   "kind": "rejected",
-   "strength": 1,
-   "merged": 4,
-   "sources": [
-    {
-     "src": "docs/TESTED_AND_REJECTED.md",
-     "d": "2026-12-02"
-    }
-   ]
-  },
-  {
-   "text": "For you: the funded ATLAS 25K can pay in December (median Dec 29 in a Jan-Jun-like market); the 3 evals must pass first, so their first payout is late Jan to mid-Mar, and in a 2021-25-like market every mix loses.",
-   "cat": "NQ strategy",
-   "who": "atlas",
-   "d": "2026-11-28",
-   "kind": "promising",
-   "strength": 2,
-   "merged": 1,
-   "sources": [
-    {
-     "src": "research/writeups/allstrats-2026-11-28.md",
-     "d": "2026-11-28"
-    },
-    {
-     "src": "research/writeups/eval-game.md",
-     "d": "2026-10-17"
-    }
-   ]
-  },
-  {
    "text": "For you: the grade only works on the months it was fitted on, so betting bigger on 'good' setups is betting bigger on noise; keep today's size.",
    "cat": "NQ strategy",
    "who": "atlas",
@@ -1028,6 +964,21 @@
    "sources": [
     {
      "src": "research/writeups/setup-grades-2026-11-28.md",
+     "d": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "text": "For you: the funded ATLAS 25K can pay in December (median Dec 29 in a Jan-Jun-like market); the 3 evals must pass first, so their first payout is late Jan to mid-Mar, and in a 2021-25-like market every mix loses.",
+   "cat": "NQ strategy",
+   "who": "atlas",
+   "d": "2026-11-28",
+   "kind": "promising",
+   "strength": 1,
+   "merged": 1,
+   "sources": [
+    {
+     "src": "research/writeups/allstrats-2026-11-28.md",
      "d": "2026-11-28"
     }
    ]
@@ -1758,6 +1709,59 @@
     {
      "src": "research/writeups/atlas-health-2026-11-18.md",
      "d": "2026-11-18"
+    }
+   ]
+  },
+  {
+   "text": "Bigger room shares (45-60%) pass 1-3 sessions sooner but 60-session fails jump to 7-21%. $ caps $150-$400 are all slower.",
+   "cat": "NQ strategy",
+   "who": "atlas",
+   "d": "2026-11-17",
+   "kind": "adopt-candidate",
+   "strength": 2,
+   "merged": 1,
+   "sources": [
+    {
+     "src": "research/writeups/rapid25-lit-lane-2026-11-18.md",
+     "d": "2026-11-18"
+    },
+    {
+     "src": "research/writeups/builder25k-eval-sizing-2026-11-17.md",
+     "d": "2026-11-17"
+    }
+   ]
+  },
+  {
+   "text": "In 2021-25 they halve the failed Builder evals (55% - 28% within 60 sessions) and cut fees ($212 - $166 per 6 months), but the payouts fall by the same amount: the Builder still makes -$7 instead of -$9 a m…",
+   "cat": "NQ strategy",
+   "who": "atlas",
+   "d": "2026-11-17",
+   "kind": "rejected",
+   "strength": 2,
+   "merged": 1,
+   "sources": [
+    {
+     "src": "research/writeups/drift-switch-2026-11-17.md",
+     "d": "2026-11-17"
+    },
+    {
+     "src": "research/writeups/eval-game.md",
+     "d": "2026-10-17"
+    }
+   ]
+  },
+  {
+   "text": "The four that look best on paper (pre-FOMC, RSI(2), 12-month trend, overnight drift) all hold positions overnight, which MFFU does not allow (flat by 16:10 ET), and every one of them lost money in 2026 H2 or in 2021-25.",
+   "cat": "process",
+   "who": "dev",
+   "d": "2026-11-17",
+   "kind": "rejected",
+   "strength": 1,
+   "merged": 1,
+   "sources": [
+    {
+     "src": "research/writeups/public-strategies-2026-11-17.md",
+     "d": "2026-11-17"
     }
    ]
   }
@@ -4298,7 +4302,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1796762100,
+   "t": 1796791140,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -4320,6 +4324,90 @@
   "available": true,
   "commits": [
    {
+    "t": 1796790719,
+    "s": "Land HC master (order-flow first-hour continuation): nothing beats the base out of sample; 4 rejected lines;…"
+   },
+   {
+    "t": 1796790583,
+    "s": "hcmaster: HC's 3 pre-registered fixes + HC2 all fail 2025 out of sample; not wired for the PC; 4 rejected lin…"
+   },
+   {
+    "t": 1796789409,
+    "s": "hcmaster: reproduce HC/HP + win/loss anatomy (2021-24 pick only); pre-register 3 changes + HC2 (DESIGN.md, be…"
+   },
+   {
+    "t": 1796788028,
+    "s": "ofcont landing: research/brain/lab/pillars data rebuilt"
+   },
+   {
+    "t": 1796787882,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1796787871,
+    "s": "ofcont landing: bump orderflow.js ?v=6"
+   },
+   {
+    "t": 1796787589,
+    "s": "ofcont: order-flow CONTINUATION pack (6 rules + price-only twins), 53-day smoke test, PC nightly full-year te…"
+   },
+   {
+    "t": 1796785064,
+    "s": "ofcont: pre-register 6 order-flow continuation candidates + price-only twins (DESIGN.md, before any run)"
+   },
+   {
+    "t": 1796783483,
+    "s": "LEDGER: 12-08 21:31 finder round (all armed, feed clear, OF harvest blocked on sign-in)"
+   },
+   {
+    "t": 1796772680,
+    "s": "LEDGER: 12-08 18:31 finder round (bot back, deadman landed, feed_stale after reopen)"
+   },
+   {
+    "t": 1796769148,
+    "s": "Merge day-smartmm: money-management study (16 tests, 0 new rules; Monte Carlo pass% corrected for live target…"
+   },
+   {
+    "t": 1796769129,
+    "s": "smartmm: money-management study result: 15 of 16 cells rejected; V4 target-reach size passes on ATLAS 25K but…"
+   },
+   {
+    "t": 1796768772,
+    "s": "smartmm: pre-register money-management study (6 variants, 16 cells, Holm) before any variant run"
+   },
+   {
+    "t": 1796768744,
+    "s": "STATE: day-deadman landed (bot dead-man restart + frozen-port clear + crash 'why' line)"
+   },
+   {
+    "t": 1796768642,
+    "s": "Merge branch 'pc' of https://github.com/dcondax1-wq/Olympus into land-deadman"
+   },
+   {
+    "t": 1796768595,
+    "s": "deadman red team: clear_frozen honours LE_DEADMAN=0 / self-test; a process gone mid-look is not 'unreadable'"
+   },
+   {
+    "t": 1796766057,
+    "s": "STATE: bot back 16:40 ET Dec 8, all 5 accounts armed; frozen-port cause; day-deadman pending"
+   },
+   {
+    "t": 1796765792,
+    "s": "deadman: fsutil.replace for its state file, BOTS_BACK's FIX line names tools\\bat\\BOTS_BACK.bat"
+   },
+   {
+    "t": 1796765500,
+    "s": "deadman: clear a frozen listener / mutex-holding supervisor before BOTS_BACK and START start the server"
+   },
+   {
+    "t": 1796764838,
+    "s": "deadman: restart a dead PC bot server from the 15-minute report task + a masked why line in the status post"
+   },
+   {
+    "t": 1796763972,
+    "s": "STATE: bot down since ~07:36 ET Dec 8; owner restart at the PC before 18:00 ET; day-deadman fix building"
+   },
+   {
     "t": 1796762011,
     "s": "New Olympus: bot-down advice says BOTS_BACK.bat (Telegram /restart cannot reach a stopped server)"
    },
@@ -4334,90 +4422,6 @@
    {
     "t": 1796744383,
     "s": "The new Olympus is everything: every old front door opens /renaissance/"
-   },
-   {
-    "t": 1796742309,
-    "s": "STATE: Renaissance live (le-public-v272)"
-   },
-   {
-    "t": 1796742220,
-    "s": "Renaissance: NQ price shows the newer of the PC report and the last live bar (sw le-public-v272)"
-   },
-   {
-    "t": 1796741962,
-    "s": "Site build: copy renaissance/ (the new Olympus pages were missing from the published site)"
-   },
-   {
-    "t": 1796741538,
-    "s": "Renaissance live: the new Olympus on live PC data + Home entry"
-   },
-   {
-    "t": 1796739221,
-    "s": "Merge branch 'pc' of https://github.com/dcondax1-wq/Olympus into renaissance"
-   },
-   {
-    "t": 1796736234,
-    "s": "STATE: Renaissance preview ready for the owner (not live)"
-   },
-   {
-    "t": 1796736205,
-    "s": "Renaissance preview: Olympus opener, HQ, NQ (Galaxy), Planner (Zen), Mercury (Modern Light), JARVIS"
-   },
-   {
-    "t": 1796716792,
-    "s": "STATE: Omega LIVE 02:58 ET (le-public-v270, pc 17338d4e2)"
-   },
-   {
-    "t": 1796716611,
-    "s": "athena: library.json a10 / athena.js a13 (the library was rebuilt tonight; phones kept the old copy)"
-   },
-   {
-    "t": 1796715924,
-    "s": "STATE + LEDGER: 02:30 QA vs base; 5 phone bugs fixed (Fates, Hephaestus, hub 404s, Atlas gutter, Board scroll)"
-   },
-   {
-    "t": 1796714770,
-    "s": "fates: on a 390 x 844 phone Spin again / Next 10 / Lab sat below the screen and could not be reached; the ove…"
-   },
-   {
-    "t": 1796713444,
-    "s": "phone 390: Hephaestus title + Go to were pushed off-screen by the nav row (row now on its own line); Atlas na…"
-   },
-   {
-    "t": 1796712817,
-    "s": "hub: stop asking for status cards that do not exist (pillars, brain, warroom, kalshi were 404s on every hub l…"
-   },
-   {
-    "t": 1796712498,
-    "s": "module_map: tag the 3 order-flow modules (of_candidates, of_cands: pc-report; of_strat: research) and rebuild…"
-   },
-   {
-    "t": 1796711637,
-    "s": "test_omega_home: accept any kit/home stylesheet version (bump_versions moved kit.css to v=2)"
-   },
-   {
-    "t": 1796708538,
-    "s": "truth_check: the unbought Rapid 50K #3 missing from the PC report is info, not warn (owner 12-07: not bought)"
-   },
-   {
-    "t": 1796708198,
-    "s": "athena: library rebuilt (python tools/athena_build.py): the dead-ends list count 149 - 159 after tonight's re…"
-   },
-   {
-    "t": 1796705577,
-    "s": "STATE + LEDGER: Project Omega landing (17 screens, wiring, QA findings, owner's open items)"
-   },
-   {
-    "t": 1796705202,
-    "s": "omega:"
-   },
-   {
-    "t": 1796704581,
-    "s": "omega landing: version bumps (bump_versions --apply), search index + OLYMPUS_MAP rebuilt"
-   },
-   {
-    "t": 1796704492,
-    "s": "omega landing: Gateway + Development Center in the catalog, run_area += omega_home, shipped.json (9 landings,…"
    }
   ],
   "branches": []
