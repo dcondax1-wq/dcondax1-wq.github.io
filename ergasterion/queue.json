@@ -4302,7 +4302,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1796794380,
+   "t": 1796795460,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -4323,6 +4323,18 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1796795483,
+    "s": "Land ASCEND Planner (Project Momentum: today, tasks, calendar, scheduler, goals, projects, focus, habits, rev…"
+   },
+   {
+    "t": 1796795355,
+    "s": "Merge branch 'day-ascend-planner' into land-asc-plan"
+   },
+   {
+    "t": 1796795323,
+    "s": "ASCEND 4: Planner \"Project Momentum\" (renaissance/planner.html)"
+   },
    {
     "t": 1796794358,
     "s": "Land ASCEND NQ chart: price truth (contract + times on every price), private tick-by-tick chart (engine/ticks…"
@@ -4410,18 +4422,6 @@
    {
     "t": 1796768744,
     "s": "STATE: day-deadman landed (bot dead-man restart + frozen-port clear + crash 'why' line)"
-   },
-   {
-    "t": 1796768642,
-    "s": "Merge branch 'pc' of https://github.com/dcondax1-wq/Olympus into land-deadman"
-   },
-   {
-    "t": 1796768595,
-    "s": "deadman red team: clear_frozen honours LE_DEADMAN=0 / self-test; a process gone mid-look is not 'unreadable'"
-   },
-   {
-    "t": 1796766057,
-    "s": "STATE: bot back 16:40 ET Dec 8, all 5 accounts armed; frozen-port cause; day-deadman pending"
    }
   ],
   "branches": []
