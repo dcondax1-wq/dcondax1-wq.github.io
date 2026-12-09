@@ -4302,7 +4302,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1796792940,
+   "t": 1796794380,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -4323,6 +4323,22 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1796794358,
+    "s": "Land ASCEND NQ chart: price truth (contract + times on every price), private tick-by-tick chart (engine/ticks…"
+   },
+   {
+    "t": 1796794075,
+    "s": "Merge branch 'day-ascend-chart' into land-asc-chart"
+   },
+   {
+    "t": 1796794040,
+    "s": "test_livechart: fix the private-link glide race; tidy nqchart import note"
+   },
+   {
+    "t": 1796793119,
+    "s": "NQ price truth + private tick-by-tick chart (ASCEND 3.1-3.3)"
+   },
    {
     "t": 1796792945,
     "s": "Land ASCEND Home (Obsidian 2.0: money center, Project Freedom, Activity Center) + audit; worker le-public-v275"
@@ -4406,22 +4422,6 @@
    {
     "t": 1796766057,
     "s": "STATE: bot back 16:40 ET Dec 8, all 5 accounts armed; frozen-port cause; day-deadman pending"
-   },
-   {
-    "t": 1796765792,
-    "s": "deadman: fsutil.replace for its state file, BOTS_BACK's FIX line names tools\\bat\\BOTS_BACK.bat"
-   },
-   {
-    "t": 1796765500,
-    "s": "deadman: clear a frozen listener / mutex-holding supervisor before BOTS_BACK and START start the server"
-   },
-   {
-    "t": 1796764838,
-    "s": "deadman: restart a dead PC bot server from the 15-minute report task + a masked why line in the status post"
-   },
-   {
-    "t": 1796763972,
-    "s": "STATE: bot down since ~07:36 ET Dec 8; owner restart at the PC before 18:00 ET; day-deadman fix building"
    }
   ],
   "branches": []
