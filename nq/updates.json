@@ -1,72 +1,72 @@
 {
  "v": 1,
- "t": 1796809694,
+ "t": 1796820121,
  "items": [
   {
-   "t": 1796809694,
+   "t": 1796820121,
    "lvl": "warn",
    "k": "watch",
-   "txt": "Claude checked at 4:48 AM ET: 1 thing to look at",
+   "txt": "Claude checked at 7:42 AM ET: 1 thing to look at",
    "src": "claude"
   },
   {
-   "t": 1796809694,
+   "t": 1796820121,
    "lvl": "warn",
    "k": "feed:stale",
-   "txt": "2 site files not refreshed: edge, trades (oldest 4.4 days)",
+   "txt": "3 site files not refreshed: home, edge, trades (oldest 4.5 days)",
    "src": "claude"
   },
   {
-   "t": 1796809694,
+   "t": 1796820121,
    "lvl": "info",
    "k": "acct:z50k",
    "txt": "Zlarior 50K: $1,323 to pass, room $1,598, today -$249",
    "src": "claude"
   },
   {
-   "t": 1796809694,
+   "t": 1796820121,
    "lvl": "info",
    "k": "acct:atlas",
    "txt": "ATLAS 25K: $618 to payout, room $849, today -$135",
    "src": "claude"
   },
   {
-   "t": 1796809694,
+   "t": 1796820121,
    "lvl": "info",
    "k": "acct:rapid1",
-   "txt": "Rapid EOD 25K: $1,115 to pass",
+   "txt": "Rapid EOD 25K: $1,244 to pass",
    "src": "claude"
   },
   {
-   "t": 1796809694,
+   "t": 1796820121,
    "lvl": "info",
    "k": "acct:fresh25",
-   "txt": "Zlarior 25K #2: $803 to pass",
+   "txt": "Zlarior 25K #2: $926 to pass",
    "src": "claude"
   },
   {
-   "t": 1796809694,
+   "t": 1796820121,
    "lvl": "info",
    "k": "acct:rapid2",
-   "txt": "Rapid EOD 25K (#2): $1,482 to pass",
+   "txt": "Rapid EOD 25K (#2): $1,608 to pass",
    "src": "claude"
   },
   {
-   "t": 1796809694,
+   "t": 1796820121,
    "lvl": "info",
    "k": "slot:notbought",
    "txt": "Rapid EOD 50K: not bought (you said so 12-07). Its PC slot is still set up, so its keep-alive may ask for a hand trad...",
    "src": "claude"
   },
   {
-   "t": 1796809694,
+   "t": 1796820121,
    "lvl": "ok",
    "k": "pc",
-   "txt": "PC report 3 min old: fine",
+   "txt": "PC report 12 min old: fine",
    "src": "claude"
   },
   {
-   "t": 1796809694,
+   "t": 1796820121,
    "lvl": "ok",
    "k": "k7",
    "txt": "7-day clocks: all OK, next Dec 16",
