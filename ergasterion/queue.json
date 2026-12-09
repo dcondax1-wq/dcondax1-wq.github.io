@@ -4302,7 +4302,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1796791140,
+   "t": 1796792940,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -4323,6 +4323,22 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1796792945,
+    "s": "Land ASCEND Home (Obsidian 2.0: money center, Project Freedom, Activity Center) + audit; worker le-public-v275"
+   },
+   {
+    "t": 1796792760,
+    "s": "Merge branch 'day-ascend-home' into land-asc-home"
+   },
+   {
+    "t": 1796792716,
+    "s": "ASCEND Home: Obsidian 2.0 Home, money center + Project Freedom, Activity Center (renaissance/)"
+   },
+   {
+    "t": 1796791509,
+    "s": "ASCEND audit: inventory, 5-department IA, gaps, stale/broken data (docs/ASCEND_AUDIT.md)"
+   },
    {
     "t": 1796790719,
     "s": "Land HC master (order-flow first-hour continuation): nothing beats the base out of sample; 4 rejected lines;…"
@@ -4406,22 +4422,6 @@
    {
     "t": 1796763972,
     "s": "STATE: bot down since ~07:36 ET Dec 8; owner restart at the PC before 18:00 ET; day-deadman fix building"
-   },
-   {
-    "t": 1796762011,
-    "s": "New Olympus: bot-down advice says BOTS_BACK.bat (Telegram /restart cannot reach a stopped server)"
-   },
-   {
-    "t": 1796751138,
-    "s": "LEDGER: 12-08 finder round (bot down in market hours, ATLAS keep-alive risk)"
-   },
-   {
-    "t": 1796744705,
-    "s": "STATE: new Olympus is the only front door (le-public-v273)"
-   },
-   {
-    "t": 1796744383,
-    "s": "The new Olympus is everything: every old front door opens /renaissance/"
    }
   ],
   "branches": []
