@@ -4302,7 +4302,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1796797800,
+   "t": 1796798340,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -4323,6 +4323,18 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1796798322,
+    "s": "Land ASCEND Bots HQ + MFFU center (renaissance/bots.html, mffu.html); public trades never carry a PC slot id;…"
+   },
+   {
+    "t": 1796798203,
+    "s": "Merge branch 'day-ascend-bots' into land-asc-bots"
+   },
+   {
+    "t": 1796798171,
+    "s": "PROJECT ASCEND 3.7 Bots HQ + 3.8 MFFU center (renaissance/bots.html, mffu.html)"
+   },
    {
     "t": 1796797585,
     "s": "Land ASCEND Markets + POSEIDON lab (nq/markets.html, nq/poseidon-lab.html; private-link depth/markets endpoin…"
@@ -4410,18 +4422,6 @@
    {
     "t": 1796787589,
     "s": "ofcont: order-flow CONTINUATION pack (6 rules + price-only twins), 53-day smoke test, PC nightly full-year te…"
-   },
-   {
-    "t": 1796785064,
-    "s": "ofcont: pre-register 6 order-flow continuation candidates + price-only twins (DESIGN.md, before any run)"
-   },
-   {
-    "t": 1796783483,
-    "s": "LEDGER: 12-08 21:31 finder round (all armed, feed clear, OF harvest blocked on sign-in)"
-   },
-   {
-    "t": 1796772680,
-    "s": "LEDGER: 12-08 18:31 finder round (bot back, deadman landed, feed_stale after reopen)"
    }
   ],
   "branches": []
