@@ -4302,7 +4302,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1796798340,
+   "t": 1796877600,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -4323,6 +4323,38 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1796869958,
+    "s": "watch: red feed alarm points at NinjaTrader (log in + LE_BarFeed), not a bot restart; ledger 12-09 21:35"
+   },
+   {
+    "t": 1796867066,
+    "s": "watch: second bar-feed blip in a row turns red again (phrase match fix)"
+   },
+   {
+    "t": 1796859221,
+    "s": "LEDGER: 12-09 18:35 ET finder round (Rapid #3 correction, update-proof idea)"
+   },
+   {
+    "t": 1796848306,
+    "s": "LEDGER: 12-09 15:35 ET finder round (Rapid 50K #3 slot took the 09:30 trade)"
+   },
+   {
+    "t": 1796837557,
+    "s": "LEDGER: 12-09 12:35 ET finder round (feed blips, trades export blocked on data road, ATLAS open-skip idea)"
+   },
+   {
+    "t": 1796826910,
+    "s": "LEDGER: 12-09 finder round (2 combo losses within rules, done_today display, fleet risk cap idea)"
+   },
+   {
+    "t": 1796809665,
+    "s": "watch: a one-off FEED STALE while flat is a warn, red only if the next check still sees it"
+   },
+   {
+    "t": 1796798399,
+    "s": "STATE: Ascend wave 1 complete (markets, POSEIDON lab, bots HQ, MFFU center live)"
+   },
    {
     "t": 1796798322,
     "s": "Land ASCEND Bots HQ + MFFU center (renaissance/bots.html, mffu.html); public trades never carry a PC slot id;…"
@@ -4390,38 +4422,6 @@
    {
     "t": 1796792716,
     "s": "ASCEND Home: Obsidian 2.0 Home, money center + Project Freedom, Activity Center (renaissance/)"
-   },
-   {
-    "t": 1796791509,
-    "s": "ASCEND audit: inventory, 5-department IA, gaps, stale/broken data (docs/ASCEND_AUDIT.md)"
-   },
-   {
-    "t": 1796790719,
-    "s": "Land HC master (order-flow first-hour continuation): nothing beats the base out of sample; 4 rejected lines;…"
-   },
-   {
-    "t": 1796790583,
-    "s": "hcmaster: HC's 3 pre-registered fixes + HC2 all fail 2025 out of sample; not wired for the PC; 4 rejected lin…"
-   },
-   {
-    "t": 1796789409,
-    "s": "hcmaster: reproduce HC/HP + win/loss anatomy (2021-24 pick only); pre-register 3 changes + HC2 (DESIGN.md, be…"
-   },
-   {
-    "t": 1796788028,
-    "s": "ofcont landing: research/brain/lab/pillars data rebuilt"
-   },
-   {
-    "t": 1796787882,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1796787871,
-    "s": "ofcont landing: bump orderflow.js ?v=6"
-   },
-   {
-    "t": 1796787589,
-    "s": "ofcont: order-flow CONTINUATION pack (6 rules + price-only twins), 53-day smoke test, PC nightly full-year te…"
    }
   ],
   "branches": []
