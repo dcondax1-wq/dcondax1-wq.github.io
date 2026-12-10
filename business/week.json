@@ -1,7 +1,7 @@
 {
  "v": 1,
  "title": "ZEUS this week",
- "built": "2026-12-10 16:28 ET",
+ "built": "2026-12-10 18:16 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-12-07",
@@ -10,7 +10,7 @@
   "complete": false,
   "sessions_done": 4
  },
- "pc": "PC last reported Dec 10 16:22 ET",
+ "pc": "PC last reported Dec 10 18:00 ET",
  "accounts": [
   {
    "key": "zlarior",
@@ -18,7 +18,7 @@
    "plan": "MFFU Builder 50K",
    "stage": "eval",
    "end": 51564.94,
-   "src": "PC live, Dec 10 16:22 ET",
+   "src": "PC live, Dec 10 17:59 ET",
    "room": 1485.84,
    "to_pass": 1435.06,
    "trades": null,
@@ -39,7 +39,7 @@
    "plan": "MFFU Builder 25K (funded)",
    "stage": "funded",
    "end": 25635.32,
-   "src": "PC live, Dec 10 16:22 ET",
+   "src": "PC live, Dec 10 17:59 ET",
    "room": 752.36,
    "to_pass": null,
    "trades": null,
@@ -60,7 +60,7 @@
    "plan": "MFFU Rapid EOD 25K",
    "stage": "eval",
    "end": 25255.96,
-   "src": "PC live, Dec 10 16:22 ET",
+   "src": "PC live, Dec 10 17:59 ET",
    "room": null,
    "to_pass": 1244.04,
    "trades": null,
@@ -81,7 +81,7 @@
    "plan": "MFFU Builder 25K",
    "stage": "eval",
    "end": 25454.2,
-   "src": "PC live, Dec 10 16:22 ET",
+   "src": "PC live, Dec 10 17:59 ET",
    "room": null,
    "to_pass": 1045.8,
    "trades": null,
@@ -102,7 +102,7 @@
    "plan": "",
    "stage": "eval",
    "end": 24891.74,
-   "src": "PC live, Dec 10 16:22 ET",
+   "src": "PC live, Dec 10 17:59 ET",
    "room": null,
    "to_pass": 1608.26,
    "trades": null,
@@ -123,7 +123,7 @@
    "plan": "",
    "stage": "eval",
    "end": 50000.0,
-   "src": "PC live, Dec 10 16:22 ET",
+   "src": "PC live, Dec 10 17:59 ET",
    "room": null,
    "to_pass": 3000.0,
    "trades": null,
@@ -190,14 +190,14 @@
  "changes": {
   "n": 200,
   "items": [
+   "Kalshi cloud paper: 2026-12-10 (2 live-leg bets -$1.20; all legs 3 bets -$3.64)",
    "vault: rebuilt for this landing (tools/obsidian_brain.py)",
+   "Kalshi page: K8 cloud paper card; kalshi_cloud --commit also refreshes the live site copy",
+   "Kalshi cloud paper runner landed (no PC, no key, paper only); STATE: tabs canvas, Actions finding",
+   "Kalshi cloud paper: first real rows, Thu 2026-12-10 pm",
    "Trading tab LIVE: 'Two bots, two words' (owner's pick), le-public-v283",
    "Trading tab: \"Two bots, two words\" (the owner's pick W06 Pair)",
-   "Watch: the 3-hour heartbeat passes the daily push cap",
-   "Finder 12-10 12:30: fake self-heal events were deadman test residue (cleared, cloud only)",
-   "Finder 12-10 09:30: reports undercount yesterday's loss (-$551/-$672 vs real -$1,094)",
-   "Home design 8 landing: worker cache le-public-v282",
-   "Home: the owner's design 8 'Today's timeline' (gray theme with a mountain), live numbers"
+   "Kalshi cloud paper runner: the K8 clock bets in PAPER from a cloud session, no PC, no key"
   ]
  },
  "next": {
@@ -308,6 +308,6 @@
  "sources": {
   "trades": "none",
   "plan_updated": "2026-11-20",
-  "board_pc": "Dec 10 16:22 ET"
+  "board_pc": "Dec 10 18:00 ET"
  }
 }

@@ -4306,7 +4306,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1796938080,
+   "t": 1796944560,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -4328,6 +4328,42 @@
   "available": true,
   "commits": [
    {
+    "t": 1796944531,
+    "s": "Kalshi cloud paper: 2026-12-10 (2 live-leg bets -$1.20; all legs 3 bets -$3.64)"
+   },
+   {
+    "t": 1796944517,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1796944512,
+    "s": "Kalshi page: K8 cloud paper card; kalshi_cloud --commit also refreshes the live site copy (kalshi-k78)"
+   },
+   {
+    "t": 1796940327,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1796940322,
+    "s": "STATE: Kalshi cloud scheduled task ids"
+   },
+   {
+    "t": 1796940272,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1796940266,
+    "s": "Kalshi cloud paper runner landed (no PC, no key, paper only); STATE: tabs canvas, Actions finding"
+   },
+   {
+    "t": 1796940185,
+    "s": "Merge branch 'day-kalshicloud' into land-1210"
+   },
+   {
+    "t": 1796940140,
+    "s": "Kalshi cloud paper: first real rows, Thu 2026-12-10 pm (3 paper bets, settled from Kalshi's public results)"
+   },
+   {
     "t": 1796938068,
     "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
    },
@@ -4338,6 +4374,10 @@
    {
     "t": 1796936997,
     "s": "Trading tab: \"Two bots, two words\" (the owner's pick W06 Pair)"
+   },
+   {
+    "t": 1796936924,
+    "s": "Kalshi cloud paper runner: the K8 clock bets in PAPER from a cloud session, no PC, no key"
    },
    {
     "t": 1796934717,
@@ -4386,46 +4426,6 @@
    {
     "t": 1796903258,
     "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1796903253,
-    "s": "STATE 12-10 06:47: late-bar feed note, watch fix, Home Screen previews waiting on the owner"
-   },
-   {
-    "t": 1796903227,
-    "s": "watch: FEED STALE while flat stays a warn while the last 1-min bar is = 9 min old (bars still arriving, just…"
-   },
-   {
-    "t": 1796903163,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1796903158,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1796903150,
-    "s": "board: data-stale note 12-10"
-   },
-   {
-    "t": 1796903040,
-    "s": "watch: a FEED STALE sample is red only if the PC never said TRADING since the last check (12-10: boundary sam…"
-   },
-   {
-    "t": 1796888723,
-    "s": "STATE 12-10: batch 2 on pc 7de066620, site le-public-v281 / jarvis-v125 / kalshi-k77, the tests that were alr…"
-   },
-   {
-    "t": 1796888465,
-    "s": "Batch 2 checks: owner manual offline copy back (manual-sw VER m4 = manual.css m4; manual.js tag m4), brain le…"
-   },
-   {
-    "t": 1796886028,
-    "s": "AEGIS summary refresh: lanes as landed (05:00-05:30 UTC outputs), brain-accuracy lane added, outages (~$1,704…"
-   },
-   {
-    "t": 1796884311,
-    "s": "AEGIS page test…"
    }
   ],
   "branches": []
