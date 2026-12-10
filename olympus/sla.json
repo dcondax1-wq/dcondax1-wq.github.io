@@ -1,6 +1,6 @@
 {
  "breaches": 22,
- "built": "2026-12-10T23:16:16Z",
+ "built": "2026-12-10T23:17:15Z",
  "files": {
   "aegis/data/health.json": {
    "age_h": null,
@@ -75,7 +75,7 @@
    "weekday": true
   },
   "fates/fates.json": {
-   "age_h": 339.5,
+   "age_h": 339.6,
    "asof": "2026-11-20T19:43:31Z",
    "label": "fates",
    "max_h": 36.0,
@@ -123,7 +123,7 @@
    "weekday": false
   },
   "nq/bias.json": {
-   "age_h": 127.7,
+   "age_h": 127.8,
    "asof": "2026-12-03T15:32:12Z",
    "label": "Daily bias",
    "max_h": 36.0,
@@ -227,7 +227,7 @@
    "weekday": true
   },
   "tree/tree.json": {
-   "age_h": 668.9,
+   "age_h": 669.0,
    "asof": "2026-11-03T02:20:00Z",
    "label": "tree",
    "max_h": 156.0,
