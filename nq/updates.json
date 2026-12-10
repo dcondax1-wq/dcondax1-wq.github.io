@@ -1,86 +1,86 @@
 {
  "v": 1,
- "t": 1796899307,
+ "t": 1796902914,
  "items": [
   {
-   "t": 1796899307,
+   "t": 1796902914,
    "lvl": "bad",
    "k": "watch",
-   "txt": "Claude checked at 5:41 AM ET: 4 things to look at",
+   "txt": "Claude checked at 6:41 AM ET: 4 things to look at",
    "src": "claude"
   },
   {
-   "t": 1796899307,
+   "t": 1796902914,
+   "lvl": "bad",
+   "k": "pc",
+   "txt": "PC says FEED STALE (flat, no open trade): open NinjaTrader, log in, put LE_BarFeed back on the MNQ 5-min chart",
+   "src": "claude"
+  },
+  {
+   "t": 1796902914,
    "lvl": "bad",
    "k": "landed:learn",
    "txt": "Nightly learning never landed on pc (none since Oct 16): the 20:47 ET job is not shipping",
    "src": "claude"
   },
   {
-   "t": 1796899307,
+   "t": 1796902914,
    "lvl": "bad",
    "k": "landed:hubs",
    "txt": "Market Brain hub scores last landed Dec 2 (7 days ago): the hub keeper's branch is not landed",
    "src": "claude"
   },
   {
-   "t": 1796899307,
-   "lvl": "warn",
-   "k": "pc",
-   "txt": "PC bars a few min late (flat, no trade): usually clears itself; if still there next check, re-add LE_BarFeed",
-   "src": "claude"
-  },
-  {
-   "t": 1796899307,
+   "t": 1796902914,
    "lvl": "warn",
    "k": "feed:stale",
-   "txt": "2 site files not refreshed: edge, trades (oldest 5.4 days)",
+   "txt": "2 site files not refreshed: edge, trades (oldest 5.5 days)",
    "src": "claude"
   },
   {
-   "t": 1796899307,
+   "t": 1796902914,
    "lvl": "info",
    "k": "acct:z50k",
    "txt": "Zlarior 50K: $1,435 to pass, room $1,486",
    "src": "claude"
   },
   {
-   "t": 1796899307,
+   "t": 1796902914,
    "lvl": "info",
    "k": "acct:atlas",
    "txt": "ATLAS 25K: $715 to payout, room $752",
    "src": "claude"
   },
   {
-   "t": 1796899307,
+   "t": 1796902914,
    "lvl": "info",
    "k": "acct:rapid1",
    "txt": "Rapid EOD 25K: $1,244 to pass",
    "src": "claude"
   },
   {
-   "t": 1796899307,
+   "t": 1796902914,
    "lvl": "info",
    "k": "acct:fresh25",
    "txt": "Zlarior 25K #2: $1,046 to pass",
    "src": "claude"
   },
   {
-   "t": 1796899307,
+   "t": 1796902914,
    "lvl": "info",
    "k": "acct:rapid2",
    "txt": "Rapid EOD 25K (#2): $1,608 to pass",
    "src": "claude"
   },
   {
-   "t": 1796899307,
+   "t": 1796902914,
    "lvl": "info",
    "k": "slot:notbought",
    "txt": "Rapid EOD 50K: not bought (you said so 12-07). Its PC slot is still set up, so its keep-alive may ask for a hand trad...",
    "src": "claude"
   },
   {
-   "t": 1796899307,
+   "t": 1796902914,
    "lvl": "ok",
    "k": "k7",
    "txt": "7-day clocks: all OK, next Dec 16",
