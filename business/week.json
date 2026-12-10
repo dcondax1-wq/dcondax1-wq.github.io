@@ -1,7 +1,7 @@
 {
  "v": 1,
  "title": "ZEUS this week",
- "built": "2026-12-10 08:40 ET",
+ "built": "2026-12-10 16:28 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-12-07",
@@ -10,7 +10,7 @@
   "complete": false,
   "sessions_done": 4
  },
- "pc": "PC last reported Dec 10 8:30 ET",
+ "pc": "PC last reported Dec 10 16:22 ET",
  "accounts": [
   {
    "key": "zlarior",
@@ -18,7 +18,7 @@
    "plan": "MFFU Builder 50K",
    "stage": "eval",
    "end": 51564.94,
-   "src": "PC live, Dec 10 8:29 ET",
+   "src": "PC live, Dec 10 16:22 ET",
    "room": 1485.84,
    "to_pass": 1435.06,
    "trades": null,
@@ -39,7 +39,7 @@
    "plan": "MFFU Builder 25K (funded)",
    "stage": "funded",
    "end": 25635.32,
-   "src": "PC live, Dec 10 8:29 ET",
+   "src": "PC live, Dec 10 16:22 ET",
    "room": 752.36,
    "to_pass": null,
    "trades": null,
@@ -60,7 +60,7 @@
    "plan": "MFFU Rapid EOD 25K",
    "stage": "eval",
    "end": 25255.96,
-   "src": "PC live, Dec 10 8:29 ET",
+   "src": "PC live, Dec 10 16:22 ET",
    "room": null,
    "to_pass": 1244.04,
    "trades": null,
@@ -81,7 +81,7 @@
    "plan": "MFFU Builder 25K",
    "stage": "eval",
    "end": 25454.2,
-   "src": "PC live, Dec 10 8:29 ET",
+   "src": "PC live, Dec 10 16:22 ET",
    "room": null,
    "to_pass": 1045.8,
    "trades": null,
@@ -102,7 +102,7 @@
    "plan": "",
    "stage": "eval",
    "end": 24891.74,
-   "src": "PC live, Dec 10 8:29 ET",
+   "src": "PC live, Dec 10 16:22 ET",
    "room": null,
    "to_pass": 1608.26,
    "trades": null,
@@ -123,7 +123,7 @@
    "plan": "",
    "stage": "eval",
    "end": 50000.0,
-   "src": "PC live, Dec 10 8:29 ET",
+   "src": "PC live, Dec 10 16:22 ET",
    "room": null,
    "to_pass": 3000.0,
    "trades": null,
@@ -191,13 +191,13 @@
   "n": 200,
   "items": [
    "vault: rebuilt for this landing (tools/obsidian_brain.py)",
+   "Trading tab LIVE: 'Two bots, two words' (owner's pick), le-public-v283",
+   "Trading tab: \"Two bots, two words\" (the owner's pick W06 Pair)",
+   "Watch: the 3-hour heartbeat passes the daily push cap",
+   "Finder 12-10 12:30: fake self-heal events were deadman test residue (cleared, cloud only)",
+   "Finder 12-10 09:30: reports undercount yesterday's loss (-$551/-$672 vs real -$1,094)",
    "Home design 8 landing: worker cache le-public-v282",
-   "Home: the owner's design 8 'Today's timeline' (gray theme with a mountain), live numbers",
-   "STATE 12-10 06:47: late-bar feed note, watch fix, Home Screen previews waiting on the owner",
-   "watch: FEED STALE while flat stays a warn while the last 1-min bar is = 9 min old (bars still...",
-   "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)",
-   "board: data-stale note 12-10",
-   "watch: a FEED STALE sample is red only if the PC never said TRADING since the last check"
+   "Home: the owner's design 8 'Today's timeline' (gray theme with a mountain), live numbers"
   ]
  },
  "next": {
@@ -308,6 +308,6 @@
  "sources": {
   "trades": "none",
   "plan_updated": "2026-11-20",
-  "board_pc": "Dec 10 8:30 ET"
+  "board_pc": "Dec 10 16:22 ET"
  }
 }

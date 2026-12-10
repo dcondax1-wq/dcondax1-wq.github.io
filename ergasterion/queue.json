@@ -4306,7 +4306,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1796910060,
+   "t": 1796938080,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -4327,6 +4327,46 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1796938068,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1796938063,
+    "s": "Trading tab LIVE: 'Two bots, two words' (owner's pick), le-public-v283"
+   },
+   {
+    "t": 1796936997,
+    "s": "Trading tab: \"Two bots, two words\" (the owner's pick W06 Pair)"
+   },
+   {
+    "t": 1796934717,
+    "s": "Watch: the 3-hour heartbeat passes the daily push cap (phone stuck at 'checked 9:41 AM' all afternoon)"
+   },
+   {
+    "t": 1796924366,
+    "s": "Finder 12-10 12:30: fake self-heal events were deadman test residue (cleared, cloud only)"
+   },
+   {
+    "t": 1796921598,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1796921590,
+    "s": "STATE: 10 One-Word NQ previews for the owner to pick"
+   },
+   {
+    "t": 1796913563,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1796913558,
+    "s": "STATE: queue the brief money-truth fix for tonight"
+   },
+   {
+    "t": 1796913515,
+    "s": "Finder 12-10 09:30: reports undercount yesterday's loss (-$551/-$672 vs real -$1,094)"
+   },
    {
     "t": 1796909955,
     "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
@@ -4386,46 +4426,6 @@
    {
     "t": 1796884311,
     "s": "AEGIS page test…"
-   },
-   {
-    "t": 1796883801,
-    "s": "test_state_budget: an under-budget STATE.md moves nothing (no history file) instead of crashing"
-   },
-   {
-    "t": 1796883595,
-    "s": "STATE 12-10: AEGIS night section, owner to-do trimmed to 5 (Connect on startup first), compacted to 22 kB; le…"
-   },
-   {
-    "t": 1796883524,
-    "s": "Wire batch 2: AEGIS Audit shows 8 lanes (night summary first, live vs backtest, brain accuracy) + fixtures, v…"
-   },
-   {
-    "t": 1796883318,
-    "s": "PC fixes: web port never dies silently (selector loop + listener guard), ATLAS combo trades keep their strate…"
-   },
-   {
-    "t": 1796883318,
-    "s": "AEGIS summary: cross-lane VITAL list (7, ranked by $), lane tables, regime lane (LIT R01/R02/R03, ATLAS small…"
-   },
-   {
-    "t": 1796883299,
-    "s": "Dashboard polish: Kalshi/Trading/Market/NQ/Oracle/Journal/Brain/Alerts/Accounts/PC health fixes, alerts open-…"
-   },
-   {
-    "t": 1796883299,
-    "s": "Olympus intro + dashboards stand out: AEGIS Audit/Ops pages (lane renderer), as-of lines on Ledger/Oikos/Chry…"
-   },
-   {
-    "t": 1796883100,
-    "s": "ARGUS: state saves through fsutil.replace (Windows / OneDrive lock retries), as every engine module"
-   },
-   {
-    "t": 1796880436,
-    "s": "privacy sweep: the deadman mask test's fake user email is a placeholder (7/7)"
-   },
-   {
-    "t": 1796880159,
-    "s": "sw: cache le-public-v280 for the AEGIS lane data"
    }
   ],
   "branches": []
