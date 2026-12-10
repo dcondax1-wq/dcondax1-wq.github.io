@@ -4306,7 +4306,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1796888640,
+   "t": 1796910060,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -4327,6 +4327,54 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1796909955,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1796909949,
+    "s": "STATE: Home design 8 live, NQ previews + Zen takes waiting on the owner's pick"
+   },
+   {
+    "t": 1796909881,
+    "s": "Home design 8 landing: worker cache le-public-v282"
+   },
+   {
+    "t": 1796909532,
+    "s": "Home: the owner's design 8 'Today's timeline' (gray theme with a mountain), live numbers"
+   },
+   {
+    "t": 1796903258,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1796903253,
+    "s": "STATE 12-10 06:47: late-bar feed note, watch fix, Home Screen previews waiting on the owner"
+   },
+   {
+    "t": 1796903227,
+    "s": "watch: FEED STALE while flat stays a warn while the last 1-min bar is = 9 min old (bars still arriving, just…"
+   },
+   {
+    "t": 1796903163,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1796903158,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1796903150,
+    "s": "board: data-stale note 12-10"
+   },
+   {
+    "t": 1796903040,
+    "s": "watch: a FEED STALE sample is red only if the PC never said TRADING since the last check (12-10: boundary sam…"
+   },
+   {
+    "t": 1796888723,
+    "s": "STATE 12-10: batch 2 on pc 7de066620, site le-public-v281 / jarvis-v125 / kalshi-k77, the tests that were alr…"
+   },
    {
     "t": 1796888465,
     "s": "Batch 2 checks: owner manual offline copy back (manual-sw VER m4 = manual.css m4; manual.js tag m4), brain le…"
@@ -4378,54 +4426,6 @@
    {
     "t": 1796880159,
     "s": "sw: cache le-public-v280 for the AEGIS lane data"
-   },
-   {
-    "t": 1796880143,
-    "s": "ARGUS: PC health state machine + incident log, reporter.ag, frozen-feed cause, recovery OFF by default (flat-…"
-   },
-   {
-    "t": 1796880142,
-    "s": "CHRONOS: PC bronze/silver data archive after 17:20 ET (memory/disk guards, LE_CHRONOS=0 off), cv in core post…"
-   },
-   {
-    "t": 1796880136,
-    "s": "PROMETHEUS: strategy health monitor, ORACLE nightly in CRONOS, MNEMOSYNE registry, feed archive (repo-private…"
-   },
-   {
-    "t": 1796880109,
-    "s": "HERMES stage 1: docs/HERMES.md bar-bridge audit + read-only tools/hermes_check.py (gaps, dupes, stamps, froze…"
-   },
-   {
-    "t": 1796880102,
-    "s": "livegap: no double-size bug (50K Dec 3 = rule), missed-trade audit fixed, sizing brief, lane json (night-live…"
-   },
-   {
-    "t": 1796880101,
-    "s": "ATHENA: market-state DB + coverage, LIT slump is REAL (not a data artifact), MNQ-wick seam note, pending Dec…"
-   },
-   {
-    "t": 1796880101,
-    "s": "AEGIS fleet: fleet cash/risk sim, 0/10 caps pass, real floors, holiday month 1, ATLAS warning line OOS quiet,…"
-   },
-   {
-    "t": 1796880094,
-    "s": "AEGIS autopsy: Dec 9 forensics, trade_forensics tool, MACD filters rejected, booked vs real Dec 1-9; datapipe…"
-   },
-   {
-    "t": 1796880093,
-    "s": "AEGIS litbase: LIT 1m vs 5m baseline, slump odds, health lines, ATLAS delay cost, feed-gap cost, NT 1m conver…"
-   },
-   {
-    "t": 1796880093,
-    "s": "hqcore allow-list;…"
-   },
-   {
-    "t": 1796869958,
-    "s": "watch: red feed alarm points at NinjaTrader (log in + LE_BarFeed), not a bot restart; ledger 12-09 21:35"
-   },
-   {
-    "t": 1796867066,
-    "s": "watch: second bar-feed blip in a row turns red again (phrase match fix)"
    }
   ],
   "branches": []

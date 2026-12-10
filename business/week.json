@@ -1,7 +1,7 @@
 {
  "v": 1,
  "title": "ZEUS this week",
- "built": "2026-12-10 02:43 ET",
+ "built": "2026-12-10 08:40 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-12-07",
@@ -10,7 +10,7 @@
   "complete": false,
   "sessions_done": 4
  },
- "pc": "PC last reported Dec 10 2:30 ET",
+ "pc": "PC last reported Dec 10 8:30 ET",
  "accounts": [
   {
    "key": "zlarior",
@@ -18,7 +18,7 @@
    "plan": "MFFU Builder 50K",
    "stage": "eval",
    "end": 51564.94,
-   "src": "PC live, Dec 10 2:30 ET",
+   "src": "PC live, Dec 10 8:29 ET",
    "room": 1485.84,
    "to_pass": 1435.06,
    "trades": null,
@@ -39,7 +39,7 @@
    "plan": "MFFU Builder 25K (funded)",
    "stage": "funded",
    "end": 25635.32,
-   "src": "PC live, Dec 10 2:30 ET",
+   "src": "PC live, Dec 10 8:29 ET",
    "room": 752.36,
    "to_pass": null,
    "trades": null,
@@ -60,7 +60,7 @@
    "plan": "MFFU Rapid EOD 25K",
    "stage": "eval",
    "end": 25255.96,
-   "src": "PC live, Dec 10 2:30 ET",
+   "src": "PC live, Dec 10 8:29 ET",
    "room": null,
    "to_pass": 1244.04,
    "trades": null,
@@ -81,7 +81,7 @@
    "plan": "MFFU Builder 25K",
    "stage": "eval",
    "end": 25454.2,
-   "src": "PC live, Dec 10 2:30 ET",
+   "src": "PC live, Dec 10 8:29 ET",
    "room": null,
    "to_pass": 1045.8,
    "trades": null,
@@ -102,7 +102,7 @@
    "plan": "",
    "stage": "eval",
    "end": 24891.74,
-   "src": "PC live, Dec 10 2:30 ET",
+   "src": "PC live, Dec 10 8:29 ET",
    "room": null,
    "to_pass": 1608.26,
    "trades": null,
@@ -123,7 +123,7 @@
    "plan": "",
    "stage": "eval",
    "end": 50000.0,
-   "src": "PC live, Dec 10 2:30 ET",
+   "src": "PC live, Dec 10 8:29 ET",
    "room": null,
    "to_pass": 3000.0,
    "trades": null,
@@ -190,14 +190,14 @@
  "changes": {
   "n": 200,
   "items": [
-   "Batch 2 checks: owner manual offline copy back (manual-sw VER m4 = manual.css m4; manual.js tag...",
-   "AEGIS summary refresh: lanes as landed (05:00-05:30 UTC outputs), brain-accuracy lane added,...",
-   "AEGIS...",
-   "STATE 12-10: AEGIS night section, owner to-do trimmed to 5 (Connect on startup first), compacted...",
-   "Wire batch 2: AEGIS Audit shows 8 lanes (night summary first, live vs backtest, brain accuracy) +...",
-   "PC fixes: web port never dies silently (selector loop + listener guard), ATLAS combo trades keep...",
-   "AEGIS summary: cross-lane VITAL list (7, ranked by $), lane tables, regime lane (LIT R01/R02/R03,...",
-   "Dashboard polish: Kalshi/Trading/Market/NQ/Oracle/Journal/Brain/Alerts/Accounts/PC health fixes,..."
+   "vault: rebuilt for this landing (tools/obsidian_brain.py)",
+   "Home design 8 landing: worker cache le-public-v282",
+   "Home: the owner's design 8 'Today's timeline' (gray theme with a mountain), live numbers",
+   "STATE 12-10 06:47: late-bar feed note, watch fix, Home Screen previews waiting on the owner",
+   "watch: FEED STALE while flat stays a warn while the last 1-min bar is = 9 min old (bars still...",
+   "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)",
+   "board: data-stale note 12-10",
+   "watch: a FEED STALE sample is red only if the PC never said TRADING since the last check"
   ]
  },
  "next": {
@@ -308,6 +308,6 @@
  "sources": {
   "trades": "none",
   "plan_updated": "2026-11-20",
-  "board_pc": "Dec 10 2:30 ET"
+  "board_pc": "Dec 10 8:30 ET"
  }
 }
