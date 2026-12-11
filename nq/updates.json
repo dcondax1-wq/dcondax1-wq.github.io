@@ -1,110 +1,89 @@
 {
  "v": 1,
- "t": 1797021701,
+ "t": 1797028908,
  "items": [
   {
-   "t": 1797021701,
+   "t": 1797028908,
    "lvl": "bad",
    "k": "watch",
-   "txt": "Claude checked at 3:41 PM ET: 3 things to look at",
+   "txt": "Claude checked at 5:41 PM ET: 6 things to look at",
    "src": "claude"
   },
   {
-   "t": 1797021701,
+   "t": 1797028908,
+   "lvl": "bad",
+   "k": "pc",
+   "txt": "PC report 1.4 h old (heartbeat): the PC is quiet, check it is on",
+   "src": "claude"
+  },
+  {
+   "t": 1797028908,
    "lvl": "bad",
    "k": "landed:hubs",
    "txt": "Market Brain hub scores last landed Dec 2 (9 days ago): the hub keeper's branch is not landed",
    "src": "claude"
   },
   {
-   "t": 1797021701,
+   "t": 1797028908,
+   "lvl": "warn",
+   "k": "feed:PC status post|Zlarior K is not in the PC's report (pl",
+   "txt": "Zlarior 50K: not in the PC's report yet",
+   "src": "claude"
+  },
+  {
+   "t": 1797028908,
+   "lvl": "warn",
+   "k": "feed:PC status post|ATLAS K is not in the PC's report (plan",
+   "txt": "ATLAS 25K: not in the PC's report yet",
+   "src": "claude"
+  },
+  {
+   "t": 1797028908,
    "lvl": "warn",
    "k": "feed:edge.json eh.a|ATLAS's edge light uses data to ( days",
    "txt": "ATLAS edge light on the site uses old data (to Dec 3)",
    "src": "claude"
   },
   {
-   "t": 1797021701,
+   "t": 1797028908,
    "lvl": "warn",
    "k": "feed:stale",
    "txt": "4 site files not refreshed: home, edge, trades, payday (oldest 6.9 days)",
    "src": "claude"
   },
   {
-   "t": 1797021701,
+   "t": 1797028908,
    "lvl": "info",
-   "k": "acct:z50k",
-   "txt": "Zlarior 50K: $1,435 to pass, room $1,486",
+   "k": "acct:zlarior",
+   "txt": "Zlarior: $1,435 to pass, room $1,486",
    "src": "claude"
   },
   {
-   "t": 1797021701,
+   "t": 1797028908,
    "lvl": "info",
    "k": "acct:atlas",
-   "txt": "ATLAS 25K: $715 to payout, room $752",
+   "txt": "ATLAS: funded, room $752",
    "src": "claude"
   },
   {
-   "t": 1797021701,
+   "t": 1797028908,
    "lvl": "info",
    "k": "acct:rapid1",
    "txt": "Rapid EOD 25K: $1,244 to pass",
    "src": "claude"
   },
   {
-   "t": 1797021701,
+   "t": 1797028908,
    "lvl": "info",
    "k": "acct:fresh25",
    "txt": "Zlarior 25K #2: $1,046 to pass",
    "src": "claude"
   },
   {
-   "t": 1797021701,
+   "t": 1797028908,
    "lvl": "info",
    "k": "acct:rapid2",
    "txt": "Rapid EOD 25K (#2): $1,608 to pass",
-   "src": "claude"
-  },
-  {
-   "t": 1797021701,
-   "lvl": "info",
-   "k": "slot:notbought",
-   "txt": "Rapid EOD 50K: not bought (you said so 12-07). Its PC slot is still set up, so its keep-alive may ask for a hand trad...",
-   "src": "claude"
-  },
-  {
-   "t": 1797021701,
-   "lvl": "ok",
-   "k": "pc",
-   "txt": "PC report 1 min old: fine",
-   "src": "claude"
-  },
-  {
-   "t": 1797021701,
-   "lvl": "ok",
-   "k": "k7",
-   "txt": "7-day clocks: all OK, next Dec 16",
-   "src": "claude"
-  },
-  {
-   "t": 1797021701,
-   "lvl": "ok",
-   "k": "fixed:pc",
-   "txt": "Fixed: No PC report in the last 70 min: is the PC on and the bot running?",
-   "src": "claude"
-  },
-  {
-   "t": 1797021701,
-   "lvl": "ok",
-   "k": "fixed:feed:PC status post|Zlarior K is not in the PC's report (pl",
-   "txt": "Fixed: Zlarior 50K: not in the PC's report yet",
-   "src": "claude"
-  },
-  {
-   "t": 1797021701,
-   "lvl": "ok",
-   "k": "fixed:feed:PC status post|ATLAS K is not in the PC's report (plan",
-   "txt": "Fixed: ATLAS 25K: not in the PC's report yet",
    "src": "claude"
   },
   {
