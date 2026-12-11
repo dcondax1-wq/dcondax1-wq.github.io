@@ -1,7 +1,7 @@
 {
  "v": 1,
  "title": "ZEUS this week",
- "built": "2026-12-10 21:51 ET",
+ "built": "2026-12-10 22:07 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-12-07",
@@ -190,14 +190,14 @@
  "changes": {
   "n": 200,
   "items": [
-   "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)",
    "vault: rebuilt for this landing (tools/obsidian_brain.py)",
+   "Known reds: version bumps (moirai a2, intro-app i15, motion3d, mffu, settings)",
+   "Known reds fixed at the root:",
+   "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)",
    "Open on Home + full screen: version bumps",
    "w1211 dash-entry: test_jarvis_shortcuts expects Home = renaissance/home.html",
    "TESTED_AND_REJECTED: reentry + atlas-shield (wave 1211)",
-   "wave1211 reentry: results, 0 of 9 pass (REJECT)",
-   "atlas-shield: ATLAS shield priced as insurance",
-   "wave1211 reentry: pre-registered DESIGN (9 variants, Holm)"
+   "wave1211 reentry: results, 0 of 9 pass (REJECT)"
   ]
  },
  "next": {
@@ -303,7 +303,7 @@
   }
  ],
  "missing": [
-  "PC live numbers: last report Dec 10 20:30 ET (81 min ago)",
+  "PC live numbers: last report Dec 10 20:30 ET (1 h ago)",
   "trade list: no PC ledger here and no data pipe days yet (on the PC this fills itself; in the cloud run python tools/data_pull.py once the PC's data branch exists)"
  ],
  "sources": {

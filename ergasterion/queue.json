@@ -4302,7 +4302,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1796957460,
+   "t": 1796958420,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -4323,6 +4323,22 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1796958404,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1796957832,
+    "s": "Known reds: version bumps (moirai a2, intro-app i15, motion3d, mffu, settings)"
+   },
+   {
+    "t": 1796957817,
+    "s": "Known reds fixed at the root:"
+   },
+   {
+    "t": 1796957682,
+    "s": "STATE: dash-entry live"
+   },
    {
     "t": 1796957445,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
@@ -4406,22 +4422,6 @@
    {
     "t": 1796956039,
     "s": "Merge day-w1211-filters-levels (wave 1211 research)"
-   },
-   {
-    "t": 1796956038,
-    "s": "Merge day-w1211-filters-trend (wave 1211 research)"
-   },
-   {
-    "t": 1796956038,
-    "s": "Merge day-w1211-exits (wave 1211 research)"
-   },
-   {
-    "t": 1796956037,
-    "s": "Merge day-w1211-freq-c (wave 1211 research)"
-   },
-   {
-    "t": 1796956037,
-    "s": "Merge day-w1211-freq-b (wave 1211 research)"
    }
   ],
   "branches": []
