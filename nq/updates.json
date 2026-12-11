@@ -1,89 +1,68 @@
 {
  "v": 1,
- "t": 1796989312,
+ "t": 1796996497,
  "items": [
   {
-   "t": 1796989312,
+   "t": 1796996497,
    "lvl": "bad",
    "k": "watch",
-   "txt": "Claude checked at 6:41 AM ET: 6 things to look at",
+   "txt": "Claude checked at 8:41 AM ET: 7 things to look at",
    "src": "claude"
   },
   {
-   "t": 1796989312,
+   "t": 1796996497,
    "lvl": "bad",
    "k": "pc",
-   "txt": "PC report 10.2 h old (heartbeat): the PC is quiet, check it is on",
+   "txt": "No PC report in the last 70 min: is the PC on and the bot running?",
    "src": "claude"
   },
   {
-   "t": 1796989312,
+   "t": 1796996497,
    "lvl": "bad",
    "k": "landed:hubs",
    "txt": "Market Brain hub scores last landed Dec 2 (8 days ago): the hub keeper's branch is not landed",
    "src": "claude"
   },
   {
-   "t": 1796989312,
+   "t": 1796996497,
    "lvl": "warn",
    "k": "feed:PC status post|Zlarior K is not in the PC's report (pl",
    "txt": "Zlarior 50K: not in the PC's report yet",
    "src": "claude"
   },
   {
-   "t": 1796989312,
+   "t": 1796996497,
    "lvl": "warn",
    "k": "feed:PC status post|ATLAS K is not in the PC's report (plan",
    "txt": "ATLAS 25K: not in the PC's report yet",
    "src": "claude"
   },
   {
-   "t": 1796989312,
+   "t": 1796996497,
+   "lvl": "warn",
+   "k": "feed:PC status post|Rapid EOD K is not in the PC's report",
+   "txt": "Rapid EOD 25K #2: not in the PC's report yet",
+   "src": "claude"
+  },
+  {
+   "t": 1796996497,
    "lvl": "warn",
    "k": "feed:edge.json eh.a|ATLAS's edge light uses data to ( days",
    "txt": "ATLAS edge light on the site uses old data (to Dec 3)",
    "src": "claude"
   },
   {
-   "t": 1796989312,
+   "t": 1796996497,
    "lvl": "warn",
    "k": "feed:stale",
-   "txt": "4 site files not refreshed: home, edge, trades, payday (oldest 6.5 days)",
+   "txt": "4 site files not refreshed: home, edge, trades, payday (oldest 6.6 days)",
    "src": "claude"
   },
   {
-   "t": 1796989312,
-   "lvl": "info",
-   "k": "acct:zlarior",
-   "txt": "Zlarior: $1,435 to pass, room $1,486",
-   "src": "claude"
-  },
-  {
-   "t": 1796989312,
+   "t": 1796996497,
    "lvl": "info",
    "k": "acct:atlas",
-   "txt": "ATLAS: funded, room $752",
-   "src": "claude"
-  },
-  {
-   "t": 1796989312,
-   "lvl": "info",
-   "k": "acct:rapid1",
-   "txt": "Rapid EOD 25K: $1,244 to pass",
-   "src": "claude"
-  },
-  {
-   "t": 1796989312,
-   "lvl": "info",
-   "k": "acct:fresh25",
-   "txt": "Zlarior 25K #2: $1,046 to pass",
-   "src": "claude"
-  },
-  {
-   "t": 1796989312,
-   "lvl": "info",
-   "k": "acct:rapid2",
-   "txt": "Rapid EOD 25K (#2): $1,608 to pass",
+   "txt": "ATLAS: passed",
    "src": "claude"
   },
   {
