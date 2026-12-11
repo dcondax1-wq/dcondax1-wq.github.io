@@ -2,7 +2,7 @@
  "v": 1,
  "name": "Ergasterion lessons",
  "asof": "2026-12-07",
- "say": "No new lesson in the 7 days to 2026-12-07. The newest, from 2026-12-10: Tested and rejected: 2026-12-10 AEGIS ATLAS small-stop rule, SKIP or HALF size when the stop is under 15 / 20 / 25 / 30 pts, one X for all members (research/aegis/regime/RESULTS4.md, pre-registered P… What changed our mind: The coverage map's -$7.0k at 05:00-06:00 / -$6.8k at 06:30 is mostly ATLAS EMA in 2021-24 (the pick found it: -$11.2k), and it does not hold in Jul-Oct 2026.",
+ "say": "No new lesson in the 7 days to 2026-12-07. The newest, from 2026-12-11: Tested and rejected: 2026-12-11 WAVE 1211 reentry, one second chance after a stop from the bot's own entry logic (research/wave1211/reentry/, DESIGN 9cb24b74, 9 variants: LIT strict/loose, EMA/MACD/N… What changed our mind: The coverage map's -$7.0k at 05:00-06:00 / -$6.8k at 06:30 is mostly ATLAS EMA in 2021-24 (the pick found it: -$11.2k), and it does not hold in Jul-Oct 2026.",
  "week": [],
  "top": [
   {
@@ -17,6 +17,16 @@
    ]
   },
   {
+   "text": "Tested and rejected: 2026-12-11 WAVE 1211 reentry, one second chance after a stop from the bot's own entry logic (research/wave1211/reentry/, DESIGN 9cb24b74, 9 variants: LIT strict/loose, EMA/MACD/NY strict/lo…",
+   "cat": "NQ strategy",
+   "d": "2026-12-11",
+   "strength": 2,
+   "sources": [
+    "docs/TESTED_AND_REJECTED.md",
+    "research/writeups/2026-11-04_second_strategies_night.md"
+   ]
+  },
+  {
    "text": "Tested and rejected: 2026-12-10 AEGIS ATLAS small-stop rule, SKIP or HALF size when the stop is under 15 / 20 / 25 / 30 pts, one X for all members (research/aegis/regime/RESULTS4.md, pre-registered PREREG4.md c…",
    "cat": "NQ strategy",
    "d": "2026-12-10",
@@ -24,16 +34,6 @@
    "sources": [
     "docs/TESTED_AND_REJECTED.md",
     "research/writeups/more-trades-2026-11-25.md"
-   ]
-  },
-  {
-   "text": "For you: the funded ATLAS 25K can pay in December (median Dec 29 in a Jan-Jun-like market); the 3 evals must pass first, so their first payout is late Jan to mid-Mar, and in a 2021-25-like market every mix loses.",
-   "cat": "NQ strategy",
-   "d": "2026-11-28",
-   "strength": 2,
-   "sources": [
-    "research/writeups/allstrats-2026-11-28.md",
-    "research/writeups/eval-game.md"
    ]
   },
   {
@@ -77,13 +77,12 @@
    ]
   },
   {
-   "text": "(b) taking those at 1 micro with the exit limit at the room passes in 28 / 20 sessions vs 31 / 25, first payout 45 / 44 vs 48 / 50 sessions from buying, $2,317 / $1,038 vs $2,312 / $972 a month; costs 60-session fails 1…",
+   "text": "Tested and rejected: 2026-12-11 WAVE 1211 ml-meta (research/wave1211/ml-meta/, DESIGN 9c2415aa, logistic + boosting, purged monthly walk-forward, 6 variants): no model picks losers out of sample (LIT AUC 0.50-0…",
    "cat": "NQ strategy",
-   "d": "2026-11-18",
-   "strength": 2,
+   "d": "2026-12-11",
+   "strength": 1,
    "sources": [
-    "research/writeups/rapid25-lit-lane-2026-11-18.md",
-    "research/writeups/builder25k-eval-sizing-2026-11-17.md"
+    "docs/TESTED_AND_REJECTED.md"
    ]
   }
  ],
@@ -132,10 +131,10 @@
   }
  ],
  "counts": {
-  "NQ strategy": 41,
+  "NQ strategy": 45,
   "Kalshi": 0,
   "money": 1,
-  "process": 18,
+  "process": 14,
   "app": 0
  },
  "note": "Every lesson is a sentence lifted from a file in the repo; strength = how many independent files agree. Research notes, never a trade signal."

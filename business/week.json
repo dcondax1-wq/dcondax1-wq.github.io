@@ -1,7 +1,7 @@
 {
  "v": 1,
  "title": "ZEUS this week",
- "built": "2026-12-10 19:20 ET",
+ "built": "2026-12-10 21:51 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-12-07",
@@ -10,7 +10,7 @@
   "complete": false,
   "sessions_done": 4
  },
- "pc": "PC last reported Dec 10 19:15 ET",
+ "pc": "PC last reported Dec 10 20:30 ET",
  "accounts": [
   {
    "key": "zlarior",
@@ -18,7 +18,7 @@
    "plan": "MFFU Builder 50K",
    "stage": "eval",
    "end": 51564.94,
-   "src": "PC live, Dec 10 19:14 ET",
+   "src": "PC live, Dec 10 20:30 ET",
    "room": 1485.84,
    "to_pass": 1435.06,
    "trades": null,
@@ -39,7 +39,7 @@
    "plan": "MFFU Builder 25K (funded)",
    "stage": "funded",
    "end": 25635.32,
-   "src": "PC live, Dec 10 19:14 ET",
+   "src": "PC live, Dec 10 20:30 ET",
    "room": 752.36,
    "to_pass": null,
    "trades": null,
@@ -60,7 +60,7 @@
    "plan": "MFFU Rapid EOD 25K",
    "stage": "eval",
    "end": 25255.96,
-   "src": "PC live, Dec 10 19:14 ET",
+   "src": "PC live, Dec 10 20:30 ET",
    "room": null,
    "to_pass": 1244.04,
    "trades": null,
@@ -81,7 +81,7 @@
    "plan": "MFFU Builder 25K",
    "stage": "eval",
    "end": 25454.2,
-   "src": "PC live, Dec 10 19:14 ET",
+   "src": "PC live, Dec 10 20:30 ET",
    "room": null,
    "to_pass": 1045.8,
    "trades": null,
@@ -102,7 +102,7 @@
    "plan": "",
    "stage": "eval",
    "end": 24891.74,
-   "src": "PC live, Dec 10 19:14 ET",
+   "src": "PC live, Dec 10 20:30 ET",
    "room": null,
    "to_pass": 1608.26,
    "trades": null,
@@ -123,7 +123,7 @@
    "plan": "",
    "stage": "eval",
    "end": 50000.0,
-   "src": "PC live, Dec 10 19:14 ET",
+   "src": "PC live, Dec 10 20:30 ET",
    "room": null,
    "to_pass": 3000.0,
    "trades": null,
@@ -190,14 +190,14 @@
  "changes": {
   "n": 200,
   "items": [
-   "Trading footer yesterday $: version bumps (ren-live d4, twowords 2)",
-   "Trading footer's Yesterday = NinjaTrader balance-based $ from the PC",
-   "Finder 12-10 18:30: Trading tab YESTERDAY is '—' (ext 'at' rarely sent, trade lists undercount):...",
+   "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)",
    "vault: rebuilt for this landing (tools/obsidian_brain.py)",
-   "brief: yesterday's $ = NinjaTrader's balance change per account (night-brieftruth)",
-   "gh_publish: the site moved on (watch / Kalshi cloud copy) = rebase and push once more",
-   "Kalshi cloud paper: 2026-12-10 (2 live-leg bets -$1.20; all legs 3 bets -$3.64)",
-   "Kalshi page: K8 cloud paper card; kalshi_cloud --commit also refreshes the live site copy"
+   "Open on Home + full screen: version bumps",
+   "w1211 dash-entry: test_jarvis_shortcuts expects Home = renaissance/home.html",
+   "TESTED_AND_REJECTED: reentry + atlas-shield (wave 1211)",
+   "wave1211 reentry: results, 0 of 9 pass (REJECT)",
+   "atlas-shield: ATLAS shield priced as insurance",
+   "wave1211 reentry: pre-registered DESIGN (9 variants, Holm)"
   ]
  },
  "next": {
@@ -303,11 +303,12 @@
   }
  ],
  "missing": [
+  "PC live numbers: last report Dec 10 20:30 ET (81 min ago)",
   "trade list: no PC ledger here and no data pipe days yet (on the PC this fills itself; in the cloud run python tools/data_pull.py once the PC's data branch exists)"
  ],
  "sources": {
   "trades": "none",
   "plan_updated": "2026-11-20",
-  "board_pc": "Dec 10 19:15 ET"
+  "board_pc": "Dec 10 20:30 ET"
  }
 }
