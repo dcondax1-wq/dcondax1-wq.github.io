@@ -4306,7 +4306,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1796944620,
+   "t": 1796948400,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -4327,6 +4327,42 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1796948063,
+    "s": "Trading footer yesterday $: version bumps (ren-live d4, twowords 2)"
+   },
+   {
+    "t": 1796948026,
+    "s": "Merge branch 'night-ydtruth' into land-1210"
+   },
+   {
+    "t": 1796947996,
+    "s": "night-ydtruth: Trading footer's Yesterday = NinjaTrader balance-based $ from the PC"
+   },
+   {
+    "t": 1796945579,
+    "s": "Finder 12-10 18:30: Trading tab YESTERDAY is '—' (ext 'at' rarely sent, trade lists undercount): night-ydtrut…"
+   },
+   {
+    "t": 1796945172,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1796945168,
+    "s": "STATE: brief money-truth fix landed (night-brieftruth)"
+   },
+   {
+    "t": 1796944967,
+    "s": "Merge branch 'night-brieftruth' into land-1210"
+   },
+   {
+    "t": 1796944876,
+    "s": "brief: yesterday's $ = NinjaTrader's balance change per account (night-brieftruth)"
+   },
+   {
+    "t": 1796944688,
+    "s": "gh_publish: the site moved on (watch / Kalshi cloud copy) = rebase and push once more"
+   },
    {
     "t": 1796944531,
     "s": "Kalshi cloud paper: 2026-12-10 (2 live-leg bets -$1.20; all legs 3 bets -$3.64)"
@@ -4389,42 +4425,6 @@
    },
    {
     "t": 1796921598,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1796921590,
-    "s": "STATE: 10 One-Word NQ previews for the owner to pick"
-   },
-   {
-    "t": 1796913563,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1796913558,
-    "s": "STATE: queue the brief money-truth fix for tonight"
-   },
-   {
-    "t": 1796913515,
-    "s": "Finder 12-10 09:30: reports undercount yesterday's loss (-$551/-$672 vs real -$1,094)"
-   },
-   {
-    "t": 1796909955,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1796909949,
-    "s": "STATE: Home design 8 live, NQ previews + Zen takes waiting on the owner's pick"
-   },
-   {
-    "t": 1796909881,
-    "s": "Home design 8 landing: worker cache le-public-v282"
-   },
-   {
-    "t": 1796909532,
-    "s": "Home: the owner's design 8 'Today's timeline' (gray theme with a mountain), live numbers"
-   },
-   {
-    "t": 1796903258,
     "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
    }
   ],

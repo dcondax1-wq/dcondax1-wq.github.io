@@ -1,44 +1,15 @@
 {
  "v": 1,
  "kind": "olympus-polis",
- "date": "2026-12-10",
- "built": "2026-12-10T23:17:03Z",
+ "date": "2026-12-11",
+ "built": "2026-12-11T00:20:51Z",
  "demo": false,
  "paper": true,
  "label": "Written from the published files. Nothing is invented. Paper only.",
  "herald": [
   {
-   "kind": "festival",
-   "day": "2026-12-10",
-   "cry": "The Synoikia comes today! The Contract roll week.",
-   "plain": "NQ roll: orders switch to MNQ 03-27 (8 days before expiry) today.",
-   "usd": null,
-   "r": null,
-   "src": "pythia/events.json",
-   "by": {
-    "id": "villager:herald",
-    "name": "Hero"
-   },
-   "facts": [
-    {
-     "t": "today",
-     "src": "pythia/events.json",
-     "at": "events/2026-12-10"
-    },
-    {
-     "t": "NQ roll: orders switch to MNQ 03-27 (8 days before expiry)",
-     "src": "pythia/events.json",
-     "at": "events/2026-12-10/title"
-    }
-   ],
-   "crier": {
-    "id": "villager:herald",
-    "name": "Hero"
-   }
-  },
-  {
    "kind": "money",
-   "day": "2026-12-10",
+   "day": "2026-12-11",
    "cry": "The 5 money machines reckon about $1,493.81 a month. An estimate, not a promise.",
    "plain": "Money machines (paper): an estimate of about $1,493.81 a month. Not a promise.",
    "usd": 1493.81,
@@ -141,23 +112,6 @@
   "label": "From the published calendar (pythia/events.json). Confirm times on the official page.",
   "items": [
    {
-    "id": "roll:2026-12-10",
-    "kind": "roll",
-    "festival": "Synoikia",
-    "god": "Athena Polias",
-    "glyph": "walls",
-    "meaning": "The feast of the joining of the city. The bot moves to the next NQ contract.",
-    "event": "Contract roll week",
-    "title": "NQ roll: orders switch to MNQ 03-27 (8 days before expiry)",
-    "date": "2026-12-10",
-    "date_words": "Thu 10 Dec",
-    "time": null,
-    "days_left": 0,
-    "when": "today",
-    "verify": false,
-    "week_of": "2026-12-07"
-   },
-   {
     "id": "fomc:2027-01-27",
     "kind": "fomc",
     "festival": "Panathenaia",
@@ -169,8 +123,8 @@
     "date": "2027-01-27",
     "date_words": "Wed 27 Jan",
     "time": "14:00",
-    "days_left": 48,
-    "when": "in 48 days",
+    "days_left": 47,
+    "when": "in 47 days",
     "verify": true,
     "week_of": null
    },
@@ -186,8 +140,8 @@
     "date": "2027-02-05",
     "date_words": "Fri 5 Feb",
     "time": "08:30",
-    "days_left": 57,
-    "when": "in 57 days",
+    "days_left": 56,
+    "when": "in 56 days",
     "verify": true,
     "week_of": null
    },
@@ -203,8 +157,8 @@
     "date": "2027-03-05",
     "date_words": "Fri 5 Mar",
     "time": "08:30",
-    "days_left": 85,
-    "when": "in 85 days",
+    "days_left": 84,
+    "when": "in 84 days",
     "verify": true,
     "week_of": null
    },
@@ -220,8 +174,8 @@
     "date": "2027-03-10",
     "date_words": "Wed 10 Mar",
     "time": "16:00",
-    "days_left": 90,
-    "when": "in 90 days",
+    "days_left": 89,
+    "when": "in 89 days",
     "verify": false,
     "week_of": "2027-03-08"
    },
@@ -237,8 +191,8 @@
     "date": "2027-03-17",
     "date_words": "Wed 17 Mar",
     "time": "14:00",
-    "days_left": 97,
-    "when": "in 97 days",
+    "days_left": 96,
+    "when": "in 96 days",
     "verify": true,
     "week_of": null
    }
@@ -341,10 +295,10 @@
  "stoic": {
   "mood": "quiet",
   "why": "A quiet day with no fresh trade: a line on today's task.",
-  "text": "Hold every hour in your grasp. Lay hold of to-day's task, and you will not need to depend so much upon to-morrow's.",
-  "author": "Seneca",
-  "work": "Moral Letters 1",
-  "translator": "R. M. Gummere",
+  "text": "Don't demand that things happen as you wish, but wish that they happen as they do happen, and you will go on well.",
+  "author": "Epictetus",
+  "work": "Enchiridion 8",
+  "translator": "T. W. Higginson",
   "public_domain": true
  },
  "sources": {
