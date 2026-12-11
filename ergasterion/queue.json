@@ -4302,7 +4302,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1796963760,
+   "t": 1796965080,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -4323,6 +4323,18 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1796964992,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1796964983,
+    "s": "Nightly learning 2026-12-10"
+   },
+   {
+    "t": 1796964177,
+    "s": "Runner jobs: one file the scheduled jobs read (non-destructive start)"
+   },
    {
     "t": 1796958833,
     "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
@@ -4410,18 +4422,6 @@
    {
     "t": 1796956067,
     "s": "TESTED_AND_REJECTED: wave 1211 (12 research lanes, 0 live changes)"
-   },
-   {
-    "t": 1796956041,
-    "s": "Merge day-w1211-ml-meta (wave 1211 research)"
-   },
-   {
-    "t": 1796956041,
-    "s": "Merge day-w1211-atlas-ema (wave 1211 research)"
-   },
-   {
-    "t": 1796956040,
-    "s": "Merge day-w1211-atlas-ny (wave 1211 research)"
    }
   ],
   "branches": []

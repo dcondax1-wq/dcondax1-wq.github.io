@@ -1,7 +1,7 @@
 {
  "v": 1,
  "title": "ZEUS this week",
- "built": "2026-12-10 23:36 ET",
+ "built": "2026-12-10 23:57 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-12-07",
@@ -190,14 +190,14 @@
  "changes": {
   "n": 200,
   "items": [
+   "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)",
+   "Nightly learning 2026-12-10",
+   "Runner jobs: one file the scheduled jobs read (non-destructive start)",
    "vault: rebuilt for this landing (tools/obsidian_brain.py)",
    "Settings tabs = 44 px: settings.css s6, le-public-v287",
    "settings page: tabs 46 px again (agora.css tab rule out-ranked it; press scale .97 measured 42-43...",
    "Known reds: version bumps (moirai a2, intro-app i15, motion3d, mffu, settings)",
-   "Known reds fixed at the root:",
-   "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)",
-   "Open on Home + full screen: version bumps",
-   "w1211 dash-entry: test_jarvis_shortcuts expects Home = renaissance/home.html"
+   "Known reds fixed at the root:"
   ]
  },
  "next": {
