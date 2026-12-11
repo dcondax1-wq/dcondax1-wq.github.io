@@ -1,65 +1,65 @@
 {
  "v": 1,
- "t": 1796996497,
+ "t": 1797007299,
  "items": [
   {
-   "t": 1796996497,
+   "t": 1797007299,
    "lvl": "bad",
    "k": "watch",
-   "txt": "Claude checked at 8:41 AM ET: 7 things to look at",
+   "txt": "Claude checked at 11:41 AM ET: 7 things to look at",
    "src": "claude"
   },
   {
-   "t": 1796996497,
+   "t": 1797007299,
    "lvl": "bad",
    "k": "pc",
    "txt": "No PC report in the last 70 min: is the PC on and the bot running?",
    "src": "claude"
   },
   {
-   "t": 1796996497,
+   "t": 1797007299,
    "lvl": "bad",
    "k": "landed:hubs",
-   "txt": "Market Brain hub scores last landed Dec 2 (8 days ago): the hub keeper's branch is not landed",
+   "txt": "Market Brain hub scores last landed Dec 2 (9 days ago): the hub keeper's branch is not landed",
    "src": "claude"
   },
   {
-   "t": 1796996497,
+   "t": 1797007299,
    "lvl": "warn",
    "k": "feed:PC status post|Zlarior K is not in the PC's report (pl",
    "txt": "Zlarior 50K: not in the PC's report yet",
    "src": "claude"
   },
   {
-   "t": 1796996497,
+   "t": 1797007299,
    "lvl": "warn",
    "k": "feed:PC status post|ATLAS K is not in the PC's report (plan",
    "txt": "ATLAS 25K: not in the PC's report yet",
    "src": "claude"
   },
   {
-   "t": 1796996497,
+   "t": 1797007299,
    "lvl": "warn",
    "k": "feed:PC status post|Rapid EOD K is not in the PC's report",
    "txt": "Rapid EOD 25K #2: not in the PC's report yet",
    "src": "claude"
   },
   {
-   "t": 1796996497,
+   "t": 1797007299,
    "lvl": "warn",
    "k": "feed:edge.json eh.a|ATLAS's edge light uses data to ( days",
    "txt": "ATLAS edge light on the site uses old data (to Dec 3)",
    "src": "claude"
   },
   {
-   "t": 1796996497,
+   "t": 1797007299,
    "lvl": "warn",
    "k": "feed:stale",
-   "txt": "4 site files not refreshed: home, edge, trades, payday (oldest 6.6 days)",
+   "txt": "4 site files not refreshed: home, edge, trades, payday (oldest 6.7 days)",
    "src": "claude"
   },
   {
-   "t": 1796996497,
+   "t": 1797007299,
    "lvl": "info",
    "k": "acct:atlas",
    "txt": "ATLAS: passed",
