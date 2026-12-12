@@ -4302,7 +4302,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797034260,
+   "t": 1797050220,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -4323,6 +4323,18 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1797042918,
+    "s": "watch: hub scores line is a warn naming the stale bars when no new bars exist since (was a 9-day false [bad])…"
+   },
+   {
+    "t": 1797041028,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797041021,
+    "s": "Nightly learning 2026-12-11"
+   },
    {
     "t": 1797032322,
     "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
@@ -4410,18 +4422,6 @@
    {
     "t": 1796972574,
     "s": "STATE: PC did not wake for the 02:00 window"
-   },
-   {
-    "t": 1796968949,
-    "s": "botland: REDTEAM.md final + summary.json (LAND, update_gate SAME on the final code)"
-   },
-   {
-    "t": 1796965138,
-    "s": "STATE: runner for scheduled jobs"
-   },
-   {
-    "t": 1796964992,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    }
   ],
   "branches": []

@@ -1,7 +1,7 @@
 {
  "v": 1,
  "title": "ZEUS this week",
- "built": "2026-12-11 19:11 ET",
+ "built": "2026-12-11 23:37 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-12-07",
@@ -190,14 +190,14 @@
  "changes": {
   "n": 200,
   "items": [
+   "watch: hub scores line is a warn naming the stale bars when no new bars exist since (was a 9-day...",
+   "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)",
+   "Nightly learning 2026-12-11",
    "vault: rebuilt for this landing (tools/obsidian_brain.py)",
    "land 12-11 sleepguard: a PC sleep is never a server hang (no false 'restart FAILED'; red-team 0...",
    "sleepguard red-team: sleep check after the last ping + flat re-read right before the kill; a nap...",
    "LEDGER: 12-11 18:30 ET finder round",
-   "sleepguard: a PC sleep is never a server hang (12-10 20:36 ET 'restart FAILED' was a sleep inside...",
-   "land 12-11 powerac: PC report charger/battery ('pb' + pw a0/a1) + Charger check + watch warn...",
-   "powerac red-team: one sleep counts once with an unplug between its halves; charger has its own...",
-   "powerac: charger in/out (Kernel-Power 105 - pw a0/a1) + battery line (core 'pb' = [ac, %]) +..."
+   "sleepguard: a PC sleep is never a server hang (12-10 20:36 ET 'restart FAILED' was a sleep inside..."
   ]
  },
  "next": {
@@ -303,7 +303,7 @@
   }
  ],
  "missing": [
-  "PC live numbers: last report Dec 11 16:19 ET (2 h ago)",
+  "PC live numbers: last report Dec 11 16:19 ET (7 h ago)",
   "trade list: no PC ledger here and no data pipe days yet (on the PC this fills itself; in the cloud run python tools/data_pull.py once the PC's data branch exists)"
  ],
  "sources": {
