@@ -1,15 +1,15 @@
 {
  "v": 1,
  "kind": "olympus-polis",
- "date": "2026-12-11",
- "built": "2026-12-11T04:58:03Z",
+ "date": "2026-12-12",
+ "built": "2026-12-12T00:11:43Z",
  "demo": false,
  "paper": true,
  "label": "Written from the published files. Nothing is invented. Paper only.",
  "herald": [
   {
    "kind": "money",
-   "day": "2026-12-11",
+   "day": "2026-12-12",
    "cry": "The 5 money machines reckon about $1,493.81 a month. An estimate, not a promise.",
    "plain": "Money machines (paper): an estimate of about $1,493.81 a month. Not a promise.",
    "usd": 1493.81,
@@ -123,8 +123,8 @@
     "date": "2027-01-27",
     "date_words": "Wed 27 Jan",
     "time": "14:00",
-    "days_left": 47,
-    "when": "in 47 days",
+    "days_left": 46,
+    "when": "in 46 days",
     "verify": true,
     "week_of": null
    },
@@ -140,8 +140,8 @@
     "date": "2027-02-05",
     "date_words": "Fri 5 Feb",
     "time": "08:30",
-    "days_left": 56,
-    "when": "in 56 days",
+    "days_left": 55,
+    "when": "in 55 days",
     "verify": true,
     "week_of": null
    },
@@ -157,8 +157,8 @@
     "date": "2027-03-05",
     "date_words": "Fri 5 Mar",
     "time": "08:30",
-    "days_left": 84,
-    "when": "in 84 days",
+    "days_left": 83,
+    "when": "in 83 days",
     "verify": true,
     "week_of": null
    },
@@ -174,8 +174,8 @@
     "date": "2027-03-10",
     "date_words": "Wed 10 Mar",
     "time": "16:00",
-    "days_left": 89,
-    "when": "in 89 days",
+    "days_left": 88,
+    "when": "in 88 days",
     "verify": false,
     "week_of": "2027-03-08"
    },
@@ -191,8 +191,8 @@
     "date": "2027-03-17",
     "date_words": "Wed 17 Mar",
     "time": "14:00",
-    "days_left": 96,
-    "when": "in 96 days",
+    "days_left": 95,
+    "when": "in 95 days",
     "verify": true,
     "week_of": null
    }

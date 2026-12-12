@@ -4302,7 +4302,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1796965080,
+   "t": 1797034260,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -4324,104 +4324,104 @@
   "available": true,
   "commits": [
    {
+    "t": 1797032322,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797032316,
+    "s": "land 12-11 sleepguard: a PC sleep is never a server hang (no false 'restart FAILED'; red-team 0 HIGH, 1 MED +…"
+   },
+   {
+    "t": 1797032233,
+    "s": "Merge branch 'day-w1211-sleepguard' of https://github.com/dcondax1-wq/olympus into land-1211"
+   },
+   {
+    "t": 1797032230,
+    "s": "sleepguard red-team: sleep check after the last ping + flat re-read right before the kill; a nap keeps a told…"
+   },
+   {
+    "t": 1797032125,
+    "s": "LEDGER: 12-11 18:30 ET finder round (powerac landed; the 12-10 'restart FAILED' was a PC sleep; sleepguard on…"
+   },
+   {
+    "t": 1797032094,
+    "s": "sleepguard: a PC sleep is never a server hang (12-10 20:36 ET 'restart FAILED' was a sleep inside one check):…"
+   },
+   {
+    "t": 1797030354,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797030348,
+    "s": "land 12-11 powerac: PC report charger/battery ('pb' + pw a0/a1) + Charger check + watch warn (red-team 0 HIGH…"
+   },
+   {
+    "t": 1797030107,
+    "s": "powerac red-team: one sleep counts once with an unplug between its halves; charger has its own read, newest a…"
+   },
+   {
+    "t": 1797029945,
+    "s": "powerac: charger in/out (Kernel-Power 105 - pw a0/a1) + battery line (core 'pb' = [ac, %]) + Charger health c…"
+   },
+   {
+    "t": 1797026440,
+    "s": "Kalshi cloud paper: 2026-12-11 (5 live-leg bets +$0.79; all legs 8 bets -$1.73)"
+   },
+   {
+    "t": 1797021082,
+    "s": "LEDGER: 12-11 15:30 ET light finder round"
+   },
+   {
+    "t": 1797010581,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797010335,
+    "s": "LEDGER: 12-11 12:30 ET finder round skipped (landing running)"
+   },
+   {
+    "t": 1797010318,
+    "s": "land 12-11: botland (bot-errors fix, ATLAS shield shadow, order flow Sim-only) + powerwhy (PC power events);…"
+   },
+   {
+    "t": 1797009347,
+    "s": "Merge branch 'day-w1211-powerwhy' of https://github.com/dcondax1-wq/Olympus into land-1211"
+   },
+   {
+    "t": 1797009346,
+    "s": "Merge branch 'day-w1211-botland' of https://github.com/dcondax1-wq/Olympus into land-1211"
+   },
+   {
+    "t": 1796999510,
+    "s": "LEDGER: 12-11 morning light round (PC silent, powerwhy ready, BE leak not a lead)"
+   },
+   {
+    "t": 1796985823,
+    "s": "Power events: red-team fixes (provider in the query, twin events once, Program Files path, cache write failur…"
+   },
+   {
+    "t": 1796985634,
+    "s": "Power events: why the PC went quiet (read only)"
+   },
+   {
+    "t": 1796985042,
+    "s": "Kalshi cloud paper: 2026-12-11 (3 live-leg bets +$0.53; all legs 5 bets +$0.50)"
+   },
+   {
+    "t": 1796972574,
+    "s": "STATE: PC did not wake for the 02:00 window"
+   },
+   {
+    "t": 1796968949,
+    "s": "botland: REDTEAM.md final + summary.json (LAND, update_gate SAME on the final code)"
+   },
+   {
+    "t": 1796965138,
+    "s": "STATE: runner for scheduled jobs"
+   },
+   {
     "t": 1796964992,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1796964983,
-    "s": "Nightly learning 2026-12-10"
-   },
-   {
-    "t": 1796964177,
-    "s": "Runner jobs: one file the scheduled jobs read (non-destructive start)"
-   },
-   {
-    "t": 1796958833,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1796958746,
-    "s": "Settings tabs = 44 px: settings.css s6, le-public-v287"
-   },
-   {
-    "t": 1796958728,
-    "s": "settings page: tabs 46 px again (agora.css tab rule out-ranked it; press scale .97 measured 42-43 px); a11y v…"
-   },
-   {
-    "t": 1796958566,
-    "s": "STATE: known reds live, PC silence note"
-   },
-   {
-    "t": 1796958404,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1796957832,
-    "s": "Known reds: version bumps (moirai a2, intro-app i15, motion3d, mffu, settings)"
-   },
-   {
-    "t": 1796957817,
-    "s": "Known reds fixed at the root:"
-   },
-   {
-    "t": 1796957682,
-    "s": "STATE: dash-entry live"
-   },
-   {
-    "t": 1796957445,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1796957441,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1796957089,
-    "s": "Open on Home + full screen: version bumps (jarvis manifest j10, le-public-v285, jarvis-v126)"
-   },
-   {
-    "t": 1796957062,
-    "s": "Merge branch 'day-w1211-dash-entry' of https://github.com/dcondax1-wq/Olympus into land-1210"
-   },
-   {
-    "t": 1796956921,
-    "s": "w1211 dash-entry: test_jarvis_shortcuts expects Home = renaissance/home.html (was a stale gate/ pin)"
-   },
-   {
-    "t": 1796956609,
-    "s": "TESTED_AND_REJECTED: reentry + atlas-shield (wave 1211)"
-   },
-   {
-    "t": 1796956608,
-    "s": "Merge day-w1211-reentry (wave 1211 research)"
-   },
-   {
-    "t": 1796956590,
-    "s": "Merge day-w1211-atlas-shield (wave 1211 research)"
-   },
-   {
-    "t": 1796956557,
-    "s": "wave1211 reentry: results, 0 of 9 pass (REJECT)"
-   },
-   {
-    "t": 1796956543,
-    "s": "atlas-shield: ATLAS shield priced as insurance (PARTIAL: switch SW1 passes 6/6, always-on no)"
-   },
-   {
-    "t": 1796956294,
-    "s": "wave1211 reentry: pre-registered DESIGN (9 variants, Holm)"
-   },
-   {
-    "t": 1796956265,
-    "s": "atlas-shield: pre-registered DESIGN (before any result)"
-   },
-   {
-    "t": 1796956253,
-    "s": "LEDGER: finder round skipped (wave 1211 running)"
-   },
-   {
-    "t": 1796956067,
-    "s": "TESTED_AND_REJECTED: wave 1211 (12 research lanes, 0 live changes)"
    }
   ],
   "branches": []

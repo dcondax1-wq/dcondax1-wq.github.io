@@ -1,16 +1,16 @@
 {
  "v": 1,
  "title": "ZEUS this week",
- "built": "2026-12-10 23:57 ET",
+ "built": "2026-12-11 19:11 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-12-07",
   "to": "2026-12-11",
   "label": "Dec 7 - Dec 11",
-  "complete": false,
-  "sessions_done": 4
+  "complete": true,
+  "sessions_done": 5
  },
- "pc": "PC last reported Dec 10 20:30 ET",
+ "pc": "PC last reported Dec 11 16:19 ET",
  "accounts": [
   {
    "key": "zlarior",
@@ -18,7 +18,7 @@
    "plan": "MFFU Builder 50K",
    "stage": "eval",
    "end": 51564.94,
-   "src": "PC live, Dec 10 20:30 ET",
+   "src": "PC live, Dec 11 16:19 ET",
    "room": 1485.84,
    "to_pass": 1435.06,
    "trades": null,
@@ -39,7 +39,7 @@
    "plan": "MFFU Builder 25K (funded)",
    "stage": "funded",
    "end": 25635.32,
-   "src": "PC live, Dec 10 20:30 ET",
+   "src": "PC live, Dec 11 16:19 ET",
    "room": 752.36,
    "to_pass": null,
    "trades": null,
@@ -60,7 +60,7 @@
    "plan": "MFFU Rapid EOD 25K",
    "stage": "eval",
    "end": 25255.96,
-   "src": "PC live, Dec 10 20:30 ET",
+   "src": "PC live, Dec 11 16:19 ET",
    "room": null,
    "to_pass": 1244.04,
    "trades": null,
@@ -81,7 +81,7 @@
    "plan": "MFFU Builder 25K",
    "stage": "eval",
    "end": 25454.2,
-   "src": "PC live, Dec 10 20:30 ET",
+   "src": "PC live, Dec 11 16:19 ET",
    "room": null,
    "to_pass": 1045.8,
    "trades": null,
@@ -102,7 +102,7 @@
    "plan": "",
    "stage": "eval",
    "end": 24891.74,
-   "src": "PC live, Dec 10 20:30 ET",
+   "src": "PC live, Dec 11 16:19 ET",
    "room": null,
    "to_pass": 1608.26,
    "trades": null,
@@ -123,7 +123,7 @@
    "plan": "",
    "stage": "eval",
    "end": 50000.0,
-   "src": "PC live, Dec 10 20:30 ET",
+   "src": "PC live, Dec 11 16:19 ET",
    "room": null,
    "to_pass": 3000.0,
    "trades": null,
@@ -156,7 +156,7 @@
     4.98
    ],
    "exp_src": "backtest_live.json (2026 Jul-Oct / Jan-Jun)",
-   "exp_usd_week": 306.0,
+   "exp_usd_week": 382.0,
    "plan_usd_month": 1656.0,
    "verdict": "unknown",
    "why": "No trade list this week (see what is missing)."
@@ -177,7 +177,7 @@
     2.75
    ],
    "exp_src": "edge_health.json (40-session medians, 2026)",
-   "exp_usd_week": 92.0,
+   "exp_usd_week": 115.0,
    "plan_usd_month": 500.0,
    "verdict": "unknown",
    "why": "No trade list this week (see what is missing)."
@@ -190,14 +190,14 @@
  "changes": {
   "n": 200,
   "items": [
-   "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)",
-   "Nightly learning 2026-12-10",
-   "Runner jobs: one file the scheduled jobs read (non-destructive start)",
    "vault: rebuilt for this landing (tools/obsidian_brain.py)",
-   "Settings tabs = 44 px: settings.css s6, le-public-v287",
-   "settings page: tabs 46 px again (agora.css tab rule out-ranked it; press scale .97 measured 42-43...",
-   "Known reds: version bumps (moirai a2, intro-app i15, motion3d, mffu, settings)",
-   "Known reds fixed at the root:"
+   "land 12-11 sleepguard: a PC sleep is never a server hang (no false 'restart FAILED'; red-team 0...",
+   "sleepguard red-team: sleep check after the last ping + flat re-read right before the kill; a nap...",
+   "LEDGER: 12-11 18:30 ET finder round",
+   "sleepguard: a PC sleep is never a server hang (12-10 20:36 ET 'restart FAILED' was a sleep inside...",
+   "land 12-11 powerac: PC report charger/battery ('pb' + pw a0/a1) + Charger check + watch warn...",
+   "powerac red-team: one sleep counts once with an unplug between its halves; charger has its own...",
+   "powerac: charger in/out (Kernel-Power 105 - pw a0/a1) + battery line (core 'pb' = [ac, %]) +..."
   ]
  },
  "next": {
@@ -215,9 +215,9 @@
   "steps": []
  },
  "pace": {
-  "usd_month": -7090.0,
+  "usd_month": -5680.0,
   "basis": "balances",
-  "line": "On pace for -$7,090 a month (estimate from balance changes only; no trade list). The plan says about $2,156."
+  "line": "On pace for -$5,680 a month (estimate from balance changes only; no trade list). The plan says about $2,156."
  },
  "twins": {
   "to": "2026-12-03",
@@ -303,12 +303,12 @@
   }
  ],
  "missing": [
-  "PC live numbers: last report Dec 10 20:30 ET (3 h ago)",
+  "PC live numbers: last report Dec 11 16:19 ET (2 h ago)",
   "trade list: no PC ledger here and no data pipe days yet (on the PC this fills itself; in the cloud run python tools/data_pull.py once the PC's data branch exists)"
  ],
  "sources": {
   "trades": "none",
   "plan_updated": "2026-11-20",
-  "board_pc": "Dec 10 20:30 ET"
+  "board_pc": "Dec 11 16:19 ET"
  }
 }
