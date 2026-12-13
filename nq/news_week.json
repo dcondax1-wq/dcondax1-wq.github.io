@@ -1,17 +1,10 @@
 {
  "v": 1,
  "src": "data/news/events.csv (the bot's high-impact US calendar), copied by tools/nqdash_export.py",
- "built": "2026-12-11",
- "from": "2026-12-04",
- "to": "2027-01-08",
+ "built": "2026-12-13",
+ "from": "2026-12-06",
+ "to": "2027-01-10",
  "events": [
-  {
-   "date": "2026-12-04",
-   "time": "08:30",
-   "title": "Non-Farm Payrolls (jobs report)",
-   "impact": "high",
-   "country": "USD"
-  },
   {
    "date": "2026-12-09",
    "time": "14:00",

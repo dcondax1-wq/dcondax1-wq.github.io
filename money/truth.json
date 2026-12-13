@@ -1,8 +1,8 @@
 {
  "v": 1,
  "kind": "olympus-money-truth",
- "built": 1797050247,
- "asof": "2026-12-11T23:37:27-05:00",
+ "built": 1797184214,
+ "asof": "2026-12-13T12:50:14-05:00",
  "stale_after_h": 36,
  "rule": "Four buckets, never added together: paid (realized), spent (purchases), open (sim, not money), projections (ESTIMATES).",
  "realized": {
@@ -82,58 +82,12 @@
  "open": {
   "label": "Open account profit (sim / eval): NOT money until a payout reaches your bank",
   "sim": true,
-  "state": "ok",
-  "total": 2802,
-  "items": [
-   {
-    "name": "Zlarior",
-    "plan": "MFFU Builder 50K",
-    "stage": "eval",
-    "start": 50000.0,
-    "balance": 51564.94,
-    "profit": 1564.94,
-    "asof": "2026-12-11T16:19:31-05:00"
-   },
-   {
-    "name": "ATLAS",
-    "plan": "MFFU Builder 25K (funded)",
-    "stage": "funded",
-    "start": 25000.0,
-    "balance": 25635.32,
-    "profit": 635.32,
-    "asof": "2026-12-11T16:19:31-05:00"
-   },
-   {
-    "name": "Rapid EOD 25K",
-    "plan": "MFFU Rapid EOD 25K",
-    "stage": "eval",
-    "start": 25000.0,
-    "balance": 25255.96,
-    "profit": 255.96,
-    "asof": "2026-12-11T16:19:31-05:00"
-   },
-   {
-    "name": "Zlarior 25K #2",
-    "plan": "MFFU Builder 25K",
-    "stage": "eval",
-    "start": 25000.0,
-    "balance": 25454.2,
-    "profit": 454.2,
-    "asof": "2026-12-11T16:19:31-05:00"
-   },
-   {
-    "name": "Rapid EOD 25K (#2)",
-    "plan": null,
-    "stage": "eval",
-    "start": 25000.0,
-    "balance": 24891.74,
-    "profit": -108.26,
-    "asof": "2026-12-11T16:19:31-05:00"
-   }
-  ],
-  "asof": "2026-12-11T16:19:31-05:00",
-  "source": "the PC's status report (tools/board.py: heartbeat + signed ntfy post)",
-  "note": "Balances on MFFU's sim and eval accounts. A payout turns part of it into real money; a lost account turns it into $0."
+  "state": "waiting",
+  "total": null,
+  "items": [],
+  "asof": null,
+  "source": null,
+  "note": "waiting for data: the PC report had no live account numbers"
  },
  "projections": [
   {
