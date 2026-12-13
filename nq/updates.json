@@ -1,79 +1,79 @@
 {
  "v": 1,
- "t": 1797165722,
+ "t": 1797180115,
  "items": [
   {
-   "t": 1797165722,
+   "t": 1797180115,
    "lvl": "bad",
    "k": "watch",
-   "txt": "Claude checked at 7:42 AM ET: 8 things to look at",
+   "txt": "Claude checked at 11:41 AM ET: 8 things to look at",
    "src": "claude"
   },
   {
-   "t": 1797165722,
+   "t": 1797180115,
    "lvl": "bad",
    "k": "pc",
-   "txt": "No PC report since Fri 4:19 PM ET (39.4 h ago): is the PC on and the bot running?",
+   "txt": "No PC report since Fri 4:19 PM ET (43.4 h ago): is the PC on and the bot running?",
    "src": "claude"
   },
   {
-   "t": 1797165722,
+   "t": 1797180115,
    "lvl": "warn",
    "k": "k7",
    "txt": "7-day clock: 5 accounts last day Dec 16 (in 3 days). PC off since Fri 4:19 PM: on by Dec 15 3 PM ET for keep-alive",
    "src": "claude"
   },
   {
-   "t": 1797165722,
+   "t": 1797180115,
    "lvl": "warn",
    "k": "feed:PC status post|Zlarior K is not in the PC's report (pl",
    "txt": "Zlarior 50K: not in the PC's report yet",
    "src": "claude"
   },
   {
-   "t": 1797165722,
+   "t": 1797180115,
    "lvl": "warn",
    "k": "feed:PC status post|ATLAS K is not in the PC's report (plan",
    "txt": "ATLAS 25K: not in the PC's report yet",
    "src": "claude"
   },
   {
-   "t": 1797165722,
+   "t": 1797180115,
    "lvl": "warn",
    "k": "feed:PC status post|Rapid EOD K is not in the PC's report",
    "txt": "Rapid EOD 25K #2: not in the PC's report yet",
    "src": "claude"
   },
   {
-   "t": 1797165722,
+   "t": 1797180115,
    "lvl": "warn",
    "k": "feed:edge.json eh.a|ATLAS's edge light uses data to ( days",
    "txt": "ATLAS edge light on the site uses old data (to Dec 3)",
    "src": "claude"
   },
   {
-   "t": 1797165722,
+   "t": 1797180115,
    "lvl": "warn",
    "k": "feed:stale",
-   "txt": "6 site files not refreshed: home, data, NQ brief, edge, trades, payday (oldest 8.5 days)",
+   "txt": "6 site files not refreshed: home, data, NQ brief, edge, trades, payday (oldest 8.7 days)",
    "src": "claude"
   },
   {
-   "t": 1797165722,
+   "t": 1797180115,
    "lvl": "warn",
    "k": "landed:hubs",
    "txt": "Market Brain hub scores last landed Dec 2: they wait on new NQ bars (the cloud's bars end Dec 3: the PC's data push)",
    "src": "claude"
   },
   {
-   "t": 1797165722,
+   "t": 1797180115,
    "lvl": "info",
    "k": "acct:atlas",
    "txt": "ATLAS: passed",
    "src": "claude"
   },
   {
-   "t": 1797165722,
+   "t": 1797180115,
    "lvl": "info",
    "k": "slot:notbought",
    "txt": "Rapid EOD 50K: not bought (you said so 12-07). Its PC slot is still set up, so its keep-alive may ask for a hand trad...",
