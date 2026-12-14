@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="manifest" href="manifest.webmanifest?v=1"><!-- full screen from the Home Screen icon (day-w1211-dash-entry): Olympus, start Home, scope = the whole site -->
-<link rel="apple-touch-icon" href="../jarvis/apple-touch-icon.png?v=j6">
+<link rel="apple-touch-icon" href="../jarvis/apple-touch-icon.png?v=j7">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Olympus">
-<script src="fullscreen.js?v=2" defer></script>
+<script src="fullscreen.js?v=3" defer></script>
 <meta name="theme-color" content="#1a1b1e">
 <meta name="color-scheme" content="dark">
 <title>NQ Trading</title>
@@ -34,6 +34,7 @@
     <div class="tw-summit" aria-hidden="true"><picture><source media="(min-width: 900px)" srcset="assets/olympus-peak-wide.jpg"><img src="assets/olympus-peak-tall.jpg" alt="" width="1170" height="1500" decoding="async" fetchpriority="high"></picture></div>
     <div class="tw-in tw-top">
       <header class="tw-hd"><span id="twPx">NQ —</span><span id="twClock"></span></header>
+      <div data-botlight style="min-height:44px"></div><!-- the bot light (botlight.js, night-botlight) -->
       <section class="tw-bot is-loading" data-tw="lit" data-step="1" aria-labelledby="twLitH">
         <a class="tw-why" href="bots.html">
           <span class="tw-meta"><span><span id="twLitName" data-bot-name>Zlarior</span> · 50K eval</span><span class="tw-step">1 of 5</span></span>
@@ -96,6 +97,7 @@
 </nav>
 <script src="names.js"></script>
 <script type="module" src="ren-live.js"></script>
-<script type="module" src="twowords.js?v=3"></script>
+<script type="module" src="twowords.js?v=4"></script>
+<script src="botlight.js?v=1" defer></script>
 </body>
 </html>

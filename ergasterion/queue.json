@@ -4302,7 +4302,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797213960,
+   "t": 1797231600,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -4324,104 +4324,104 @@
   "available": true,
   "commits": [
    {
-    "t": 1797213932,
+    "t": 1797231400,
     "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
    },
    {
-    "t": 1797213927,
-    "s": "Phone app always opens on Home: fresh launch or 10+ min away - Home in the installed app; Safari hint shows o…"
+    "t": 1797231369,
+    "s": "STATE: night 12-13/14 landing (JARVIS answers + links)"
    },
    {
-    "t": 1797212954,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+    "t": 1797221435,
+    "s": "JARVIS wiring: HUD clears the sticky bar and fits the width, versioned hud/answers imports + worker shell; JA…"
    },
    {
-    "t": 1797212942,
-    "s": "MFFU center: payout thermometer (owner's pick, previews Payouts 1) on the fleet page and each funded account"
+    "t": 1797221068,
+    "s": "Merge branch 'night-jarvis' into land-1214"
    },
    {
-    "t": 1797212290,
-    "s": "dash-previews: open on the new designs (More Payouts), keep the chosen chip in view"
+    "t": 1797221026,
+    "s": "JARVIS answers anything: one shared answer engine (jarvis/answers.js) for the JARVIS tab and the full Jarvis,…"
    },
    {
-    "t": 1797210882,
-    "s": "STATE: dollar signs"
+    "t": 1797219773,
+    "s": "night 12-14: night report page (renaissance/night.html), docs/AETHER.md, STATE; test_botlight seeds the new P…"
    },
    {
-    "t": 1797210879,
-    "s": "STATE: money plan + previews (12-13 night)"
+    "t": 1797218988,
+    "s": "test_apps_list: aether/ is a preview folder (no app row yet; the owner decides when it replaces Jarvis)"
    },
    {
-    "t": 1797210872,
-    "s": "Merge branch 'day-previews' into day-rollfix"
+    "t": 1797218938,
+    "s": "Merge branch 'night-botlight' into land-1214"
    },
    {
-    "t": 1797210856,
-    "s": "rollfix red-team: weekend open only (24 h pause), warn when the repair errors or switches off, cloud fallback…"
+    "t": 1797218779,
+    "s": "landing 12-14: cache versions bumped (tools/bump_versions.py --apply --base 0684f4efe): le-public-v292, jarvi…"
    },
    {
-    "t": 1797210625,
-    "s": "STATE: owner to-do #1 gone (the bot repairs the Dec roll step itself); rollfix in Built, waiting for the PC"
+    "t": 1797218774,
+    "s": "Bot light (phone + cloud): a live \"Bot ON / Late / Bot OFF\" pill on every Olympus page, streamed from the PC'…"
    },
    {
-    "t": 1797210403,
-    "s": "wave1211 dash-previews: 24 more designs (Payouts, PC health, Needs you, Menu) in OLYMPUS NIGHT, 86 on the one…"
+    "t": 1797218756,
+    "s": "Merge branch 'hubs-nightly-20261214' of https://github.com/dcondax1-wq/olympus into land-1214"
    },
    {
-    "t": 1797210148,
-    "s": "day-rollfix: the bot repairs the Dec roll step NinjaTrader left inside its own history (LIT levels were ~275…"
+    "t": 1797218751,
+    "s": "Merge branch 'night-aether' into land-1214"
    },
    {
-    "t": 1797210042,
-    "s": "wave1211 dash-previews: one phone preview page, 62 designs (opens on Home)"
+    "t": 1797218751,
+    "s": "Merge branch 'night-ofhunt' into land-1214"
    },
    {
-    "t": 1797205618,
-    "s": "STATE + LEDGER: Dec roll left the bot's history on December prices (LIT levels ~274 pts low); owner fix tonig…"
+    "t": 1797218748,
+    "s": "Merge branch 'night-planner' into land-1214"
    },
    {
-    "t": 1797205384,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+    "t": 1797218738,
+    "s": "AETHER in the Claude app (owner 12-14 'everything must be free ... make it work'): tools/aether_artifact.py b…"
    },
    {
-    "t": 1797205379,
-    "s": "Weekly market learning 2026-12-13: 2 fixes tested, 0 passed"
+    "t": 1797217811,
+    "s": "AETHER preview (owner 12-13, ChatGPT package): /aether/ reproduces the approved reference layout (0 px off th…"
    },
    {
-    "t": 1797198164,
-    "s": "STATE: never-bought Rapid 50K removed remotely (5 accounts armed), PC on d1bf36f, NT login note, Dec roll blo…"
+    "t": 1797216623,
+    "s": "planner: executive Today + light/dark switch (OLYMPUS NIGHT default)"
    },
    {
-    "t": 1797195302,
-    "s": "remote remove: refused for any account NinjaTrader lists or traded on (red team: a typo must never switch a r…"
+    "t": 1797216515,
+    "s": "ofhunt: in-sample smoke of the 6 pre-registered order-flow rules (all lose, PENDING PC VERDICT) + PC nightly…"
    },
    {
-    "t": 1797194753,
-    "s": "remote: 'remove' a Rapid EOD slot from the phone / cloud (owner 2026-12-13: the never-bought Rapid 50K, slot…"
+    "t": 1797216402,
+    "s": "Home timeline: ATLAS trades 2-5 AM and 9:30-11 AM ET (was: ATLAS window opens at 9:30). Untested, local only,…"
    },
    {
-    "t": 1797184301,
-    "s": "STATE: Summit Trading page live (le-public-v289)"
+    "t": 1797216340,
+    "s": "Hubs nightly 2026-12-14: 7 hubs rebuilt, 2026-12-11 graded (no scored calls: bars end 2026-12-03)"
    },
    {
-    "t": 1797184001,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+    "t": 1797216023,
+    "s": "Agency tab calm (owner: no effects on the marketing): no rise-in, no glossy orb, no hover lift or glows, ever…"
    },
    {
-    "t": 1797183985,
-    "s": "Trading: Summit look (owner's pick 6 of the NQ previews): the whole mountain behind the first screen, $ on gl…"
+    "t": 1797215916,
+    "s": "Payout thermometer v2: glass SVG tube + bulb, $ scale, rising liquid, tags laid out by real height (never ove…"
    },
    {
-    "t": 1797183074,
-    "s": "LEDGER: 12-13 12:30 ET round"
+    "t": 1797215823,
+    "s": "Bot light (PC side): every status post says when the next one is due (nx), NinjaTrader connected (reporter.nc…"
    },
    {
-    "t": 1797179196,
-    "s": "STATE: 12-13 owner ask (order flow live + new strategy): the honest answer and today's plan"
+    "t": 1797215793,
+    "s": "ofhunt: pre-register 6 new order-flow rules (AB DE SZ VB PD LV + price twins) before any outcome; pro-methods…"
    },
    {
-    "t": 1797172411,
-    "s": "LEDGER + STATE: 12-13 09:30 ET round (price data only refreshes from the PC's bars)"
+    "t": 1797215536,
+    "s": "Fast tabs: pages draw the last live data at once (ren.raw.v1), Olympus pages register the site worker and war…"
    }
   ],
   "branches": []

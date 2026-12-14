@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="manifest" href="manifest.webmanifest?v=1"><!-- full screen from the Home Screen icon (day-w1211-dash-entry): Olympus, start Home, scope = the whole site -->
-<link rel="apple-touch-icon" href="../jarvis/apple-touch-icon.png?v=j6">
+<link rel="apple-touch-icon" href="../jarvis/apple-touch-icon.png?v=j7">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Olympus">
-<script src="fullscreen.js?v=2" defer></script>
+<script src="fullscreen.js?v=3" defer></script>
 <meta name="theme-color" content="#0e0f11">
 <meta name="color-scheme" content="dark">
 <title>Olympus HQ</title>
@@ -38,14 +38,15 @@
       <a class="h8-brand" href="index.html" aria-label="Olympus opener">OLYMPUS</a>
       <a class="h8-arm" id="h8Arm" href="../aegis/ops.html" data-lvl="wait" aria-label="Checking the PC report. Open the Ops page."><span class="pl"><i aria-hidden="true"></i><span id="h8ArmT">Checking…</span></span></a>
     </header>
+    <div data-botlight style="position:absolute;left:0;right:0;top:calc(env(safe-area-inset-top,0px) + 54px);min-height:44px"></div><!-- the bot light (botlight.js, night-botlight) -->
     <div class="h8-head">
       <h1 id="h8T">Today's plan</h1>
       <span class="h8-sofar" id="h8Sofar"><b id="h8Today" class="tnum">—</b> <span id="h8TodayW">so far</span></span>
     </div>
     <ol class="h8-tl" id="h8Tl" aria-label="The trading day, New York time">
-      <li class="is-past"><span class="tm"><b>03:00</b><small></small></span><span class="rail" aria-hidden="true"><i></i></span><span class="tx"><b>London open</b><span>LIT's main window</span></span></li>
+      <li class="is-past"><span class="tm"><b>03:00</b><small></small></span><span class="rail" aria-hidden="true"><i></i></span><span class="tx"><b>London open</b><span>LIT's main window · ATLAS 2-5 AM</span></span></li>
       <li class="is-now"><span class="tm"><b>NOW</b><small></small></span><span class="rail" aria-hidden="true"><i></i></span><span class="tx"><b>Waiting for the PC report</b><span>Nothing heard from the PC yet</span></span></li>
-      <li class="is-next"><span class="tm"><b>09:30</b><small></small></span><span class="rail" aria-hidden="true"><i></i></span><span class="tx"><b>NY open</b><span>ATLAS window opens</span></span></li>
+      <li class="is-next"><span class="tm"><b>09:30</b><small></small></span><span class="rail" aria-hidden="true"><i></i></span><span class="tx"><b>NY open</b><span>ATLAS's 2nd window, to 11 AM</span></span></li>
       <li class="is-next"><span class="tm"><b>15:30</b><small></small></span><span class="rail" aria-hidden="true"><i></i></span><span class="tx"><b>Last LIT entry</b><span>No new trades after this</span></span></li>
       <li class="is-next is-end"><span class="tm"><b>16:00</b><small></small></span><span class="rail" aria-hidden="true"><i></i></span><span class="tx"><b>PC updates itself</b><span>Automatic, nothing to do</span></span></li>
     </ol>
@@ -176,8 +177,9 @@
 </nav>
 <script src="names.js"></script>
 <script src="../sessioncore.js?v=2" defer></script>
-<script type="module" src="ren-live.js?v=d4"></script>
+<script type="module" src="ren-live.js?v=d5"></script>
 <script type="module" src="pulse.js?v=1"></script>
-<script type="module" src="home2.js?v=2"></script>
+<script type="module" src="home2.js?v=3"></script>
+<script src="botlight.js?v=1" defer></script>
 </body>
 </html>
