@@ -1,7 +1,7 @@
 {
  "v": 1,
  "title": "ZEUS this week",
- "built": "2026-12-13 20:49 ET",
+ "built": "2026-12-13 21:05 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-12-07",
@@ -10,7 +10,7 @@
   "complete": true,
   "sessions_done": 5
  },
- "pc": "PC last reported Dec 13 20:45 ET",
+ "pc": "PC last reported Dec 13 20:59 ET",
  "accounts": [
   {
    "key": "zlarior",
@@ -18,7 +18,7 @@
    "plan": "MFFU Builder 50K",
    "stage": "eval",
    "end": 51564.94,
-   "src": "PC live, Dec 13 20:45 ET",
+   "src": "PC live, Dec 13 20:59 ET",
    "room": 1485.84,
    "to_pass": 1435.06,
    "trades": 2,
@@ -47,7 +47,7 @@
    "plan": "MFFU Builder 25K (funded)",
    "stage": "funded",
    "end": 25635.32,
-   "src": "PC live, Dec 13 20:45 ET",
+   "src": "PC live, Dec 13 20:59 ET",
    "room": 752.36,
    "to_pass": null,
    "trades": 2,
@@ -75,7 +75,7 @@
    "plan": "MFFU Rapid EOD 25K",
    "stage": "eval",
    "end": 25255.96,
-   "src": "PC live, Dec 13 20:45 ET",
+   "src": "PC live, Dec 13 20:59 ET",
    "room": null,
    "to_pass": 1244.04,
    "trades": 1,
@@ -103,7 +103,7 @@
    "plan": "MFFU Builder 25K",
    "stage": "eval",
    "end": 25454.2,
-   "src": "PC live, Dec 13 20:45 ET",
+   "src": "PC live, Dec 13 20:59 ET",
    "room": null,
    "to_pass": 1045.8,
    "trades": 1,
@@ -131,7 +131,7 @@
    "plan": "",
    "stage": "eval",
    "end": 24891.74,
-   "src": "PC live, Dec 13 20:45 ET",
+   "src": "PC live, Dec 13 20:59 ET",
    "room": null,
    "to_pass": 1608.26,
    "trades": 1,
@@ -206,13 +206,13 @@
   "n": 200,
   "items": [
    "vault: rebuilt for this landing (tools/obsidian_brain.py)",
+   "Phone app always opens on Home: fresh launch or 10+ min away - Home in the installed app; Safari...",
    "MFFU center: payout thermometer (owner's pick, previews Payouts 1) on the fleet page and each...",
    "dash-previews: open on the new designs (More Payouts), keep the chosen chip in view",
    "rollfix red-team: weekend open only (24 h pause), warn when the repair errors or switches off,...",
    "wave1211 dash-previews: 24 more designs (Payouts, PC health, Needs you, Menu) in OLYMPUS NIGHT, 86...",
    "day-rollfix: the bot repairs the Dec roll step NinjaTrader left inside its own history",
-   "wave1211 dash-previews: one phone preview page, 62 designs (opens on Home)",
-   "STATE + LEDGER: Dec roll left the bot's history on December prices (LIT levels ~274 pts low);..."
+   "wave1211 dash-previews: one phone preview page, 62 designs (opens on Home)"
   ]
  },
  "next": {
@@ -333,6 +333,6 @@
  "sources": {
   "trades": "data pipe (pulled), PC status post",
   "plan_updated": "2026-11-20",
-  "board_pc": "Dec 13 20:45 ET"
+  "board_pc": "Dec 13 20:59 ET"
  }
 }

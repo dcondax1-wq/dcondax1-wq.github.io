@@ -4302,7 +4302,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797213060,
+   "t": 1797213960,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -4323,6 +4323,14 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1797213932,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797213927,
+    "s": "Phone app always opens on Home: fresh launch or 10+ min away - Home in the installed app; Safari hint shows o…"
+   },
    {
     "t": 1797212954,
     "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
@@ -4414,14 +4422,6 @@
    {
     "t": 1797172411,
     "s": "LEDGER + STATE: 12-13 09:30 ET round (price data only refreshes from the PC's bars)"
-   },
-   {
-    "t": 1797129236,
-    "s": "LEDGER: 21:30 ET round"
-   },
-   {
-    "t": 1797118291,
-    "s": "LEDGER: 18:30 ET round"
    }
   ],
   "branches": []
