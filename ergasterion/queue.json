@@ -4302,7 +4302,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797231600,
+   "t": 1797251940,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -4323,6 +4323,46 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1797251772,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797251744,
+    "s": "Merge branch 'pc' of https://github.com/dcondax1-wq/olympus into land-kgraph"
+   },
+   {
+    "t": 1797249428,
+    "s": "Bump fullscreen.js tag and the phone worker cache for the Data tab"
+   },
+   {
+    "t": 1797249404,
+    "s": "ship: rebuild the Knowledge Graph and Data tab data after vault sync"
+   },
+   {
+    "t": 1797249298,
+    "s": "Knowledge Graph r9: label collision pass, star hubs, denser desktop names"
+   },
+   {
+    "t": 1797248189,
+    "s": "Knowledge Graph round 5 + the Data tab"
+   },
+   {
+    "t": 1797246139,
+    "s": "WIP Knowledge Graph (round 4 snapshot; not wired, not on pc)"
+   },
+   {
+    "t": 1797244240,
+    "s": "Kalshi cloud paper: 2026-12-14 (6 live-leg bets +$1.70; all legs 10 bets +$0.24)"
+   },
+   {
+    "t": 1797231754,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797231749,
+    "s": "STATE: night landing hashes + live caches"
+   },
    {
     "t": 1797231400,
     "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
@@ -4382,46 +4422,6 @@
    {
     "t": 1797218738,
     "s": "AETHER in the Claude app (owner 12-14 'everything must be free ... make it work'): tools/aether_artifact.py b…"
-   },
-   {
-    "t": 1797217811,
-    "s": "AETHER preview (owner 12-13, ChatGPT package): /aether/ reproduces the approved reference layout (0 px off th…"
-   },
-   {
-    "t": 1797216623,
-    "s": "planner: executive Today + light/dark switch (OLYMPUS NIGHT default)"
-   },
-   {
-    "t": 1797216515,
-    "s": "ofhunt: in-sample smoke of the 6 pre-registered order-flow rules (all lose, PENDING PC VERDICT) + PC nightly…"
-   },
-   {
-    "t": 1797216402,
-    "s": "Home timeline: ATLAS trades 2-5 AM and 9:30-11 AM ET (was: ATLAS window opens at 9:30). Untested, local only,…"
-   },
-   {
-    "t": 1797216340,
-    "s": "Hubs nightly 2026-12-14: 7 hubs rebuilt, 2026-12-11 graded (no scored calls: bars end 2026-12-03)"
-   },
-   {
-    "t": 1797216023,
-    "s": "Agency tab calm (owner: no effects on the marketing): no rise-in, no glossy orb, no hover lift or glows, ever…"
-   },
-   {
-    "t": 1797215916,
-    "s": "Payout thermometer v2: glass SVG tube + bulb, $ scale, rising liquid, tags laid out by real height (never ove…"
-   },
-   {
-    "t": 1797215823,
-    "s": "Bot light (PC side): every status post says when the next one is due (nx), NinjaTrader connected (reporter.nc…"
-   },
-   {
-    "t": 1797215793,
-    "s": "ofhunt: pre-register 6 new order-flow rules (AB DE SZ VB PD LV + price twins) before any outcome; pro-methods…"
-   },
-   {
-    "t": 1797215536,
-    "s": "Fast tabs: pages draw the last live data at once (ren.raw.v1), Olympus pages register the site worker and war…"
    }
   ],
   "branches": []
