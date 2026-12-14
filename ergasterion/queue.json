@@ -4302,7 +4302,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797251940,
+   "t": 1797253200,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -4323,6 +4323,30 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1797253146,
+    "s": "Knowledge Graph: judge hidden-bot notes with scrub_public (what ship uses), so ship's pass is a no-op"
+   },
+   {
+    "t": 1797252900,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797252872,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797252803,
+    "s": "Phone worker cache v294: fresh graph data"
+   },
+   {
+    "t": 1797252788,
+    "s": "Knowledge Graph: the builder leaves the hidden bot out itself (ship's pass shifted row fields, live graph did…"
+   },
+   {
+    "t": 1797252030,
+    "s": "STATE: Knowledge Graph + Data tab live"
+   },
    {
     "t": 1797251772,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
@@ -4398,30 +4422,6 @@
    {
     "t": 1797218779,
     "s": "landing 12-14: cache versions bumped (tools/bump_versions.py --apply --base 0684f4efe): le-public-v292, jarvi…"
-   },
-   {
-    "t": 1797218774,
-    "s": "Bot light (phone + cloud): a live \"Bot ON / Late / Bot OFF\" pill on every Olympus page, streamed from the PC'…"
-   },
-   {
-    "t": 1797218756,
-    "s": "Merge branch 'hubs-nightly-20261214' of https://github.com/dcondax1-wq/olympus into land-1214"
-   },
-   {
-    "t": 1797218751,
-    "s": "Merge branch 'night-aether' into land-1214"
-   },
-   {
-    "t": 1797218751,
-    "s": "Merge branch 'night-ofhunt' into land-1214"
-   },
-   {
-    "t": 1797218748,
-    "s": "Merge branch 'night-planner' into land-1214"
-   },
-   {
-    "t": 1797218738,
-    "s": "AETHER in the Claude app (owner 12-14 'everything must be free ... make it work'): tools/aether_artifact.py b…"
    }
   ],
   "branches": []
