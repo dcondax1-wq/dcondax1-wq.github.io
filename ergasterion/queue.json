@@ -4302,7 +4302,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797253200,
+   "t": 1797259380,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -4323,6 +4323,22 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1797259338,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797259311,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797259250,
+    "s": "Public hide: a table row naming a hidden bot goes whole (archive rows no longer shift); Moirai text; owner li…"
+   },
+   {
+    "t": 1797253308,
+    "s": "STATE: graph fix live"
+   },
    {
     "t": 1797253146,
     "s": "Knowledge Graph: judge hidden-bot notes with scrub_public (what ship uses), so ship's pass is a no-op"
@@ -4406,22 +4422,6 @@
    {
     "t": 1797221026,
     "s": "JARVIS answers anything: one shared answer engine (jarvis/answers.js) for the JARVIS tab and the full Jarvis,…"
-   },
-   {
-    "t": 1797219773,
-    "s": "night 12-14: night report page (renaissance/night.html), docs/AETHER.md, STATE; test_botlight seeds the new P…"
-   },
-   {
-    "t": 1797218988,
-    "s": "test_apps_list: aether/ is a preview folder (no app row yet; the owner decides when it replaces Jarvis)"
-   },
-   {
-    "t": 1797218938,
-    "s": "Merge branch 'night-botlight' into land-1214"
-   },
-   {
-    "t": 1797218779,
-    "s": "landing 12-14: cache versions bumped (tools/bump_versions.py --apply --base 0684f4efe): le-public-v292, jarvi…"
    }
   ],
   "branches": []
