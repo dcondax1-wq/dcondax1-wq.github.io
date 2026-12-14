@@ -4302,7 +4302,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797184200,
+   "t": 1797213060,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -4323,6 +4323,78 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1797212954,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797212942,
+    "s": "MFFU center: payout thermometer (owner's pick, previews Payouts 1) on the fleet page and each funded account"
+   },
+   {
+    "t": 1797212290,
+    "s": "dash-previews: open on the new designs (More Payouts), keep the chosen chip in view"
+   },
+   {
+    "t": 1797210882,
+    "s": "STATE: dollar signs"
+   },
+   {
+    "t": 1797210879,
+    "s": "STATE: money plan + previews (12-13 night)"
+   },
+   {
+    "t": 1797210872,
+    "s": "Merge branch 'day-previews' into day-rollfix"
+   },
+   {
+    "t": 1797210856,
+    "s": "rollfix red-team: weekend open only (24 h pause), warn when the repair errors or switches off, cloud fallback…"
+   },
+   {
+    "t": 1797210625,
+    "s": "STATE: owner to-do #1 gone (the bot repairs the Dec roll step itself); rollfix in Built, waiting for the PC"
+   },
+   {
+    "t": 1797210403,
+    "s": "wave1211 dash-previews: 24 more designs (Payouts, PC health, Needs you, Menu) in OLYMPUS NIGHT, 86 on the one…"
+   },
+   {
+    "t": 1797210148,
+    "s": "day-rollfix: the bot repairs the Dec roll step NinjaTrader left inside its own history (LIT levels were ~275…"
+   },
+   {
+    "t": 1797210042,
+    "s": "wave1211 dash-previews: one phone preview page, 62 designs (opens on Home)"
+   },
+   {
+    "t": 1797205618,
+    "s": "STATE + LEDGER: Dec roll left the bot's history on December prices (LIT levels ~274 pts low); owner fix tonig…"
+   },
+   {
+    "t": 1797205384,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797205379,
+    "s": "Weekly market learning 2026-12-13: 2 fixes tested, 0 passed"
+   },
+   {
+    "t": 1797198164,
+    "s": "STATE: never-bought Rapid 50K removed remotely (5 accounts armed), PC on d1bf36f, NT login note, Dec roll blo…"
+   },
+   {
+    "t": 1797195302,
+    "s": "remote remove: refused for any account NinjaTrader lists or traded on (red team: a typo must never switch a r…"
+   },
+   {
+    "t": 1797194753,
+    "s": "remote: 'remove' a Rapid EOD slot from the phone / cloud (owner 2026-12-13: the never-bought Rapid 50K, slot…"
+   },
+   {
+    "t": 1797184301,
+    "s": "STATE: Summit Trading page live (le-public-v289)"
+   },
    {
     "t": 1797184001,
     "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
@@ -4350,78 +4422,6 @@
    {
     "t": 1797118291,
     "s": "LEDGER: 18:30 ET round"
-   },
-   {
-    "t": 1797107705,
-    "s": "watch: public-safe k7 seed in nq/updates.json so a new container (scratchpad archive gone) still counts a sil…"
-   },
-   {
-    "t": 1797096888,
-    "s": "watch: a silent PC inside trading hours reads 'PC SILENT IN TRADING HOURS' (a missed Monday wake was the week…"
-   },
-   {
-    "t": 1797086259,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797086237,
-    "s": "watch: 7-day clocks from the archived PC post while the PC is silent (was no line at all); archive look-back…"
-   },
-   {
-    "t": 1797068967,
-    "s": "watch: past ntfy's 12-h cache the PC line names the last post from the feed archive (was 'in the last 70 min'…"
-   },
-   {
-    "t": 1797042918,
-    "s": "watch: hub scores line is a warn naming the stale bars when no new bars exist since (was a 9-day false [bad])…"
-   },
-   {
-    "t": 1797041028,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797041021,
-    "s": "Nightly learning 2026-12-11"
-   },
-   {
-    "t": 1797032322,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797032316,
-    "s": "land 12-11 sleepguard: a PC sleep is never a server hang (no false 'restart FAILED'; red-team 0 HIGH, 1 MED +…"
-   },
-   {
-    "t": 1797032233,
-    "s": "Merge branch 'day-w1211-sleepguard' of https://github.com/dcondax1-wq/olympus into land-1211"
-   },
-   {
-    "t": 1797032230,
-    "s": "sleepguard red-team: sleep check after the last ping + flat re-read right before the kill; a nap keeps a told…"
-   },
-   {
-    "t": 1797032125,
-    "s": "LEDGER: 12-11 18:30 ET finder round (powerac landed; the 12-10 'restart FAILED' was a PC sleep; sleepguard on…"
-   },
-   {
-    "t": 1797032094,
-    "s": "sleepguard: a PC sleep is never a server hang (12-10 20:36 ET 'restart FAILED' was a sleep inside one check):…"
-   },
-   {
-    "t": 1797030354,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797030348,
-    "s": "land 12-11 powerac: PC report charger/battery ('pb' + pw a0/a1) + Charger check + watch warn (red-team 0 HIGH…"
-   },
-   {
-    "t": 1797030107,
-    "s": "powerac red-team: one sleep counts once with an unplug between its halves; charger has its own read, newest a…"
-   },
-   {
-    "t": 1797029945,
-    "s": "powerac: charger in/out (Kernel-Power 105 - pw a0/a1) + battery line (core 'pb' = [ac, %]) + Charger health c…"
    }
   ],
   "branches": []
