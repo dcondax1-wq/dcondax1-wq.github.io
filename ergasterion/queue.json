@@ -4302,7 +4302,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797282180,
+   "t": 1797287400,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -4323,6 +4323,26 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1797287325,
+    "s": "Opening film: the owner's Olympus Forge intro plays over Home once per launch (7 s, 1080x1920 60 fps, 1.0 MB)…"
+   },
+   {
+    "t": 1797285644,
+    "s": "Kalshi cloud paper: 2026-12-14 (8 live-leg bets +$5.99; all legs 13 bets +$2.19)"
+   },
+   {
+    "t": 1797285459,
+    "s": "data: PC bars to 12-11 + NQ roll Z26-H27 at NinjaTrader's rollover (+276.75), ES roll +63.75"
+   },
+   {
+    "t": 1797283573,
+    "s": "data_pull: the PC's days labelled MNQ/MES 03-27 that are still December prices import as Z26 (NinjaTrader sho…"
+   },
+   {
+    "t": 1797282321,
+    "s": "STATE: planner + Obsidian Peak icon live 16:10 ET (owner asked to push now)"
+   },
    {
     "t": 1797282203,
     "s": "gh_publish --owner-asked: a publish the owner asks for now may pass the daily pace (still logged); 8/8"
@@ -4401,26 +4421,6 @@
    },
    {
     "t": 1797259338,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797259311,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797259250,
-    "s": "Public hide: a table row naming a hidden bot goes whole (archive rows no longer shift); Moirai text; owner li…"
-   },
-   {
-    "t": 1797253308,
-    "s": "STATE: graph fix live"
-   },
-   {
-    "t": 1797253146,
-    "s": "Knowledge Graph: judge hidden-bot notes with scrub_public (what ship uses), so ship's pass is a no-op"
-   },
-   {
-    "t": 1797252900,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    }
   ],
