@@ -1,7 +1,7 @@
 {
  "v": 1,
  "title": "ZEUS this week",
- "built": "2026-12-15 07:41 ET",
+ "built": "2026-12-15 08:06 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-12-14",
@@ -10,7 +10,7 @@
   "complete": false,
   "sessions_done": 2
  },
- "pc": "PC last reported Dec 15 7:29 ET",
+ "pc": "PC last reported Dec 15 8:03 ET",
  "accounts": [
   {
    "key": "zlarior",
@@ -18,23 +18,26 @@
    "plan": "MFFU Builder 50K",
    "stage": "eval",
    "end": 51552.92,
-   "src": "PC live, Dec 15 7:29 ET",
+   "src": "PC live, Dec 15 8:02 ET",
    "room": 1473.82,
    "to_pass": 1447.08,
-   "trades": 0,
-   "win_pct": null,
-   "usd_week": 0,
-   "best_day": null,
+   "trades": 1,
+   "win_pct": 100,
+   "usd_week": 0.3,
+   "best_day": {
+    "day": "2026-12-15",
+    "usd": 0.3
+   },
    "strat": "Zlarior",
-   "start": 51552.92,
-   "wins": 0,
+   "start": 51552.62,
+   "wins": 1,
    "losses": 0,
-   "r_week": null,
-   "room_start": 1473.82,
-   "to_pass_start": 1447.08,
+   "r_week": 0.0,
+   "room_start": 1473.52,
+   "to_pass_start": 1447.38,
    "consistency": {
     "rule": "Builder eval: no best-day rule",
-    "line": "No trading day this week."
+    "line": "best day 12-15 +$0: fine (no rule in the eval)."
    },
    "status_line": "$1,447 to pass, $1,474 of room above the floor"
   },
@@ -44,7 +47,7 @@
    "plan": "MFFU Builder 25K (funded)",
    "stage": "funded",
    "end": 25630.94,
-   "src": "PC live, Dec 15 7:29 ET",
+   "src": "PC live, Dec 15 8:02 ET",
    "room": 747.98,
    "to_pass": null,
    "trades": 1,
@@ -72,7 +75,7 @@
    "plan": "MFFU Rapid EOD 25K",
    "stage": "eval",
    "end": 25255.96,
-   "src": "PC live, Dec 15 7:29 ET",
+   "src": "PC live, Dec 15 8:02 ET",
    "room": null,
    "to_pass": 1244.04,
    "trades": 0,
@@ -96,25 +99,28 @@
    "name": "Zlarior 25K #2",
    "plan": "MFFU Builder 25K",
    "stage": "eval",
-   "end": 25453.94,
-   "src": "PC live, Dec 15 7:29 ET",
+   "end": 25441.06,
+   "src": "PC live, Dec 15 8:02 ET",
    "room": null,
-   "to_pass": 1046.06,
-   "trades": 0,
-   "win_pct": null,
-   "usd_week": 0,
-   "best_day": null,
+   "to_pass": 1058.94,
+   "trades": 1,
+   "win_pct": 100,
+   "usd_week": 0.2,
+   "best_day": {
+    "day": "2026-12-15",
+    "usd": 0.2
+   },
    "strat": "Zlarior",
-   "start": 25453.94,
-   "wins": 0,
+   "start": 25440.86,
+   "wins": 1,
    "losses": 0,
    "r_week": null,
-   "to_pass_start": 1046.06,
+   "to_pass_start": 1059.14,
    "consistency": {
     "rule": "Builder eval: no best-day rule",
-    "line": "No trading day this week."
+    "line": "best day 12-15 +$0: fine (no rule in the eval)."
    },
-   "status_line": "$1,046 to pass"
+   "status_line": "$1,059 to pass"
   },
   {
    "key": "rapid2",
@@ -122,7 +128,7 @@
    "plan": "",
    "stage": "eval",
    "end": 24891.74,
-   "src": "PC live, Dec 15 7:29 ET",
+   "src": "PC live, Dec 15 8:02 ET",
    "room": null,
    "to_pass": 1608.26,
    "trades": 0,
@@ -145,11 +151,11 @@
  "strategies": [
   {
    "name": "Zlarior",
-   "trades": 0,
+   "trades": 2,
    "target": "2-4 a week",
-   "pf": null,
-   "usd": 0,
-   "win_pct": null,
+   "pf": "no loss",
+   "usd": 0.5,
+   "win_pct": 100,
    "exp_tpw": [
     2.56,
     3.12
@@ -162,7 +168,7 @@
    "exp_usd_week": 153.0,
    "plan_usd_month": 1656.0,
    "verdict": "on track",
-   "why": "$0 vs about $153 expected"
+   "why": "+$0 vs about $153 expected"
   },
   {
    "name": "ATLAS",
@@ -191,16 +197,16 @@
   "line": "Edge health: RED · last 40 sessions PF 0.02 vs 2026 H1 3.91 · data to Dec 11"
  },
  "changes": {
-  "n": 181,
+  "n": 182,
   "items": [
+   "Owner yes 12-15: fast entry ON, ATLAS late entry one-tap, Kalshi $1.50 for a $30 account, 10 site...",
    "botland: REDTEAM.md gate line (update_gate SAME vs origin/pc)",
    "Kalshi cloud paper: 2026-12-15 (9 live-leg bets +$7.76; all legs 15 bets +$1.64)",
    "botland: fix 8 run_area pc reds the merged branches caused",
    "botland red team: new PC actions ship OFF; restore nightly web data",
    "botland: recovery_ladder asks engine.argus.gates",
    "Order-flow data workaround landed (code only): 1-minute order flow over the data topic (OFF),...",
-   "Phone cache le-public-v305 so the refreshed K8 card reaches the phone",
-   "Kalshi K8 edge card refreshed (280 bets to Dec 14, 72% won, +$237 at $2.50) and a weekly runner..."
+   "Phone cache le-public-v305 so the refreshed K8 card reaches the phone"
   ]
  },
  "next": {
@@ -229,8 +235,8 @@
   "steps": []
  },
  "pace": {
-  "usd_month": 0.0,
-  "line": "On pace for $0 a month (estimate: this week's +$0 x 4.3; one week is noise, the plan says about $2,156). Eval $ is not cash until the account passes and pays out.",
+  "usd_month": 10.0,
+  "line": "On pace for $10 a month (estimate: this week's +$1 x 4.3; one week is noise, the plan says about $2,156). Eval $ is not cash until the account passes and pays out.",
   "basis": "this week"
  },
  "twins": {
@@ -271,12 +277,12 @@
   "note": "R only (the twin's $ is at the research size). Days after the cloud's last bars are not compared."
  },
  "best": {
-  "acct": "atlas",
-  "bot": "ATLAS",
+  "acct": "zlarior",
+  "bot": "Zlarior",
   "day": "2026-12-15",
-  "time": "03:50",
-  "side": "SHORT",
-  "usd": 0.1,
+  "time": "06:25",
+  "side": "LONG",
+  "usd": 0.3,
   "r": 0.0,
   "exit": "BE",
   "mfe_r": null,
@@ -284,7 +290,16 @@
   "lesson": "Closed early by the rules (break-even / time / 15-minute check) with a small gain. Fine: the rules cap risk, not upside."
  },
  "worst": null,
- "kalshi": null,
+ "kalshi": {
+  "src": "PC status post (card)",
+  "mode": "paper",
+  "loss_used": 0.0,
+  "loss_stop": 13.75,
+  "last": "WLLLWLWWWW",
+  "bets_total": 42,
+  "won_pct": 64,
+  "line": "K8 (paper): $0 of the $13.75 weekly loss stop used; last 10 bets WLLLWLWWWW; 42 bets so far, 64% won."
+ },
  "calendar": [
   {
    "date": "2026-12-21",
@@ -348,9 +363,9 @@
    "src": "Decide card"
   },
   {
-   "id": "fast-entry",
-   "question": "Fast entry: send Zlarior's and ATLAS's orders on the minute's first trade instead of waiting 2 seconds?",
-   "usd_month": 100.0,
+   "id": "atlas-first-payout",
+   "question": "ATLAS first payout: wait until $1,600 profit (ask $500) instead of today's $1,350 (ask the $250 minimum)?",
+   "usd_month": 87.0,
    "src": "Decide card"
   }
  ],
@@ -358,6 +373,6 @@
  "sources": {
   "trades": "data pipe (pulled), PC status post",
   "plan_updated": "2026-11-20",
-  "board_pc": "Dec 15 7:29 ET"
+  "board_pc": "Dec 15 8:03 ET"
  }
 }

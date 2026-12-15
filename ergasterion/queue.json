@@ -3822,7 +3822,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797338460,
+   "t": 1797339960,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3843,6 +3843,10 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1797339952,
+    "s": "Owner yes 12-15: fast entry ON, ATLAS late entry one-tap, Kalshi $1.50 for a $30 account, 10 site publishes a…"
+   },
    {
     "t": 1797336775,
     "s": "STATE: 12-15 trades (two break-evens), Rapid 7-day keep-alive, night landings"
@@ -3938,10 +3942,6 @@
    {
     "t": 1797319791,
     "s": "STATE: order-flow round landed (frozen PC paper test)"
-   },
-   {
-    "t": 1797319552,
-    "s": "Merge branch 'night-1215-ofnew' of https://github.com/dcondax1-wq/olympus into pc"
    }
   ],
   "branches": []
