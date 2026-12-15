@@ -1,89 +1,82 @@
 {
  "v": 1,
- "t": 1797363913,
+ "t": 1797370902,
  "items": [
   {
-   "t": 1797363913,
-   "lvl": "warn",
+   "t": 1797370902,
+   "lvl": "bad",
    "k": "watch",
-   "txt": "Claude checked at 2:45 PM ET: 3 things to look at",
+   "txt": "Claude checked at 4:41 PM ET: 4 things to look at",
    "src": "claude"
   },
   {
-   "t": 1797363913,
+   "t": 1797370902,
+   "lvl": "bad",
+   "k": "pc",
+   "txt": "PC says BOT DOWN (flat, no open trade): restart the bot on the PC (GO_LIVE_EVAL.bat + your phrase)",
+   "src": "claude"
+  },
+  {
+   "t": 1797370902,
    "lvl": "warn",
    "k": "feed:trading/trades.json|Zlarior K the PC balance says sinc",
    "txt": "Site file trading/trades.json shows Zlarior 50K at -$100, the PC says $1,553 (pages using the PC report are right)",
    "src": "claude"
   },
   {
-   "t": 1797363913,
+   "t": 1797370902,
    "lvl": "warn",
    "k": "feed:stale",
-   "txt": "Site file not refreshed: home (oldest 6.6 h)",
+   "txt": "Site file not refreshed: home (oldest 8.6 h)",
    "src": "claude"
   },
   {
-   "t": 1797363913,
+   "t": 1797370902,
    "lvl": "warn",
    "k": "landed:hubs",
    "txt": "Market Brain hub scores last landed Dec 13: they wait on new NQ bars (the cloud's bars end Dec 14: the PC's data push)",
    "src": "claude"
   },
   {
-   "t": 1797363913,
+   "t": 1797370902,
    "lvl": "info",
    "k": "acct:z50k",
    "txt": "Zlarior 50K: $1,447 to pass, room $1,474, today -$12",
    "src": "claude"
   },
   {
-   "t": 1797363913,
+   "t": 1797370902,
    "lvl": "info",
    "k": "acct:atlas",
    "txt": "ATLAS 25K: $719 to payout, room $748, today -$4",
    "src": "claude"
   },
   {
-   "t": 1797363913,
+   "t": 1797370902,
    "lvl": "info",
    "k": "acct:rapid1",
-   "txt": "Rapid EOD 25K: $1,244 to pass",
+   "txt": "Rapid EOD 25K: $1,269 to pass",
    "src": "claude"
   },
   {
-   "t": 1797363913,
+   "t": 1797370902,
    "lvl": "info",
    "k": "acct:fresh25",
    "txt": "Zlarior 25K #2: $1,059 to pass",
    "src": "claude"
   },
   {
-   "t": 1797363913,
+   "t": 1797370902,
    "lvl": "info",
    "k": "acct:rapid2",
-   "txt": "Rapid EOD 25K (#2): $1,608 to pass",
+   "txt": "Rapid EOD 25K (#2): $1,611 to pass",
    "src": "claude"
   },
   {
-   "t": 1797363913,
-   "lvl": "info",
+   "t": 1797370902,
+   "lvl": "ok",
    "k": "k7",
-   "txt": "7-day clock: Rapid EOD 25K last day Dec 16 (in 1 day) (+1 more), keep-alive ON: it trades 1 micro Dec 15 3:30-4 PM ET...",
-   "src": "claude"
-  },
-  {
-   "t": 1797363913,
-   "lvl": "ok",
-   "k": "pc",
-   "txt": "PC report 2 min old: fine",
-   "src": "claude"
-  },
-  {
-   "t": 1797363913,
-   "lvl": "ok",
-   "k": "fixed:pc",
-   "txt": "Fixed: PC says BOT DOWN (flat, no open trade): restart the bot on the PC (GO_LIVE_EVAL.bat + your phrase)",
+   "txt": "7-day clocks: all OK, next Dec 22",
    "src": "claude"
   },
   {
@@ -116,24 +109,8 @@
   }
  ],
  "k7seed": {
-  "t": 1797363752,
+  "t": 1797370268,
   "a": [
-   {
-    "nm": "Rapid EOD 25K",
-    "base": "fill",
-    "lf": "2026-12-09",
-    "hard": "2026-12-16",
-    "on": true,
-    "act": "2026-12-15"
-   },
-   {
-    "nm": "Rapid EOD 25K #2",
-    "base": "fill",
-    "lf": "2026-12-09",
-    "hard": "2026-12-16",
-    "on": true,
-    "act": "2026-12-15"
-   },
    {
     "nm": "ATLAS 25K funded",
     "base": "fill",
@@ -152,6 +129,22 @@
    },
    {
     "nm": "Zlarior 50K",
+    "base": "fill",
+    "lf": "2026-12-15",
+    "hard": "2026-12-22",
+    "on": true,
+    "act": "2026-12-21"
+   },
+   {
+    "nm": "Rapid EOD 25K",
+    "base": "fill",
+    "lf": "2026-12-15",
+    "hard": "2026-12-22",
+    "on": true,
+    "act": "2026-12-21"
+   },
+   {
+    "nm": "Rapid EOD 25K #2",
     "base": "fill",
     "lf": "2026-12-15",
     "hard": "2026-12-22",
