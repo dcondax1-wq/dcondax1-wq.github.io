@@ -1,13 +1,13 @@
 {
  "v": 1,
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "number": 2,
- "built": "2026-12-14T22:30:13Z",
+ "built": "2026-12-15T00:12:39Z",
  "demo": false,
  "masthead": {
   "title": "The Olympus Herald",
   "motto": "Only what the files say",
-  "date_words": "Monday, 14 December 2026"
+  "date_words": "Tuesday, 15 December 2026"
  },
  "label": "Some stories rest on sample data and say so.",
  "lead": {
@@ -149,9 +149,9 @@
    "standfirst": "Who is building what today, straight from the lead's roster.",
    "body": [
     "The roster the lead keeps lists 10 build agents at work on OLYMPUS, each on a branch of its own.",
-    "On the bench today: Colosseum: A 3D arena where two strategies duel on real numbers.",
-    "Next to it: Jarvis home: A clean, beautiful Jarvis first screen with a golden-hour courtyard.",
-    "And a third: Ergasterion: The agent factory: watch every worker and what it learned.",
+    "On the bench today: NQ bot: The NQ page and the kit that updates the PC's bot folder.",
+    "Next to it: Colosseum: A 3D arena where two strategies duel on real numbers.",
+    "And a third: Jarvis home: A clean, beautiful Jarvis first screen with a golden-hour courtyard.",
     "Between them they cover 9 areas: arena, cities, data, design, factory, jarvis, quality, research, trading.",
     "The roster was last updated at 2026-11-11T01:10:00Z."
    ],
@@ -161,6 +161,16 @@
      "src": "handoff/agents_now.json",
      "calc": "count of agents",
      "raw": 10
+    },
+    {
+     "t": "NQ bot",
+     "src": "handoff/agents_now.json",
+     "quote": true
+    },
+    {
+     "t": "The NQ page and the kit that updates the PC's bot folder",
+     "src": "handoff/agents_now.json",
+     "quote": true
     },
     {
      "t": "Colosseum",
@@ -179,16 +189,6 @@
     },
     {
      "t": "A clean, beautiful Jarvis first screen with a golden-hour courtyard",
-     "src": "handoff/agents_now.json",
-     "quote": true
-    },
-    {
-     "t": "Ergasterion",
-     "src": "handoff/agents_now.json",
-     "quote": true
-    },
-    {
-     "t": "The agent factory: watch every worker and what it learned",
      "src": "handoff/agents_now.json",
      "quote": true
     },
@@ -942,40 +942,40 @@
  },
  "quiz": [
   {
-   "id": "t4",
-   "topic": "target",
-   "q": "At 1R in profit the stop goes to",
-   "o": [
-    "Break-even, plus the costs (+1.25 points)",
-    "The target",
-    "Further away"
-   ],
-   "a": 0,
-   "why": "At 1R the stop moves to break-even plus costs. That is the only stop move allowed."
-  },
-  {
-   "id": "f2",
+   "id": "f3",
    "topic": "flat",
-   "q": "What is the latest time for a new entry?",
+   "q": "A trade is open at 15:50 and looks great. You",
    "o": [
-    "15:30 New York",
-    "15:55",
-    "16:10"
+    "Let it close at 15:55",
+    "Hold it overnight",
+    "Add to it"
    ],
    "a": 0,
-   "why": "Entries run from 02:00 to 15:30 ET, so a trade has time to work before flat."
+   "why": "Flat at 15:55, every day. Overnight is not part of the plan."
   },
   {
-   "id": "s4",
-   "topic": "stop",
-   "q": "Why is the stop at the protected low or high?",
+   "id": "z1",
+   "topic": "size",
+   "q": "The stop is wide today. How many micros?",
    "o": [
-    "If price takes it, the trade idea is wrong",
-    "It is always the tightest stop",
-    "It makes the target bigger"
+    "Fewer: size follows the stop",
+    "The same as always",
+    "More, to make the money back"
    ],
    "a": 0,
-   "why": "That level is where the idea is proven wrong, so the loss is cut exactly there."
+   "why": "A wide stop means less risk per micro, so you carry fewer. The dollars risked stay inside the plan."
+  },
+  {
+   "id": "t3",
+   "topic": "target",
+   "q": "The target is based on",
+   "o": [
+    "The 18:00 open plus or minus one VIX day move",
+    "Yesterday's high",
+    "A round number"
+   ],
+   "a": 0,
+   "why": "The 18:00 New York open plus or minus one VIX day move, the same every day."
   }
  ],
  "interviews": [
@@ -1021,22 +1021,22 @@
    ]
   },
   {
-   "id": "builder:aa54c210",
-   "name": "Fixer",
-   "title": "Build agent, quality",
+   "id": "builder:afc68d30",
+   "name": "Pinakes",
+   "title": "Build agent, data",
    "src": "handoff/agents_now.json",
    "qa": [
     {
      "q": "What are you building?",
-     "a": "Fixing the broken tests and phone-layout bugs in old apps."
+     "a": "A browser for every table of data OLYMPUS has."
     },
     {
      "q": "Where does your work live?",
-     "a": "On my own branch, worktree-agent-aa54c21090a103d33. The lead merges it when it is ready."
+     "a": "On my own branch, worktree-agent-afc68d30fdf5b4f1b. The lead merges it when it is ready."
     },
     {
      "q": "Which part of OLYMPUS is yours?",
-     "a": "The quality area."
+     "a": "The data area."
     }
    ]
   }

@@ -1866,15 +1866,7 @@
  ],
  "events": [
   {
-   "t": 1796644800,
-   "who": "kalshi",
-   "kind": "writeup",
-   "ok": true,
-   "text": "Write-up: K8 on its most profitable conditions (2026-12-07): the live set already is; nothing narrower won in both halv…",
-   "src": "research/writeups/kalshi-k8-conditions-2026-12-07.md"
-  },
-  {
-   "t": 1796340960,
+   "t": 1797291120,
    "who": "dev",
    "kind": "run",
    "ok": true,
@@ -1882,12 +1874,20 @@
    "src": "research/runs"
   },
   {
-   "t": 1796340960,
+   "t": 1797291120,
    "who": "atlas",
    "kind": "run",
    "ok": true,
    "text": "1 research run stored (other): 1 open.",
    "src": "research/runs"
+  },
+  {
+   "t": 1796644800,
+   "who": "kalshi",
+   "kind": "writeup",
+   "ok": true,
+   "text": "Write-up: K8 on its most profitable conditions (2026-12-07): the live set already is; nothing narrower won in both halv…",
+   "src": "research/writeups/kalshi-k8-conditions-2026-12-07.md"
   },
   {
    "t": 1796212800,
@@ -3464,478 +3464,6 @@
    "ok": true,
    "text": "Write-up (rejected): ATLAS funded 25K - one trade a day (2026-10-31) - fewer trades on the funded account pays the owner LESS; the…",
    "src": "research/writeups/atlas-funded-one-a-day-2026-10-31.md"
-  },
-  {
-   "t": 1793382240,
-   "who": "dev",
-   "kind": "run",
-   "ok": true,
-   "text": "24 research runs stored (risk): 15 rejected, 9 open.",
-   "src": "research/runs"
-  },
-  {
-   "t": 1793382240,
-   "who": "",
-   "kind": "run",
-   "ok": true,
-   "text": "2 research runs stored (risk): 2 rejected.",
-   "src": "research/runs"
-  },
-  {
-   "t": 1793379240,
-   "who": "dev",
-   "kind": "run",
-   "ok": true,
-   "text": "4 research runs stored (risk): 3 rejected, 1 open.",
-   "src": "research/runs"
-  },
-  {
-   "t": 1793379120,
-   "who": "",
-   "kind": "run",
-   "ok": true,
-   "text": "5 research runs stored (risk): 4 rejected, 1 open.",
-   "src": "research/runs"
-  },
-  {
-   "t": 1793379120,
-   "who": "atlas",
-   "kind": "run",
-   "ok": true,
-   "text": "5 research runs stored (risk): 5 rejected.",
-   "src": "research/runs"
-  },
-  {
-   "t": 1793373240,
-   "who": "",
-   "kind": "run",
-   "ok": true,
-   "text": "1 research run stored (other): 1 open.",
-   "src": "research/runs"
-  },
-  {
-   "t": 1793361600,
-   "who": "lit",
-   "kind": "writeup",
-   "ok": true,
-   "text": "Write-up (adopt-candidate): Zlarior edge night - 17 new ideas on the live LIT (realised-volatility targets, ATR breakeven and 15-minute c…",
-   "src": "research/writeups/lit-edge-2026-10-30.md"
-  },
-  {
-   "t": 1793361600,
-   "who": "",
-   "kind": "writeup",
-   "ok": true,
-   "text": "Write-up (rejected):",
-   "src": "research/writeups-edge-2026-10-30b.md"
-  },
-  {
-   "t": 1793361600,
-   "who": "",
-   "kind": "writeup",
-   "ok": true,
-   "text": "Write-up (info):",
-   "src": "research/writeups-2026-backtest.md"
-  },
-  {
-   "t": 1793361600,
-   "who": "atlas",
-   "kind": "writeup",
-   "ok": true,
-   "text": "Write-up (rejected): Discretion score for ATLAS - judging each trade before entry and sizing the good ones…",
-   "src": "research/writeups/discretion-score-2026-10-30.md"
-  },
-  {
-   "t": 1793361600,
-   "who": "atlas",
-   "kind": "writeup",
-   "ok": true,
-   "text": "Write-up (rejected): ATLAS per-member trading windows and limit entries (2026-10-30) - no window cut or limit entry beats today's…",
-   "src": "research/writeups/atlas-windows-entries-2026-10-30.md"
-  },
-  {
-   "t": 1793361600,
-   "who": "atlas",
-   "kind": "writeup",
-   "ok": true,
-   "text": "Write-up (promising): ATLAS edge, day session (2026-10-30 b) - the stop hunts pay most on the FUNDED 25K; the NA day-hold member's…",
-   "src": "research/writeups/atlas-edge-2026-10-30b.md"
-  },
-  {
-   "t": 1793316860,
-   "who": "mind",
-   "kind": "mind",
-   "ok": true,
-   "src": "research/mind/proposals_seed.json",
-   "text": "Nightly research: 22 ideas tested, 8 notes about recent trades."
-  },
-  {
-   "t": 1793316060,
-   "who": "atlas",
-   "kind": "run",
-   "ok": true,
-   "text": "6 research runs stored (other): 5 rejected, 1 open.",
-   "src": "research/runs"
-  },
-  {
-   "t": 1793315820,
-   "who": "dev",
-   "kind": "run",
-   "ok": true,
-   "text": "25 research runs stored (targets): 1 adopted, 18 rejected, 6 open.",
-   "src": "research/runs"
-  },
-  {
-   "t": 1793315280,
-   "who": "",
-   "kind": "run",
-   "ok": true,
-   "text": "3 research runs stored (risk): 1 adopted, 2 rejected.",
-   "src": "research/runs"
-  },
-  {
-   "t": 1793275200,
-   "who": "mind",
-   "kind": "writeup",
-   "ok": true,
-   "text": "Write-up (finding): Mind - a thinking layer for Zlarior, ATLAS (similar-setup memory, regime and trend-day odds, game p…",
-   "src": "research/writeups/mind.md"
-  },
-  {
-   "t": 1793275200,
-   "who": "",
-   "kind": "writeup",
-   "ok": true,
-   "text": "trading \"like a person\" (structure stops,…",
-   "src": "research/writeups-25k.md"
-  },
-  {
-   "t": 1793275200,
-   "who": "atlas",
-   "kind": "writeup",
-   "ok": true,
-   "text": "Write-up (rejected): Trade like a person - market structure targets, trails, CHoCH exits and higher-timeframe agreement for LIT an…",
-   "src": "research/writeups/structure-management.md"
-  },
-  {
-   "t": 1793240400,
-   "who": "dev",
-   "kind": "run",
-   "ok": true,
-   "text": "15 research runs stored (management): 13 rejected, 2 open.",
-   "src": "research/runs"
-  },
-  {
-   "t": 1793239140,
-   "who": "atlas",
-   "kind": "run",
-   "ok": true,
-   "text": "8 research runs stored (management): 7 rejected, 1 open.",
-   "src": "research/runs"
-  },
-  {
-   "t": 1793239080,
-   "who": "",
-   "kind": "run",
-   "ok": true,
-   "text": "3 research runs stored (other): 2 rejected, 1 open.",
-   "src": "research/runs"
-  },
-  {
-   "t": 1793207940,
-   "who": "",
-   "kind": "run",
-   "ok": true,
-   "text": "2 research runs stored (other): 2 open.",
-   "src": "research/runs"
-  },
-  {
-   "t": 1793207940,
-   "who": "atlas",
-   "kind": "run",
-   "ok": true,
-   "text": "1 research run stored (other): 1 rejected.",
-   "src": "research/runs"
-  },
-  {
-   "t": 1793205720,
-   "who": "dev",
-   "kind": "run",
-   "ok": true,
-   "text": "7 research runs stored (other): 3 rejected, 4 open.",
-   "src": "research/runs"
-  },
-  {
-   "t": 1793188800,
-   "who": "lit",
-   "kind": "writeup",
-   "ok": true,
-   "text": "Write-up (rejected): LIT reversal exits - get out on a violent reversal, trail after 0.5-1R, breakeven near 1R, stop at the first…",
-   "src": "research/writeups/lit-reversal-exit.md"
-  },
-  {
-   "t": 1793188800,
-   "who": "dev",
-   "kind": "writeup",
-   "ok": true,
-   "text": "Write-up (rejected): Mean-reversion scalps for a third account - none makes money in both 2026 and 2021-25 after costs",
-   "src": "research/writeups/scalp-mean-reversion.md"
-  },
-  {
-   "t": 1793188800,
-   "who": "dev",
-   "kind": "writeup",
-   "ok": true,
-   "text": "Write-up (promising): Momentum scalps for a third account - one real edge (noise-area scalp) that holds in both 2026 halves, but it…",
-   "src": "research/writeups/scalp-momentum.md"
-  },
-  {
-   "t": 1793188800,
-   "who": "atlas",
-   "kind": "writeup",
-   "ok": true,
-   "text": "Write-up (promising):",
-   "src": "research/writeups/scalp-na-mffu.md"
-  },
-  {
-   "t": 1793180160,
-   "who": "dev",
-   "kind": "run",
-   "ok": true,
-   "text": "13 research runs stored (management): 12 rejected, 1 open.",
-   "src": "research/runs"
-  },
-  {
-   "t": 1793115780,
-   "who": "dev",
-   "kind": "run",
-   "ok": true,
-   "text": "4 research runs stored (other): 2 rejected, 2 open.",
-   "src": "research/runs"
-  },
-  {
-   "t": 1793102400,
-   "who": "lit",
-   "kind": "writeup",
-   "ok": true,
-   "text": "Write-up (rejected): B-holds vs LIT priority - when ATLAS is in a trade and LIT signals the other way, who gives way?",
-   "src": "research/writeups/b-holds-vs-lit-priority.md"
-  },
-  {
-   "t": 1793037840,
-   "who": "dev",
-   "kind": "run",
-   "ok": true,
-   "text": "4 research runs stored (management): 4 adopted.",
-   "src": "research/runs"
-  },
-  {
-   "t": 1793036460,
-   "who": "dev",
-   "kind": "run",
-   "ok": true,
-   "text": "9 research runs stored (other): 3 rejected, 6 open.",
-   "src": "research/runs"
-  },
-  {
-   "t": 1793020020,
-   "who": "atlas",
-   "kind": "run",
-   "ok": true,
-   "text": "2 research runs stored (risk): 1 adopted, 1 open.",
-   "src": "research/runs"
-  },
-  {
-   "t": 1793016000,
-   "who": "dev",
-   "kind": "writeup",
-   "ok": true,
-   "text": "Write-up (promising): A strategy uncorrelated with LIT - noise-area intraday momentum (Zarattini 2024) holds on NQ 2021-26, but pro…",
-   "src": "research/writeups/diversifier-search.md"
-  },
-  {
-   "t": 1793016000,
-   "who": "dev",
-   "kind": "writeup",
-   "ok": true,
-   "text": "Write-up (adopt-candidate): MNQ feed vs NQ backtest - does the bot trade the backtest's signals? (and the NQ signal chart option)",
-   "src": "research/writeups/mnq-vs-nq-feed.md"
-  },
-  {
-   "t": 1793016000,
-   "who": "dev",
-   "kind": "writeup",
-   "ok": true,
-   "text": "Write-up (adopt-candidate): Funded-phase money from the payout rules - ask line, consistency-aware size, a stack payout reserve and pre-b…",
-   "src": "research/writeups/payout-policy.md"
-  },
-  {
-   "t": 1793016000,
-   "who": "dev",
-   "kind": "writeup",
-   "ok": true,
-   "text": "Write-up (adopt-candidate): Cheaper evals - which eval sizing buys a funded account cheapest and fastest at the owner's real prices",
-   "src": "research/writeups/eval-cost.md"
-  },
-  {
-   "t": 1793016000,
-   "who": "atlas",
-   "kind": "writeup",
-   "ok": true,
-   "text": "Write-up (adopt-candidate): ATLAS's funded account - what the 25K pays once its eval passes",
-   "src": "research/writeups/atlas-funded.md"
-  },
-  {
-   "t": 1792965000,
-   "who": "dev",
-   "kind": "run",
-   "ok": true,
-   "text": "7 research runs stored (risk): 2 adopted, 3 rejected, 2 open.",
-   "src": "research/runs"
-  },
-  {
-   "t": 1792960800,
-   "who": "dev",
-   "kind": "run",
-   "ok": true,
-   "text": "5 research runs stored (risk): 2 adopted, 3 rejected.",
-   "src": "research/runs"
-  },
-  {
-   "t": 1792960740,
-   "who": "atlas",
-   "kind": "run",
-   "ok": true,
-   "text": "3 research runs stored (risk): 1 adopted, 2 rejected.",
-   "src": "research/runs"
-  },
-  {
-   "t": 1792934760,
-   "who": "atlas",
-   "kind": "run",
-   "ok": true,
-   "text": "11 research runs stored (other): 6 rejected, 5 open.",
-   "src": "research/runs"
-  },
-  {
-   "t": 1792929600,
-   "who": "dev",
-   "kind": "writeup",
-   "ok": true,
-   "text": "Write-up (adopt-candidate): Uprisk - where the funded money is capped, and what really pays more a month",
-   "src": "research/writeups/uprisk.md"
-  },
-  {
-   "t": 1792929600,
-   "who": "dev",
-   "kind": "writeup",
-   "ok": true,
-   "text": "Write-up (adopt-candidate): The funded path - from a passed eval to money in the bank",
-   "src": "research/writeups/funded-path.md"
-  },
-  {
-   "t": 1792929600,
-   "who": "atlas",
-   "kind": "writeup",
-   "ok": true,
-   "text": "Write-up (promising): ATLAS v2 - making ATLAS (account B, Builder 25K) hold up outside 2026 (best lead - the two stop hunts as memb…",
-   "src": "research/writeups/atlas-v2.md"
-  },
-  {
-   "t": 1792929600,
-   "who": "atlas",
-   "kind": "writeup",
-   "ok": true,
-   "text": "Write-up (info): Live learning - Zlarior and ATLAS learn from real trading like a disciplined trader (costs, trade reviews, su…",
-   "src": "research/writeups/live-learning.md"
-  },
-  {
-   "t": 1792906860,
-   "who": "atlas",
-   "kind": "run",
-   "ok": true,
-   "text": "8 research runs stored (other): 1 adopted, 4 rejected, 3 open.",
-   "src": "research/runs"
-  },
-  {
-   "t": 1792878720,
-   "who": "dev",
-   "kind": "run",
-   "ok": true,
-   "text": "68 research runs stored (other): 2 adopted, 66 rejected.",
-   "src": "research/runs"
-  },
-  {
-   "t": 1792878060,
-   "who": "atlas",
-   "kind": "run",
-   "ok": true,
-   "text": "30 research runs stored (other): 30 rejected.",
-   "src": "research/runs"
-  },
-  {
-   "t": 1792866300,
-   "who": "dev",
-   "kind": "run",
-   "ok": true,
-   "text": "6 research runs stored (other): 6 open.",
-   "src": "research/runs"
-  },
-  {
-   "t": 1792843200,
-   "who": "lit",
-   "kind": "writeup",
-   "ok": true,
-   "text": "Write-up (rejected): ChatGPT's 20 LIT filters and the VXN / VIX9D target band - 66 tests, nothing worth switching on",
-   "src": "research/writeups/lit-chatgpt-filters.md"
-  },
-  {
-   "t": 1792843200,
-   "who": "dev",
-   "kind": "writeup",
-   "ok": true,
-   "text": "Write-up (rejected): HQ habits - four \"what a successful trader does\" rules on LIT (news blackout, house-money sizing, cool-off af…",
-   "src": "research/writeups/hq-habits.md"
-  },
-  {
-   "t": 1792843200,
-   "who": "dev",
-   "kind": "writeup",
-   "ok": true,
-   "text": "Write-up (adopt-candidate): Sizing cap invariant - a budget is a ceiling, never \"min 1 micro\" past it (pre-launch audit)",
-   "src": "research/writeups/sizing-caps.md"
-  },
-  {
-   "t": 1792843200,
-   "who": "atlas",
-   "kind": "writeup",
-   "ok": true,
-   "text": "Write-up (rejected): ChatGPT's 10 ATLAS breakout templates (A01-A10) as members for the 25K account B - none earns a place",
-   "src": "research/writeups/atlas-chatgpt-breakouts.md"
-  },
-  {
-   "t": 1792801440,
-   "who": "dev",
-   "kind": "run",
-   "ok": true,
-   "text": "75 research runs stored (risk): 42 rejected, 33 open.",
-   "src": "research/runs"
-  },
-  {
-   "t": 1792799940,
-   "who": "dev",
-   "kind": "run",
-   "ok": true,
-   "text": "79 research runs stored (other): 13 adopted, 55 rejected, 11 open.",
-   "src": "research/runs"
-  },
-  {
-   "t": 1792792980,
-   "who": "dev",
-   "kind": "run",
-   "ok": true,
-   "text": "2 research runs stored (other): 2 open.",
-   "src": "research/runs"
   }
  ],
  "pipeline": {
@@ -4302,7 +3830,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797287400,
+   "t": 1797293520,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -4323,6 +3851,14 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1797291177,
+    "s": "Finder 12-14 18:30: ATLAS edge light refreshed to 12-11 (GREEN, R-PF 2.69 last 40; parity same); ledger: 12 l…"
+   },
+   {
+    "t": 1797287524,
+    "s": "STATE: owner's Olympus Forge intro live (le-public-v298); Brain View preview on day-brainview awaiting his yes"
+   },
    {
     "t": 1797287325,
     "s": "Opening film: the owner's Olympus Forge intro plays over Home once per launch (7 s, 1080x1920 60 fps, 1.0 MB)…"
@@ -4414,14 +3950,6 @@
    {
     "t": 1797260312,
     "s": "Weekly Command: Executive Monochrome design system (wc.css), the module contract (WC_UI.md), planui builders…"
-   },
-   {
-    "t": 1797259989,
-    "s": "Weekly Command departments: wccore.js (pure: the exec store normalizer + caps, backup of every planner key, a…"
-   },
-   {
-    "t": 1797259338,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    }
   ],
   "branches": []
