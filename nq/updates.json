@@ -1,72 +1,79 @@
 {
  "v": 1,
- "t": 1797342759,
+ "t": 1797352919,
  "items": [
   {
-   "t": 1797342759,
+   "t": 1797352919,
    "lvl": "warn",
    "k": "watch",
-   "txt": "Claude checked at 8:52 AM ET: 3 things to look at",
+   "txt": "Claude checked at 11:41 AM ET: 3 things to look at",
    "src": "claude"
   },
   {
-   "t": 1797342759,
+   "t": 1797352919,
    "lvl": "warn",
    "k": "pc",
-   "txt": "PC bars a few min late (flat, last bar 8 min old, still arriving): nothing to do unless it passes 9 min",
+   "txt": "PC bars a few min late (flat, last bar 5 min old, still arriving): nothing to do unless it passes 9 min",
    "src": "claude"
   },
   {
-   "t": 1797342759,
+   "t": 1797352919,
    "lvl": "warn",
    "k": "feed:trading/trades.json|Zlarior K the PC balance says sinc",
    "txt": "Site file trading/trades.json shows Zlarior 50K at -$100, the PC says $1,553 (pages using the PC report are right)",
    "src": "claude"
   },
   {
-   "t": 1797342759,
+   "t": 1797352919,
    "lvl": "warn",
    "k": "landed:hubs",
    "txt": "Market Brain hub scores last landed Dec 13: they wait on new NQ bars (the cloud's bars end Dec 14: the PC's data push)",
    "src": "claude"
   },
   {
-   "t": 1797342759,
+   "t": 1797352919,
+   "lvl": "info",
+   "k": "pw",
+   "txt": "PC power: restarted by StartMenuExperienceH Mon 10:01 PM ET; shut down Mon 10:02 PM ET; started Mon 10:02 PM ET",
+   "src": "claude"
+  },
+  {
+   "t": 1797352919,
    "lvl": "info",
    "k": "acct:z50k",
    "txt": "Zlarior 50K: $1,447 to pass, room $1,474, today -$12",
    "src": "claude"
   },
   {
-   "t": 1797342759,
+   "t": 1797352919,
    "lvl": "info",
    "k": "acct:atlas",
    "txt": "ATLAS 25K: $719 to payout, room $748, today -$4",
    "src": "claude"
   },
   {
-   "t": 1797342759,
+   "t": 1797352919,
    "lvl": "info",
    "k": "acct:rapid1",
    "txt": "Rapid EOD 25K: $1,244 to pass",
    "src": "claude"
   },
   {
-   "t": 1797342759,
+   "t": 1797352919,
    "lvl": "info",
    "k": "acct:fresh25",
    "txt": "Zlarior 25K #2: $1,059 to pass",
    "src": "claude"
   },
   {
-   "t": 1797342759,
+   "t": 1797352919,
    "lvl": "info",
    "k": "acct:rapid2",
    "txt": "Rapid EOD 25K (#2): $1,608 to pass",
    "src": "claude"
   },
   {
-   "t": 1797342759,
+   "t": 1797352919,
    "lvl": "info",
    "k": "k7",
    "txt": "7-day clock: Rapid EOD 25K last day Dec 16 (in 1 day) (+1 more), keep-alive ON: it trades 1 micro Dec 15 3:30-4 PM ET...",
@@ -109,7 +116,7 @@
   }
  ],
  "k7seed": {
-  "t": 1797342308,
+  "t": 1797352801,
   "a": [
    {
     "nm": "Rapid EOD 25K",
