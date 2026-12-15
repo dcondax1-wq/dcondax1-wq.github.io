@@ -2,7 +2,7 @@
  "v": 1,
  "name": "Ergasterion lessons",
  "asof": "2026-12-07",
- "say": "No new lesson in the 7 days to 2026-12-07. The newest, from 2026-12-11: Tested and rejected: 2026-12-11 WAVE 1211 reentry, one second chance after a stop from the bot's own entry logic (research/wave1211/reentry/, DESIGN 9cb24b74, 9 variants: LIT strict/loose, EMA/MACD/N… What changed our mind: The coverage map's -$7.0k at 05:00-06:00 / -$6.8k at 06:30 is mostly ATLAS EMA in 2021-24 (the pick found it: -$11.2k), and it does not hold in Jul-Oct 2026.",
+ "say": "No new lesson in the 7 days to 2026-12-07. The newest, from 2026-12-15: Tested and rejected: 2026-12-15 night-1215 atlasmore, ATLAS on more accounts from today's real accounts, whole fleet on the same paths (research/night-1215/atlasmore/, DESIGN 5a440938, 5 configs vs t… What changed our mind: The coverage map's -$7.0k at 05:00-06:00 / -$6.8k at 06:30 is mostly ATLAS EMA in 2021-24 (the pick found it: -$11.2k), and it does not hold in Jul-Oct 2026.",
  "week": [],
  "top": [
   {
@@ -24,26 +24,6 @@
    "sources": [
     "docs/TESTED_AND_REJECTED.md",
     "research/writeups/2026-11-04_second_strategies_night.md"
-   ]
-  },
-  {
-   "text": "Tested and rejected: 2026-12-10 AEGIS ATLAS small-stop rule, SKIP or HALF size when the stop is under 15 / 20 / 25 / 30 pts, one X for all members (research/aegis/regime/RESULTS4.md, pre-registered PREREG4.md c…",
-   "cat": "NQ strategy",
-   "d": "2026-12-10",
-   "strength": 2,
-   "sources": [
-    "docs/TESTED_AND_REJECTED.md",
-    "research/writeups/more-trades-2026-11-25.md"
-   ]
-  },
-  {
-   "text": "0 of 19 LIT variants and 0 of 7 ATLAS variants meet the pre-registered rule (= +25% trades, 2-week eval pass = today in BOTH 2026 halves, 2021-25 not worse, walk-forward = half the windows).",
-   "cat": "NQ strategy",
-   "d": "2026-11-25",
-   "strength": 2,
-   "sources": [
-    "docs/TESTED_AND_REJECTED.md",
-    "research/writeups/more-trades-2026-11-25.md"
    ]
   },
   {
@@ -77,9 +57,27 @@
    ]
   },
   {
-   "text": "Tested and rejected: 2026-12-11 WAVE 1211 ml-meta (research/wave1211/ml-meta/, DESIGN 9c2415aa, logistic + boosting, purged monthly walk-forward, 6 variants): no model picks losers out of sample (LIT AUC 0.50-0…",
+   "text": "Tested and rejected: 2026-12-15 night-1215 atlasmore, ATLAS on more accounts from today's real accounts, whole fleet on the same paths (research/night-1215/atlasmore/, DESIGN 5a440938, 5 configs vs today, Holm…",
    "cat": "NQ strategy",
-   "d": "2026-12-11",
+   "d": "2026-12-15",
+   "strength": 1,
+   "sources": [
+    "docs/TESTED_AND_REJECTED.md"
+   ]
+  },
+  {
+   "text": "Tested and rejected: 2026-12-15 night LIT slump pause / size-down rules (research/night-1215/litslump/RESULT.md, pre-registered PREREG.md b7abadd4, live LIT run to 2026-12-11, costs in, all periods must be bett…",
+   "cat": "NQ strategy",
+   "d": "2026-12-15",
+   "strength": 1,
+   "sources": [
+    "docs/TESTED_AND_REJECTED.md"
+   ]
+  },
+  {
+   "text": "Tested and rejected: 2026-12-15 NIGHT esmarket: ES (MES) as a second market for the SAME LIT / ATLAS rules, data to 2026-12-11 (research/night-1215/esmarket/RESULT.md, pre-registered DESIGN.md 1bebe5b2 (it said…",
+   "cat": "NQ strategy",
+   "d": "2026-12-15",
    "strength": 1,
    "sources": [
     "docs/TESTED_AND_REJECTED.md"

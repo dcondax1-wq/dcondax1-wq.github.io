@@ -347,6 +347,11 @@
   }
  ],
  "rejected_ref": [
+  "2026-12-15 night LIT slump pause / size-down rules (research/night-1215/litslump/RESULT.md, pre-registered PREREG.md b7abadd4, live LIT run to 2026-12-11, costs in, all periods must be bett…",
+  "2026-12-15 NIGHT esmarket: ES (MES) as a second market for the SAME LIT / ATLAS rules, data to 2026-12-11 (research/night-1215/esmarket/RESULT.md, pre-registered DESIGN.md 1bebe5b2 (it said…",
+  "2026-12-15 NIGHT 1215 sessions, one extra NQ session slot on top of the live set (research/night-1215/sessions/, DESIGN 81a354a5, 7 variants, Holm 7): 0 pass. LIT London slot (2nd trade aft…",
+  "2026-12-15 Edge scan, 5 published intraday edges not tried before (research/night-1215/edgescan/RESULT.md, pre-registered DESIGN.md 2172178e, 15 variants, $250 risk, Holm 15; $/mo 2021-25 /…",
+  "2026-12-15 night-1215 atlasmore, ATLAS on more accounts from today's real accounts, whole fleet on the same paths (research/night-1215/atlasmore/, DESIGN 5a440938, 5 configs vs today, Holm…",
   "2026-12-11 WAVE 1211 reentry, one second chance after a stop from the bot's own entry logic (research/wave1211/reentry/, DESIGN 9cb24b74, 9 variants: LIT strict/loose, EMA/MACD/NY strict/lo…",
   "2026-12-11 WAVE 1211 atlas-shield (research/wave1211/atlas-shield/, DESIGN 9f4f33d1): ALWAYS-ON shield (ADX chop + V09 + EMA 03h) rejected: fleet -$490/mo in good markets for +$664/mo in st…",
   "2026-12-11 WAVE 1211 lit-autopsy, every LIT trade Dec 2025-Dec 3 2026 (142, +$40,815, PF 3.36) + 511 on 5m 2021-25, shared feature ledger (research/wave1211/lit-autopsy/, DESIGN 182ac8a5):…",
@@ -355,12 +360,7 @@
   "2026-12-11 WAVE 1211 filters-levels (research/wave1211/filters-levels/, DESIGN 192f3eff, 23 S/R rules, Holm 23): 0 pass. LIT V06 (prior-day value-area edge within 1R ahead) Jul-Oct gain = 1…",
   "2026-12-11 WAVE 1211 exits (research/wave1211/exits/, DESIGN aec6d7e2, 8 target-relative profit locks TL50_25..TL90_50 on LIT + ATLAS, Holm 8): 0 pass (LIT best -$80/mo, ATLAS best -$142/mo…",
   "2026-12-11 WAVE 1211 ml-meta (research/wave1211/ml-meta/, DESIGN 9c2415aa, logistic + boosting, purged monthly walk-forward, 6 variants): no model picks losers out of sample (LIT AUC 0.50-0…",
-  "2026-12-11 WAVE 1211 freq-a any-hour families (research/wave1211/freq-a/, DESIGN fb546e82, 12 variants, $200 risk): 1h/15m sweeps any hour PF 0.69-0.89, session-open 15-min drive cont 1.03/…",
-  "2026-12-11 WAVE 1211 freq-b EMA / MACD / S-R at any hour (research/wave1211/freq-b/, DESIGN 4361a164, 24 variants): 0 profitable in all spans; pick F1 EMA ribbon 8/13/21 3R ~15/wk PF 1.32 /…",
-  "2026-12-11 WAVE 1211 freq-c more trades from what we have (research/wave1211/freq-c/, DESIGN a17e30f0): LIT all hours (+286 trades -$13.2k), LIT more levels (~0 added), ATLAS any time (+1,4…",
-  "2026-12-11 WAVE 1211 eval-speed (research/wave1211/eval-speed/, DESIGN 38a585d0, 11 plans x 9 combos, Bonferroni 90): keep two_week room_f 0.4; bigger / fixed / sprint / fail-fast sizing ad…",
-  "2026-12-10 AEGIS ATLAS small-stop rule, SKIP or HALF size when the stop is under 15 / 20 / 25 / 30 pts, one X for all members (research/aegis/regime/RESULTS4.md, pre-registered PREREG4.md c…",
-  "2026-12-10 AEGIS news-day rules, CPI / NFP / FOMC only, per ATLAS member + LIT (research/aegis/regime/RESULTS2.md, pre-registered PREREG2.md a1591b802, data to 2026-12-03, calendar events.c…"
+  "2026-12-11 WAVE 1211 freq-a any-hour families (research/wave1211/freq-a/, DESIGN fb546e82, 12 variants, $200 risk): 1h/15m sweeps any hour PF 0.69-0.89, session-open 15-min drive cont 1.03/…"
  ],
  "learnings": [
   {
@@ -849,6 +849,81 @@
  ],
  "lessons": [
   {
+   "text": "Tested and rejected: 2026-12-15 night-1215 atlasmore, ATLAS on more accounts from today's real accounts, whole fleet on the same paths (research/night-1215/atlasmore/, DESIGN 5a440938, 5 configs vs today, Holm…",
+   "cat": "NQ strategy",
+   "who": "atlas",
+   "d": "2026-12-15",
+   "kind": "rejected",
+   "strength": 1,
+   "merged": 1,
+   "sources": [
+    {
+     "src": "docs/TESTED_AND_REJECTED.md",
+     "d": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "text": "Tested and rejected: 2026-12-15 night LIT slump pause / size-down rules (research/night-1215/litslump/RESULT.md, pre-registered PREREG.md b7abadd4, live LIT run to 2026-12-11, costs in, all periods must be bett…",
+   "cat": "NQ strategy",
+   "who": "dev",
+   "d": "2026-12-15",
+   "kind": "rejected",
+   "strength": 1,
+   "merged": 1,
+   "sources": [
+    {
+     "src": "docs/TESTED_AND_REJECTED.md",
+     "d": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "text": "Tested and rejected: 2026-12-15 NIGHT esmarket: ES (MES) as a second market for the SAME LIT / ATLAS rules, data to 2026-12-11 (research/night-1215/esmarket/RESULT.md, pre-registered DESIGN.md 1bebe5b2 (it said…",
+   "cat": "NQ strategy",
+   "who": "atlas",
+   "d": "2026-12-15",
+   "kind": "rejected",
+   "strength": 1,
+   "merged": 1,
+   "sources": [
+    {
+     "src": "docs/TESTED_AND_REJECTED.md",
+     "d": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "text": "Tested and rejected: 2026-12-15 NIGHT 1215 sessions, one extra NQ session slot on top of the live set (research/night-1215/sessions/, DESIGN 81a354a5, 7 variants, Holm 7): 0 pass. LIT London slot (2nd trade aft…",
+   "cat": "NQ strategy",
+   "who": "dev",
+   "d": "2026-12-15",
+   "kind": "rejected",
+   "strength": 1,
+   "merged": 1,
+   "sources": [
+    {
+     "src": "docs/TESTED_AND_REJECTED.md",
+     "d": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "text": "Tested and rejected: 2026-12-15 Edge scan, 5 published intraday edges not tried before (research/night-1215/edgescan/RESULT.md, pre-registered DESIGN.md 2172178e, 15 variants, $250 risk, Holm 15; $/mo 2021-25 /…",
+   "cat": "process",
+   "who": "dev",
+   "d": "2026-12-15",
+   "kind": "rejected",
+   "strength": 1,
+   "merged": 1,
+   "sources": [
+    {
+     "src": "docs/TESTED_AND_REJECTED.md",
+     "d": "2026-12-15"
+    }
+   ]
+  },
+  {
    "text": "Tested and rejected: 2026-12-11 WAVE 1211 reentry, one second chance after a stop from the bot's own entry logic (research/wave1211/reentry/, DESIGN 9cb24b74, 9 variants: LIT strict/loose, EMA/MACD/NY strict/lo…",
    "cat": "NQ strategy",
    "who": "dev",
@@ -885,36 +960,6 @@
   {
    "text": "Tested and rejected: 2026-12-11 WAVE 1211 lit-autopsy, every LIT trade Dec 2025-Dec 3 2026 (142, +$40,815, PF 3.36) + 511 on 5m 2021-25, shared feature ledger (research/wave1211/lit-autopsy/, DESIGN 182ac8a5):…",
    "cat": "NQ strategy",
-   "who": "dev",
-   "d": "2026-12-11",
-   "kind": "rejected",
-   "strength": 1,
-   "merged": 1,
-   "sources": [
-    {
-     "src": "docs/TESTED_AND_REJECTED.md",
-     "d": "2026-12-11"
-    }
-   ]
-  },
-  {
-   "text": "Tested and rejected: 2026-12-11 WAVE 1211 freq-c more trades from what we have (research/wave1211/freq-c/, DESIGN a17e30f0): LIT all hours (+286 trades -$13.2k), LIT more levels (~0 added), ATLAS any time (+1,4…",
-   "cat": "NQ strategy",
-   "who": "atlas",
-   "d": "2026-12-11",
-   "kind": "rejected",
-   "strength": 1,
-   "merged": 1,
-   "sources": [
-    {
-     "src": "docs/TESTED_AND_REJECTED.md",
-     "d": "2026-12-11"
-    }
-   ]
-  },
-  {
-   "text": "Tested and rejected: 2026-12-11 WAVE 1211 freq-b EMA / MACD / S-R at any hour (research/wave1211/freq-b/, DESIGN 4361a164, 24 variants): 0 profitable in all spans; pick F1 EMA ribbon 8/13/21 3R ~15/wk PF 1.32 /…",
-   "cat": "process",
    "who": "dev",
    "d": "2026-12-11",
    "kind": "rejected",
@@ -988,21 +1033,6 @@
    ]
   },
   {
-   "text": "Tested and rejected: 2026-12-11 WAVE 1211 eval-speed (research/wave1211/eval-speed/, DESIGN 38a585d0, 11 plans x 9 combos, Bonferroni 90): keep two_week room_f 0.4; bigger / fixed / sprint / fail-fast sizing ad…",
-   "cat": "NQ strategy",
-   "who": "dev",
-   "d": "2026-12-11",
-   "kind": "rejected",
-   "strength": 1,
-   "merged": 1,
-   "sources": [
-    {
-     "src": "docs/TESTED_AND_REJECTED.md",
-     "d": "2026-12-11"
-    }
-   ]
-  },
-  {
    "text": "Tested and rejected: 2026-12-11 WAVE 1211 atlas-shield (research/wave1211/atlas-shield/, DESIGN 9f4f33d1): ALWAYS-ON shield (ADX chop + V09 + EMA 03h) rejected: fleet -$490/mo in good markets for +$664/mo in st…",
    "cat": "NQ strategy",
    "who": "atlas",
@@ -1029,40 +1059,6 @@
     {
      "src": "docs/TESTED_AND_REJECTED.md",
      "d": "2026-12-11"
-    }
-   ]
-  },
-  {
-   "text": "Tested and rejected: 2026-12-10 AEGIS ATLAS small-stop rule, SKIP or HALF size when the stop is under 15 / 20 / 25 / 30 pts, one X for all members (research/aegis/regime/RESULTS4.md, pre-registered PREREG4.md c…",
-   "cat": "NQ strategy",
-   "who": "atlas",
-   "d": "2026-12-10",
-   "kind": "rejected",
-   "strength": 2,
-   "merged": 1,
-   "sources": [
-    {
-     "src": "docs/TESTED_AND_REJECTED.md",
-     "d": "2026-12-10"
-    },
-    {
-     "src": "research/writeups/more-trades-2026-11-25.md",
-     "d": "2026-11-25"
-    }
-   ]
-  },
-  {
-   "text": "Tested and rejected: 2026-12-10 AEGIS news-day rules, CPI / NFP / FOMC only, per ATLAS member + LIT (research/aegis/regime/RESULTS2.md, pre-registered PREREG2.md a1591b802, data to 2026-12-03, calendar events.c…",
-   "cat": "NQ strategy",
-   "who": "atlas",
-   "d": "2026-12-10",
-   "kind": "rejected",
-   "strength": 1,
-   "merged": 1,
-   "sources": [
-    {
-     "src": "docs/TESTED_AND_REJECTED.md",
-     "d": "2026-12-10"
     }
    ]
   },
@@ -1207,13 +1203,9 @@
    "who": "atlas",
    "d": "2026-11-25",
    "kind": "finding",
-   "strength": 2,
+   "strength": 1,
    "merged": 1,
    "sources": [
-    {
-     "src": "docs/TESTED_AND_REJECTED.md",
-     "d": "2026-12-10"
-    },
     {
      "src": "research/writeups/more-trades-2026-11-25.md",
      "d": "2026-11-25"
@@ -3830,7 +3822,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797303900,
+   "t": 1797309360,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3852,104 +3844,104 @@
   "available": true,
   "commits": [
    {
-    "t": 1797303931,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+    "t": 1797308852,
+    "s": "Land night-1215-rolllevels: roll repair on the recorded switch (NinjaTrader's Dec-Mar step at Fri 12-11 00:00…"
    },
    {
-    "t": 1797303910,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+    "t": 1797308521,
+    "s": "Roll fix on the recorded switch: NinjaTrader's Dec-Mar step was mid-session at Fri 12-11 00:00 ET (no pause)"
    },
    {
-    "t": 1797303445,
-    "s": "versions: le-public-v299 for the trades.json refresh (day-alarms)"
+    "t": 1797308162,
+    "s": "Roll red-team 12-15: the real Dec step on the PC was ~404 pts (+127.25 weekend move) - outside every step band"
    },
    {
-    "t": 1797303394,
-    "s": "day-alarms: trades.json refreshes again; payday no longer a daily false alarm"
+    "t": 1797307751,
+    "s": "Merge branch 'pc' of https://github.com/dcondax1-wq/olympus into night-1215-rolllevels"
    },
    {
-    "t": 1797302458,
-    "s": "data: VIX 1d to 2026-12-14"
+    "t": 1797307578,
+    "s": "Money tests: 5 accounts $392.20-$412.20 (roi if-paid net +$294.20 to +$314.20, evalroi net +$387.80 to +$407.…"
    },
    {
-    "t": 1797302219,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+    "t": 1797307398,
+    "s": "Money pages: drop the never-bought Rapid EOD #3 (owner 12-07): spent $392.20-$412.20 on 5 accounts; accounts…"
    },
    {
-    "t": 1797302193,
-    "s": "Finder 12-14 21:31: data health false red fixed (PC's December bars now lifted by the recorded roll before th…"
+    "t": 1797307128,
+    "s": "night-1215 rolllevels: RESULT.md (proof before/after, contract management, tests, findings, risks)"
    },
    {
-    "t": 1797300166,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+    "t": 1797306795,
+    "s": "Contract management: engine/contracts.py (names, roll calendar, reversible raw-adjusted, step repair, mixed-w…"
    },
    {
-    "t": 1797300143,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+    "t": 1797306793,
+    "s": "Inventory follow-ups: board shows Rapid #2 live + Rapid #3 not trading; AETHER in the site build (was 404); p…"
    },
    {
-    "t": 1797300134,
-    "s": "Nightly learning 2026-12-14"
+    "t": 1797306270,
+    "s": "Merge branch 'night-1215-inventory' of https://github.com/dcondax1-wq/olympus into pc"
    },
    {
-    "t": 1797293857,
-    "s": "data: VXN 1d to 2026-12-14"
+    "t": 1797306250,
+    "s": "Inventory: permanent system inventory (ASCENDANCY s2)"
    },
    {
-    "t": 1797291177,
-    "s": "Finder 12-14 18:30: ATLAS edge light refreshed to 12-11 (GREEN, R-PF 2.69 last 40; parity same); ledger: 12 l…"
+    "t": 1797306098,
+    "s": "STATE: owner order-flow night instruction; ofnew extended + ofdata lane"
    },
    {
-    "t": 1797287524,
-    "s": "STATE: owner's Olympus Forge intro live (le-public-v298); Brain View preview on day-brainview awaiting his yes"
+    "t": 1797306019,
+    "s": "STATE: atlaslate E4 wins, latefix held, E4 build lane"
    },
    {
-    "t": 1797287325,
-    "s": "Opening film: the owner's Olympus Forge intro plays over Home once per launch (7 s, 1080x1920 60 fps, 1.0 MB)…"
+    "t": 1797306004,
+    "s": "Roll levels: NinjaTrader's roll step lifted at the source by the recorded gap, automatic for every roll (nigh…"
    },
    {
-    "t": 1797285644,
-    "s": "Kalshi cloud paper: 2026-12-14 (8 live-leg bets +$5.99; all legs 13 bets +$2.19)"
+    "t": 1797305973,
+    "s": "Merge branch 'night-1215-atlaslate' of https://github.com/dcondax1-wq/olympus into pc"
    },
    {
-    "t": 1797285459,
-    "s": "data: PC bars to 12-11 + NQ roll Z26-H27 at NinjaTrader's rollover (+276.75), ES roll +63.75"
+    "t": 1797305939,
+    "s": "run_area: test_execlab in the journal area"
    },
    {
-    "t": 1797283573,
-    "s": "data_pull: the PC's days labelled MNQ/MES 03-27 that are still December prices import as Z26 (NinjaTrader sho…"
+    "t": 1797305931,
+    "s": "Merge branch 'night-1215-execlab' of https://github.com/dcondax1-wq/olympus into pc"
    },
    {
-    "t": 1797282321,
-    "s": "STATE: planner + Obsidian Peak icon live 16:10 ET (owner asked to push now)"
+    "t": 1797305916,
+    "s": "atlaslate: E1-E4 late-entry study done; recommend E4 (protected late entry), worst stop-out $350 on the funde…"
    },
    {
-    "t": 1797282203,
-    "s": "gh_publish --owner-asked: a publish the owner asks for now may pass the daily pace (still logged); 8/8"
+    "t": 1797305904,
+    "s": "execlab: execution quality lab (entry/stop slip distributions, delays, counterfactuals, missing timestamps)"
    },
    {
-    "t": 1797281867,
-    "s": "test_bump_versions: test_m fixture back to o9 (an 11-20 landing bumped the fixture's own tag, so it expected…"
+    "t": 1797305890,
+    "s": "STATE: datapull landed + data-catchup triggers; edgescan/propspeed/atlasmore research landed"
    },
    {
-    "t": 1797281101,
-    "s": "App icon: Obsidian Peak (owner picked preview 1 of 5, 12-14): black glass mountain, gold star on the summit;…"
+    "t": 1797305856,
+    "s": "Merge branch 'night-1215-datapull' of https://github.com/dcondax1-wq/olympus into pc"
    },
    {
-    "t": 1797280365,
-    "s": "Truth check 12-14 15:31 ET (no new problems)"
+    "t": 1797305834,
+    "s": "Merge branch 'night-1215-atlasmore' of https://github.com/dcondax1-wq/olympus into pc"
    },
    {
-    "t": 1797280313,
-    "s": "LEDGER: 12-14 15:31 ET light finder round (no survivors)"
+    "t": 1797305829,
+    "s": "night-1215-datapull: catch up late PC answers, backfill missed nights, once-only stale-bars alarm"
    },
    {
-    "t": 1797273155,
-    "s": "STATE: owner put Data Port on hold; parked on branch day-dp-land"
+    "t": 1797305792,
+    "s": "Merge branch 'night-1215-propspeed' of https://github.com/dcondax1-wq/olympus into pc"
    },
    {
-    "t": 1797270210,
-    "s": "STATE: planner publishes 19:05 ET; Data Port ready on day-dp-land, waits owner yes"
+    "t": 1797305776,
+    "s": "night-1215 atlasmore: ATLAS on more accounts (fleet sim from today's accounts), RESULT + rejected line"
    }
   ],
   "branches": []
