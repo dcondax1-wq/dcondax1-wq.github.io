@@ -1,47 +1,68 @@
 {
  "v": 1,
- "t": 1797306114,
+ "t": 1797309710,
  "items": [
   {
-   "t": 1797306114,
+   "t": 1797309710,
    "lvl": "ok",
    "k": "watch",
-   "txt": "Claude checked at 10:41 PM ET: all fine",
+   "txt": "Claude checked at 11:41 PM ET: all fine",
    "src": "claude"
   },
   {
-   "t": 1797306114,
+   "t": 1797309710,
    "lvl": "info",
    "k": "pw",
    "txt": "PC power: restarted by StartMenuExperienceH Mon 10:01 PM ET; shut down Mon 10:02 PM ET; started Mon 10:02 PM ET",
    "src": "claude"
   },
   {
-   "t": 1797306114,
+   "t": 1797309710,
    "lvl": "info",
    "k": "acct:z50k",
    "txt": "Zlarior 50K: $1,435 to pass, room $1,486",
    "src": "claude"
   },
   {
-   "t": 1797306114,
+   "t": 1797309710,
    "lvl": "info",
    "k": "acct:atlas",
    "txt": "ATLAS 25K: $715 to payout, room $752",
    "src": "claude"
   },
   {
-   "t": 1797306114,
+   "t": 1797309710,
+   "lvl": "info",
+   "k": "acct:rapid1",
+   "txt": "Rapid EOD 25K: $1,244 to pass",
+   "src": "claude"
+  },
+  {
+   "t": 1797309710,
+   "lvl": "info",
+   "k": "acct:fresh25",
+   "txt": "Zlarior 25K #2: $1,046 to pass",
+   "src": "claude"
+  },
+  {
+   "t": 1797309710,
+   "lvl": "info",
+   "k": "acct:rapid2",
+   "txt": "Rapid EOD 25K (#2): $1,608 to pass",
+   "src": "claude"
+  },
+  {
+   "t": 1797309710,
    "lvl": "info",
    "k": "k7",
    "txt": "7-day clock: ATLAS 25K funded last day Dec 16 (in 1 day) (+4 more), keep-alive ON: it trades 1 micro Dec 16 3:30-4 PM...",
    "src": "claude"
   },
   {
-   "t": 1797306114,
+   "t": 1797309710,
    "lvl": "ok",
    "k": "pc",
-   "txt": "PC report 5 min old: fine",
+   "txt": "PC report 2 min old: fine",
    "src": "claude"
   },
   {
@@ -95,7 +116,7 @@
   }
  ],
  "k7seed": {
-  "t": 1797305799,
+  "t": 1797309575,
   "a": [
    {
     "nm": "ATLAS 25K funded",
