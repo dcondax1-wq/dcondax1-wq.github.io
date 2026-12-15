@@ -3830,7 +3830,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797293520,
+   "t": 1797302400,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3851,6 +3851,30 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1797302219,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797302193,
+    "s": "Finder 12-14 21:31: data health false red fixed (PC's December bars now lifted by the recorded roll before th…"
+   },
+   {
+    "t": 1797300166,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797300143,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797300134,
+    "s": "Nightly learning 2026-12-14"
+   },
+   {
+    "t": 1797293857,
+    "s": "data: VXN 1d to 2026-12-14"
+   },
    {
     "t": 1797291177,
     "s": "Finder 12-14 18:30: ATLAS edge light refreshed to 12-11 (GREEN, R-PF 2.69 last 40; parity same); ledger: 12 l…"
@@ -3926,30 +3950,6 @@
    {
     "t": 1797263476,
     "s": "Weekly Command departments: the reference-05 density (lead): shared size tokens with fallbacks, one-line titl…"
-   },
-   {
-    "t": 1797262587,
-    "s": "Weekly Command: empty-state buttons stay inside narrow panels, the contract notes the legacy fallbacks and th…"
-   },
-   {
-    "t": 1797261933,
-    "s": "Weekly Command: tests (new test_weekly_command, test_ascend_planner and test_planner_pro moved to the new scr…"
-   },
-   {
-    "t": 1797261760,
-    "s": "Weekly Command departments: tests/test_wc_depts.py (static, wccore under node, 390 px browser: every route, a…"
-   },
-   {
-    "t": 1797261395,
-    "s": "Weekly Command shell: header, 5-destination nav, routes (old hashes redirect), search, quick create; Weekly C…"
-   },
-   {
-    "t": 1797261273,
-    "s": "Weekly Command departments: Tasks (6 views, search, filters), Goals (reference 05 overview, roadmap, archive)…"
-   },
-   {
-    "t": 1797260312,
-    "s": "Weekly Command: Executive Monochrome design system (wc.css), the module contract (WC_UI.md), planui builders…"
    }
   ],
   "branches": []

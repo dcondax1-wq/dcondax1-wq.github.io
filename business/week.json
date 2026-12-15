@@ -1,7 +1,7 @@
 {
  "v": 1,
  "title": "ZEUS this week",
- "built": "2026-12-14 19:11 ET",
+ "built": "2026-12-14 21:38 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-12-14",
@@ -10,7 +10,7 @@
   "complete": false,
   "sessions_done": 1
  },
- "pc": "PC last reported Dec 14 19:00 ET",
+ "pc": "PC last reported Dec 14 19:15 ET",
  "accounts": [
   {
    "key": "zlarior",
@@ -18,7 +18,7 @@
    "plan": "MFFU Builder 50K",
    "stage": "eval",
    "end": 51564.94,
-   "src": "PC live, Dec 14 19:00 ET",
+   "src": "PC live, Dec 14 19:14 ET",
    "room": 1485.84,
    "to_pass": 1435.06,
    "trades": 0,
@@ -44,7 +44,7 @@
    "plan": "MFFU Builder 25K (funded)",
    "stage": "funded",
    "end": 25635.32,
-   "src": "PC live, Dec 14 19:00 ET",
+   "src": "PC live, Dec 14 19:14 ET",
    "room": 752.36,
    "to_pass": null,
    "trades": 0,
@@ -69,7 +69,7 @@
    "plan": "MFFU Rapid EOD 25K",
    "stage": "eval",
    "end": 25255.96,
-   "src": "PC live, Dec 14 19:00 ET",
+   "src": "PC live, Dec 14 19:14 ET",
    "room": null,
    "to_pass": 1244.04,
    "trades": 0,
@@ -94,7 +94,7 @@
    "plan": "MFFU Builder 25K",
    "stage": "eval",
    "end": 25454.2,
-   "src": "PC live, Dec 14 19:00 ET",
+   "src": "PC live, Dec 14 19:14 ET",
    "room": null,
    "to_pass": 1045.8,
    "trades": 0,
@@ -119,7 +119,7 @@
    "plan": "",
    "stage": "eval",
    "end": 24891.74,
-   "src": "PC live, Dec 14 19:00 ET",
+   "src": "PC live, Dec 14 19:14 ET",
    "room": null,
    "to_pass": 1608.26,
    "trades": 0,
@@ -188,16 +188,16 @@
   "line": "Edge health: RED · last 40 sessions PF 0.02 vs 2026 H1 3.91 · data to Dec 11"
  },
  "changes": {
-  "n": 47,
+  "n": 53,
   "items": [
+   "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)",
+   "Finder 12-14 21:31: data health false red fixed",
+   "vault: rebuilt for this landing (tools/obsidian_brain.py)",
+   "Nightly learning 2026-12-14",
+   "data: VXN 1d to 2026-12-14",
    "Finder 12-14 18:30: ATLAS edge light refreshed to 12-11 (GREEN, R-PF 2.69 last 40; parity same);...",
    "Opening film: the owner's Olympus Forge intro plays over Home once per launch (7 s, 1080x1920 60...",
-   "Kalshi cloud paper: 2026-12-14 (8 live-leg bets +$5.99; all legs 13 bets +$2.19)",
-   "data: PC bars to 12-11 + NQ roll Z26- H27 at NinjaTrader's rollover (+276.75), ES roll +63.75",
-   "data_pull: the PC's days labelled MNQ/MES 03-27 that are still December prices import as Z26...",
-   "gh_publish --owner-asked: a publish the owner asks for now may pass the daily pace (still logged);...",
-   "App icon: Obsidian Peak (owner picked preview 1 of 5, 12-14): black glass mountain, gold star on...",
-   "Truth check 12-14 15:31 ET (no new problems)"
+   "Kalshi cloud paper: 2026-12-14 (8 live-leg bets +$5.99; all legs 13 bets +$2.19)"
   ]
  },
  "next": {
@@ -316,10 +316,12 @@
    "src": "Decide card"
   }
  ],
- "missing": [],
+ "missing": [
+  "PC live numbers: last report Dec 14 19:15 ET (2 h ago)"
+ ],
  "sources": {
   "trades": "data pipe (pulled), PC status post",
   "plan_updated": "2026-11-20",
-  "board_pc": "Dec 14 19:00 ET"
+  "board_pc": "Dec 14 19:15 ET"
  }
 }
