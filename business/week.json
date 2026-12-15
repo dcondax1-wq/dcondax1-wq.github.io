@@ -1,7 +1,7 @@
 {
  "v": 1,
  "title": "ZEUS this week",
- "built": "2026-12-14 21:38 ET",
+ "built": "2026-12-14 22:05 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-12-14",
@@ -10,133 +10,82 @@
   "complete": false,
   "sessions_done": 1
  },
- "pc": "PC last reported Dec 14 19:15 ET",
+ "pc": "PC last reported Dec 14 22:03 ET",
  "accounts": [
   {
    "key": "zlarior",
    "name": "Zlarior",
    "plan": "MFFU Builder 50K",
    "stage": "eval",
-   "end": 51564.94,
-   "src": "PC live, Dec 14 19:14 ET",
-   "room": 1485.84,
-   "to_pass": 1435.06,
+   "end": 49193.0,
+   "src": "PC board, Dec 14 22:03 ET",
+   "room": 1025.0,
+   "to_pass": 3807.0,
    "trades": 0,
    "win_pct": null,
    "usd_week": 0,
    "best_day": null,
    "strat": "Zlarior",
-   "start": 51564.94,
+   "start": 49193.0,
    "wins": 0,
    "losses": 0,
    "r_week": null,
-   "room_start": 1485.84,
-   "to_pass_start": 1435.06,
+   "room_start": 1025.0,
+   "to_pass_start": 3807.0,
    "consistency": {
     "rule": "Builder eval: no best-day rule",
     "line": "No trading day this week."
    },
-   "status_line": "$1,435 to pass, $1,486 of room above the floor"
+   "status_line": "$3,807 to pass, $1,025 of room above the floor"
   },
   {
    "key": "atlas",
    "name": "ATLAS",
    "plan": "MFFU Builder 25K (funded)",
-   "stage": "funded",
-   "end": 25635.32,
-   "src": "PC live, Dec 14 19:14 ET",
-   "room": 752.36,
-   "to_pass": null,
+   "stage": "PASSED",
+   "end": 26946.0,
+   "src": "PC board, Dec 14 22:03 ET",
+   "room": null,
+   "to_pass": 0.0,
    "trades": 0,
    "win_pct": null,
    "usd_week": 0,
    "best_day": null,
    "strat": "ATLAS",
-   "start": 25635.32,
+   "start": 26946.0,
    "wins": 0,
    "losses": 0,
    "r_week": null,
-   "room_start": 752.36,
+   "to_pass_start": 0.0,
    "consistency": {
-    "rule": "funded: best day at most 50% of the cycle profit",
+    "rule": "Builder eval: no best-day rule",
     "line": "No trading day this week."
    },
-   "status_line": "Payout: Not yet: need $715 more."
-  },
-  {
-   "key": "rapid1",
-   "name": "Rapid EOD 25K",
-   "plan": "MFFU Rapid EOD 25K",
-   "stage": "eval",
-   "end": 25255.96,
-   "src": "PC live, Dec 14 19:14 ET",
-   "room": null,
-   "to_pass": 1244.04,
-   "trades": 0,
-   "win_pct": null,
-   "usd_week": 0,
-   "best_day": null,
-   "strat": "Zlarior",
-   "start": 25255.96,
-   "wins": 0,
-   "losses": 0,
-   "r_week": null,
-   "to_pass_start": 1244.04,
-   "consistency": {
-    "rule": "Rapid EOD eval: best day at most 30% of the profit",
-    "line": "No trading day this week."
-   },
-   "status_line": "$1,244 to pass"
+   "status_line": "Passed. Locked until MFFU issues the funded account."
   },
   {
    "key": "fresh25",
    "name": "Zlarior 25K #2",
    "plan": "MFFU Builder 25K",
    "stage": "eval",
-   "end": 25454.2,
-   "src": "PC live, Dec 14 19:14 ET",
+   "end": null,
+   "src": "PC board, Dec 14 22:03 ET",
    "room": null,
-   "to_pass": 1045.8,
+   "to_pass": null,
    "trades": 0,
    "win_pct": null,
    "usd_week": 0,
    "best_day": null,
    "strat": "Zlarior",
-   "start": 25454.2,
+   "start": null,
    "wins": 0,
    "losses": 0,
    "r_week": null,
-   "to_pass_start": 1045.8,
    "consistency": {
     "rule": "Builder eval: no best-day rule",
     "line": "No trading day this week."
    },
-   "status_line": "$1,046 to pass"
-  },
-  {
-   "key": "rapid2",
-   "name": "Rapid EOD 25K (#2)",
-   "plan": "",
-   "stage": "eval",
-   "end": 24891.74,
-   "src": "PC live, Dec 14 19:14 ET",
-   "room": null,
-   "to_pass": 1608.26,
-   "trades": 0,
-   "win_pct": null,
-   "usd_week": 0,
-   "best_day": null,
-   "strat": "Zlarior",
-   "start": 24891.74,
-   "wins": 0,
-   "losses": 0,
-   "r_week": null,
-   "to_pass_start": 1608.26,
-   "consistency": {
-    "rule": "Builder eval: no best-day rule",
-    "line": "No trading day this week."
-   },
-   "status_line": "$1,608 to pass"
+   "status_line": "Pass: $1,500 profit, $1,000 max loss. Started Nov 18"
   }
  ],
  "strategies": [
@@ -188,16 +137,16 @@
   "line": "Edge health: RED · last 40 sessions PF 0.02 vs 2026 H1 3.91 · data to Dec 11"
  },
  "changes": {
-  "n": 53,
+  "n": 58,
   "items": [
    "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)",
-   "Finder 12-14 21:31: data health false red fixed",
    "vault: rebuilt for this landing (tools/obsidian_brain.py)",
+   "versions: le-public-v299 for the trades.json refresh (day-alarms)",
+   "day-alarms: trades.json refreshes again; payday no longer a daily false alarm",
+   "data: VIX 1d to 2026-12-14",
+   "Finder 12-14 21:31: data health false red fixed",
    "Nightly learning 2026-12-14",
-   "data: VXN 1d to 2026-12-14",
-   "Finder 12-14 18:30: ATLAS edge light refreshed to 12-11 (GREEN, R-PF 2.69 last 40; parity same);...",
-   "Opening film: the owner's Olympus Forge intro plays over Home once per launch (7 s, 1080x1920 60...",
-   "Kalshi cloud paper: 2026-12-14 (8 live-leg bets +$5.99; all legs 13 bets +$2.19)"
+   "data: VXN 1d to 2026-12-14"
   ]
  },
  "next": {
@@ -237,16 +186,7 @@
  },
  "best": null,
  "worst": null,
- "kalshi": {
-  "src": "PC status post (card)",
-  "mode": "paper",
-  "loss_used": 0.0,
-  "loss_stop": 13.75,
-  "last": "WWLLLWLWWW",
-  "bets_total": 41,
-  "won_pct": 63,
-  "line": "K8 (paper): $0 of the $13.75 weekly loss stop used; last 10 bets WWLLLWLWWW; 41 bets so far, 63% won."
- },
+ "kalshi": null,
  "calendar": [
   {
    "date": "2026-12-21",
@@ -316,12 +256,10 @@
    "src": "Decide card"
   }
  ],
- "missing": [
-  "PC live numbers: last report Dec 14 19:15 ET (2 h ago)"
- ],
+ "missing": [],
  "sources": {
   "trades": "data pipe (pulled), PC status post",
   "plan_updated": "2026-11-20",
-  "board_pc": "Dec 14 19:15 ET"
+  "board_pc": "Dec 14 22:03 ET"
  }
 }
