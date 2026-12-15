@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-theme="agora" data-oly-light>
+<html lang="en" data-theme="agora" data-oly-light data-rs="money">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -13,9 +13,9 @@
      ledgers, research/lab backtest_live + edge_health, git log, data/news/events.csv, engine/cme_calendar). The PC rebuilds it in
      the Friday ops task (from 16:15 ET). Text only through textContent. week.js = the page. -->
 <script>(function () { var d = document.documentElement; try { if (window.top !== window) d.classList.add('framed'); } catch (e) { d.classList.add('framed'); } })();</script>
-<link rel="stylesheet" href="../olympus/olympus.css?v=o7">
-<link rel="stylesheet" href="../olympus/agora.css?v=a11">
-<script src="../olympus/themes.js?v=o11"></script>
+<link rel="stylesheet" href="../olympus/olympus.css?v=o8">
+<link rel="stylesheet" href="../olympus/agora.css?v=a12">
+<script src="../olympus/themes.js?v=o12"></script>
 <script src="../olympus/a11y.js" defer></script>
 <link rel="stylesheet" href="business.css?v=6">
 <link rel="stylesheet" href="dashkit.css?v=2fg"><!-- night-revamp-dash: the Money charts + live cards (dashkit.js) -->
@@ -39,6 +39,7 @@
   .cal li b { font-weight: 700; } .cal .early { color: var(--oly-th-a3, #d8a64a); } .cal .closed { color: var(--ag-terra, #c46a4a); }
   .miss { border-color: var(--oly-th-a3, #6e5424); }
 </style>
+<link rel="stylesheet" href="../renaissance/skin/money.css?v=1"><!-- the area's Renaissance look, last (tools/build_skin.py) -->
 </head>
 <body>
 <main id="app">
@@ -116,7 +117,7 @@
 
   <p class="note" id="foot"></p>
 </main>
-<script src="week.js?v=18"></script>
+<script src="week.js?v=19"></script>
 <script src="dashkit.js?v=2"></script>
 </body>
 </html>

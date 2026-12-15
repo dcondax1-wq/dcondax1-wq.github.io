@@ -10,7 +10,7 @@
 //   briefing  max 4: what needs you (business/decisions.json), the health watch (nq/updates.json), the next econ event (nq/econ_calendar.json),
 //             the newest research (research/hub.json, else clio/hub.json)
 // Never shown: the hidden paper bot, the Rapid EOD 50K #3 slot (not bought), account ids, names, e-mails. window.OMEGA_HOME (tests).
-import { boot, topbar, fmt, fresh, getJSON, esc, sheet, tsec, ROOT, setMode } from '../omega/kit.js?v=1';
+import { boot, topbar, fmt, fresh, getJSON, esc, sheet, tsec, ROOT, setMode } from '../omega/kit.js?v=2';
 import { model as worldModel, load as worldLoad } from '../world/worlddata.js?v=2';
 
 const d = document, $ = (id) => d.getElementById(id);
@@ -363,7 +363,7 @@ function watchPay() {
 function start() {
   boot({ art: 'bg-hq', nav: 'home', motes: 'gold', top: false });
   const mt = d.querySelector('meta[name="theme-color"]');      // the Omega black (today's home themes it for Terminal)
-  if (mt) mt.setAttribute('content', '#07060B');
+  if (mt) mt.setAttribute('content', '#04070a');
   topbar($('hxTop'), { back: false, right: `<a class="hx-bell" href="${ROOT}inbox/index.html" aria-label="Inbox: everything that needs a look">${BELL}</a>` });
   light = lightLayer(d.querySelector('.o-scene'));
   // a switch to Terminal shows today's home: reload without a ?mode= that would undo it

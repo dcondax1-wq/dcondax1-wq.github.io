@@ -8,7 +8,7 @@
   var NS = 'http://www.w3.org/2000/svg';
   var readyP = null;
   // OLYMPUS NIGHT (slot names kept for NQFX.theme callers)
-  var THEME = { base: '#000000', cyan: '#9d59ee', cyanHi: '#dacbf0', blue: '#4d2e76', violet: '#f1c14b', win: '#77db89', loss: '#ef4444', steel: '#8d8a9a' };
+  var THEME = { base: '#000000', cyan: '#7a7d80', cyanHi: '#ced1d4', blue: '#3b3e41', violet: '#f1c14b', win: '#77db89', loss: '#ef4444', steel: '#898c8f' };
   function hex(c) { var m = /^#?([0-9a-f]{6})$/i.exec(String(c || '').trim()); if (!m) return null; var n = parseInt(m[1], 16); return [n >> 16 & 255, n >> 8 & 255, n & 255]; }
   function mix(a, b, k) { var x = hex(a), y = hex(b); if (!x || !y) return a; return 'rgb(' + [0, 1, 2].map(function (i) { return Math.round(x[i] + (y[i] - x[i]) * k); }).join(',') + ')'; }
 
@@ -17,7 +17,7 @@
   }
   function ready() {
     if (readyP) return readyP;
-    readyP = (window.OLYMPUS_FX ? Promise.resolve(true) : script(BASE + 'fx-core.js?v=f1')).then(function () {
+    readyP = (window.OLYMPUS_FX ? Promise.resolve(true) : script(BASE + 'fx-core.js?v=f2')).then(function () {
       var FX = window.OLYMPUS_FX; if (!FX) return null;
       return Promise.all([FX.has('countUp') ? 1 : FX.load('text'), FX.has('confetti') ? 1 : FX.load('burst')]).then(function () { define(FX); return FX; });
     });
@@ -162,7 +162,7 @@
       if (still || weak() || !(window.WebGLRenderingContext || window.WebGL2RenderingContext)) { host.setAttribute('data-nqfx-vault', '2d'); return api; }
       var go = function () {
         if (dead || d.hidden) return;
-        import(BASE + 'nqvault3d.js?v=n5').then(function (m) {
+        import(BASE + 'nqvault3d.js?v=n6').then(function (m) {
           if (dead) return;
           // QA #3 (night-nq-accounts 2026-11-27): the 2D vault hides only after the 3D's FIRST DRAWN FRAME (o.frame); no frame within 2 s,
           // a WebGL failure or a lost context = the 3D is stopped and the 2D stays (never a black box)

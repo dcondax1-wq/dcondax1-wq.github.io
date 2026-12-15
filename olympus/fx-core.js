@@ -1,6 +1,6 @@
 /* OLYMPUS FX core (tools/web_public/olympus/fx-core.js, 2026-11-04; docs/OLYMPUS_FX.md): the registry, the ONE shared frame loop
  * and the tier rules for the effects library. A classic script (no imports), loaded after olympus.js:
- *   <script src="../olympus/fx-core.js?v=f1"></script>   then  fx-ui.js / fx-text.js / fx-burst.js (cards, buttons, numbers)
+ *   <script src="../olympus/fx-core.js?v=f2"></script>   then  fx-ui.js / fx-text.js / fx-burst.js (cards, buttons, numbers)
  *   and, for three.js scenes (ES modules, after the core): fx-sky.js / fx-weather.js / fx-surface.js
  * Every effect is   OLYMPUS_FX.<name>(el | scene, opts) -> { stop(), ... }   and nothing else is needed:
  *   tiers    ultra | high | low | off from OLYMPUS.fx() (the owner's one quality setting, followed live: a running effect is rebuilt
@@ -92,7 +92,7 @@
     /** the theme's accent as [r, g, b] (0..255), read from --oly-accent-rgb */
     accent: function (name) {
       var v = (getComputedStyle(root).getPropertyValue(name || '--oly-accent-rgb') || '').split(',');
-      return v.length === 3 ? [+v[0] || 168, +v[1] || 85, +v[2] || 247] : [168, 85, 247];
+      return v.length === 3 ? [+v[0] || 168, +v[1] || 85, +v[2] || 247] : [125, 128, 131];
     },
     css: function (name, fallback) { var v = getComputedStyle(root).getPropertyValue(name); return (v && v.trim()) || fallback; },
   };

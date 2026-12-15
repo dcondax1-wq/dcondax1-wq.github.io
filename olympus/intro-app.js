@@ -1,5 +1,5 @@
 /* OLYMPUS app intro (olympus/intro-app.js, JOB 33a; docs/CLAUDE_REFERENCE.md "App intros"): the 1.15 s entrance every app plays the first time it opens each day.
- * One deferred line in each app's index.html after olympus.js: <script src="../olympus/intro-app.js?v=i15" defer></script>
+ * One deferred line in each app's index.html after olympus.js: <script src="../olympus/intro-app.js?v=i16" defer></script>
  * Pages WITHOUT the kit name themselves on the tag (data-app / data-name / data-glyph / data-color; Bridge, Kalshi).
  *   film   the app's flavour scene (FLAVOUR) + its glyph from particles; the name letter by letter with a light sweep, a tagline; fade out
  *   once   the 1.15 s film once per app per New York day (localStorage 'oly.intro.d.<app>' + sessionStorage 'oly.intro.<app>'), then nothing that day
@@ -127,7 +127,7 @@
   var COL = hex(O.color), WHITE = [255, 255, 255], GOLD = [255, 205, 100];
   // AGORA (2026-11-09): the app's colour leans toward gold, so no entrance is neon
   COL = [Math.round(COL[0] * 0.45 + 200 * 0.55), Math.round(COL[1] * 0.45 + 162 * 0.55), Math.round(COL[2] * 0.45 + 74 * 0.55)];
-  var DISPLAY = '"Iowan Old Style","Palatino Linotype",Palatino,Georgia, -apple-system, system-ui, sans-serif', UI = '-apple-system, system-ui, sans-serif';
+  var DISPLAY = 'Inter, -apple-system, system-ui, sans-serif', UI = '-apple-system, system-ui, sans-serif';
 
   // --- the overlay
   var el = null, cv = null, c = null, raf = 0, killT = 0, t0 = 0, done = false, skipping = false, holdUp = false;
@@ -568,7 +568,7 @@
     // and 45 px short); on <html> the film is always the full screen, over the banner too (QA 2026-11-21)
     root.appendChild(el);
     root.setAttribute('data-oly-intro', mode);
-    try { if (d.fonts && d.fonts.load) d.fonts.load('700 30px "Iowan Old Style","Palatino Linotype",Palatino,Georgia'); } catch (e) { /* the fallback font draws */ }
+    try { if (d.fonts && d.fonts.load) d.fonts.load('700 30px Inter'); } catch (e) { /* the fallback font draws */ }
     if (mode !== 'lite') { var S = SC[st.scene] || SC.stars; scene = Object.create(S); scene.init(); }
     if (mode !== 'lite') parts = makeParts();
     killT = setTimeout(function () { finish('deadline'); }, Math.round(LEN_S * 1000 + 900));

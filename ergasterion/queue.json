@@ -3822,7 +3822,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797309360,
+   "t": 1797319380,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3844,6 +3844,86 @@
   "available": true,
   "commits": [
    {
+    "t": 1797319323,
+    "s": "Land skin-trading: 34 trading pages wear the NQ Summit look"
+   },
+   {
+    "t": 1797317523,
+    "s": "Merge branch 'day-skin-trading' into pc"
+   },
+   {
+    "t": 1797317506,
+    "s": "Land skin-money: money/accounts/planner/settings/agency pages wear their Renaissance area look"
+   },
+   {
+    "t": 1797316789,
+    "s": "Merge branch 'day-skin-money' into pc"
+   },
+   {
+    "t": 1797316754,
+    "s": "Skin shell: version bumps after the merge (319 files)"
+   },
+   {
+    "t": 1797316557,
+    "s": "Merge branch 'day-skin-shell' into pc"
+   },
+   {
+    "t": 1797316507,
+    "s": "POSEIDON lab (linked from Markets): Summit greys for its charts, theme colour and Inter stack"
+   },
+   {
+    "t": 1797316503,
+    "s": "Mind test: 'Follow OLYMPUS' may give the Renaissance plan blue"
+   },
+   {
+    "t": 1797315905,
+    "s": "NQ page: tour card, zoom chart and hero floor grid in Summit greys (last violet literals)"
+   },
+   {
+    "t": 1797315848,
+    "s": "Tests follow the Renaissance look; last Jarvis serif / brown / violet pieces graphite"
+   },
+   {
+    "t": 1797315825,
+    "s": "NQ page: the bots strip and the deck stage drop the temple and the violet; numbers flat"
+   },
+   {
+    "t": 1797314643,
+    "s": "Trading home: NQ Summit page and card colours; its phone check pins them"
+   },
+   {
+    "t": 1797312891,
+    "s": "NQ Live: the account / open-trade counts beside the Summit section labels stay 12 px"
+   },
+   {
+    "t": 1797311290,
+    "s": "Tests: trading pages' background and title-font checks pin NQ Summit"
+   },
+   {
+    "t": 1797310973,
+    "s": "Trading pages: no outside font link (their tests allow no outside address)"
+   },
+   {
+    "t": 1797310906,
+    "s": "Tests: trading page palette checks pin NQ Summit, not OLYMPUS NIGHT"
+   },
+   {
+    "t": 1797310500,
+    "s": "day-skin-money: money, planner, neutral, websites and Kalshi pages wear their Renaissance area look (no Greek…"
+   },
+   {
+    "t": 1797310449,
+    "s": "Trading skin, round 2: account ring, Summit headings, no outside font on Market radar"
+   },
+   {
+    "t": 1797309635,
+    "s": "Merge remote-tracking branch 'origin/night-1215-redtests' into pc"
+   },
+   {
+    "t": 1797309616,
+    "s": "redtests: full second_account_b 115/115 on the reference basis (results file refreshed)"
+   },
+   {
     "t": 1797308852,
     "s": "Land night-1215-rolllevels: roll repair on the recorded switch (NinjaTrader's Dec-Mar step at Fri 12-11 00:00…"
    },
@@ -3852,96 +3932,16 @@
     "s": "Roll fix on the recorded switch: NinjaTrader's Dec-Mar step was mid-session at Fri 12-11 00:00 ET (no pause)"
    },
    {
+    "t": 1797308360,
+    "s": "More page: plain names (Market radar, New assistant) instead of Oracle / AETHER"
+   },
+   {
+    "t": 1797308322,
+    "s": "Jarvis orb: an app grid, not a Greek temple; AGORA brown - graphite on the PC page, Jarvis boot, pulse / stag…"
+   },
+   {
     "t": 1797308162,
     "s": "Roll red-team 12-15: the real Dec step on the PC was ~404 pts (+127.25 weekend move) - outside every step band"
-   },
-   {
-    "t": 1797307751,
-    "s": "Merge branch 'pc' of https://github.com/dcondax1-wq/olympus into night-1215-rolllevels"
-   },
-   {
-    "t": 1797307578,
-    "s": "Money tests: 5 accounts $392.20-$412.20 (roi if-paid net +$294.20 to +$314.20, evalroi net +$387.80 to +$407.…"
-   },
-   {
-    "t": 1797307398,
-    "s": "Money pages: drop the never-bought Rapid EOD #3 (owner 12-07): spent $392.20-$412.20 on 5 accounts; accounts…"
-   },
-   {
-    "t": 1797307128,
-    "s": "night-1215 rolllevels: RESULT.md (proof before/after, contract management, tests, findings, risks)"
-   },
-   {
-    "t": 1797306795,
-    "s": "Contract management: engine/contracts.py (names, roll calendar, reversible raw-adjusted, step repair, mixed-w…"
-   },
-   {
-    "t": 1797306793,
-    "s": "Inventory follow-ups: board shows Rapid #2 live + Rapid #3 not trading; AETHER in the site build (was 404); p…"
-   },
-   {
-    "t": 1797306270,
-    "s": "Merge branch 'night-1215-inventory' of https://github.com/dcondax1-wq/olympus into pc"
-   },
-   {
-    "t": 1797306250,
-    "s": "Inventory: permanent system inventory (ASCENDANCY s2)"
-   },
-   {
-    "t": 1797306098,
-    "s": "STATE: owner order-flow night instruction; ofnew extended + ofdata lane"
-   },
-   {
-    "t": 1797306019,
-    "s": "STATE: atlaslate E4 wins, latefix held, E4 build lane"
-   },
-   {
-    "t": 1797306004,
-    "s": "Roll levels: NinjaTrader's roll step lifted at the source by the recorded gap, automatic for every roll (nigh…"
-   },
-   {
-    "t": 1797305973,
-    "s": "Merge branch 'night-1215-atlaslate' of https://github.com/dcondax1-wq/olympus into pc"
-   },
-   {
-    "t": 1797305939,
-    "s": "run_area: test_execlab in the journal area"
-   },
-   {
-    "t": 1797305931,
-    "s": "Merge branch 'night-1215-execlab' of https://github.com/dcondax1-wq/olympus into pc"
-   },
-   {
-    "t": 1797305916,
-    "s": "atlaslate: E1-E4 late-entry study done; recommend E4 (protected late entry), worst stop-out $350 on the funde…"
-   },
-   {
-    "t": 1797305904,
-    "s": "execlab: execution quality lab (entry/stop slip distributions, delays, counterfactuals, missing timestamps)"
-   },
-   {
-    "t": 1797305890,
-    "s": "STATE: datapull landed + data-catchup triggers; edgescan/propspeed/atlasmore research landed"
-   },
-   {
-    "t": 1797305856,
-    "s": "Merge branch 'night-1215-datapull' of https://github.com/dcondax1-wq/olympus into pc"
-   },
-   {
-    "t": 1797305834,
-    "s": "Merge branch 'night-1215-atlasmore' of https://github.com/dcondax1-wq/olympus into pc"
-   },
-   {
-    "t": 1797305829,
-    "s": "night-1215-datapull: catch up late PC answers, backfill missed nights, once-only stale-bars alarm"
-   },
-   {
-    "t": 1797305792,
-    "s": "Merge branch 'night-1215-propspeed' of https://github.com/dcondax1-wq/olympus into pc"
-   },
-   {
-    "t": 1797305776,
-    "s": "night-1215 atlasmore: ATLAS on more accounts (fleet sim from today's accounts), RESULT + rejected line"
    }
   ],
   "branches": []

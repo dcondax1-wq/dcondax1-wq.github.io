@@ -3,7 +3,7 @@
 // Reads the site's JSON + the PC's public status post (../pc_feed.js). Until a PC post arrives, the LIVE parts (status, next setup, thinking)
 // show the Brain's bundled fixture, labelled SAMPLE; money, trades and research are always the real files. createElement / textContent only.
 // Read only: GET requests; nothing is sent, armed or placed. ?at=<ISO> pins the clock (tests). window.PILLAR_DATA = the test hook.
-import * as DC from './datacore.js?v=d2';
+import * as DC from './datacore.js?v=d3';
 import * as B from '../brain/braincore.js?v=b11e6m';
 import * as PF from './pillarsfeed.js?v=p12e6m';
 
@@ -65,7 +65,7 @@ const shownIds = () => DC.IDS.filter((id) => !(Array.isArray(S.site.hidden) ? S.
 function drawTabs(all) {
   const box = $('dtabs'); box.replaceChildren();
   for (const id of shownIds()) {
-    const p = all.find((x) => x.id === id) || { name: NAMES[id], color: '#9d59ee', statusWord: '' };
+    const p = all.find((x) => x.id === id) || { name: NAMES[id], color: '#7a7d80', statusWord: '' };
     box.append(el('a', { class: 'ptab', role: 'tab', href: '#' + id, 'data-p': id, style: `--c:${p.color}`, 'aria-selected': String(S.id === id) },
       el('b', { text: p.name }), el('small', { text: String(p.statusWord || '').split(' · ')[0] })));
   }

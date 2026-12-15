@@ -52,7 +52,7 @@
   var sm = function (x) { x = cl(x); return x * x * (3 - 2 * x); };
   var seed = 7;
   var rnd = function () { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; };
-  var VIOLET = [157, 89, 238], GOLD = [241, 193, 75], MINT = [119, 219, 137], WHITE = [255, 255, 255], LILAC = [201, 167, 255];
+  var VIOLET = [122, 125, 128], GOLD = [241, 193, 75], MINT = [119, 219, 137], WHITE = [255, 255, 255], LILAC = [201, 167, 255];
   var rgba = function (c, a) { return 'rgba(' + (c[0] | 0) + ',' + (c[1] | 0) + ',' + (c[2] | 0) + ',' + (a < 0 ? 0 : a > 1 ? 1 : a).toFixed(3) + ')'; };
   var MONO = 'ui-monospace, "SF Mono", Menlo, Consolas, monospace', DISPLAY = '-apple-system, "SF Pro Display", system-ui, "Segoe UI", sans-serif';
   var BASE = W.GATE_BASE || '';
@@ -208,8 +208,8 @@
       if (!p1 || !p2 || !p3 || !p4) continue;
       if (Math.max(p1[0], p2[0]) < -40 || Math.min(p1[0], p2[0]) > VW + 40) continue;
       c.beginPath(); c.moveTo(p1[0], p1[1]); c.lineTo(p2[0], p2[1]); c.lineTo(p3[0], p3[1]); c.lineTo(p4[0], p4[1]); c.closePath();
-      c.fillStyle = tower ? 'rgba(10,7,18,' + (0.92 * A).toFixed(3) + ')' : 'rgba(22,19,30,' + (0.96 * A).toFixed(3) + ')'; c.fill();
-      c.strokeStyle = rgba(tower ? [62, 37, 94] : [77, 46, 118], (0.35 + 0.65 * wk) * A); c.lineWidth = tower ? 0.8 : 1; c.stroke();
+      c.fillStyle = tower ? 'rgba(6,9,12,' + (0.92 * A).toFixed(3) + ')' : 'rgba(18,21,24,' + (0.96 * A).toFixed(3) + ')'; c.fill();
+      c.strokeStyle = rgba(tower ? [47, 50, 53] : [59, 62, 65], (0.35 + 0.65 * wk) * A); c.lineWidth = tower ? 0.8 : 1; c.stroke();
       if (wk > 0 && !tower) {   // the top edge glows as it wakes
         c.strokeStyle = rgba(VIOLET, 0.9 * wk * A); c.lineWidth = Math.max(1, Math.min(2.5, p3[2] * 0.012)); c.beginPath(); c.moveTo(p3[0], p3[1]); c.lineTo(p4[0], p4[1]); c.stroke();
       }
@@ -378,7 +378,7 @@
     if (done || !(W.WebGLRenderingContext || W.WebGL2RenderingContext) || weak() || /[?&]sc3d=0(&|$)/.test(W.location.search || '')) { st.gl = 'skipped'; return; }
     if (W.OlyPerf && W.OlyPerf.tier && W.OlyPerf.tier !== 'full') { st.gl = 'skipped'; return; }   // day-olyorg: 'lite' phones keep the 2D film
     st.gl = 'loading';
-    var url; try { url = new URL(BASE + 'olympus/supercore3d.js?v=1', W.location.href).href; } catch (e) { st.gl = 'failed'; return; }
+    var url; try { url = new URL(BASE + 'olympus/supercore3d.js?v=2', W.location.href).href; } catch (e) { st.gl = 'failed'; return; }
     var imp; try { imp = (new Function('u', 'return import(u)'))(url); } catch (e) { st.gl = 'failed'; return; }   // ES5 parse safe
     imp.then(function (m) {
       if (done || !el) return;
@@ -501,7 +501,7 @@
   /* ------------------------------------------------------------------ start */
   function addCss() {
     if (d.querySelector('link[href*="olympus/supercore.css"]')) return;
-    var l = d.createElement('link'); l.rel = 'stylesheet'; l.href = BASE + 'olympus/supercore.css?v=1'; (d.head || R).appendChild(l);
+    var l = d.createElement('link'); l.rel = 'stylesheet'; l.href = BASE + 'olympus/supercore.css?v=2'; (d.head || R).appendChild(l);
   }
   function start() {
     t0 = now(); st.state = 'playing'; st.phase = 'ignite';

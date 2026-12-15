@@ -9,21 +9,21 @@
 <meta name="theme-color" content="#000000">
 <!-- Brain 3D lab (olympus/brain3d-lab.html, DESIGN 2026-11-21): both bot brains on EXAMPLE data (Zlarior's 10 steps, ATLAS's three lobes over
      one risk ring), for the NQ team (nq/brain.html wires the real data) and tests/test_brain3d.py. Buttons step through a trade. -->
-<link rel="stylesheet" href="brain3d.css?v=b1">
+<link rel="stylesheet" href="brain3d.css?v=b2">
 <style>
 :root { color-scheme: dark; }
 * { box-sizing: border-box; }
-body { margin: 0; background: #000; color: #ebe9f1; font: 400 15px/1.5 -apple-system, system-ui, sans-serif; padding: 16px 16px calc(24px + env(safe-area-inset-bottom, 0px)); }
+body { margin: 0; background: #000; color: #e7eaed; font: 400 15px/1.5 -apple-system, system-ui, sans-serif; padding: 16px 16px calc(24px + env(safe-area-inset-bottom, 0px)); }
 h1 { font-size: 1.5rem; margin: 0 0 4px; } h2 { font-size: 1.125rem; margin: 22px 0 10px; }
-p { margin: 0; color: #898497; }
+p { margin: 0; color: #84878a; }
 .wrap { max-width: 560px; margin: 0 auto; }
 .row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
-button { min-height: 44px; padding: 0 16px; border-radius: 999px; border: 1px solid #3e255e; background: #16131e; color: #ebe9f1; font: 600 15px/1 inherit; cursor: pointer; }
-.card { margin-top: 10px; padding: 12px 14px; border-radius: 16px; border: 1px solid #3e255e; background: linear-gradient(180deg, #16131e, #020204); min-height: 76px; }
+button { min-height: 44px; padding: 0 16px; border-radius: 999px; border: 1px solid #2f3235; background: #121518; color: #e7eaed; font: 600 15px/1 inherit; cursor: pointer; }
+.card { margin-top: 10px; padding: 12px 14px; border-radius: 16px; border: 1px solid #2f3235; background: linear-gradient(180deg, #121518, #020204); min-height: 76px; }
 .card b { color: #f1c14b; }
 </style>
-<script src="brain3d.js?v=b1"></script><!-- 13 KB, in <head> on purpose: mount() runs in the body, before the first paint (no shift) -->
-<script src="gate-nav.js?v=g22" defer></script><!-- ORGANIZE 2026-11-21: back + Home + arena breadcrumb on every page -->
+<script src="brain3d.js?v=b2"></script><!-- 13 KB, in <head> on purpose: mount() runs in the body, before the first paint (no shift) -->
+<script src="gate-nav.js?v=g23" defer></script><!-- ORGANIZE 2026-11-21: back + Home + arena breadcrumb on every page -->
 </head>
 <body>
 <div class="wrap">
