@@ -3822,7 +3822,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797323580,
+   "t": 1797338460,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3844,6 +3844,86 @@
   "available": true,
   "commits": [
    {
+    "t": 1797336775,
+    "s": "STATE: 12-15 trades (two break-evens), Rapid 7-day keep-alive, night landings"
+   },
+   {
+    "t": 1797331566,
+    "s": "Merge remote-tracking branch 'origin/pc' into pc"
+   },
+   {
+    "t": 1797331184,
+    "s": "botland: REDTEAM.md gate line (update_gate SAME vs origin/pc)"
+   },
+   {
+    "t": 1797330641,
+    "s": "Kalshi cloud paper: 2026-12-15 (9 live-leg bets +$7.76; all legs 15 bets +$1.64)"
+   },
+   {
+    "t": 1797327584,
+    "s": "botland: REDTEAM.md (verdicts, fixes, runs) + bump_versions cache bump"
+   },
+   {
+    "t": 1797327215,
+    "s": "botland: fix 8 run_area pc reds the merged branches caused"
+   },
+   {
+    "t": 1797324572,
+    "s": "botland red team: new PC actions ship OFF; restore nightly web data"
+   },
+   {
+    "t": 1797324285,
+    "s": "botland: recovery_ladder asks engine.argus.gates (pcsilence renamed gate.py - gates.py; selfheal still import…"
+   },
+   {
+    "t": 1797324261,
+    "s": "Merge branch 'night-1215-datapull' of https://github.com/dcondax1-wq/olympus into night-1215-botland"
+   },
+   {
+    "t": 1797324261,
+    "s": "Merge branch 'night-1215-payday' of https://github.com/dcondax1-wq/olympus into night-1215-botland"
+   },
+   {
+    "t": 1797324250,
+    "s": "Merge branch 'night-1215-missedledger' of https://github.com/dcondax1-wq/olympus into night-1215-botland"
+   },
+   {
+    "t": 1797324249,
+    "s": "Merge branch 'night-1215-pcsetup' of https://github.com/dcondax1-wq/olympus into night-1215-botland"
+   },
+   {
+    "t": 1797324249,
+    "s": "Merge branch 'night-1215-security' of https://github.com/dcondax1-wq/olympus into night-1215-botland"
+   },
+   {
+    "t": 1797324248,
+    "s": "Merge branch 'night-1215-chronos' of https://github.com/dcondax1-wq/olympus into night-1215-botland"
+   },
+   {
+    "t": 1797324248,
+    "s": "Merge branch 'night-1215-hermes' of https://github.com/dcondax1-wq/olympus into night-1215-botland"
+   },
+   {
+    "t": 1797324247,
+    "s": "Merge branch 'night-1215-selfheal' of https://github.com/dcondax1-wq/olympus into night-1215-botland"
+   },
+   {
+    "t": 1797324247,
+    "s": "Merge branch 'night-1215-pcsilence' of https://github.com/dcondax1-wq/olympus into night-1215-botland"
+   },
+   {
+    "t": 1797324244,
+    "s": "Merge branch 'night-1215-atlase4' of https://github.com/dcondax1-wq/olympus into night-1215-botland"
+   },
+   {
+    "t": 1797324243,
+    "s": "Merge branch 'night-1215-loopspeed' of https://github.com/dcondax1-wq/olympus into night-1215-botland"
+   },
+   {
+    "t": 1797324071,
+    "s": "Order-flow data workaround landed (code only): 1-minute order flow over the data topic (OFF), harvest of ever…"
+   },
+   {
     "t": 1797323572,
     "s": "Phone cache le-public-v305 so the refreshed K8 card reaches the phone"
    },
@@ -3862,86 +3942,6 @@
    {
     "t": 1797319552,
     "s": "Merge branch 'night-1215-ofnew' of https://github.com/dcondax1-wq/olympus into pc"
-   },
-   {
-    "t": 1797319496,
-    "s": "STATE: Greek/purple look removed and live (3 skin lanes)"
-   },
-   {
-    "t": 1797319323,
-    "s": "Land skin-trading: 34 trading pages wear the NQ Summit look"
-   },
-   {
-    "t": 1797317523,
-    "s": "Merge branch 'day-skin-trading' into pc"
-   },
-   {
-    "t": 1797317506,
-    "s": "Land skin-money: money/accounts/planner/settings/agency pages wear their Renaissance area look"
-   },
-   {
-    "t": 1797316789,
-    "s": "Merge branch 'day-skin-money' into pc"
-   },
-   {
-    "t": 1797316754,
-    "s": "Skin shell: version bumps after the merge (319 files)"
-   },
-   {
-    "t": 1797316557,
-    "s": "Merge branch 'day-skin-shell' into pc"
-   },
-   {
-    "t": 1797316507,
-    "s": "POSEIDON lab (linked from Markets): Summit greys for its charts, theme colour and Inter stack"
-   },
-   {
-    "t": 1797316503,
-    "s": "Mind test: 'Follow OLYMPUS' may give the Renaissance plan blue"
-   },
-   {
-    "t": 1797315905,
-    "s": "NQ page: tour card, zoom chart and hero floor grid in Summit greys (last violet literals)"
-   },
-   {
-    "t": 1797315848,
-    "s": "Tests follow the Renaissance look; last Jarvis serif / brown / violet pieces graphite"
-   },
-   {
-    "t": 1797315825,
-    "s": "NQ page: the bots strip and the deck stage drop the temple and the violet; numbers flat"
-   },
-   {
-    "t": 1797314643,
-    "s": "Trading home: NQ Summit page and card colours; its phone check pins them"
-   },
-   {
-    "t": 1797312891,
-    "s": "NQ Live: the account / open-trade counts beside the Summit section labels stay 12 px"
-   },
-   {
-    "t": 1797311290,
-    "s": "Tests: trading pages' background and title-font checks pin NQ Summit"
-   },
-   {
-    "t": 1797310973,
-    "s": "Trading pages: no outside font link (their tests allow no outside address)"
-   },
-   {
-    "t": 1797310906,
-    "s": "Tests: trading page palette checks pin NQ Summit, not OLYMPUS NIGHT"
-   },
-   {
-    "t": 1797310500,
-    "s": "day-skin-money: money, planner, neutral, websites and Kalshi pages wear their Renaissance area look (no Greek…"
-   },
-   {
-    "t": 1797310449,
-    "s": "Trading skin, round 2: account ring, Summit headings, no outside font on Market radar"
-   },
-   {
-    "t": 1797309635,
-    "s": "Merge remote-tracking branch 'origin/night-1215-redtests' into pc"
    }
   ],
   "branches": []
