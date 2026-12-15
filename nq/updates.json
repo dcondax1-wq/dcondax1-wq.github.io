@@ -1,82 +1,75 @@
 {
  "v": 1,
- "t": 1797281959,
+ "t": 1797295324,
  "items": [
   {
-   "t": 1797281959,
+   "t": 1797295324,
    "lvl": "warn",
    "k": "watch",
-   "txt": "Claude checked at 3:59 PM ET: 2 things to look at",
+   "txt": "Claude checked at 7:42 PM ET: 2 things to look at",
    "src": "claude"
   },
   {
-   "t": 1797281959,
+   "t": 1797295324,
    "lvl": "warn",
-   "k": "feed:edge.json eh.a|ATLAS's edge light uses data to ( days",
-   "txt": "ATLAS edge light on the site uses old data (to Dec 3)",
+   "k": "pc",
+   "txt": "PC report 27 min old: late (it posts every 15 min)",
    "src": "claude"
   },
   {
-   "t": 1797281959,
+   "t": 1797295324,
    "lvl": "warn",
    "k": "feed:stale",
-   "txt": "4 site files not refreshed: home, edge, trades, payday (oldest 9.9 days)",
+   "txt": "2 site files not refreshed: trades, payday (oldest 10.0 days)",
    "src": "claude"
   },
   {
-   "t": 1797281959,
+   "t": 1797295324,
    "lvl": "info",
    "k": "acct:z50k",
    "txt": "Zlarior 50K: $1,435 to pass, room $1,486",
    "src": "claude"
   },
   {
-   "t": 1797281959,
+   "t": 1797295324,
    "lvl": "info",
    "k": "acct:atlas",
    "txt": "ATLAS 25K: $715 to payout, room $752",
    "src": "claude"
   },
   {
-   "t": 1797281959,
+   "t": 1797295324,
    "lvl": "info",
    "k": "acct:rapid1",
    "txt": "Rapid EOD 25K: $1,244 to pass",
    "src": "claude"
   },
   {
-   "t": 1797281959,
+   "t": 1797295324,
    "lvl": "info",
    "k": "acct:fresh25",
    "txt": "Zlarior 25K #2: $1,046 to pass",
    "src": "claude"
   },
   {
-   "t": 1797281959,
+   "t": 1797295324,
    "lvl": "info",
    "k": "acct:rapid2",
    "txt": "Rapid EOD 25K (#2): $1,608 to pass",
    "src": "claude"
   },
   {
-   "t": 1797281959,
+   "t": 1797295324,
    "lvl": "info",
    "k": "k7",
-   "txt": "7-day clock: ATLAS 25K funded last day Dec 16 (in 2 days) (+4 more), keep-alive ON: it trades 1 micro Dec 15 3:30-4 P...",
+   "txt": "7-day clock: ATLAS 25K funded last day Dec 16 (in 1 day) (+4 more), keep-alive ON: it trades 1 micro Dec 16 3:30-4 PM...",
    "src": "claude"
   },
   {
-   "t": 1797281959,
+   "t": 1797295324,
    "lvl": "ok",
-   "k": "pc",
-   "txt": "PC report 7 min old: fine",
-   "src": "claude"
-  },
-  {
-   "t": 1797255724,
-   "lvl": "ok",
-   "k": "fixed:pc",
-   "txt": "Fixed: PC bars a few min late (flat, last bar 6 min old, still arriving): nothing to do unless it passes 9 min",
+   "k": "fixed:feed:edge.json eh.a|ATLAS's edge light uses data to ( days",
+   "txt": "Fixed: ATLAS edge light on the site uses old data (to Dec 3)",
    "src": "claude"
   },
   {
@@ -88,7 +81,7 @@
   }
  ],
  "k7seed": {
-  "t": 1797281500,
+  "t": 1797293702,
   "a": [
    {
     "nm": "ATLAS 25K funded",
@@ -96,7 +89,7 @@
     "lf": "2026-12-09",
     "hard": "2026-12-16",
     "on": true,
-    "act": "2026-12-15"
+    "act": "2026-12-16"
    },
    {
     "nm": "Zlarior 25K #2",
@@ -104,7 +97,7 @@
     "lf": "2026-12-09",
     "hard": "2026-12-16",
     "on": true,
-    "act": "2026-12-15"
+    "act": "2026-12-16"
    },
    {
     "nm": "Zlarior 50K",
@@ -112,7 +105,7 @@
     "lf": "2026-12-09",
     "hard": "2026-12-16",
     "on": true,
-    "act": "2026-12-15"
+    "act": "2026-12-16"
    },
    {
     "nm": "Rapid EOD 25K",
@@ -120,7 +113,7 @@
     "lf": "2026-12-09",
     "hard": "2026-12-16",
     "on": true,
-    "act": "2026-12-15"
+    "act": "2026-12-16"
    },
    {
     "nm": "Rapid EOD 25K #2",
@@ -128,7 +121,7 @@
     "lf": "2026-12-09",
     "hard": "2026-12-16",
     "on": true,
-    "act": "2026-12-15"
+    "act": "2026-12-16"
    }
   ]
  }
