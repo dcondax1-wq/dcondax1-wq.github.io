@@ -75,7 +75,7 @@
    ]
   },
   {
-   "text": "Tested and rejected: 2026-12-15 NIGHT esmarket: ES (MES) as a second market for the SAME LIT / ATLAS rules, data to 2026-12-11 (research/night-1215/esmarket/RESULT.md, pre-registered DESIGN.md 1bebe5b2 (it said…",
+   "text": "Tested and rejected: 2026-12-15 NQ fades / absorption WITH walk-forward regime gates (research/day-1215-regime-revert/, DESIGN 9b707672 pre-registered; owner window 2024-01..2026-12-11 only, gates learned on th…",
    "cat": "NQ strategy",
    "d": "2026-12-15",
    "strength": 1,

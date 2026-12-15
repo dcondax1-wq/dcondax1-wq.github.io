@@ -352,15 +352,15 @@
   "2026-12-15 NIGHT 1215 sessions, one extra NQ session slot on top of the live set (research/night-1215/sessions/, DESIGN 81a354a5, 7 variants, Holm 7): 0 pass. LIT London slot (2nd trade aft…",
   "2026-12-15 Edge scan, 5 published intraday edges not tried before (research/night-1215/edgescan/RESULT.md, pre-registered DESIGN.md 2172178e, 15 variants, $250 risk, Holm 15; $/mo 2021-25 /…",
   "2026-12-15 night-1215 atlasmore, ATLAS on more accounts from today's real accounts, whole fleet on the same paths (research/night-1215/atlasmore/, DESIGN 5a440938, 5 configs vs today, Holm…",
+  "2026-12-15 AMT / Market Profile lane (research/day-1215-amt/, DESIGN e8f33f9c, 7 rules, Holm 7, 1,000-seed coin-flip placebo; NQ 5m, $2.90/micro, 2021-25 / 2026 H1 / H2 to Dec 11): Dalton O…",
+  "2026-12-15 NQ fades / absorption WITH walk-forward regime gates (research/day-1215-regime-revert/, DESIGN 9b707672 pre-registered; owner window 2024-01..2026-12-11 only, gates learned on th…",
   "2026-12-11 WAVE 1211 reentry, one second chance after a stop from the bot's own entry logic (research/wave1211/reentry/, DESIGN 9cb24b74, 9 variants: LIT strict/loose, EMA/MACD/NY strict/lo…",
   "2026-12-11 WAVE 1211 atlas-shield (research/wave1211/atlas-shield/, DESIGN 9f4f33d1): ALWAYS-ON shield (ADX chop + V09 + EMA 03h) rejected: fleet -$490/mo in good markets for +$664/mo in st…",
   "2026-12-11 WAVE 1211 lit-autopsy, every LIT trade Dec 2025-Dec 3 2026 (142, +$40,815, PF 3.36) + 511 on 5m 2021-25, shared feature ledger (research/wave1211/lit-autopsy/, DESIGN 182ac8a5):…",
   "2026-12-11 WAVE 1211 atlas-ema / atlas-macd / atlas-ny member autopsies (research/wave1211/atlas-/, pre-registered): EMA 10 skips 0 eligible (every one removes 5-8R targets; K5 noise-stop =…",
   "2026-12-11 WAVE 1211 filters-trend (research/wave1211/filters-trend/, DESIGN 949fc409, 12 EMA/MACD/ADX rules x LIT/ATLAS, Holm 24): 0 pass. LIT's 2026 money is counter-trend sweeps (every t…",
   "2026-12-11 WAVE 1211 filters-levels (research/wave1211/filters-levels/, DESIGN 192f3eff, 23 S/R rules, Holm 23): 0 pass. LIT V06 (prior-day value-area edge within 1R ahead) Jul-Oct gain = 1…",
-  "2026-12-11 WAVE 1211 exits (research/wave1211/exits/, DESIGN aec6d7e2, 8 target-relative profit locks TL50_25..TL90_50 on LIT + ATLAS, Holm 8): 0 pass (LIT best -$80/mo, ATLAS best -$142/mo…",
-  "2026-12-11 WAVE 1211 ml-meta (research/wave1211/ml-meta/, DESIGN 9c2415aa, logistic + boosting, purged monthly walk-forward, 6 variants): no model picks losers out of sample (LIT AUC 0.50-0…",
-  "2026-12-11 WAVE 1211 freq-a any-hour families (research/wave1211/freq-a/, DESIGN fb546e82, 12 variants, $200 risk): 1h/15m sweeps any hour PF 0.69-0.89, session-open 15-min drive cont 1.03/…"
+  "2026-12-11 WAVE 1211 exits (research/wave1211/exits/, DESIGN aec6d7e2, 8 target-relative profit locks TL50_25..TL90_50 on LIT + ATLAS, Holm 8): 0 pass (LIT best -$80/mo, ATLAS best -$142/mo…"
  ],
  "learnings": [
   {
@@ -879,6 +879,21 @@
    ]
   },
   {
+   "text": "Tested and rejected: 2026-12-15 NQ fades / absorption WITH walk-forward regime gates (research/day-1215-regime-revert/, DESIGN 9b707672 pre-registered; owner window 2024-01..2026-12-11 only, gates learned on th…",
+   "cat": "NQ strategy",
+   "who": "dev",
+   "d": "2026-12-15",
+   "kind": "rejected",
+   "strength": 1,
+   "merged": 1,
+   "sources": [
+    {
+     "src": "docs/TESTED_AND_REJECTED.md",
+     "d": "2026-12-15"
+    }
+   ]
+  },
+  {
    "text": "Tested and rejected: 2026-12-15 NIGHT esmarket: ES (MES) as a second market for the SAME LIT / ATLAS rules, data to 2026-12-11 (research/night-1215/esmarket/RESULT.md, pre-registered DESIGN.md 1bebe5b2 (it said…",
    "cat": "NQ strategy",
    "who": "atlas",
@@ -924,6 +939,21 @@
    ]
   },
   {
+   "text": "Tested and rejected: 2026-12-15 AMT / Market Profile lane (research/day-1215-amt/, DESIGN e8f33f9c, 7 rules, Holm 7, 1,000-seed coin-flip placebo; NQ 5m, $2.90/micro, 2021-25 / 2026 H1 / H2 to Dec 11): Dalton O…",
+   "cat": "NQ strategy",
+   "who": "dev",
+   "d": "2026-12-15",
+   "kind": "rejected",
+   "strength": 1,
+   "merged": 1,
+   "sources": [
+    {
+     "src": "docs/TESTED_AND_REJECTED.md",
+     "d": "2026-12-15"
+    }
+   ]
+  },
+  {
    "text": "Tested and rejected: 2026-12-11 WAVE 1211 reentry, one second chance after a stop from the bot's own entry logic (research/wave1211/reentry/, DESIGN 9cb24b74, 9 variants: LIT strict/loose, EMA/MACD/NY strict/lo…",
    "cat": "NQ strategy",
    "who": "dev",
@@ -943,37 +973,7 @@
    ]
   },
   {
-   "text": "Tested and rejected: 2026-12-11 WAVE 1211 ml-meta (research/wave1211/ml-meta/, DESIGN 9c2415aa, logistic + boosting, purged monthly walk-forward, 6 variants): no model picks losers out of sample (LIT AUC 0.50-0…",
-   "cat": "NQ strategy",
-   "who": "dev",
-   "d": "2026-12-11",
-   "kind": "rejected",
-   "strength": 1,
-   "merged": 1,
-   "sources": [
-    {
-     "src": "docs/TESTED_AND_REJECTED.md",
-     "d": "2026-12-11"
-    }
-   ]
-  },
-  {
    "text": "Tested and rejected: 2026-12-11 WAVE 1211 lit-autopsy, every LIT trade Dec 2025-Dec 3 2026 (142, +$40,815, PF 3.36) + 511 on 5m 2021-25, shared feature ledger (research/wave1211/lit-autopsy/, DESIGN 182ac8a5):…",
-   "cat": "NQ strategy",
-   "who": "dev",
-   "d": "2026-12-11",
-   "kind": "rejected",
-   "strength": 1,
-   "merged": 1,
-   "sources": [
-    {
-     "src": "docs/TESTED_AND_REJECTED.md",
-     "d": "2026-12-11"
-    }
-   ]
-  },
-  {
-   "text": "Tested and rejected: 2026-12-11 WAVE 1211 freq-a any-hour families (research/wave1211/freq-a/, DESIGN fb546e82, 12 variants, $200 risk): 1h/15m sweeps any hour PF 0.69-0.89, session-open 15-min drive cont 1.03/…",
    "cat": "NQ strategy",
    "who": "dev",
    "d": "2026-12-11",
@@ -3822,7 +3822,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797339960,
+   "t": 1797372300,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3844,104 +3844,104 @@
   "available": true,
   "commits": [
    {
-    "t": 1797339952,
-    "s": "Owner yes 12-15: fast entry ON, ATLAS late entry one-tap, Kalshi $1.50 for a $30 account, 10 site publishes a…"
+    "t": 1797372069,
+    "s": "Merge branch 'pc' of https://github.com/dcondax1-wq/olympus into pc"
    },
    {
-    "t": 1797336775,
-    "s": "STATE: 12-15 trades (two break-evens), Rapid 7-day keep-alive, night landings"
+    "t": 1797372060,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    },
    {
-    "t": 1797331566,
-    "s": "Merge remote-tracking branch 'origin/pc' into pc"
+    "t": 1797372041,
+    "s": "Kalshi cloud paper: 2026-12-15 (11 live-leg bets +$3.02; all legs 18 bets -$5.66)"
    },
    {
-    "t": 1797331184,
-    "s": "botland: REDTEAM.md gate line (update_gate SAME vs origin/pc)"
+    "t": 1797372030,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
    },
    {
-    "t": 1797330641,
-    "s": "Kalshi cloud paper: 2026-12-15 (9 live-leg bets +$7.76; all legs 15 bets +$1.64)"
+    "t": 1797372012,
+    "s": "Land visual fixes 1-3 (phone meter + iPhone governor p4, lighter NQ / Jarvis / Home): version bumps, Jarvis w…"
    },
    {
-    "t": 1797327584,
-    "s": "botland: REDTEAM.md (verdicts, fixes, runs) + bump_versions cache bump"
+    "t": 1797371900,
+    "s": "Merge branch 'day-1215-nqclean' of https://github.com/dcondax1-wq/olympus into pc"
    },
    {
-    "t": 1797327215,
-    "s": "botland: fix 8 run_area pc reds the merged branches caused"
+    "t": 1797371890,
+    "s": "Merge branch 'day-1215-meter' of https://github.com/dcondax1-wq/olympus into pc"
    },
    {
-    "t": 1797324572,
-    "s": "botland red team: new PC actions ship OFF; restore nightly web data"
+    "t": 1797371890,
+    "s": "Merge branch 'day-1215-jvclean' of https://github.com/dcondax1-wq/olympus into pc"
    },
    {
-    "t": 1797324285,
-    "s": "botland: recovery_ladder asks engine.argus.gates (pcsilence renamed gate.py - gates.py; selfheal still import…"
+    "t": 1797371265,
+    "s": "test_oly_perf: one isolated 900 ms stall among 60 fps frames must not drop the tier (lead 12-15)"
    },
    {
-    "t": 1797324261,
-    "s": "Merge branch 'night-1215-datapull' of https://github.com/dcondax1-wq/olympus into night-1215-botland"
+    "t": 1797371215,
+    "s": "docs/perf/JVCLEAN_1215: test results (all failures pre-existing on origin/pc)"
    },
    {
-    "t": 1797324261,
-    "s": "Merge branch 'night-1215-payday' of https://github.com/dcondax1-wq/olympus into night-1215-botland"
+    "t": 1797370961,
+    "s": "STATE: bot down 16:08 ET - owner restart in tonight's steps"
    },
    {
-    "t": 1797324250,
-    "s": "Merge branch 'night-1215-missedledger' of https://github.com/dcondax1-wq/olympus into night-1215-botland"
+    "t": 1797370228,
+    "s": "STATE: Obsidian route + project skills"
    },
    {
-    "t": 1797324249,
-    "s": "Merge branch 'night-1215-pcsetup' of https://github.com/dcondax1-wq/olympus into night-1215-botland"
+    "t": 1797370134,
+    "s": "Project skills: 9 free Anthropic skills (lead-finder, outreach, proposals, invoice-chase, SEO x2, a11y, desig…"
    },
    {
-    "t": 1797324249,
-    "s": "Merge branch 'night-1215-security' of https://github.com/dcondax1-wq/olympus into night-1215-botland"
+    "t": 1797369769,
+    "s": "STATE: plugins installed by owner; keep-alive note refreshed"
    },
    {
-    "t": 1797324248,
-    "s": "Merge branch 'night-1215-chronos' of https://github.com/dcondax1-wq/olympus into night-1215-botland"
+    "t": 1797369496,
+    "s": "STATE: second tools card (business, copy, marketing, design, data)"
    },
    {
-    "t": 1797324248,
-    "s": "Merge branch 'night-1215-hermes' of https://github.com/dcondax1-wq/olympus into night-1215-botland"
+    "t": 1797369493,
+    "s": "docs/perf/after/nq: before|after screenshots of the NQ page (390x844, default + full tier)"
    },
    {
-    "t": 1797324247,
-    "s": "Merge branch 'night-1215-selfheal' of https://github.com/dcondax1-wq/olympus into night-1215-botland"
+    "t": 1797369474,
+    "s": "nq clean: the Pillars strip's rules in a non-blocking nq/pillarstrip.css (id=pheroCss), keeps NQ under its 31…"
    },
    {
-    "t": 1797324247,
-    "s": "Merge branch 'night-1215-pcsilence' of https://github.com/dcondax1-wq/olympus into night-1215-botland"
+    "t": 1797369268,
+    "s": "nq clean: drop the dead dashfx.css link and the Greek pillars/hero.css (strip keeps its exact look via its ow…"
    },
    {
-    "t": 1797324244,
-    "s": "Merge branch 'night-1215-atlase4' of https://github.com/dcondax1-wq/olympus into night-1215-botland"
+    "t": 1797368949,
+    "s": "STATE: design tools (frontend-design project skill, plugin card)"
    },
    {
-    "t": 1797324243,
-    "s": "Merge branch 'night-1215-loopspeed' of https://github.com/dcondax1-wq/olympus into night-1215-botland"
+    "t": 1797368929,
+    "s": "Project skill: Anthropic frontend-design (Apache 2.0) + Olympus house rules, so every helper session designs…"
    },
    {
-    "t": 1797324071,
-    "s": "Order-flow data workaround landed (code only): 1-minute order flow over the data topic (OFF), harvest of ever…"
+    "t": 1797368604,
+    "s": "docs/perf: Jarvis + Home clean report (before/after, screenshot diff, 950 ms frame cause, sw.js proposal) + 6…"
    },
    {
-    "t": 1797323572,
-    "s": "Phone cache le-public-v305 so the refreshed K8 card reaches the phone"
+    "t": 1797368517,
+    "s": "Jarvis + Home clean (VISUAL_QUALITY_GAP fix 3): Jarvis loops on OlyPerf's shared loop, off-screen loops rest;…"
    },
    {
-    "t": 1797323509,
-    "s": "Kalshi K8 edge card refreshed (280 bets to Dec 14, 72% won, +$237 at $2.50) and a weekly runner step keeps it…"
+    "t": 1797368153,
+    "s": "nq clean: zoomnav will-change only while a zoom is open; pause never-ending animations of off-screen NQ cards"
    },
    {
-    "t": 1797323221,
-    "s": "Land night-1215-kalshi (code + results, data stays on the branch)"
+    "t": 1797367963,
+    "s": "day-1215-meter: split meter into a 5 kB switch + meter-ui.js loaded only when on; after-load on NQ/Jarvis (ea…"
    },
    {
-    "t": 1797319791,
-    "s": "STATE: order-flow round landed (frozen PC paper test)"
+    "t": 1797367608,
+    "s": "day-1215-meter: phone meter (olympus/meter.js on Home/Trading/Data/NQ/Jarvis/More; ?meter=1, two-finger hold,…"
    }
   ],
   "branches": []
