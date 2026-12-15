@@ -1,7 +1,7 @@
 {
  "v": 1,
  "title": "ZEUS this week",
- "built": "2026-12-15 02:22 ET",
+ "built": "2026-12-15 03:33 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-12-14",
@@ -10,7 +10,7 @@
   "complete": false,
   "sessions_done": 2
  },
- "pc": "PC last reported Dec 15 2:15 ET",
+ "pc": "PC last reported Dec 15 3:33 ET",
  "accounts": [
   {
    "key": "zlarior",
@@ -18,7 +18,7 @@
    "plan": "MFFU Builder 50K",
    "stage": "eval",
    "end": 51564.94,
-   "src": "PC live, Dec 15 2:15 ET",
+   "src": "PC live, Dec 15 3:33 ET",
    "room": 1485.84,
    "to_pass": 1435.06,
    "trades": 0,
@@ -44,7 +44,7 @@
    "plan": "MFFU Builder 25K (funded)",
    "stage": "funded",
    "end": 25635.32,
-   "src": "PC live, Dec 15 2:15 ET",
+   "src": "PC live, Dec 15 3:33 ET",
    "room": 752.36,
    "to_pass": null,
    "trades": 0,
@@ -69,7 +69,7 @@
    "plan": "MFFU Rapid EOD 25K",
    "stage": "eval",
    "end": 25255.96,
-   "src": "PC live, Dec 15 2:15 ET",
+   "src": "PC live, Dec 15 3:33 ET",
    "room": null,
    "to_pass": 1244.04,
    "trades": 0,
@@ -94,7 +94,7 @@
    "plan": "MFFU Builder 25K",
    "stage": "eval",
    "end": 25454.2,
-   "src": "PC live, Dec 15 2:15 ET",
+   "src": "PC live, Dec 15 3:33 ET",
    "room": null,
    "to_pass": 1045.8,
    "trades": 0,
@@ -119,7 +119,7 @@
    "plan": "",
    "stage": "eval",
    "end": 24891.74,
-   "src": "PC live, Dec 15 2:15 ET",
+   "src": "PC live, Dec 15 3:33 ET",
    "room": null,
    "to_pass": 1608.26,
    "trades": 0,
@@ -188,16 +188,16 @@
   "line": "Edge health: RED · last 40 sessions PF 0.02 vs 2026 H1 3.91 · data to Dec 11"
  },
  "changes": {
-  "n": 121,
+  "n": 136,
   "items": [
+   "Phone cache le-public-v305 so the refreshed K8 card reaches the phone",
+   "Kalshi K8 edge card refreshed (280 bets to Dec 14, 72% won, +$237 at $2.50) and a weekly runner...",
+   "Land night-1215-kalshi (code + results, data stays on the branch)",
    "Land skin-trading: 34 trading pages wear the NQ Summit look",
    "Land skin-money: money/accounts/planner/settings/agency pages wear their Renaissance area look",
    "Skin shell: version bumps after the merge (319 files)",
    "POSEIDON lab (linked from Markets): Summit greys for its charts, theme colour and Inter stack",
-   "Mind test: 'Follow OLYMPUS' may give the Renaissance plan blue",
-   "NQ page: tour card, zoom chart and hero floor grid in Summit greys (last violet literals)",
-   "Tests follow the Renaissance look; last Jarvis serif / brown / violet pieces graphite",
-   "NQ page: the bots strip and the deck stage drop the temple and the violet; numbers flat"
+   "Mind test: 'Follow OLYMPUS' may give the Renaissance plan blue"
   ]
  },
  "next": {
@@ -352,6 +352,6 @@
  "sources": {
   "trades": "data pipe (pulled), PC status post",
   "plan_updated": "2026-11-20",
-  "board_pc": "Dec 15 2:15 ET"
+  "board_pc": "Dec 15 3:33 ET"
  }
 }

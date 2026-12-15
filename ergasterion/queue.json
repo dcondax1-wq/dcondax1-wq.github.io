@@ -3822,7 +3822,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797319380,
+   "t": 1797323580,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3843,6 +3843,30 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1797323572,
+    "s": "Phone cache le-public-v305 so the refreshed K8 card reaches the phone"
+   },
+   {
+    "t": 1797323509,
+    "s": "Kalshi K8 edge card refreshed (280 bets to Dec 14, 72% won, +$237 at $2.50) and a weekly runner step keeps it…"
+   },
+   {
+    "t": 1797323221,
+    "s": "Land night-1215-kalshi (code + results, data stays on the branch)"
+   },
+   {
+    "t": 1797319791,
+    "s": "STATE: order-flow round landed (frozen PC paper test)"
+   },
+   {
+    "t": 1797319552,
+    "s": "Merge branch 'night-1215-ofnew' of https://github.com/dcondax1-wq/olympus into pc"
+   },
+   {
+    "t": 1797319496,
+    "s": "STATE: Greek/purple look removed and live (3 skin lanes)"
+   },
    {
     "t": 1797319323,
     "s": "Land skin-trading: 34 trading pages wear the NQ Summit look"
@@ -3918,30 +3942,6 @@
    {
     "t": 1797309635,
     "s": "Merge remote-tracking branch 'origin/night-1215-redtests' into pc"
-   },
-   {
-    "t": 1797309616,
-    "s": "redtests: full second_account_b 115/115 on the reference basis (results file refreshed)"
-   },
-   {
-    "t": 1797308852,
-    "s": "Land night-1215-rolllevels: roll repair on the recorded switch (NinjaTrader's Dec-Mar step at Fri 12-11 00:00…"
-   },
-   {
-    "t": 1797308521,
-    "s": "Roll fix on the recorded switch: NinjaTrader's Dec-Mar step was mid-session at Fri 12-11 00:00 ET (no pause)"
-   },
-   {
-    "t": 1797308360,
-    "s": "More page: plain names (Market radar, New assistant) instead of Oracle / AETHER"
-   },
-   {
-    "t": 1797308322,
-    "s": "Jarvis orb: an app grid, not a Greek temple; AGORA brown - graphite on the PC page, Jarvis boot, pulse / stag…"
-   },
-   {
-    "t": 1797308162,
-    "s": "Roll red-team 12-15: the real Dec step on the PC was ~404 pts (+127.25 weekend move) - outside every step band"
    }
   ],
   "branches": []
