@@ -1,58 +1,58 @@
 {
  "v": 1,
- "t": 1797442963,
+ "t": 1797457292,
  "items": [
   {
-   "t": 1797442963,
+   "t": 1797457292,
    "lvl": "ok",
    "k": "watch",
-   "txt": "Claude checked at 12:42 PM ET: all fine",
+   "txt": "Claude checked at 4:41 PM ET: all fine",
    "src": "claude"
   },
   {
-   "t": 1797442963,
+   "t": 1797457292,
    "lvl": "info",
    "k": "pc",
    "txt": "PC off today on purpose (owner turned it off for the day): no alerts until it is back",
    "src": "claude"
   },
   {
-   "t": 1797442963,
+   "t": 1797457292,
    "lvl": "info",
    "k": "acct:atlas",
    "txt": "ATLAS: passed",
    "src": "claude"
   },
   {
-   "t": 1797442963,
+   "t": 1797457292,
    "lvl": "info",
    "k": "feed:PC status post|Zlarior K is not in the PC's report (pl",
    "txt": "Zlarior 50K: no PC numbers today (PC off on purpose)",
    "src": "claude"
   },
   {
-   "t": 1797442963,
+   "t": 1797457292,
    "lvl": "info",
    "k": "feed:PC status post|ATLAS K is not in the PC's report (plan",
    "txt": "ATLAS 25K: no PC numbers today (PC off on purpose)",
    "src": "claude"
   },
   {
-   "t": 1797442963,
+   "t": 1797457292,
    "lvl": "info",
    "k": "feed:PC status post|Rapid EOD K is not in the PC's report",
    "txt": "Rapid EOD 25K #2: no PC numbers today (PC off on purpose)",
    "src": "claude"
   },
   {
-   "t": 1797442963,
+   "t": 1797457292,
    "lvl": "info",
    "k": "feed:stale",
-   "txt": "Site file not refreshed: edge (oldest 42.2 h): they refresh when the PC is back",
+   "txt": "2 site files not refreshed: home, edge (oldest 46.2 h): they refresh when the PC is back",
    "src": "claude"
   },
   {
-   "t": 1797442963,
+   "t": 1797457292,
    "lvl": "ok",
    "k": "k7",
    "txt": "7-day clocks: all OK, next Dec 22 (PC's last report Tue 7:17 PM ET)",
