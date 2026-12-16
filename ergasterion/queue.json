@@ -3822,7 +3822,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797393180,
+   "t": 1797394920,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3843,6 +3843,22 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1797394924,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797394903,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797394897,
+    "s": "Data page = the owner's trading-desk HUD reference (hud.css/hud.js kit, day-hud-data) + Brain view without pu…"
+   },
+   {
+    "t": 1797394401,
+    "s": "Data page: neon trading-desk HUD from the owner's reference edit + a reusable HUD kit"
+   },
    {
     "t": 1797393052,
     "s": "Brain view live (owner 12-16: 'exactly promoted as is'): linked from Data, frame loop sleeps after 320 ms sti…"
@@ -3926,22 +3942,6 @@
    {
     "t": 1797372611,
     "s": "STATE: Obsidian landed, waiting on the obsidian-vault repo"
-   },
-   {
-    "t": 1797372584,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797372565,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797372561,
-    "s": "Land day-1215-obsidian (ZEUS Brain to the private obsidian-vault repo + phone notes in board read): jarvis-v1…"
-   },
-   {
-    "t": 1797372489,
-    "s": "Merge branch 'day-1215-obsidian' of https://github.com/dcondax1-wq/olympus into pc"
    }
   ],
   "branches": []
