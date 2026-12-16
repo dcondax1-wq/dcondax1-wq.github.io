@@ -3822,7 +3822,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797395760,
+   "t": 1797433200,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3843,6 +3843,22 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1797433082,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797433059,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797433054,
+    "s": "Week in Review: all 5 12-15 trades, break-even as its own count + $749 saved, last known payout/clocks while…"
+   },
+   {
+    "t": 1797417070,
+    "s": "Kalshi cloud paper: 2026-12-16 (12 live-leg bets +$3.87; all legs 20 bets -$2.96)"
+   },
    {
     "t": 1797394924,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
@@ -3926,22 +3942,6 @@
    {
     "t": 1797377498,
     "s": "Ledger: 12-15 18:31 ET finder round (PC on Sunday code by design; update-while-down idea)"
-   },
-   {
-    "t": 1797375153,
-    "s": "STATE: nightly Obsidian push runs from the lead session"
-   },
-   {
-    "t": 1797375114,
-    "s": "STATE: obsidian-vault made by the owner, first brain push done"
-   },
-   {
-    "t": 1797374611,
-    "s": "STATE: 17:40 PC check: bot back, PC on b581a45 (live updates wait for Fri), owner asked about update tonight"
-   },
-   {
-    "t": 1797372611,
-    "s": "STATE: Obsidian landed, waiting on the obsidian-vault repo"
    }
   ],
   "branches": []
