@@ -1,15 +1,15 @@
 {
  "v": 1,
  "kind": "olympus-polis",
- "date": "2026-12-15",
- "built": "2026-12-15T22:05:09Z",
+ "date": "2026-12-16",
+ "built": "2026-12-16T02:57:12Z",
  "demo": false,
  "paper": true,
  "label": "Written from the published files. Nothing is invented. Paper only.",
  "herald": [
   {
    "kind": "money",
-   "day": "2026-12-15",
+   "day": "2026-12-16",
    "cry": "The 5 money machines reckon about $1,493.81 a month. An estimate, not a promise.",
    "plain": "Money machines (paper): an estimate of about $1,493.81 a month. Not a promise.",
    "usd": 1493.81,
@@ -123,8 +123,8 @@
     "date": "2027-01-27",
     "date_words": "Wed 27 Jan",
     "time": "14:00",
-    "days_left": 43,
-    "when": "in 43 days",
+    "days_left": 42,
+    "when": "in 42 days",
     "verify": true,
     "week_of": null
    },
@@ -140,8 +140,8 @@
     "date": "2027-02-05",
     "date_words": "Fri 5 Feb",
     "time": "08:30",
-    "days_left": 52,
-    "when": "in 52 days",
+    "days_left": 51,
+    "when": "in 51 days",
     "verify": true,
     "week_of": null
    },
@@ -157,8 +157,8 @@
     "date": "2027-03-05",
     "date_words": "Fri 5 Mar",
     "time": "08:30",
-    "days_left": 80,
-    "when": "in 80 days",
+    "days_left": 79,
+    "when": "in 79 days",
     "verify": true,
     "week_of": null
    },
@@ -174,8 +174,8 @@
     "date": "2027-03-10",
     "date_words": "Wed 10 Mar",
     "time": "16:00",
-    "days_left": 85,
-    "when": "in 85 days",
+    "days_left": 84,
+    "when": "in 84 days",
     "verify": false,
     "week_of": "2027-03-08"
    },
@@ -191,8 +191,8 @@
     "date": "2027-03-17",
     "date_words": "Wed 17 Mar",
     "time": "14:00",
-    "days_left": 92,
-    "when": "in 92 days",
+    "days_left": 91,
+    "when": "in 91 days",
     "verify": true,
     "week_of": null
    }
@@ -295,9 +295,9 @@
  "stoic": {
   "mood": "quiet",
   "why": "A quiet day with no fresh trade: a line on today's task.",
-  "text": "Hold every hour in your grasp. Lay hold of to-day's task, and you will not need to depend so much upon to-morrow's.",
+  "text": "Everywhere means nowhere.",
   "author": "Seneca",
-  "work": "Moral Letters 1",
+  "work": "Moral Letters 2",
   "translator": "R. M. Gummere",
   "public_domain": true
  },

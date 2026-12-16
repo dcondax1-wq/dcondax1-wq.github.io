@@ -1,7 +1,7 @@
 {
  "v": 1,
  "title": "ZEUS this week",
- "built": "2026-12-15 17:03 ET",
+ "built": "2026-12-15 21:57 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-12-14",
@@ -10,7 +10,7 @@
   "complete": false,
   "sessions_done": 2
  },
- "pc": "PC last reported Dec 15 17:00 ET",
+ "pc": "PC last reported Dec 15 19:17 ET",
  "accounts": [
   {
    "key": "zlarior",
@@ -18,7 +18,7 @@
    "plan": "MFFU Builder 50K",
    "stage": "eval",
    "end": 51552.92,
-   "src": "PC live, Dec 15 17:00 ET",
+   "src": "PC live, Dec 15 19:16 ET",
    "room": 1473.82,
    "to_pass": 1447.08,
    "trades": 2,
@@ -47,7 +47,7 @@
    "plan": "MFFU Builder 25K (funded)",
    "stage": "funded",
    "end": 25630.94,
-   "src": "PC live, Dec 15 17:00 ET",
+   "src": "PC live, Dec 15 19:16 ET",
    "room": 747.98,
    "to_pass": null,
    "trades": 1,
@@ -74,35 +74,36 @@
    "name": "Rapid EOD 25K",
    "plan": "MFFU Rapid EOD 25K",
    "stage": "eval",
-   "end": 25230.58,
-   "src": "PC live, Dec 15 17:00 ET",
-   "room": null,
-   "to_pass": 1269.42,
+   "end": 25231.0,
+   "src": "PC live, Dec 15 19:17 ET",
+   "room": 845.0,
+   "to_pass": 1269.0,
    "trades": 0,
    "win_pct": null,
    "usd_week": 0,
    "best_day": null,
    "strat": "Zlarior",
-   "start": 25230.58,
+   "start": 25231.0,
    "wins": 0,
    "losses": 0,
    "r_week": null,
-   "to_pass_start": 1269.42,
+   "room_start": 845.0,
+   "to_pass_start": 1269.0,
    "consistency": {
     "rule": "Rapid EOD eval: best day at most 30% of the profit",
     "line": "No trading day this week."
    },
-   "status_line": "$1,269 to pass"
+   "status_line": "$1,269 to pass, $845 of room above the floor"
   },
   {
    "key": "fresh25",
    "name": "Zlarior 25K #2",
    "plan": "MFFU Builder 25K",
    "stage": "eval",
-   "end": 25441.06,
-   "src": "PC live, Dec 15 17:00 ET",
-   "room": null,
-   "to_pass": 1058.94,
+   "end": 25441.0,
+   "src": "PC live, Dec 15 19:17 ET",
+   "room": 559.0,
+   "to_pass": 1059.0,
    "trades": 2,
    "win_pct": 100,
    "usd_week": 0.3,
@@ -111,41 +112,43 @@
     "usd": 0.3
    },
    "strat": "Zlarior",
-   "start": 25440.76,
+   "start": 25440.7,
    "wins": 2,
    "losses": 0,
    "r_week": null,
-   "to_pass_start": 1059.24,
+   "room_start": 558.7,
+   "to_pass_start": 1059.3,
    "consistency": {
     "rule": "Builder eval: no best-day rule",
     "line": "best day 12-15 +$0: fine (no rule in the eval)."
    },
-   "status_line": "$1,059 to pass"
+   "status_line": "$1,059 to pass, $559 of room above the floor"
   },
   {
    "key": "rapid2",
-   "name": "Rapid EOD 25K (#2)",
-   "plan": "",
+   "name": "Rapid EOD 25K #2",
+   "plan": "MFFU Rapid EOD 25K",
    "stage": "eval",
-   "end": 24888.86,
-   "src": "PC live, Dec 15 17:00 ET",
-   "room": null,
-   "to_pass": 1611.14,
+   "end": 24889.0,
+   "src": "PC live, Dec 15 19:17 ET",
+   "room": 869.0,
+   "to_pass": 1611.0,
    "trades": 0,
    "win_pct": null,
    "usd_week": 0,
    "best_day": null,
    "strat": "Zlarior",
-   "start": 24888.86,
+   "start": 24889.0,
    "wins": 0,
    "losses": 0,
    "r_week": null,
-   "to_pass_start": 1611.14,
+   "room_start": 869.0,
+   "to_pass_start": 1611.0,
    "consistency": {
-    "rule": "Builder eval: no best-day rule",
+    "rule": "Rapid EOD eval: best day at most 30% of the profit",
     "line": "No trading day this week."
    },
-   "status_line": "$1,611 to pass"
+   "status_line": "$1,611 to pass, $869 of room above the floor"
   }
  ],
  "strategies": [
@@ -200,13 +203,13 @@
   "n": 200,
   "items": [
    "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)",
-   "Kalshi cloud paper: 2026-12-15 (11 live-leg bets +$3.02; all legs 18 bets -$5.66)",
    "vault: rebuilt for this landing (tools/obsidian_brain.py)",
-   "Land visual fixes 1-3 (phone meter + iPhone governor p4, lighter NQ / Jarvis / Home): version...",
-   "docs/perf/JVCLEAN_1215: test results (all failures pre-existing on origin/pc)",
-   "Project skills: 9 free Anthropic skills (lead-finder, outreach, proposals, invoice-chase, SEO x2,...",
-   "docs/perf/after/nq: before|after screenshots of the NQ page (390x844, default + full tier)",
-   "nq clean: the Pillars strip's rules in a non-blocking nq/pillarstrip.css (id=pheroCss), keeps NQ..."
+   "Land hubs-nightly-20261216: phone root worker le-public-v309 for the rebuilt hub data",
+   "Hubs nightly 2026-12-16: 7 hubs rebuilt, grade 2026-12-15 (no scored calls, bars to 12-14)",
+   "Finder 12-15 21:31 ET: PC silence facts (12-14 was not a Windows restart), owner to-do =...",
+   "Nightly learning 2026-12-15",
+   "Report keeps itself running: hang timer, retry, separate 5-min guard task, network fix ON",
+   "PC checklist: 'Connect on startup' ignores NinjaTrader's Simulation/Playback connections"
   ]
  },
  "next": {
@@ -290,16 +293,7 @@
   "lesson": "Closed early by the rules (break-even / time / 15-minute check) with a small gain. Fine: the rules cap risk, not upside."
  },
  "worst": null,
- "kalshi": {
-  "src": "PC status post (card)",
-  "mode": "paper",
-  "loss_used": 0.0,
-  "loss_stop": 13.75,
-  "last": "WLLLWLWWWW",
-  "bets_total": 42,
-  "won_pct": 64,
-  "line": "K8 (paper): $0 of the $13.75 weekly loss stop used; last 10 bets WLLLWLWWWW; 42 bets so far, 64% won."
- },
+ "kalshi": null,
  "calendar": [
   {
    "date": "2026-12-21",
@@ -369,10 +363,12 @@
    "src": "Decide card"
   }
  ],
- "missing": [],
+ "missing": [
+  "PC live numbers: last report Dec 15 19:17 ET (2 h ago)"
+ ],
  "sources": {
   "trades": "data pipe (pulled), PC status post",
   "plan_updated": "2026-11-20",
-  "board_pc": "Dec 15 17:00 ET"
+  "board_pc": "Dec 15 19:17 ET"
  }
 }

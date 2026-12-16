@@ -1,8 +1,8 @@
 {
  "v": 1,
  "kind": "olympus-money-truth",
- "built": 1797372310,
- "asof": "2026-12-15T17:05:10-05:00",
+ "built": 1797389833,
+ "asof": "2026-12-15T21:57:13-05:00",
  "stale_after_h": 36,
  "rule": "Four buckets, never added together: paid (realized), spent (purchases), open (sim, not money), projections (ESTIMATES).",
  "realized": {
@@ -83,7 +83,7 @@
   "label": "Open account profit (sim / eval): NOT money until a payout reaches your bank",
   "sim": true,
   "state": "ok",
-  "total": 2744,
+  "total": 2745,
   "items": [
    {
     "name": "Zlarior",
@@ -92,7 +92,7 @@
     "start": 50000.0,
     "balance": 51552.92,
     "profit": 1552.92,
-    "asof": "2026-12-15T17:00:00-05:00"
+    "asof": "2026-12-15T19:16:53-05:00"
    },
    {
     "name": "ATLAS",
@@ -101,37 +101,37 @@
     "start": 25000.0,
     "balance": 25630.94,
     "profit": 630.94,
-    "asof": "2026-12-15T17:00:00-05:00"
+    "asof": "2026-12-15T19:16:53-05:00"
    },
    {
     "name": "Rapid EOD 25K",
     "plan": "MFFU Rapid EOD 25K",
     "stage": "eval",
     "start": 25000.0,
-    "balance": 25230.58,
-    "profit": 230.58,
-    "asof": "2026-12-15T17:00:00-05:00"
+    "balance": 25231.0,
+    "profit": 231.0,
+    "asof": "2026-12-15T19:17:24-05:00"
    },
    {
     "name": "Zlarior 25K #2",
     "plan": "MFFU Builder 25K",
     "stage": "eval",
     "start": 25000.0,
-    "balance": 25441.06,
-    "profit": 441.06,
-    "asof": "2026-12-15T17:00:00-05:00"
+    "balance": 25441.0,
+    "profit": 441.0,
+    "asof": "2026-12-15T19:17:24-05:00"
    },
    {
-    "name": "Rapid EOD 25K (#2)",
-    "plan": null,
+    "name": "Rapid EOD 25K #2",
+    "plan": "MFFU Rapid EOD 25K",
     "stage": "eval",
     "start": 25000.0,
-    "balance": 24888.86,
-    "profit": -111.14,
-    "asof": "2026-12-15T17:00:00-05:00"
+    "balance": 24889.0,
+    "profit": -111.0,
+    "asof": "2026-12-15T19:17:24-05:00"
    }
   ],
-  "asof": "2026-12-15T17:00:00-05:00",
+  "asof": "2026-12-15T19:16:53-05:00",
   "source": "the PC's status report (tools/board.py: heartbeat + signed ntfy post)",
   "note": "Balances on MFFU's sim and eval accounts. A payout turns part of it into real money; a lost account turns it into $0."
  },

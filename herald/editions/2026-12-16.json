@@ -1,13 +1,13 @@
 {
  "v": 1,
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "number": 2,
- "built": "2026-12-15T22:05:09Z",
+ "built": "2026-12-16T02:57:12Z",
  "demo": false,
  "masthead": {
   "title": "The Olympus Herald",
   "motto": "Only what the files say",
-  "date_words": "Tuesday, 15 December 2026"
+  "date_words": "Wednesday, 16 December 2026"
  },
  "label": "Some stories rest on sample data and say so.",
  "lead": {
@@ -149,9 +149,9 @@
    "standfirst": "Who is building what today, straight from the lead's roster.",
    "body": [
     "The roster the lead keeps lists 10 build agents at work on OLYMPUS, each on a branch of its own.",
-    "On the bench today: NQ bot: The NQ page and the kit that updates the PC's bot folder.",
-    "Next to it: Colosseum: A 3D arena where two strategies duel on real numbers.",
-    "And a third: Jarvis home: A clean, beautiful Jarvis first screen with a golden-hour courtyard.",
+    "On the bench today: Jarvis brain: Search everything, follow-up questions, briefings, tours.",
+    "Next to it: NQ bot: The NQ page and the kit that updates the PC's bot folder.",
+    "And a third: Colosseum: A 3D arena where two strategies duel on real numbers.",
     "Between them they cover 9 areas: arena, cities, data, design, factory, jarvis, quality, research, trading.",
     "The roster was last updated at 2026-11-11T01:10:00Z."
    ],
@@ -161,6 +161,16 @@
      "src": "handoff/agents_now.json",
      "calc": "count of agents",
      "raw": 10
+    },
+    {
+     "t": "Jarvis brain",
+     "src": "handoff/agents_now.json",
+     "quote": true
+    },
+    {
+     "t": "Search everything, follow-up questions, briefings, tours",
+     "src": "handoff/agents_now.json",
+     "quote": true
     },
     {
      "t": "NQ bot",
@@ -179,16 +189,6 @@
     },
     {
      "t": "A 3D arena where two strategies duel on real numbers",
-     "src": "handoff/agents_now.json",
-     "quote": true
-    },
-    {
-     "t": "Jarvis home",
-     "src": "handoff/agents_now.json",
-     "quote": true
-    },
-    {
-     "t": "A clean, beautiful Jarvis first screen with a golden-hour courtyard",
      "src": "handoff/agents_now.json",
      "quote": true
     },
@@ -942,40 +942,40 @@
  },
  "quiz": [
   {
-   "id": "f3",
-   "topic": "flat",
-   "q": "A trade is open at 15:50 and looks great. You",
-   "o": [
-    "Let it close at 15:55",
-    "Hold it overnight",
-    "Add to it"
-   ],
-   "a": 0,
-   "why": "Flat at 15:55, every day. Overnight is not part of the plan."
-  },
-  {
-   "id": "z1",
+   "id": "z2",
    "topic": "size",
-   "q": "The stop is wide today. How many micros?",
+   "q": "The stop is tight today. The rules allow",
    "o": [
-    "Fewer: size follows the stop",
-    "The same as always",
-    "More, to make the money back"
+    "More micros, up to the risk cap",
+    "Fewer micros",
+    "Exactly the same number"
    ],
    "a": 0,
-   "why": "A wide stop means less risk per micro, so you carry fewer. The dollars risked stay inside the plan."
+   "why": "A small stop allows more micros, but never above the cap the account rules give you."
   },
   {
-   "id": "t3",
+   "id": "t4",
    "topic": "target",
-   "q": "The target is based on",
+   "q": "At 1R in profit the stop goes to",
    "o": [
-    "The 18:00 open plus or minus one VIX day move",
-    "Yesterday's high",
-    "A round number"
+    "Break-even, plus the costs (+1.25 points)",
+    "The target",
+    "Further away"
    ],
    "a": 0,
-   "why": "The 18:00 New York open plus or minus one VIX day move, the same every day."
+   "why": "At 1R the stop moves to break-even plus costs. That is the only stop move allowed."
+  },
+  {
+   "id": "f2",
+   "topic": "flat",
+   "q": "What is the latest time for a new entry?",
+   "o": [
+    "15:30 New York",
+    "15:55",
+    "16:10"
+   ],
+   "a": 0,
+   "why": "Entries run from 02:00 to 15:30 ET, so a trade has time to work before flat."
   }
  ],
  "interviews": [
@@ -1021,22 +1021,22 @@
    ]
   },
   {
-   "id": "builder:afc68d30",
-   "name": "Pinakes",
-   "title": "Build agent, data",
+   "id": "builder:a802da40",
+   "name": "Hellas",
+   "title": "Build agent, cities",
    "src": "handoff/agents_now.json",
    "qa": [
     {
      "q": "What are you building?",
-     "a": "A browser for every table of data OLYMPUS has."
+     "a": "A world of 200+ cities built from the real research data."
     },
     {
      "q": "Where does your work live?",
-     "a": "On my own branch, worktree-agent-afc68d30fdf5b4f1b. The lead merges it when it is ready."
+     "a": "On my own branch, worktree-agent-a802da4078c305b1b. The lead merges it when it is ready."
     },
     {
      "q": "Which part of OLYMPUS is yours?",
-     "a": "The data area."
+     "a": "The cities area."
     }
    ]
   }
