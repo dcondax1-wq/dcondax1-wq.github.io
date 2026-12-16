@@ -1,79 +1,79 @@
 {
  "v": 1,
- "t": 1797399893,
+ "t": 1797410695,
  "items": [
   {
-   "t": 1797399893,
+   "t": 1797410695,
    "lvl": "bad",
    "k": "watch",
-   "txt": "Claude checked at 12:44 AM ET: 4 things to look at",
+   "txt": "Claude checked at 3:44 AM ET: 4 things to look at",
    "src": "claude"
   },
   {
-   "t": 1797399893,
+   "t": 1797410695,
    "lvl": "bad",
    "k": "pc",
-   "txt": "PC report 5.5 h old (heartbeat): the PC is quiet, check it is on",
+   "txt": "PC report 8.5 h old (heartbeat): the PC is quiet, check it is on",
    "src": "claude"
   },
   {
-   "t": 1797399893,
+   "t": 1797410695,
    "lvl": "warn",
    "k": "feed:PC status post|Zlarior K is not in the PC's report (pl",
    "txt": "Zlarior 50K: not in the PC's report yet",
    "src": "claude"
   },
   {
-   "t": 1797399893,
+   "t": 1797410695,
    "lvl": "warn",
    "k": "feed:PC status post|ATLAS K is not in the PC's report (plan",
    "txt": "ATLAS 25K: not in the PC's report yet",
    "src": "claude"
   },
   {
-   "t": 1797399893,
+   "t": 1797410695,
    "lvl": "warn",
    "k": "feed:stale",
-   "txt": "Site file not refreshed: edge (oldest 30.2 h)",
+   "txt": "Site file not refreshed: edge (oldest 33.2 h)",
    "src": "claude"
   },
   {
-   "t": 1797399893,
+   "t": 1797410695,
    "lvl": "info",
    "k": "acct:zlarior",
    "txt": "Zlarior: $1,447 to pass, room $1,474",
    "src": "claude"
   },
   {
-   "t": 1797399893,
+   "t": 1797410695,
    "lvl": "info",
    "k": "acct:atlas",
    "txt": "ATLAS: funded, room $748",
    "src": "claude"
   },
   {
-   "t": 1797399893,
+   "t": 1797410695,
    "lvl": "info",
    "k": "acct:rapid1",
    "txt": "Rapid EOD 25K: $1,269 to pass, room $845",
    "src": "claude"
   },
   {
-   "t": 1797399893,
+   "t": 1797410695,
    "lvl": "info",
    "k": "acct:fresh25",
    "txt": "Zlarior 25K #2: $1,059 to pass, room $559",
    "src": "claude"
   },
   {
-   "t": 1797399893,
+   "t": 1797410695,
    "lvl": "info",
    "k": "acct:rapid2",
    "txt": "Rapid EOD 25K #2: $1,611 to pass, room $869",
    "src": "claude"
   },
   {
-   "t": 1797399893,
+   "t": 1797410695,
    "lvl": "ok",
    "k": "k7",
    "txt": "7-day clocks: all OK, next Dec 22 (PC's last report Tue 7:17 PM ET)",
