@@ -1,7 +1,7 @@
 {
  "v": 1,
  "title": "ZEUS this week",
- "built": "2026-12-15 21:57 ET",
+ "built": "2026-12-15 22:52 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-12-14",
@@ -202,14 +202,14 @@
  "changes": {
   "n": 200,
   "items": [
+   "Brain view live (owner 12-16: 'exactly promoted as is'): linked from Data, frame loop sleeps after...",
    "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)",
    "vault: rebuilt for this landing (tools/obsidian_brain.py)",
    "Land hubs-nightly-20261216: phone root worker le-public-v309 for the rebuilt hub data",
    "Hubs nightly 2026-12-16: 7 hubs rebuilt, grade 2026-12-15 (no scored calls, bars to 12-14)",
    "Finder 12-15 21:31 ET: PC silence facts (12-14 was not a Windows restart), owner to-do =...",
    "Nightly learning 2026-12-15",
-   "Report keeps itself running: hang timer, retry, separate 5-min guard task, network fix ON",
-   "PC checklist: 'Connect on startup' ignores NinjaTrader's Simulation/Playback connections"
+   "Report keeps itself running: hang timer, retry, separate 5-min guard task, network fix ON"
   ]
  },
  "next": {
@@ -364,7 +364,7 @@
   }
  ],
  "missing": [
-  "PC live numbers: last report Dec 15 19:17 ET (2 h ago)"
+  "PC live numbers: last report Dec 15 19:17 ET (3 h ago)"
  ],
  "sources": {
   "trades": "data pipe (pulled), PC status post",
