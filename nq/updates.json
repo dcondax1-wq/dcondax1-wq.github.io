@@ -1,82 +1,82 @@
 {
  "v": 1,
- "t": 1797385313,
+ "t": 1797392505,
  "items": [
   {
-   "t": 1797385313,
+   "t": 1797392505,
    "lvl": "bad",
    "k": "watch",
-   "txt": "Claude checked at 8:41 PM ET: 4 things to look at",
+   "txt": "Claude checked at 10:41 PM ET: 3 things to look at",
    "src": "claude"
   },
   {
-   "t": 1797385313,
+   "t": 1797392505,
    "lvl": "bad",
    "k": "pc",
-   "txt": "PC report 1.4 h old (heartbeat): the PC is quiet, check it is on",
+   "txt": "PC report 3.4 h old (heartbeat): the PC is quiet, check it is on",
    "src": "claude"
   },
   {
-   "t": 1797385313,
+   "t": 1797392505,
    "lvl": "warn",
    "k": "feed:PC status post|Zlarior K is not in the PC's report (pl",
    "txt": "Zlarior 50K: not in the PC's report yet",
    "src": "claude"
   },
   {
-   "t": 1797385313,
+   "t": 1797392505,
    "lvl": "warn",
    "k": "feed:PC status post|ATLAS K is not in the PC's report (plan",
    "txt": "ATLAS 25K: not in the PC's report yet",
    "src": "claude"
   },
   {
-   "t": 1797385313,
-   "lvl": "warn",
-   "k": "landed:hubs",
-   "txt": "Market Brain hub scores last landed Dec 13: they wait on new NQ bars (the cloud's bars end Dec 14: the PC's data push)",
-   "src": "claude"
-  },
-  {
-   "t": 1797385313,
+   "t": 1797392505,
    "lvl": "info",
    "k": "acct:zlarior",
    "txt": "Zlarior: $1,447 to pass, room $1,474",
    "src": "claude"
   },
   {
-   "t": 1797385313,
+   "t": 1797392505,
    "lvl": "info",
    "k": "acct:atlas",
    "txt": "ATLAS: funded, room $748",
    "src": "claude"
   },
   {
-   "t": 1797385313,
+   "t": 1797392505,
    "lvl": "info",
    "k": "acct:rapid1",
    "txt": "Rapid EOD 25K: $1,269 to pass, room $845",
    "src": "claude"
   },
   {
-   "t": 1797385313,
+   "t": 1797392505,
    "lvl": "info",
    "k": "acct:fresh25",
    "txt": "Zlarior 25K #2: $1,059 to pass, room $559",
    "src": "claude"
   },
   {
-   "t": 1797385313,
+   "t": 1797392505,
    "lvl": "info",
    "k": "acct:rapid2",
    "txt": "Rapid EOD 25K #2: $1,611 to pass, room $869",
    "src": "claude"
   },
   {
-   "t": 1797385313,
+   "t": 1797392505,
    "lvl": "ok",
    "k": "k7",
    "txt": "7-day clocks: all OK, next Dec 22 (PC's last report Tue 7:17 PM ET)",
+   "src": "claude"
+  },
+  {
+   "t": 1797392505,
+   "lvl": "ok",
+   "k": "fixed:landed:hubs",
+   "txt": "Fixed: Market Brain hub scores last landed Dec 13: they wait on new NQ bars (the cloud's bars end Dec 14: the PC's da...",
    "src": "claude"
   },
   {
