@@ -1,12 +1,12 @@
 {
  "v": 1,
- "t": 1797433523,
+ "t": 1797442895,
  "items": [
   {
-   "t": 1797433523,
+   "t": 1797442895,
    "lvl": "warn",
    "k": "watch",
-   "txt": "Claude checked at 10:05 AM ET: 4 things to look at",
+   "txt": "Claude checked at 12:41 PM ET: 3 things to look at",
    "src": "claude"
   },
   {
@@ -31,31 +31,38 @@
    "src": "claude"
   },
   {
-   "t": 1797433523,
-   "lvl": "warn",
-   "k": "feed:stale",
-   "txt": "Site file not refreshed: edge (oldest 39.6 h)",
-   "src": "claude"
-  },
-  {
-   "t": 1797433523,
+   "t": 1797442895,
    "lvl": "info",
    "k": "pc",
    "txt": "PC off today on purpose (owner turned it off for the day): no alerts until it is back",
    "src": "claude"
   },
   {
-   "t": 1797433523,
+   "t": 1797442895,
    "lvl": "info",
    "k": "acct:atlas",
    "txt": "ATLAS: passed",
    "src": "claude"
   },
   {
-   "t": 1797433523,
+   "t": 1797442895,
+   "lvl": "info",
+   "k": "feed:stale",
+   "txt": "Site file not refreshed: edge (oldest 42.2 h): they refresh when the PC is back",
+   "src": "claude"
+  },
+  {
+   "t": 1797442895,
    "lvl": "ok",
    "k": "k7",
    "txt": "7-day clocks: all OK, next Dec 22 (PC's last report Tue 7:17 PM ET)",
+   "src": "claude"
+  },
+  {
+   "t": 1797442895,
+   "lvl": "ok",
+   "k": "fixed:feed:stale",
+   "txt": "Fixed: Site file not refreshed: edge (oldest 39.6 h)",
    "src": "claude"
   },
   {
