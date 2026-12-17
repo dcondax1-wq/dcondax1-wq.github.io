@@ -1,61 +1,68 @@
 {
  "v": 1,
- "t": 1797457292,
+ "t": 1797468838,
  "items": [
   {
-   "t": 1797457292,
-   "lvl": "ok",
+   "t": 1797468838,
+   "lvl": "warn",
    "k": "watch",
-   "txt": "Claude checked at 4:41 PM ET: all fine",
+   "txt": "Claude checked at 7:53 PM ET: 1 thing to look at",
    "src": "claude"
   },
   {
-   "t": 1797457292,
+   "t": 1797468838,
+   "lvl": "warn",
+   "k": "k7",
+   "txt": "7-day clock: 5 accounts last day Dec 22 (in 5 days). PC off since Tue 7:17 PM: on by Dec 21 3 PM ET for keep-alive",
+   "src": "claude"
+  },
+  {
+   "t": 1797468838,
    "lvl": "info",
    "k": "pc",
    "txt": "PC off today on purpose (owner turned it off for the day): no alerts until it is back",
    "src": "claude"
   },
   {
-   "t": 1797457292,
+   "t": 1797468838,
    "lvl": "info",
    "k": "acct:atlas",
    "txt": "ATLAS: passed",
    "src": "claude"
   },
   {
-   "t": 1797457292,
+   "t": 1797468838,
    "lvl": "info",
    "k": "feed:PC status post|Zlarior K is not in the PC's report (pl",
    "txt": "Zlarior 50K: no PC numbers today (PC off on purpose)",
    "src": "claude"
   },
   {
-   "t": 1797457292,
+   "t": 1797468838,
    "lvl": "info",
    "k": "feed:PC status post|ATLAS K is not in the PC's report (plan",
    "txt": "ATLAS 25K: no PC numbers today (PC off on purpose)",
    "src": "claude"
   },
   {
-   "t": 1797457292,
+   "t": 1797468838,
    "lvl": "info",
    "k": "feed:PC status post|Rapid EOD K is not in the PC's report",
    "txt": "Rapid EOD 25K #2: no PC numbers today (PC off on purpose)",
    "src": "claude"
   },
   {
-   "t": 1797457292,
+   "t": 1797468838,
    "lvl": "info",
    "k": "feed:stale",
-   "txt": "2 site files not refreshed: home, edge (oldest 46.2 h): they refresh when the PC is back",
+   "txt": "Site file not refreshed: edge (oldest 2.1 days): they refresh when the PC is back",
    "src": "claude"
   },
   {
-   "t": 1797457292,
-   "lvl": "ok",
-   "k": "k7",
-   "txt": "7-day clocks: all OK, next Dec 22 (PC's last report Tue 7:17 PM ET)",
+   "t": 1797468838,
+   "lvl": "info",
+   "k": "data:bars",
+   "txt": "Cloud NQ/ES bars end Mon Dec 14: the PC sends them when it is back on",
    "src": "claude"
   },
   {
