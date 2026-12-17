@@ -1,75 +1,89 @@
 {
  "v": 1,
- "t": 1797468838,
+ "t": 1797471714,
  "items": [
   {
-   "t": 1797468838,
+   "t": 1797471714,
    "lvl": "warn",
    "k": "watch",
-   "txt": "Claude checked at 7:53 PM ET: 1 thing to look at",
+   "txt": "Claude checked at 8:41 PM ET: 7 things to look at",
    "src": "claude"
   },
   {
-   "t": 1797468838,
+   "t": 1797471714,
    "lvl": "warn",
-   "k": "k7",
-   "txt": "7-day clock: 5 accounts last day Dec 22 (in 5 days). PC off since Tue 7:17 PM: on by Dec 21 3 PM ET for keep-alive",
-   "src": "claude"
-  },
-  {
-   "t": 1797468838,
-   "lvl": "info",
    "k": "pc",
-   "txt": "PC off today on purpose (owner turned it off for the day): no alerts until it is back",
+   "txt": "PC bars a few min late (flat, no trade): usually clears itself; if still there next check, re-add LE_BarFeed",
    "src": "claude"
   },
   {
-   "t": 1797468838,
+   "t": 1797471714,
+   "lvl": "warn",
+   "k": "rd",
+   "txt": "PC says before 02:00 ET: Price bars are stale (1 min feed). Fix: On the PC: NinjaTrader > the MNQ chart with LE_BarFe...",
+   "src": "claude"
+  },
+  {
+   "t": 1797471714,
+   "lvl": "warn",
+   "k": "feed:PC status post|Zlarior K is not in the PC's report (pl",
+   "txt": "Zlarior 25K #2: not in the PC's report yet",
+   "src": "claude"
+  },
+  {
+   "t": 1797471714,
+   "lvl": "warn",
+   "k": "feed:PC status post|Rapid EOD K is not in the PC's report",
+   "txt": "Rapid EOD 25K #2: not in the PC's report yet",
+   "src": "claude"
+  },
+  {
+   "t": 1797471714,
+   "lvl": "warn",
+   "k": "feed:trading/trades.json|Zlarior K the PC balance says sinc",
+   "txt": "Site file trading/trades.json shows Zlarior 50K at -$100, the PC says $1,553 (pages using the PC report are right)",
+   "src": "claude"
+  },
+  {
+   "t": 1797471714,
+   "lvl": "warn",
+   "k": "feed:stale",
+   "txt": "Site file not refreshed: edge (oldest 2.1 days)",
+   "src": "claude"
+  },
+  {
+   "t": 1797471714,
+   "lvl": "warn",
+   "k": "data:bars",
+   "txt": "Cloud NQ/ES bars end Mon Dec 14, over 1 session old: nightly learning idle (data_pull --catchup fetches)",
+   "src": "claude"
+  },
+  {
+   "t": 1797471714,
+   "lvl": "info",
+   "k": "acct:z50k",
+   "txt": "Zlarior 50K: $1,447 to pass, room $1,474",
+   "src": "claude"
+  },
+  {
+   "t": 1797471714,
    "lvl": "info",
    "k": "acct:atlas",
-   "txt": "ATLAS: passed",
+   "txt": "ATLAS 25K: $719 to payout, room $748",
    "src": "claude"
   },
   {
-   "t": 1797468838,
-   "lvl": "info",
-   "k": "feed:PC status post|Zlarior K is not in the PC's report (pl",
-   "txt": "Zlarior 50K: no PC numbers today (PC off on purpose)",
-   "src": "claude"
-  },
-  {
-   "t": 1797468838,
-   "lvl": "info",
-   "k": "feed:PC status post|ATLAS K is not in the PC's report (plan",
-   "txt": "ATLAS 25K: no PC numbers today (PC off on purpose)",
-   "src": "claude"
-  },
-  {
-   "t": 1797468838,
-   "lvl": "info",
-   "k": "feed:PC status post|Rapid EOD K is not in the PC's report",
-   "txt": "Rapid EOD 25K #2: no PC numbers today (PC off on purpose)",
-   "src": "claude"
-  },
-  {
-   "t": 1797468838,
-   "lvl": "info",
-   "k": "feed:stale",
-   "txt": "Site file not refreshed: edge (oldest 2.1 days): they refresh when the PC is back",
-   "src": "claude"
-  },
-  {
-   "t": 1797468838,
-   "lvl": "info",
-   "k": "data:bars",
-   "txt": "Cloud NQ/ES bars end Mon Dec 14: the PC sends them when it is back on",
-   "src": "claude"
-  },
-  {
-   "t": 1797442963,
+   "t": 1797471714,
    "lvl": "ok",
-   "k": "fixed:feed:PC status post|Zlarior K is not in the PC's report (pl",
-   "txt": "Fixed: Zlarior 50K: not in the PC's report yet",
+   "k": "k7",
+   "txt": "7-day clocks: all OK, next Dec 22",
+   "src": "claude"
+  },
+  {
+   "t": 1797471714,
+   "lvl": "ok",
+   "k": "fixed:k7",
+   "txt": "Fixed: 7-day clock: 5 accounts last day Dec 22 (in 5 days). PC off since Tue 7:17 PM: on by Dec 21 3 PM ET for keep-a...",
    "src": "claude"
   },
   {
@@ -80,62 +94,18 @@
    "src": "claude"
   },
   {
-   "t": 1797442963,
-   "lvl": "ok",
-   "k": "fixed:feed:PC status post|Rapid EOD K is not in the PC's report",
-   "txt": "Fixed: Rapid EOD 25K #2: not in the PC's report yet",
-   "src": "claude"
-  },
-  {
-   "t": 1797442895,
-   "lvl": "ok",
-   "k": "fixed:feed:stale",
-   "txt": "Fixed: Site file not refreshed: edge (oldest 39.6 h)",
-   "src": "claude"
-  },
-  {
-   "t": 1797433523,
-   "lvl": "ok",
-   "k": "fixed:pc",
-   "txt": "Fixed: PC SILENT IN TRADING HOURS: no PC report since Tue 7:17 PM ET (12.4 h ago): is the PC on and the bot running?",
-   "src": "claude"
-  },
-  {
    "t": 1797392505,
    "lvl": "ok",
    "k": "fixed:landed:hubs",
    "txt": "Fixed: Market Brain hub scores last landed Dec 13: they wait on new NQ bars (the cloud's bars end Dec 14: the PC's da...",
    "src": "claude"
-  },
-  {
-   "t": 1797385313,
-   "lvl": "ok",
-   "k": "fixed:feed:trading/trades.json|Zlarior K the PC balance says sinc",
-   "txt": "Fixed: Site file trading/trades.json shows Zlarior 50K at -$100, the PC says $1,553 (pages using the PC report are ri...",
-   "src": "claude"
   }
  ],
  "k7seed": {
-  "t": 1797380245,
+  "t": 1797471166,
   "a": [
    {
     "nm": "ATLAS 25K funded",
-    "base": "fill",
-    "lf": "2026-12-15",
-    "hard": "2026-12-22",
-    "on": true,
-    "act": "2026-12-21"
-   },
-   {
-    "nm": "Rapid EOD 25K",
-    "base": "fill",
-    "lf": "2026-12-15",
-    "hard": "2026-12-22",
-    "on": true,
-    "act": "2026-12-21"
-   },
-   {
-    "nm": "Rapid EOD 25K #2",
     "base": "fill",
     "lf": "2026-12-15",
     "hard": "2026-12-22",
@@ -152,6 +122,22 @@
    },
    {
     "nm": "Zlarior 50K",
+    "base": "fill",
+    "lf": "2026-12-15",
+    "hard": "2026-12-22",
+    "on": true,
+    "act": "2026-12-21"
+   },
+   {
+    "nm": "Rapid EOD 25K",
+    "base": "fill",
+    "lf": "2026-12-15",
+    "hard": "2026-12-22",
+    "on": true,
+    "act": "2026-12-21"
+   },
+   {
+    "nm": "Rapid EOD 25K #2",
     "base": "fill",
     "lf": "2026-12-15",
     "hard": "2026-12-22",
