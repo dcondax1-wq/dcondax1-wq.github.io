@@ -3822,7 +3822,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797475980,
+   "t": 1797482580,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3844,6 +3844,94 @@
   "available": true,
   "commits": [
    {
+    "t": 1797482353,
+    "s": "Land night-1217-planner: version bumps (planner modules, wcdepts.css, root cache le-public-v317)"
+   },
+   {
+    "t": 1797482017,
+    "s": "Merge remote-tracking branch 'origin/night-1217-planner' into pc"
+   },
+   {
+    "t": 1797481854,
+    "s": "Planner 12-17: AFTER screenshots retaken on the final code"
+   },
+   {
+    "t": 1797481807,
+    "s": "Data catch-up: a half-recorded newest session counts as missing (bars to Wed 04:55 ET no longer read as curre…"
+   },
+   {
+    "t": 1797481766,
+    "s": "Planner 12-17: review fixes: the bots' windows in real instants (phones west of New York see the evening wind…"
+   },
+   {
+    "t": 1797481196,
+    "s": "Planner 12-17: AFTER screenshots retaken with the final type scale (+ calendar week / month)"
+   },
+   {
+    "t": 1797481064,
+    "s": "Planner 12-17: align with the Olympus house rules (research/design/1217/BRIEF.md): body 17 / secondary 15 / s…"
+   },
+   {
+    "t": 1797480979,
+    "s": "Land night-1217-agency: nightly Agency bot + Agency tab; site cache v316; runner job agency-nightly (daily 22…"
+   },
+   {
+    "t": 1797480353,
+    "s": "Planner 12-17: AFTER screenshots (390x844 @2x: every route, sheets, the week's fold, 10:42 / 5 PM / Saturday…"
+   },
+   {
+    "t": 1797480255,
+    "s": "Agency bot: 'sheet' = the PC's private drafts + phones for the leads the Agency tab shows; one-tap Google che…"
+   },
+   {
+    "t": 1797480242,
+    "s": "Planner 12-17: Today's timeline: the item on now carries the Now chip (no extra line); inside a free gap the…"
+   },
+   {
+    "t": 1797480167,
+    "s": "Planner 12-17: Later / Goals / More readable (48px rows, names wrap, nothing under 12px, one column), Later =…"
+   },
+   {
+    "t": 1797480158,
+    "s": "docs/AGENCY.md: point to the nightly agency bot (docs/AGENCY_BOT.md)"
+   },
+   {
+    "t": 1797480115,
+    "s": "Agency bot: carried-over drafts keep their first day; replay days stay consistent"
+   },
+   {
+    "t": 1797480041,
+    "s": "Agency bot: person-only listing names never public; mark/import work on a machine with no pipeline yet"
+   },
+   {
+    "t": 1797479894,
+    "s": "Agency bot: a fresh machine continues from the last public file; clearer private sheet"
+   },
+   {
+    "t": 1797479551,
+    "s": "Planner 12-17: lazy department imports as plain quoted URLs (bump_versions.py can bump them; one ?v per modul…"
+   },
+   {
+    "t": 1797479479,
+    "s": "Planner 12-17: bots' windows in the pure core (tested in NY + LA time), size floor test (= 12 px, rows = 16 p…"
+   },
+   {
+    "t": 1797479414,
+    "s": "Agency tab shows the real pipeline + tonight's Frederick-area data"
+   },
+   {
+    "t": 1797478879,
+    "s": "Planner 12-17: Today first (next up, focus, top 3, time blocks with the bots' windows, tasks + Later), Week r…"
+   },
+   {
+    "t": 1797478821,
+    "s": "Agency bot: one nightly command, leads - site check - score - drafts - pipeline (never sends)"
+   },
+   {
+    "t": 1797477844,
+    "s": "Planner 12-17: BEFORE screenshots (390x844 @2x, fixture + empty phone)"
+   },
+   {
     "t": 1797475965,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    },
@@ -3854,94 +3942,6 @@
    {
     "t": 1797475674,
     "s": "Hubs nightly 2026-12-16: 7 hubs rebuilt; grade only days the bars cover through the RTH close"
-   },
-   {
-    "t": 1797475071,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797475048,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797475042,
-    "s": "STATE: feed fixed 21:33 ET, bot trading again"
-   },
-   {
-    "t": 1797474760,
-    "s": "LEDGER: 12-16 21:30 ET finder round (PC FEED STALE since start, watch understated it: fixed)"
-   },
-   {
-    "t": 1797474720,
-    "s": "Health watch: bars hours old or NinjaTrader not running = red at once, never \"a few min late\""
-   },
-   {
-    "t": 1797473237,
-    "s": "Week in Review: a feed card with no strategy takes the same signal's live fill (12-15 06:25 on the 25K #2 = L…"
-   },
-   {
-    "t": 1797472932,
-    "s": "Week in Review: rebuilt with the PC ledgers (12-15 cards from the live fills)"
-   },
-   {
-    "t": 1797472878,
-    "s": "Week in Review: ledger cards take side / strategy / prices from the live fill; 12-15 reviews from the exact b…"
-   },
-   {
-    "t": 1797472682,
-    "s": "liquidity hub: a last session with no RTH bars (PC off 12-16) no longer crashes forecast(); it uses the last…"
-   },
-   {
-    "t": 1797472501,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797472478,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797472473,
-    "s": "Nightly learning 2026-12-16"
-   },
-   {
-    "t": 1797472254,
-    "s": "data: PC bars to 2026-12-16 (append-only, tools/data_pull.py --commit-data)"
-   },
-   {
-    "t": 1797471774,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797471750,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797471744,
-    "s": "STATE: PC back on 12-16 20:09 ET, all 5 armed"
-   },
-   {
-    "t": 1797468583,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797468559,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797468542,
-    "s": "Olympus emblem on every brand mark + HUD look on Trading / Money / Bots data panels"
-   },
-   {
-    "t": 1797466184,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797466158,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797466153,
-    "s": "STATE: intro 3 is Home's film, the new emblem is the Home Screen icon + header logo (shipped, published)"
    }
   ],
   "branches": []

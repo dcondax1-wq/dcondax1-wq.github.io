@@ -2,8 +2,8 @@
  * shell's header names the page): focus (a timer on the current task: objective, distraction capture, notes, history; the week counts FINISHED work),
  * habits (daily or N a week, gentle runs where one missed day is forgiven, never two; yesterday can be filled in) and reviews
  * (morning, evening, weekly prompts saved as entries, with facts computed from his own entries). */
-import * as C from './plancore.js?v=3';
-import { A, h, clear, now, btn, iconBtn, field, select, seg, bar, sheet, closeSheet, repaintSheet, commit, save, snap, toast, icon, $ } from './planui.js?v=3';
+import * as C from './plancore.js?v=4';
+import { A, h, clear, now, btn, iconBtn, field, select, seg, bar, sheet, closeSheet, repaintSheet, commit, save, snap, toast, icon, $ } from './planui.js?v=4';
 
 /* ------------------------------------------------------------------ focus */
 const mmss = (ms) => { const s = Math.max(0, Math.round(ms / 1000)); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`; };
@@ -110,7 +110,7 @@ export function renderHabits(root, o) {
   const T = now(), H = A.st.habits.filter((x) => !x.archived);
   if (!(o && o.bare)) root.appendChild(h('div', { class: 'sec-h' }, h('h2', { class: 'view-t', text: 'Habits' })));
   root.appendChild(h('section', { class: 'card' }, H.length ? [h('div', { class: 'sec-h' }, h('h2', { text: 'Today' }), h('span', { class: 'note', text: `${H.filter((x) => A.st.habitLog[T.day] && A.st.habitLog[T.day][x.id]).length} of ${H.length} done` })), ...H.map((x) => hrow(x, T))]
-    : h('div', { class: 'wc-empty' }, h('p', { text: 'No habits yet. Add one small thing you want to keep doing, like "Walk 20 min" or "Journal 3 lines", below. Tick it here (or on Weekly and Daily) when it is done.' }))));
+    : h('div', { class: 'wc-empty' }, h('p', { text: 'No habits yet. Add one small thing you want to keep doing, like "Walk 20 min" or "Journal 3 lines", below. Tick it here (or on Today and Week) when it is done.' }))));
   let per = 'day', target = 3;
   const name = h('input', { type: 'text', maxlength: '80', placeholder: 'New habit', 'aria-label': 'New habit name' });
   const tsel = select([1, 2, 3, 4, 5, 6].map((n) => [n, `${n}× a week`]), target, (v) => { target = Number(v); }, { 'aria-label': 'Times a week' }); tsel.hidden = true;
@@ -170,7 +170,7 @@ export function renderReview(root, o) {
   root.appendChild(seg([...(hasDaily ? [['daily', 'Daily']] : []), ['weekly', 'Weekly'], ['morning', 'Morning'], ['evening', 'Evening']], rKind, (v) => { rKind = v; A.render(); }, 'Review'));
   /* Weekly Command's compact summary of this week (written on Weekly), shown here next to the detailed prompts */
   const wk = rKind === 'weekly' && A.st.weeks && A.st.weeks[day] ? A.st.weeks[day].review : null;
-  if (wk && (wk.done || wk.problems || wk.next)) root.appendChild(h('section', { class: 'card' }, h('div', { class: 'sec-h' }, h('h2', { text: 'This week on Weekly' }), A.go ? btn('Edit on Weekly', () => A.go('weekly'), 'ghost') : null),
+  if (wk && (wk.done || wk.problems || wk.next)) root.appendChild(h('section', { class: 'card' }, h('div', { class: 'sec-h' }, h('h2', { text: 'This week on the Week page' }), A.go ? btn('Edit on Week', () => A.go('weekly'), 'ghost') : null),
     h('dl', {}, [['Accomplishments', wk.done], ['Problems', wk.problems], ['Next actions', wk.next]].filter(([, v]) => v && v.trim()).map(([k, v]) => [h('dt', { text: k }), h('dd', { text: v })]))));
   const F = facts(rKind, T), boxes = {};
   const card = h('section', { class: 'card' }, h('div', { class: 'sec-h' }, h('h2', { text: rKind === 'weekly' ? `Week of ${C.dayShort(day)}` : C.dayLong(day) }), ex ? h('span', { class: 'chip ok', text: 'saved' }) : null),
