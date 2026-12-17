@@ -1,7 +1,7 @@
 {
  "v": 1,
  "title": "ZEUS this week",
- "built": "2026-12-16 09:58 ET",
+ "built": "2026-12-16 19:07 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-12-14",
@@ -127,14 +127,14 @@
  "changes": {
   "n": 200,
   "items": [
-   "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)",
-   "vault: rebuilt for this landing (tools/obsidian_brain.py)",
-   "Week in Review: all 5 12-15 trades, break-even as its own count + $749 saved, last known...",
-   "Kalshi cloud paper: 2026-12-16 (12 live-leg bets +$3.87; all legs 20 bets -$2.96)",
-   "Data page = the owner's trading-desk HUD reference (hud.css/hud.js kit, day-hud-data) + Brain view...",
-   "Data page: neon trading-desk HUD from the owner's reference edit + a reusable HUD kit",
-   "Brain view live (owner 12-16: 'exactly promoted as is'): linked from Data, frame loop sleeps after...",
-   "Land hubs-nightly-20261216: phone root worker le-public-v309 for the rebuilt hub data"
+   "Home: intro 3 'Neural Cascade' is the opening film; the new Olympus emblem",
+   "Truth check: read the Kalshi K8 card's 'updated' time and allow a week (it is a weekly step), so a...",
+   "Watch: stale cloud bars on a planned PC-off day are info",
+   "Kalshi cloud paper: 2026-12-16 (14 live-leg bets -$0.71; all legs 22 bets -$7.54)",
+   "Ledger: 12-16 15:30 finder round (overnight PC-silent pushes after the off day)",
+   "Watch: on a planned PC-off day the earlier 'not in the PC's report' warns are not kept as 'unseen'",
+   "Watch: a planned PC-off day reads 'all fine'",
+   "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
   ]
  },
  "next": {

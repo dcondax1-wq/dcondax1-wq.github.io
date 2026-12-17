@@ -3822,7 +3822,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797433200,
+   "t": 1797466080,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3843,6 +3843,50 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1797465983,
+    "s": "Home: intro 3 'Neural Cascade' is the opening film; the new Olympus emblem (Home Screen icons + a moving head…"
+   },
+   {
+    "t": 1797463978,
+    "s": "Truth check: read the Kalshi K8 card's 'updated' time and allow a week (it is a weekly step), so a stopped re…"
+   },
+   {
+    "t": 1797460944,
+    "s": "Watch: stale cloud bars on a planned PC-off day are info ('the PC sends them when it is back on')"
+   },
+   {
+    "t": 1797458440,
+    "s": "Kalshi cloud paper: 2026-12-16 (14 live-leg bets -$0.71; all legs 22 bets -$7.54)"
+   },
+   {
+    "t": 1797453097,
+    "s": "Ledger: 12-16 15:30 finder round (overnight PC-silent pushes after the off day)"
+   },
+   {
+    "t": 1797442950,
+    "s": "Watch: on a planned PC-off day the earlier 'not in the PC's report' warns are not kept as 'unseen'"
+   },
+   {
+    "t": 1797442343,
+    "s": "Watch: a planned PC-off day reads 'all fine' (missing PC numbers and PC-fed stale files are info that day)"
+   },
+   {
+    "t": 1797439244,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797439227,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797439223,
+    "s": "STATE: intro films re-made and sent, waiting on the owner's pick"
+   },
+   {
+    "t": 1797439131,
+    "s": "Intro films: sources for the 3 Home opening film candidates (Signal Ring, Price Terrain, Neural Cascade)"
+   },
    {
     "t": 1797433082,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
@@ -3898,50 +3942,6 @@
    {
     "t": 1797389537,
     "s": "test_hub_dayplan: grade a finished day (even spacing landed on the 2024-12-24 half day after the 12-14 bars)"
-   },
-   {
-    "t": 1797389444,
-    "s": "Hubs nightly 2026-12-16: 7 hubs rebuilt, grade 2026-12-15 (no scored calls, bars to 12-14)"
-   },
-   {
-    "t": 1797388509,
-    "s": "Finder 12-15 21:31 ET: PC silence facts (12-14 was not a Windows restart), owner to-do = PC_SETUP.bat"
-   },
-   {
-    "t": 1797386628,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797386600,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797386594,
-    "s": "Nightly learning 2026-12-15"
-   },
-   {
-    "t": 1797384125,
-    "s": "STATE: report guard shipped (pc f4c18fb25), PC silent since 19:17 ET"
-   },
-   {
-    "t": 1797384087,
-    "s": "Report keeps itself running: hang timer, retry, separate 5-min guard task, network fix ON (owner 12-15: \"the…"
-   },
-   {
-    "t": 1797380824,
-    "s": "PC checklist: 'Connect on startup' ignores NinjaTrader's Simulation/Playback connections (owner's MFFU runs o…"
-   },
-   {
-    "t": 1797380128,
-    "s": "STATE: PC update landed 19:12 ET, auto-resume re-armed 5/5; 2nd update for the autoupdate cmd"
-   },
-   {
-    "t": 1797379477,
-    "s": "Remote 'autoupdate' on/off command: daily updates after the close, auto-resume re-arms (owner: update without…"
-   },
-   {
-    "t": 1797377498,
-    "s": "Ledger: 12-15 18:31 ET finder round (PC on Sunday code by design; update-while-down idea)"
    }
   ],
   "branches": []
