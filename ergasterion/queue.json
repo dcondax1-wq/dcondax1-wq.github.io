@@ -3802,7 +3802,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797524820,
+   "t": 1797525600,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3823,6 +3823,38 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1797525575,
+    "s": "data room: the intro fills the whole phone screen (each scene lifted to the middle and pushed in while the re…"
+   },
+   {
+    "t": 1797525185,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797525156,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797525149,
+    "s": "STATE: exact publish time (11:28 ET); the bot-down blip never reached the live page"
+   },
+   {
+    "t": 1797525082,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797525053,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797525047,
+    "s": "STATE: data room intro live (every open, MSAA), trades.json PC balances, watch blip"
+   },
+   {
+    "t": 1797524897,
+    "s": "site data: as published 2026-12-17 11:3x ET (reel intro + trades.json PC balances)"
+   },
    {
     "t": 1797524707,
     "s": "trades.json: PC balance truth refreshed (Zlarior 50K $1,456, 25K #2 $338 after today's LIT stop-out)"
@@ -3890,38 +3922,6 @@
    {
     "t": 1797497070,
     "s": "Land night-1217-design final (0fe6f5c9): D1 and D3 walkthrough films re-recorded on their final files"
-   },
-   {
-    "t": 1797497035,
-    "s": "Design previews 12-17 final: walkthroughs re-recorded on the final D1 and D3 files"
-   },
-   {
-    "t": 1797493141,
-    "s": "edge_1217: owner card - battery line only after the PC's Fri 12-18 update; per-market LIT runs work today"
-   },
-   {
-    "t": 1797493073,
-    "s": "STATE: the other-markets battery reaches the PC with Friday's update (owner step 3)"
-   },
-   {
-    "t": 1797493030,
-    "s": "edge_1217: v3 at checkpoint 2 (tests-helper verdicts on C11/C20/C23 + regime switch + power study folded in;…"
-   },
-   {
-    "t": 1797493003,
-    "s": "site data: brief, markets, news and business week as the 07:33Z publish rebuilt them (already live on Pages)"
-   },
-   {
-    "t": 1797492878,
-    "s": "STATE: 12-17 publish count (8 of 10 for the UTC day)"
-   },
-   {
-    "t": 1797492644,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797492616,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
    }
   ],
   "branches": []
