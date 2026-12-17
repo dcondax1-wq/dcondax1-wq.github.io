@@ -1,68 +1,68 @@
 {
  "v": 1,
- "t": 1797489699,
+ "t": 1797496914,
  "items": [
   {
-   "t": 1797489699,
-   "lvl": "ok",
+   "t": 1797496914,
+   "lvl": "warn",
    "k": "watch",
-   "txt": "Claude checked at 1:41 AM ET: all fine",
+   "txt": "Claude checked at 3:41 AM ET: 2 things to look at",
    "src": "claude"
   },
   {
-   "t": 1797489699,
+   "t": 1797496914,
+   "lvl": "warn",
+   "k": "pc",
+   "txt": "PC bars a few min late (flat, last bar 5 min old, still arriving): nothing to do unless it passes 9 min",
+   "src": "claude"
+  },
+  {
+   "t": 1797496914,
+   "lvl": "warn",
+   "k": "feed:trading/trades.json|Zlarior K the PC balance says sinc",
+   "txt": "Site file trading/trades.json shows Zlarior 50K at -$100, the PC says $1,456 (pages using the PC report are right)",
+   "src": "claude"
+  },
+  {
+   "t": 1797496914,
    "lvl": "info",
    "k": "acct:z50k",
-   "txt": "Zlarior 50K: $1,447 to pass, room $1,474",
+   "txt": "Zlarior 50K: $1,544 to pass, room $1,377, today -$97",
    "src": "claude"
   },
   {
-   "t": 1797489699,
+   "t": 1797496914,
    "lvl": "info",
    "k": "acct:atlas",
-   "txt": "ATLAS 25K: $719 to payout, room $748",
+   "txt": "ATLAS 25K: $818 to payout, room $649, today -$99",
    "src": "claude"
   },
   {
-   "t": 1797489699,
+   "t": 1797496914,
    "lvl": "info",
    "k": "acct:rapid1",
    "txt": "Rapid EOD 25K: $1,269 to pass",
    "src": "claude"
   },
   {
-   "t": 1797489699,
+   "t": 1797496914,
    "lvl": "info",
    "k": "acct:fresh25",
-   "txt": "Zlarior 25K #2: $1,059 to pass",
+   "txt": "Zlarior 25K #2: $1,060 to pass",
    "src": "claude"
   },
   {
-   "t": 1797489699,
+   "t": 1797496914,
    "lvl": "info",
    "k": "acct:rapid2",
    "txt": "Rapid EOD 25K (#2): $1,611 to pass",
    "src": "claude"
   },
   {
-   "t": 1797489699,
-   "lvl": "ok",
-   "k": "pc",
-   "txt": "PC report 0 min old: fine",
-   "src": "claude"
-  },
-  {
-   "t": 1797489699,
+   "t": 1797496914,
    "lvl": "ok",
    "k": "k7",
    "txt": "7-day clocks: all OK, next Dec 22",
-   "src": "claude"
-  },
-  {
-   "t": 1797489699,
-   "lvl": "ok",
-   "k": "fixed:feed:trading/trades.json|Zlarior K the PC balance says sinc",
-   "txt": "Fixed: Site file trading/trades.json shows Zlarior 50K at -$100, the PC says $1,553 (pages using the PC report are ri...",
    "src": "claude"
   },
   {
@@ -77,13 +77,6 @@
    "lvl": "ok",
    "k": "fixed:rd",
    "txt": "Fixed: PC says before 02:00 ET: Price bars are stale (1 min feed). Fix: On the PC: NinjaTrader > the MNQ chart with L...",
-   "src": "claude"
-  },
-  {
-   "t": 1797475025,
-   "lvl": "ok",
-   "k": "fixed:pc",
-   "txt": "Fixed: PC says FEED STALE (flat, no open trade): open NinjaTrader, log in, put LE_BarFeed back on the MNQ 5-min chart",
    "src": "claude"
   },
   {
@@ -123,32 +116,8 @@
   }
  ],
  "k7seed": {
-  "t": 1797489678,
+  "t": 1797496202,
   "a": [
-   {
-    "nm": "ATLAS 25K funded",
-    "base": "fill",
-    "lf": "2026-12-15",
-    "hard": "2026-12-22",
-    "on": true,
-    "act": "2026-12-21"
-   },
-   {
-    "nm": "Zlarior 25K #2",
-    "base": "fill",
-    "lf": "2026-12-15",
-    "hard": "2026-12-22",
-    "on": true,
-    "act": "2026-12-21"
-   },
-   {
-    "nm": "Zlarior 50K",
-    "base": "fill",
-    "lf": "2026-12-15",
-    "hard": "2026-12-22",
-    "on": true,
-    "act": "2026-12-21"
-   },
    {
     "nm": "Rapid EOD 25K",
     "base": "fill",
@@ -164,6 +133,30 @@
     "hard": "2026-12-22",
     "on": true,
     "act": "2026-12-21"
+   },
+   {
+    "nm": "ATLAS 25K funded",
+    "base": "fill",
+    "lf": "2026-12-17",
+    "hard": "2026-12-24",
+    "on": true,
+    "act": "2026-12-23"
+   },
+   {
+    "nm": "Zlarior 25K #2",
+    "base": "fill",
+    "lf": "2026-12-17",
+    "hard": "2026-12-24",
+    "on": true,
+    "act": "2026-12-23"
+   },
+   {
+    "nm": "Zlarior 50K",
+    "base": "fill",
+    "lf": "2026-12-17",
+    "hard": "2026-12-24",
+    "on": true,
+    "act": "2026-12-23"
    }
   ]
  }
