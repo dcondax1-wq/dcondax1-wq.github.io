@@ -1,7 +1,7 @@
 {
  "v": 1,
  "title": "ZEUS this week",
- "built": "2026-12-16 21:07 ET",
+ "built": "2026-12-16 21:53 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-12-14",
@@ -10,7 +10,7 @@
   "complete": false,
   "sessions_done": 3
  },
- "pc": "PC last reported Dec 16 21:03 ET",
+ "pc": "PC last reported Dec 16 21:49 ET",
  "accounts": [
   {
    "key": "zlarior",
@@ -18,7 +18,7 @@
    "plan": "MFFU Builder 50K",
    "stage": "eval",
    "end": 51552.92,
-   "src": "PC live, Dec 16 21:03 ET",
+   "src": "PC live, Dec 16 21:49 ET",
    "room": 1473.82,
    "to_pass": 1447.08,
    "trades": 1,
@@ -47,7 +47,7 @@
    "plan": "MFFU Builder 25K (funded)",
    "stage": "funded",
    "end": 25630.94,
-   "src": "PC live, Dec 16 21:03 ET",
+   "src": "PC live, Dec 16 21:49 ET",
    "room": 747.98,
    "to_pass": null,
    "trades": 1,
@@ -70,40 +70,91 @@
    "status_line": "Payout: Not yet: need $719 more."
   },
   {
+   "key": "rapid1",
+   "name": "Rapid EOD 25K",
+   "plan": "MFFU Rapid EOD 25K",
+   "stage": "eval",
+   "end": 25230.58,
+   "src": "PC live, Dec 16 21:49 ET",
+   "room": null,
+   "to_pass": 1269.42,
+   "trades": 0,
+   "win_pct": null,
+   "usd_week": 0,
+   "best_day": null,
+   "strat": "Zlarior",
+   "start": 25230.58,
+   "wins": 0,
+   "losses": 0,
+   "r_week": null,
+   "to_pass_start": 1269.42,
+   "consistency": {
+    "rule": "Rapid EOD eval: best day at most 30% of the profit",
+    "line": "No trading day this week."
+   },
+   "status_line": "$1,269 to pass"
+  },
+  {
    "key": "fresh25",
    "name": "Zlarior 25K #2",
    "plan": "MFFU Builder 25K",
    "stage": "eval",
-   "end": null,
-   "src": "PC board, Dec 16 20:09 ET",
+   "end": 25441.06,
+   "src": "PC live, Dec 16 21:49 ET",
    "room": null,
-   "to_pass": null,
-   "trades": 2,
+   "to_pass": 1058.94,
+   "trades": 1,
    "win_pct": 100,
-   "usd_week": 0.3,
+   "usd_week": 0.2,
    "best_day": {
     "day": "2026-12-15",
-    "usd": 0.3
+    "usd": 0.2
    },
    "strat": "Zlarior",
-   "start": null,
-   "wins": 2,
+   "start": 25440.86,
+   "wins": 1,
    "losses": 0,
    "r_week": null,
+   "to_pass_start": 1059.14,
    "consistency": {
     "rule": "Builder eval: no best-day rule",
     "line": "best day 12-15 +$0: fine (no rule in the eval)."
    },
-   "status_line": "Pass: $1,500 profit, $1,000 max loss. Started Nov 18"
+   "status_line": "$1,059 to pass"
+  },
+  {
+   "key": "rapid2",
+   "name": "Rapid EOD 25K (#2)",
+   "plan": "",
+   "stage": "eval",
+   "end": 24888.86,
+   "src": "PC live, Dec 16 21:49 ET",
+   "room": null,
+   "to_pass": 1611.14,
+   "trades": 0,
+   "win_pct": null,
+   "usd_week": 0,
+   "best_day": null,
+   "strat": "Zlarior",
+   "start": 24888.86,
+   "wins": 0,
+   "losses": 0,
+   "r_week": null,
+   "to_pass_start": 1611.14,
+   "consistency": {
+    "rule": "Builder eval: no best-day rule",
+    "line": "No trading day this week."
+   },
+   "status_line": "$1,611 to pass"
   }
  ],
  "strategies": [
   {
    "name": "Zlarior",
-   "trades": 3,
+   "trades": 2,
    "target": "2-4 a week",
    "pf": "no loss",
-   "usd": 0.6,
+   "usd": 0.5,
    "win_pct": 100,
    "exp_tpw": [
     2.56,
@@ -117,7 +168,7 @@
    "exp_usd_week": 229.0,
    "plan_usd_month": 1656.0,
    "verdict": "on track",
-   "why": "+$1 vs about $229 expected"
+   "why": "+$0 vs about $229 expected"
   },
   {
    "name": "ATLAS",
@@ -148,14 +199,14 @@
  "changes": {
   "n": 200,
   "items": [
-   "Week in Review: a feed card with no strategy takes the same signal's live fill",
-   "Week in Review: rebuilt with the PC ledgers (12-15 cards from the live fills)",
-   "Week in Review: ledger cards take side / strategy / prices from the live fill; 12-15 reviews from...",
-   "liquidity hub: a last session with no RTH bars (PC off 12-16) no longer crashes forecast(); it...",
    "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)",
+   "Land hubs nightly 2026-12-16: worker cache le-public-v315 for the rebuilt hub files",
+   "Hubs nightly 2026-12-16: 7 hubs rebuilt; grade only days the bars cover through the RTH close",
    "vault: rebuilt for this landing (tools/obsidian_brain.py)",
-   "Nightly learning 2026-12-16",
-   "data: PC bars to 2026-12-16 (append-only, tools/data_pull.py --commit-data)"
+   "LEDGER: 12-16 21:30 ET finder round",
+   "Health watch: bars hours old or NinjaTrader not running = red at once, never \"a few min late\"",
+   "Week in Review: a feed card with no strategy takes the same signal's live fill",
+   "Week in Review: rebuilt with the PC ledgers (12-15 cards from the live fills)"
   ]
  },
  "next": {
@@ -184,8 +235,8 @@
   "steps": []
  },
  "pace": {
-  "usd_month": 10.0,
-  "line": "On pace for $10 a month (estimate: this week's +$1 x 4.3; one week is noise, the plan says about $2,156). Eval $ is not cash until the account passes and pays out.",
+  "usd_month": 0.0,
+  "line": "On pace for $0 a month (estimate: this week's +$1 x 4.3; one week is noise, the plan says about $2,156). Eval $ is not cash until the account passes and pays out.",
   "basis": "this week"
  },
  "twins": {
@@ -339,6 +390,6 @@
  "sources": {
   "trades": "PC status post",
   "plan_updated": "2026-11-20",
-  "board_pc": "Dec 16 21:03 ET"
+  "board_pc": "Dec 16 21:49 ET"
  }
 }

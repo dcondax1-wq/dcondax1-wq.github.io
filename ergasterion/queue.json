@@ -3822,7 +3822,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797473280,
+   "t": 1797475980,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3843,6 +3843,38 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1797475965,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797475958,
+    "s": "Land hubs nightly 2026-12-16: worker cache le-public-v315 for the rebuilt hub files"
+   },
+   {
+    "t": 1797475674,
+    "s": "Hubs nightly 2026-12-16: 7 hubs rebuilt; grade only days the bars cover through the RTH close"
+   },
+   {
+    "t": 1797475071,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797475048,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797475042,
+    "s": "STATE: feed fixed 21:33 ET, bot trading again"
+   },
+   {
+    "t": 1797474760,
+    "s": "LEDGER: 12-16 21:30 ET finder round (PC FEED STALE since start, watch understated it: fixed)"
+   },
+   {
+    "t": 1797474720,
+    "s": "Health watch: bars hours old or NinjaTrader not running = red at once, never \"a few min late\""
+   },
    {
     "t": 1797473237,
     "s": "Week in Review: a feed card with no strategy takes the same signal's live fill (12-15 06:25 on the 25K #2 = L…"
@@ -3910,38 +3942,6 @@
    {
     "t": 1797466153,
     "s": "STATE: intro 3 is Home's film, the new emblem is the Home Screen icon + header logo (shipped, published)"
-   },
-   {
-    "t": 1797465983,
-    "s": "Home: intro 3 'Neural Cascade' is the opening film; the new Olympus emblem (Home Screen icons + a moving head…"
-   },
-   {
-    "t": 1797463978,
-    "s": "Truth check: read the Kalshi K8 card's 'updated' time and allow a week (it is a weekly step), so a stopped re…"
-   },
-   {
-    "t": 1797460944,
-    "s": "Watch: stale cloud bars on a planned PC-off day are info ('the PC sends them when it is back on')"
-   },
-   {
-    "t": 1797458440,
-    "s": "Kalshi cloud paper: 2026-12-16 (14 live-leg bets -$0.71; all legs 22 bets -$7.54)"
-   },
-   {
-    "t": 1797453097,
-    "s": "Ledger: 12-16 15:30 finder round (overnight PC-silent pushes after the off day)"
-   },
-   {
-    "t": 1797442950,
-    "s": "Watch: on a planned PC-off day the earlier 'not in the PC's report' warns are not kept as 'unseen'"
-   },
-   {
-    "t": 1797442343,
-    "s": "Watch: a planned PC-off day reads 'all fine' (missing PC numbers and PC-fed stale files are info that day)"
-   },
-   {
-    "t": 1797439244,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    }
   ],
   "branches": []
