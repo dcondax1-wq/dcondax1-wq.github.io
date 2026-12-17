@@ -3802,7 +3802,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797526440,
+   "t": 1797549840,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3824,6 +3824,94 @@
   "available": true,
   "commits": [
    {
+    "t": 1797549738,
+    "s": "Merge remote-tracking branch 'origin/pc' into pc"
+   },
+   {
+    "t": 1797549726,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797549695,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797549688,
+    "s": "Light/dark button on every page, neon purple look, dashboard intros (Trading C, Planner B, JARVIS A) + test f…"
+   },
+   {
+    "t": 1797545223,
+    "s": "Land day-1217-intro-jarvis: three intro examples for the jarvis tab (files only, not wired yet)"
+   },
+   {
+    "t": 1797545222,
+    "s": "Land day-1217-intro-trading: three intro examples for the trading tab (files only, not wired yet)"
+   },
+   {
+    "t": 1797544840,
+    "s": "Kalshi cloud paper: 2026-12-17 (17 live-leg bets +$4.49; all legs 27 bets +$1.42)"
+   },
+   {
+    "t": 1797543591,
+    "s": "JARVIS intros: hand-off checked on the JARVIS tab (renaissance/more.html) too"
+   },
+   {
+    "t": 1797543578,
+    "s": "Trading intros: three examples (Summit rise, Candle canyon, Five bots wake)"
+   },
+   {
+    "t": 1797543497,
+    "s": "JARVIS intros: three examples to pick from (Reactor boot, Voice, Neural link)"
+   },
+   {
+    "t": 1797543342,
+    "s": "Planner intros: three examples (Week unfolds, Clock to day, Ink and paper)"
+   },
+   {
+    "t": 1797539768,
+    "s": "finder 12-17 15:30 ET: all fine; December/Christmas pause for LIT checked and refuted (noise, untestable on 2…"
+   },
+   {
+    "t": 1797533349,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797533324,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797533318,
+    "s": "design 1217: Home colorway picker, black + purple-glow rounds (owner: \"keep making more until I tell you when…"
+   },
+   {
+    "t": 1797531280,
+    "s": "finder ledger: 12-17 13:15 ET light round (nothing new in money or risk)"
+   },
+   {
+    "t": 1797531161,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797531137,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797531008,
+    "s": "design 1217: direction 5 Deck (card stack + smart start), on the previews page"
+   },
+   {
+    "t": 1797526612,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797526582,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797526575,
+    "s": "site data: as published 11:54 ET (Data tab intro); STATE: Data tab plays the reel"
+   },
+   {
     "t": 1797526406,
     "s": "Data tab: the Data room reel plays full screen as its intro on every open, then fades into the Data page"
    },
@@ -3834,94 +3922,6 @@
    {
     "t": 1797525817,
     "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797525811,
-    "s": "STATE: exact publish time 11:41 ET"
-   },
-   {
-    "t": 1797525796,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797525765,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797525757,
-    "s": "site data: as published 11:46 ET (full-screen intro); STATE: intro fills the screen, 5 switching ideas"
-   },
-   {
-    "t": 1797525575,
-    "s": "data room: the intro fills the whole phone screen (each scene lifted to the middle and pushed in while the re…"
-   },
-   {
-    "t": 1797525185,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797525156,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797525149,
-    "s": "STATE: exact publish time (11:28 ET); the bot-down blip never reached the live page"
-   },
-   {
-    "t": 1797525082,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797525053,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797525047,
-    "s": "STATE: data room intro live (every open, MSAA), trades.json PC balances, watch blip"
-   },
-   {
-    "t": 1797524897,
-    "s": "site data: as published 2026-12-17 11:3x ET (reel intro + trades.json PC balances)"
-   },
-   {
-    "t": 1797524707,
-    "s": "trades.json: PC balance truth refreshed (Zlarior 50K $1,456, 25K #2 $338 after today's LIT stop-out)"
-   },
-   {
-    "t": 1797524646,
-    "s": "data room: the reel is the intro on every open, MSAA 4x, labels stay on screen, bigger feed card text"
-   },
-   {
-    "t": 1797518116,
-    "s": "finder 12-17 09:35 ET: PC 1-minute bars in 5-minute bursts since 02:30 ET (entries blocked part-time, LIT 1m…"
-   },
-   {
-    "t": 1797506495,
-    "s": "site data: as published 12-17 ~06:20 ET (brief, week, dash, markets)"
-   },
-   {
-    "t": 1797506287,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797506253,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797506231,
-    "s": "Extra accounts: LIT copies skip a trade the bot's own order check refuses"
-   },
-   {
-    "t": 1797503924,
-    "s": "Merge remote-tracking branch 'origin/pc' into pc"
-   },
-   {
-    "t": 1797503907,
-    "s": "Near-floor check (owner 12-17): slowing down near the floor lowers pass odds; keep today's trading (research…"
-   },
-   {
-    "t": 1797503440,
-    "s": "Kalshi cloud paper: 2026-12-17 (15 live-leg bets +$0.35; all legs 24 bets -$4.59)"
    }
   ],
   "branches": []
