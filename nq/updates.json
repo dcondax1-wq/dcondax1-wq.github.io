@@ -1,68 +1,68 @@
 {
  "v": 1,
- "t": 1797518494,
+ "t": 1797526632,
  "items": [
   {
-   "t": 1797518494,
-   "lvl": "warn",
+   "t": 1797526632,
+   "lvl": "ok",
    "k": "watch",
-   "txt": "Claude checked at 9:41 AM ET: 1 thing to look at",
+   "txt": "Claude checked at 11:57 AM ET: all fine",
    "src": "claude"
   },
   {
-   "t": 1797518494,
-   "lvl": "warn",
-   "k": "feed:trading/trades.json|Zlarior K the PC balance says sinc",
-   "txt": "Site file trading/trades.json shows Zlarior 50K at -$100, the PC says $1,456 (pages using the PC report are right)",
-   "src": "claude"
-  },
-  {
-   "t": 1797518494,
+   "t": 1797526632,
    "lvl": "info",
    "k": "acct:z50k",
    "txt": "Zlarior 50K: $1,544 to pass, room $1,377, today -$97",
    "src": "claude"
   },
   {
-   "t": 1797518494,
+   "t": 1797526632,
    "lvl": "info",
    "k": "acct:atlas",
    "txt": "ATLAS 25K: $818 to payout, room $649, today -$99",
    "src": "claude"
   },
   {
-   "t": 1797518494,
+   "t": 1797526632,
    "lvl": "info",
    "k": "acct:rapid1",
    "txt": "Rapid EOD 25K: $1,269 to pass",
    "src": "claude"
   },
   {
-   "t": 1797518494,
+   "t": 1797526632,
    "lvl": "info",
    "k": "acct:fresh25",
    "txt": "Zlarior 25K #2: $1,162 to pass",
    "src": "claude"
   },
   {
-   "t": 1797518494,
+   "t": 1797526632,
    "lvl": "info",
    "k": "acct:rapid2",
    "txt": "Rapid EOD 25K (#2): $1,611 to pass",
    "src": "claude"
   },
   {
-   "t": 1797518494,
+   "t": 1797526632,
    "lvl": "ok",
    "k": "pc",
-   "txt": "PC report 5 min old: fine",
+   "txt": "PC report 4 min old: fine",
    "src": "claude"
   },
   {
-   "t": 1797518494,
+   "t": 1797526632,
    "lvl": "ok",
    "k": "k7",
    "txt": "7-day clocks: all OK, next Dec 22",
+   "src": "claude"
+  },
+  {
+   "t": 1797526632,
+   "lvl": "ok",
+   "k": "fixed:feed:trading/trades.json|Zlarior K the PC balance says sinc",
+   "txt": "Fixed: Site file trading/trades.json shows Zlarior 50K at -$100, the PC says $1,456 (pages using the PC report are ri...",
    "src": "claude"
   },
   {
@@ -123,7 +123,7 @@
   }
  ],
  "k7seed": {
-  "t": 1797518141,
+  "t": 1797526339,
   "a": [
    {
     "nm": "Rapid EOD 25K",
