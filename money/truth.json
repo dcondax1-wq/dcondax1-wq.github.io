@@ -1,8 +1,8 @@
 {
  "v": 1,
  "kind": "olympus-money-truth",
- "built": 1797473008,
- "asof": "2026-12-16T21:03:28-05:00",
+ "built": 1797473283,
+ "asof": "2026-12-16T21:08:03-05:00",
  "stale_after_h": 36,
  "rule": "Four buckets, never added together: paid (realized), spent (purchases), open (sim, not money), projections (ESTIMATES).",
  "realized": {
@@ -12,7 +12,7 @@
   "n": 0,
   "items": [],
   "source": "research/business/payouts.csv",
-  "asof": "2026-12-10"
+  "asof": "2026-12-16"
  },
  "spent": {
   "label": "Spent on evals: purchases you made",
@@ -76,7 +76,7 @@
   ],
   "source": "research/business/expenses.csv",
   "draft_source": "research/business/expenses_draft.csv",
-  "asof": "2026-12-10",
+  "asof": "2026-12-16",
   "note": "Only confirmed purchases are in the total. Drafts wait for your yes (research/business/expenses_draft.csv)."
  },
  "open": {
@@ -92,7 +92,7 @@
     "start": 50000.0,
     "balance": 51552.92,
     "profit": 1552.92,
-    "asof": "2026-12-16T20:48:02-05:00"
+    "asof": "2026-12-16T21:03:21-05:00"
    },
    {
     "name": "ATLAS",
@@ -101,10 +101,10 @@
     "start": 25000.0,
     "balance": 25630.94,
     "profit": 630.94,
-    "asof": "2026-12-16T20:48:02-05:00"
+    "asof": "2026-12-16T21:03:21-05:00"
    }
   ],
-  "asof": "2026-12-16T20:48:02-05:00",
+  "asof": "2026-12-16T21:03:21-05:00",
   "source": "the PC's status report (tools/board.py: heartbeat + signed ntfy post)",
   "note": "Balances on MFFU's sim and eval accounts. A payout turns part of it into real money; a lost account turns it into $0."
  },

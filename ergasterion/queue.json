@@ -3822,7 +3822,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797472980,
+   "t": 1797473280,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3843,6 +3843,10 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1797473237,
+    "s": "Week in Review: a feed card with no strategy takes the same signal's live fill (12-15 06:25 on the 25K #2 = L…"
+   },
    {
     "t": 1797472932,
     "s": "Week in Review: rebuilt with the PC ledgers (12-15 cards from the live fills)"
@@ -3938,10 +3942,6 @@
    {
     "t": 1797439244,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797439227,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
    }
   ],
   "branches": []

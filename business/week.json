@@ -1,7 +1,7 @@
 {
  "v": 1,
  "title": "ZEUS this week",
- "built": "2026-12-16 21:03 ET",
+ "built": "2026-12-16 21:07 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-12-14",
@@ -10,7 +10,7 @@
   "complete": false,
   "sessions_done": 3
  },
- "pc": "PC last reported Dec 16 20:48 ET",
+ "pc": "PC last reported Dec 16 21:03 ET",
  "accounts": [
   {
    "key": "zlarior",
@@ -18,23 +18,23 @@
    "plan": "MFFU Builder 50K",
    "stage": "eval",
    "end": 51552.92,
-   "src": "PC live, Dec 16 20:48 ET",
+   "src": "PC live, Dec 16 21:03 ET",
    "room": 1473.82,
    "to_pass": 1447.08,
-   "trades": 2,
+   "trades": 1,
    "win_pct": 100,
-   "usd_week": 0.4,
+   "usd_week": 0.3,
    "best_day": {
     "day": "2026-12-15",
-    "usd": 0.4
+    "usd": 0.3
    },
    "strat": "Zlarior",
-   "start": 51552.52,
-   "wins": 2,
+   "start": 51552.62,
+   "wins": 1,
    "losses": 0,
-   "r_week": null,
-   "room_start": 1473.42,
-   "to_pass_start": 1447.48,
+   "r_week": 0.0,
+   "room_start": 1473.52,
+   "to_pass_start": 1447.38,
    "consistency": {
     "rule": "Builder eval: no best-day rule",
     "line": "best day 12-15 +$0: fine (no rule in the eval)."
@@ -47,7 +47,7 @@
    "plan": "MFFU Builder 25K (funded)",
    "stage": "funded",
    "end": 25630.94,
-   "src": "PC live, Dec 16 20:48 ET",
+   "src": "PC live, Dec 16 21:03 ET",
    "room": 747.98,
    "to_pass": null,
    "trades": 1,
@@ -61,7 +61,7 @@
    "start": 25630.84,
    "wins": 1,
    "losses": 0,
-   "r_week": null,
+   "r_week": 0.0,
    "room_start": 747.88,
    "consistency": {
     "rule": "funded: best day at most 50% of the cycle profit",
@@ -100,10 +100,10 @@
  "strategies": [
   {
    "name": "Zlarior",
-   "trades": 4,
+   "trades": 3,
    "target": "2-4 a week",
    "pf": "no loss",
-   "usd": 0.7,
+   "usd": 0.6,
    "win_pct": 100,
    "exp_tpw": [
     2.56,
@@ -148,14 +148,14 @@
  "changes": {
   "n": 200,
   "items": [
+   "Week in Review: a feed card with no strategy takes the same signal's live fill",
    "Week in Review: rebuilt with the PC ledgers (12-15 cards from the live fills)",
    "Week in Review: ledger cards take side / strategy / prices from the live fill; 12-15 reviews from...",
    "liquidity hub: a last session with no RTH bars (PC off 12-16) no longer crashes forecast(); it...",
    "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)",
    "vault: rebuilt for this landing (tools/obsidian_brain.py)",
    "Nightly learning 2026-12-16",
-   "data: PC bars to 2026-12-16 (append-only, tools/data_pull.py --commit-data)",
-   "Olympus emblem on every brand mark + HUD look on Trading / Money / Bots data panels"
+   "data: PC bars to 2026-12-16 (append-only, tools/data_pull.py --commit-data)"
   ]
  },
  "next": {
@@ -201,48 +201,26 @@
     "rows": [
      {
       "day": "2026-12-15",
-      "time": "03:50",
-      "side": "SHORT",
-      "who": "-",
-      "twin_exit": null,
-      "twin_r": null,
-      "status": "extra",
-      "live_r": null,
-      "live_usd": 0.1
-     },
-     {
-      "day": "2026-12-15",
       "time": "06:25",
       "side": "LONG",
       "who": "LIT",
       "twin_exit": "BE",
       "twin_r": 0.01,
-      "status": "missed",
-      "live_r": null,
-      "live_usd": null
-     },
-     {
-      "day": "2026-12-15",
-      "time": "06:25",
-      "side": "SHORT",
-      "who": "-",
-      "twin_exit": null,
-      "twin_r": null,
-      "status": "extra",
-      "live_r": null,
+      "status": "matched",
+      "live_r": 0.0,
       "live_usd": 0.3
      }
     ],
     "n": {
-     "matched": 0,
-     "missed": 1,
-     "extra": 2,
+     "matched": 1,
+     "missed": 0,
+     "extra": 0,
      "not live yet": 0
     },
     "twin_r": 0.01,
     "live_r": 0,
-    "verdict": "differs from the twin",
-    "line": "twin 1 trades +0.01R, live 2 trades +0.00R; 1 missed; 2 extra (no twin)."
+    "verdict": "same as the twin",
+    "line": "twin 1 trades +0.01R, live 1 trades +0.00R."
    },
    {
     "name": "ATLAS",
@@ -254,32 +232,21 @@
       "who": "EMA",
       "twin_exit": "BE",
       "twin_r": 0.0,
-      "status": "missed",
-      "live_r": null,
-      "live_usd": null
-     },
-     {
-      "day": "2026-12-15",
-      "time": "03:50",
-      "side": "SHORT",
-      "who": "-",
-      "twin_exit": null,
-      "twin_r": null,
-      "status": "extra",
-      "live_r": null,
+      "status": "matched",
+      "live_r": 0.0,
       "live_usd": 0.1
      }
     ],
     "n": {
-     "matched": 0,
-     "missed": 1,
-     "extra": 1,
+     "matched": 1,
+     "missed": 0,
+     "extra": 0,
      "not live yet": 0
     },
     "twin_r": 0,
     "live_r": 0,
-    "verdict": "differs from the twin",
-    "line": "twin 1 trades +0.00R, live 1 trades +0.00R; 1 missed; 1 extra (no twin)."
+    "verdict": "same as the twin",
+    "line": "twin 1 trades +0.00R, live 1 trades +0.00R."
    }
   ],
   "note": "R only (the twin's $ is at the research size). Days after the cloud's last bars are not compared."
@@ -289,11 +256,11 @@
   "bot": "Zlarior",
   "day": "2026-12-15",
   "time": "06:25",
-  "side": null,
+  "side": "LONG",
   "usd": 0.3,
-  "r": null,
+  "r": 0.0,
   "exit": "BE",
-  "mfe_r": null,
+  "mfe_r": 1.18,
   "cause": "managed",
   "lesson": "Closed early by the rules (break-even / time / 15-minute check) with a small gain. Fine: the rules cap risk, not upside."
  },
@@ -370,8 +337,8 @@
  ],
  "missing": [],
  "sources": {
-  "trades": "data pipe (pulled), PC status post",
+  "trades": "PC status post",
   "plan_updated": "2026-11-20",
-  "board_pc": "Dec 16 20:48 ET"
+  "board_pc": "Dec 16 21:03 ET"
  }
 }
