@@ -3802,7 +3802,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797525600,
+   "t": 1797526440,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3823,6 +3823,34 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1797526406,
+    "s": "Data tab: the Data room reel plays full screen as its intro on every open, then fades into the Data page"
+   },
+   {
+    "t": 1797525849,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797525817,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797525811,
+    "s": "STATE: exact publish time 11:41 ET"
+   },
+   {
+    "t": 1797525796,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797525765,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797525757,
+    "s": "site data: as published 11:46 ET (full-screen intro); STATE: intro fills the screen, 5 switching ideas"
+   },
    {
     "t": 1797525575,
     "s": "data room: the intro fills the whole phone screen (each scene lifted to the middle and pushed in while the re…"
@@ -3894,34 +3922,6 @@
    {
     "t": 1797503440,
     "s": "Kalshi cloud paper: 2026-12-17 (15 live-leg bets +$0.35; all legs 24 bets -$4.59)"
-   },
-   {
-    "t": 1797498671,
-    "s": "Land night-1217-edge-tests final (5288b591): RESULTS status line (research only)"
-   },
-   {
-    "t": 1797498642,
-    "s": "edge_1217 RESULTS: research helper v3 / FINAL status (no new candidates)"
-   },
-   {
-    "t": 1797497814,
-    "s": "STATE: design + edge research finals landed; research follow-ups"
-   },
-   {
-    "t": 1797497808,
-    "s": "Land night-1217-edge-research final (01a1fa77): CANDIDATES FINAL + owner card (research only, nothing live)"
-   },
-   {
-    "t": 1797497760,
-    "s": "edge_1217: owner card count line (19 open / 4 tested / 2 not at MFFU)"
-   },
-   {
-    "t": 1797497752,
-    "s": "edge_1217: FINAL (status line; no new tests-helper verdicts since checkpoint 2)"
-   },
-   {
-    "t": 1797497070,
-    "s": "Land night-1217-design final (0fe6f5c9): D1 and D3 walkthrough films re-recorded on their final files"
    }
   ],
   "branches": []
