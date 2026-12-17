@@ -3822,7 +3822,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797466080,
+   "t": 1797468600,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3843,6 +3843,30 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1797468583,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797468559,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797468542,
+    "s": "Olympus emblem on every brand mark + HUD look on Trading / Money / Bots data panels"
+   },
+   {
+    "t": 1797466184,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797466158,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797466153,
+    "s": "STATE: intro 3 is Home's film, the new emblem is the Home Screen icon + header logo (shipped, published)"
+   },
    {
     "t": 1797465983,
     "s": "Home: intro 3 'Neural Cascade' is the opening film; the new Olympus emblem (Home Screen icons + a moving head…"
@@ -3918,30 +3942,6 @@
    {
     "t": 1797394401,
     "s": "Data page: neon trading-desk HUD from the owner's reference edit + a reusable HUD kit"
-   },
-   {
-    "t": 1797393052,
-    "s": "Brain view live (owner 12-16: 'exactly promoted as is'): linked from Data, frame loop sleeps after 320 ms sti…"
-   },
-   {
-    "t": 1797392762,
-    "s": "Merge branch 'day-brainview' into pc"
-   },
-   {
-    "t": 1797389649,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797389626,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797389610,
-    "s": "Land hubs-nightly-20261216: phone root worker le-public-v309 for the rebuilt hub data"
-   },
-   {
-    "t": 1797389537,
-    "s": "test_hub_dayplan: grade a finished day (even spacing landed on the 2024-12-24 half day after the 12-14 bars)"
    }
   ],
   "branches": []
