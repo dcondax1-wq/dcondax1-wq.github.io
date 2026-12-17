@@ -1,75 +1,75 @@
 {
  "v": 1,
- "t": 1797479686,
+ "t": 1797489699,
  "items": [
   {
-   "t": 1797479686,
-   "lvl": "warn",
+   "t": 1797489699,
+   "lvl": "ok",
    "k": "watch",
-   "txt": "Claude checked at 10:54 PM ET: 2 things to look at",
+   "txt": "Claude checked at 1:41 AM ET: all fine",
    "src": "claude"
   },
   {
-   "t": 1797479686,
-   "lvl": "warn",
-   "k": "feed:trading/trades.json|Zlarior K the PC balance says sinc",
-   "txt": "Site file trading/trades.json shows Zlarior 50K at -$100, the PC says $1,553 (pages using the PC report are right)",
-   "src": "claude"
-  },
-  {
-   "t": 1797479686,
-   "lvl": "warn",
-   "k": "feed:stale",
-   "txt": "Site file not refreshed: edge (oldest 2.2 days)",
-   "src": "claude"
-  },
-  {
-   "t": 1797479686,
+   "t": 1797489699,
    "lvl": "info",
    "k": "acct:z50k",
    "txt": "Zlarior 50K: $1,447 to pass, room $1,474",
    "src": "claude"
   },
   {
-   "t": 1797479686,
+   "t": 1797489699,
    "lvl": "info",
    "k": "acct:atlas",
    "txt": "ATLAS 25K: $719 to payout, room $748",
    "src": "claude"
   },
   {
-   "t": 1797479686,
+   "t": 1797489699,
    "lvl": "info",
    "k": "acct:rapid1",
    "txt": "Rapid EOD 25K: $1,269 to pass",
    "src": "claude"
   },
   {
-   "t": 1797479686,
+   "t": 1797489699,
    "lvl": "info",
    "k": "acct:fresh25",
    "txt": "Zlarior 25K #2: $1,059 to pass",
    "src": "claude"
   },
   {
-   "t": 1797479686,
+   "t": 1797489699,
    "lvl": "info",
    "k": "acct:rapid2",
    "txt": "Rapid EOD 25K (#2): $1,611 to pass",
    "src": "claude"
   },
   {
-   "t": 1797479686,
+   "t": 1797489699,
    "lvl": "ok",
    "k": "pc",
-   "txt": "PC report 3 min old: fine",
+   "txt": "PC report 0 min old: fine",
    "src": "claude"
   },
   {
-   "t": 1797479686,
+   "t": 1797489699,
    "lvl": "ok",
    "k": "k7",
    "txt": "7-day clocks: all OK, next Dec 22",
+   "src": "claude"
+  },
+  {
+   "t": 1797489699,
+   "lvl": "ok",
+   "k": "fixed:feed:trading/trades.json|Zlarior K the PC balance says sinc",
+   "txt": "Fixed: Site file trading/trades.json shows Zlarior 50K at -$100, the PC says $1,553 (pages using the PC report are ri...",
+   "src": "claude"
+  },
+  {
+   "t": 1797489699,
+   "lvl": "ok",
+   "k": "fixed:feed:stale",
+   "txt": "Fixed: Site file not refreshed: edge (oldest 2.2 days)",
    "src": "claude"
   },
   {
@@ -123,7 +123,7 @@
   }
  ],
  "k7seed": {
-  "t": 1797479449,
+  "t": 1797489678,
   "a": [
    {
     "nm": "ATLAS 25K funded",
