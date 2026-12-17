@@ -1,58 +1,58 @@
 {
  "v": 1,
- "t": 1797526632,
+ "t": 1797540098,
  "items": [
   {
-   "t": 1797526632,
+   "t": 1797540098,
    "lvl": "ok",
    "k": "watch",
-   "txt": "Claude checked at 11:57 AM ET: all fine",
+   "txt": "Claude checked at 3:41 PM ET: all fine",
    "src": "claude"
   },
   {
-   "t": 1797526632,
+   "t": 1797540098,
    "lvl": "info",
    "k": "acct:z50k",
    "txt": "Zlarior 50K: $1,544 to pass, room $1,377, today -$97",
    "src": "claude"
   },
   {
-   "t": 1797526632,
+   "t": 1797540098,
    "lvl": "info",
    "k": "acct:atlas",
    "txt": "ATLAS 25K: $818 to payout, room $649, today -$99",
    "src": "claude"
   },
   {
-   "t": 1797526632,
+   "t": 1797540098,
    "lvl": "info",
    "k": "acct:rapid1",
    "txt": "Rapid EOD 25K: $1,269 to pass",
    "src": "claude"
   },
   {
-   "t": 1797526632,
+   "t": 1797540098,
    "lvl": "info",
    "k": "acct:fresh25",
    "txt": "Zlarior 25K #2: $1,162 to pass",
    "src": "claude"
   },
   {
-   "t": 1797526632,
+   "t": 1797540098,
    "lvl": "info",
    "k": "acct:rapid2",
    "txt": "Rapid EOD 25K (#2): $1,611 to pass",
    "src": "claude"
   },
   {
-   "t": 1797526632,
+   "t": 1797540098,
    "lvl": "ok",
    "k": "pc",
-   "txt": "PC report 4 min old: fine",
+   "txt": "PC report 6 min old: fine",
    "src": "claude"
   },
   {
-   "t": 1797526632,
+   "t": 1797540098,
    "lvl": "ok",
    "k": "k7",
    "txt": "7-day clocks: all OK, next Dec 22",
@@ -113,17 +113,10 @@
    "k": "fixed:k7",
    "txt": "Fixed: 7-day clock: 5 accounts last day Dec 22 (in 5 days). PC off since Tue 7:17 PM: on by Dec 21 3 PM ET for keep-a...",
    "src": "claude"
-  },
-  {
-   "t": 1797442963,
-   "lvl": "ok",
-   "k": "fixed:feed:PC status post|ATLAS K is not in the PC's report (plan",
-   "txt": "Fixed: ATLAS 25K: not in the PC's report yet",
-   "src": "claude"
   }
  ],
  "k7seed": {
-  "t": 1797526339,
+  "t": 1797539711,
   "a": [
    {
     "nm": "Rapid EOD 25K",
