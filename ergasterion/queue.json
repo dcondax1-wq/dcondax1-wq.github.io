@@ -347,20 +347,20 @@
   }
  ],
  "rejected_ref": [
+  "2026-12-17 NIGHT own-signal regime switch on tonight's regime-flipping rules (research/edge_1217/switch.py, addendum E 40ac6e94: take a signal only while the rule's last 40 signals, taken o…",
+  "2026-12-17 NIGHT helper CANDIDATES v2.1 testable now (research/edge_1217/helper_v2.py, addendum D 865f183d + acced62b, NQ 5m / ES 5m, costs in; per micro 2021-25 / Jan-Jun / Jul-Oct): C11 S…",
+  "2026-12-17 NIGHT the inventory's last NQ gaps (research/edge_1217/leftovers.py, addendum C 086dd24f, NQ 5m, $2.90/micro; 2021-25 / Jan-Jun / Jul-Oct): DIX as a next-day direction (prior DIX…",
+  "2026-12-17 NIGHT edge tests: Market Profile on real TPO (time) profiles (research/edge_1217/RESULTS.md, pre-registered DESIGN.md 4682c249, NQ 5m 2021-10..2026-12-15, $2.90/micro, Holm 3, 1,…",
+  "2026-12-17 NIGHT Dalton next-day setups never tested before (research/edge_1217/, addendum A 47eec21e, Holm 2): SPIKE rules (final-hour spike = 0.15 ADR closing in it; next day with it abov…",
+  "2026-12-17 NIGHT helper candidate C08, drift before 10:00 ET releases (Kurov et al. 2019 JFQA; ISM mfg / services, CB confidence, UMich prelim by rule, 247 days; addendum B 47eec21e): 5m hi…",
+  "2026-12-17 NIGHT helper candidate C06 NQ + ES noise-area momentum basket (na_vm125_1000_n99_fixed unchanged on MES, 2025-04-14..2026-12-15, $500 risk): NQ +$41,199 (DD -$10,133), ES -$15,43…",
+  "2026-12-17 NIGHT NQ minis instead of micros as a cost lever ($4.68 a mini = $1.47 vs $2.90 a micro-equivalent with 1 tick each side; research/edge_1217/minis.py): the 7 day-1215 AMT rules l…",
   "2026-12-15 night LIT slump pause / size-down rules (research/night-1215/litslump/RESULT.md, pre-registered PREREG.md b7abadd4, live LIT run to 2026-12-11, costs in, all periods must be bett…",
   "2026-12-15 NIGHT esmarket: ES (MES) as a second market for the SAME LIT / ATLAS rules, data to 2026-12-11 (research/night-1215/esmarket/RESULT.md, pre-registered DESIGN.md 1bebe5b2 (it said…",
   "2026-12-15 NIGHT 1215 sessions, one extra NQ session slot on top of the live set (research/night-1215/sessions/, DESIGN 81a354a5, 7 variants, Holm 7): 0 pass. LIT London slot (2nd trade aft…",
   "2026-12-15 Edge scan, 5 published intraday edges not tried before (research/night-1215/edgescan/RESULT.md, pre-registered DESIGN.md 2172178e, 15 variants, $250 risk, Holm 15; $/mo 2021-25 /…",
   "2026-12-15 night-1215 atlasmore, ATLAS on more accounts from today's real accounts, whole fleet on the same paths (research/night-1215/atlasmore/, DESIGN 5a440938, 5 configs vs today, Holm…",
-  "2026-12-15 AMT / Market Profile lane (research/day-1215-amt/, DESIGN e8f33f9c, 7 rules, Holm 7, 1,000-seed coin-flip placebo; NQ 5m, $2.90/micro, 2021-25 / 2026 H1 / H2 to Dec 11): Dalton O…",
-  "2026-12-15 NQ fades / absorption WITH walk-forward regime gates (research/day-1215-regime-revert/, DESIGN 9b707672 pre-registered; owner window 2024-01..2026-12-11 only, gates learned on th…",
-  "2026-12-11 WAVE 1211 reentry, one second chance after a stop from the bot's own entry logic (research/wave1211/reentry/, DESIGN 9cb24b74, 9 variants: LIT strict/loose, EMA/MACD/NY strict/lo…",
-  "2026-12-11 WAVE 1211 atlas-shield (research/wave1211/atlas-shield/, DESIGN 9f4f33d1): ALWAYS-ON shield (ADX chop + V09 + EMA 03h) rejected: fleet -$490/mo in good markets for +$664/mo in st…",
-  "2026-12-11 WAVE 1211 lit-autopsy, every LIT trade Dec 2025-Dec 3 2026 (142, +$40,815, PF 3.36) + 511 on 5m 2021-25, shared feature ledger (research/wave1211/lit-autopsy/, DESIGN 182ac8a5):…",
-  "2026-12-11 WAVE 1211 atlas-ema / atlas-macd / atlas-ny member autopsies (research/wave1211/atlas-/, pre-registered): EMA 10 skips 0 eligible (every one removes 5-8R targets; K5 noise-stop =…",
-  "2026-12-11 WAVE 1211 filters-trend (research/wave1211/filters-trend/, DESIGN 949fc409, 12 EMA/MACD/ADX rules x LIT/ATLAS, Holm 24): 0 pass. LIT's 2026 money is counter-trend sweeps (every t…",
-  "2026-12-11 WAVE 1211 filters-levels (research/wave1211/filters-levels/, DESIGN 192f3eff, 23 S/R rules, Holm 23): 0 pass. LIT V06 (prior-day value-area edge within 1R ahead) Jul-Oct gain = 1…",
-  "2026-12-11 WAVE 1211 exits (research/wave1211/exits/, DESIGN aec6d7e2, 8 target-relative profit locks TL50_25..TL90_50 on LIT + ATLAS, Holm 8): 0 pass (LIT best -$80/mo, ATLAS best -$142/mo…"
+  "2026-12-15 AMT / Market Profile lane (research/day-1215-amt/, DESIGN e8f33f9c, 7 rules, Holm 7, 1,000-seed coin-flip placebo; NQ 5m, $2.90/micro, 2021-25 / 2026 H1 / H2 to Dec 11): Dalton O…"
  ],
  "learnings": [
   {
@@ -849,6 +849,145 @@
  ],
  "lessons": [
   {
+   "text": "Tested and rejected: 2026-12-17 NIGHT the inventory's last NQ gaps (research/edge_1217/leftovers.py, addendum C 086dd24f, NQ 5m, $2.90/micro; 2021-25 / Jan-Jun / Jul-Oct): DIX as a next-day direction (prior DIX…",
+   "cat": "NQ strategy",
+   "who": "dev",
+   "d": "2026-12-17",
+   "kind": "rejected",
+   "strength": 1,
+   "merged": 1,
+   "sources": [
+    {
+     "src": "docs/TESTED_AND_REJECTED.md",
+     "d": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "text": "Tested and rejected: 2026-12-17 NIGHT own-signal regime switch on tonight's regime-flipping rules (research/edge_1217/switch.py, addendum E 40ac6e94: take a signal only while the rule's last 40 signals, taken o…",
+   "cat": "process",
+   "who": "dev",
+   "d": "2026-12-17",
+   "kind": "rejected",
+   "strength": 1,
+   "merged": 1,
+   "sources": [
+    {
+     "src": "docs/TESTED_AND_REJECTED.md",
+     "d": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "text": "Tested and rejected: 2026-12-17 NIGHT helper candidate C08, drift before 10:00 ET releases (Kurov et al. 2019 JFQA; ISM mfg / services, CB confidence, UMich prelim by rule, 247 days; addendum B 47eec21e): 5m hi…",
+   "cat": "process",
+   "who": "dev",
+   "d": "2026-12-17",
+   "kind": "rejected",
+   "strength": 1,
+   "merged": 1,
+   "sources": [
+    {
+     "src": "docs/TESTED_AND_REJECTED.md",
+     "d": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "text": "Tested and rejected: 2026-12-17 NIGHT helper candidate C06 NQ + ES noise-area momentum basket (na_vm125_1000_n99_fixed unchanged on MES, 2025-04-14..2026-12-15, $500 risk): NQ +$41,199 (DD -$10,133), ES -$15,43…",
+   "cat": "NQ strategy",
+   "who": "dev",
+   "d": "2026-12-17",
+   "kind": "rejected",
+   "strength": 1,
+   "merged": 1,
+   "sources": [
+    {
+     "src": "docs/TESTED_AND_REJECTED.md",
+     "d": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "text": "Tested and rejected: 2026-12-17 NIGHT helper CANDIDATES v2.1 testable now (research/edge_1217/helper_v2.py, addendum D 865f183d + acced62b, NQ 5m / ES 5m, costs in; per micro 2021-25 / Jan-Jun / Jul-Oct): C11 S…",
+   "cat": "NQ strategy",
+   "who": "dev",
+   "d": "2026-12-17",
+   "kind": "rejected",
+   "strength": 1,
+   "merged": 1,
+   "sources": [
+    {
+     "src": "docs/TESTED_AND_REJECTED.md",
+     "d": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "text": "Tested and rejected: 2026-12-17 NIGHT edge tests: Market Profile on real TPO (time) profiles (research/edge_1217/RESULTS.md, pre-registered DESIGN.md 4682c249, NQ 5m 2021-10..2026-12-15, $2.90/micro, Holm 3, 1,…",
+   "cat": "NQ strategy",
+   "who": "dev",
+   "d": "2026-12-17",
+   "kind": "rejected",
+   "strength": 1,
+   "merged": 1,
+   "sources": [
+    {
+     "src": "docs/TESTED_AND_REJECTED.md",
+     "d": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "text": "Tested and rejected: 2026-12-17 NIGHT NQ minis instead of micros as a cost lever ($4.68 a mini = $1.47 vs $2.90 a micro-equivalent with 1 tick each side; research/edge_1217/minis.py): the 7 day-1215 AMT rules l…",
+   "cat": "NQ strategy",
+   "who": "dev",
+   "d": "2026-12-17",
+   "kind": "rejected",
+   "strength": 1,
+   "merged": 1,
+   "sources": [
+    {
+     "src": "docs/TESTED_AND_REJECTED.md",
+     "d": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "text": "Tested and rejected: 2026-12-17 NIGHT Dalton next-day setups never tested before (research/edge_1217/, addendum A 47eec21e, Holm 2): SPIKE rules (final-hour spike = 0.15 ADR closing in it; next day with it abov…",
+   "cat": "process",
+   "who": "dev",
+   "d": "2026-12-17",
+   "kind": "rejected",
+   "strength": 1,
+   "merged": 1,
+   "sources": [
+    {
+     "src": "docs/TESTED_AND_REJECTED.md",
+     "d": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "text": "Tested and rejected: 2026-12-15 NIGHT 1215 sessions, one extra NQ session slot on top of the live set (research/night-1215/sessions/, DESIGN 81a354a5, 7 variants, Holm 7): 0 pass. LIT London slot (2nd trade aft…",
+   "cat": "NQ strategy",
+   "who": "dev",
+   "d": "2026-12-15",
+   "kind": "rejected",
+   "strength": 2,
+   "merged": 1,
+   "sources": [
+    {
+     "src": "docs/TESTED_AND_REJECTED.md",
+     "d": "2026-12-15"
+    },
+    {
+     "src": "research/writeups/builder25k-eval-sizing-2026-11-17.md",
+     "d": "2026-11-17"
+    }
+   ]
+  },
+  {
    "text": "Tested and rejected: 2026-12-15 night-1215 atlasmore, ATLAS on more accounts from today's real accounts, whole fleet on the same paths (research/night-1215/atlasmore/, DESIGN 5a440938, 5 configs vs today, Holm…",
    "cat": "NQ strategy",
    "who": "atlas",
@@ -879,39 +1018,9 @@
    ]
   },
   {
-   "text": "Tested and rejected: 2026-12-15 NQ fades / absorption WITH walk-forward regime gates (research/day-1215-regime-revert/, DESIGN 9b707672 pre-registered; owner window 2024-01..2026-12-11 only, gates learned on th…",
-   "cat": "NQ strategy",
-   "who": "dev",
-   "d": "2026-12-15",
-   "kind": "rejected",
-   "strength": 1,
-   "merged": 1,
-   "sources": [
-    {
-     "src": "docs/TESTED_AND_REJECTED.md",
-     "d": "2026-12-15"
-    }
-   ]
-  },
-  {
    "text": "Tested and rejected: 2026-12-15 NIGHT esmarket: ES (MES) as a second market for the SAME LIT / ATLAS rules, data to 2026-12-11 (research/night-1215/esmarket/RESULT.md, pre-registered DESIGN.md 1bebe5b2 (it said…",
    "cat": "NQ strategy",
    "who": "atlas",
-   "d": "2026-12-15",
-   "kind": "rejected",
-   "strength": 1,
-   "merged": 1,
-   "sources": [
-    {
-     "src": "docs/TESTED_AND_REJECTED.md",
-     "d": "2026-12-15"
-    }
-   ]
-  },
-  {
-   "text": "Tested and rejected: 2026-12-15 NIGHT 1215 sessions, one extra NQ session slot on top of the live set (research/night-1215/sessions/, DESIGN 81a354a5, 7 variants, Holm 7): 0 pass. LIT London slot (2nd trade aft…",
-   "cat": "NQ strategy",
-   "who": "dev",
    "d": "2026-12-15",
    "kind": "rejected",
    "strength": 1,
@@ -954,111 +1063,21 @@
    ]
   },
   {
-   "text": "Tested and rejected: 2026-12-11 WAVE 1211 reentry, one second chance after a stop from the bot's own entry logic (research/wave1211/reentry/, DESIGN 9cb24b74, 9 variants: LIT strict/loose, EMA/MACD/NY strict/lo…",
+   "text": "For you: the funded ATLAS 25K can pay in December (median Dec 29 in a Jan-Jun-like market); the 3 evals must pass first, so their first payout is late Jan to mid-Mar, and in a 2021-25-like market every mix loses.",
    "cat": "NQ strategy",
-   "who": "dev",
-   "d": "2026-12-11",
-   "kind": "rejected",
+   "who": "atlas",
+   "d": "2026-11-28",
+   "kind": "promising",
    "strength": 2,
    "merged": 1,
    "sources": [
     {
-     "src": "docs/TESTED_AND_REJECTED.md",
-     "d": "2026-12-11"
+     "src": "research/writeups/allstrats-2026-11-28.md",
+     "d": "2026-11-28"
     },
     {
-     "src": "research/writeups/2026-11-04_second_strategies_night.md",
-     "d": "2026-11-04"
-    }
-   ]
-  },
-  {
-   "text": "Tested and rejected: 2026-12-11 WAVE 1211 lit-autopsy, every LIT trade Dec 2025-Dec 3 2026 (142, +$40,815, PF 3.36) + 511 on 5m 2021-25, shared feature ledger (research/wave1211/lit-autopsy/, DESIGN 182ac8a5):…",
-   "cat": "NQ strategy",
-   "who": "dev",
-   "d": "2026-12-11",
-   "kind": "rejected",
-   "strength": 1,
-   "merged": 1,
-   "sources": [
-    {
-     "src": "docs/TESTED_AND_REJECTED.md",
-     "d": "2026-12-11"
-    }
-   ]
-  },
-  {
-   "text": "Tested and rejected: 2026-12-11 WAVE 1211 filters-trend (research/wave1211/filters-trend/, DESIGN 949fc409, 12 EMA/MACD/ADX rules x LIT/ATLAS, Holm 24): 0 pass. LIT's 2026 money is counter-trend sweeps (every t…",
-   "cat": "NQ strategy",
-   "who": "atlas",
-   "d": "2026-12-11",
-   "kind": "rejected",
-   "strength": 1,
-   "merged": 1,
-   "sources": [
-    {
-     "src": "docs/TESTED_AND_REJECTED.md",
-     "d": "2026-12-11"
-    }
-   ]
-  },
-  {
-   "text": "Tested and rejected: 2026-12-11 WAVE 1211 filters-levels (research/wave1211/filters-levels/, DESIGN 192f3eff, 23 S/R rules, Holm 23): 0 pass. LIT V06 (prior-day value-area edge within 1R ahead) Jul-Oct gain = 1…",
-   "cat": "NQ strategy",
-   "who": "dev",
-   "d": "2026-12-11",
-   "kind": "rejected",
-   "strength": 1,
-   "merged": 1,
-   "sources": [
-    {
-     "src": "docs/TESTED_AND_REJECTED.md",
-     "d": "2026-12-11"
-    }
-   ]
-  },
-  {
-   "text": "Tested and rejected: 2026-12-11 WAVE 1211 exits (research/wave1211/exits/, DESIGN aec6d7e2, 8 target-relative profit locks TL50_25..TL90_50 on LIT + ATLAS, Holm 8): 0 pass (LIT best -$80/mo, ATLAS best -$142/mo…",
-   "cat": "NQ strategy",
-   "who": "atlas",
-   "d": "2026-12-11",
-   "kind": "rejected",
-   "strength": 1,
-   "merged": 1,
-   "sources": [
-    {
-     "src": "docs/TESTED_AND_REJECTED.md",
-     "d": "2026-12-11"
-    }
-   ]
-  },
-  {
-   "text": "Tested and rejected: 2026-12-11 WAVE 1211 atlas-shield (research/wave1211/atlas-shield/, DESIGN 9f4f33d1): ALWAYS-ON shield (ADX chop + V09 + EMA 03h) rejected: fleet -$490/mo in good markets for +$664/mo in st…",
-   "cat": "NQ strategy",
-   "who": "atlas",
-   "d": "2026-12-11",
-   "kind": "rejected",
-   "strength": 1,
-   "merged": 1,
-   "sources": [
-    {
-     "src": "docs/TESTED_AND_REJECTED.md",
-     "d": "2026-12-11"
-    }
-   ]
-  },
-  {
-   "text": "Tested and rejected: 2026-12-11 WAVE 1211 atlas-ema / atlas-macd / atlas-ny member autopsies (research/wave1211/atlas-/, pre-registered): EMA 10 skips 0 eligible (every one removes 5-8R targets; K5 noise-stop =…",
-   "cat": "NQ strategy",
-   "who": "atlas",
-   "d": "2026-12-11",
-   "kind": "rejected",
-   "strength": 1,
-   "merged": 1,
-   "sources": [
-    {
-     "src": "docs/TESTED_AND_REJECTED.md",
-     "d": "2026-12-11"
+     "src": "research/writeups/eval-game.md",
+     "d": "2026-10-17"
     }
    ]
   },
@@ -1073,21 +1092,6 @@
    "sources": [
     {
      "src": "research/writeups/setup-grades-2026-11-28.md",
-     "d": "2026-11-28"
-    }
-   ]
-  },
-  {
-   "text": "For you: the funded ATLAS 25K can pay in December (median Dec 29 in a Jan-Jun-like market); the 3 evals must pass first, so their first payout is late Jan to mid-Mar, and in a 2021-25-like market every mix loses.",
-   "cat": "NQ strategy",
-   "who": "atlas",
-   "d": "2026-11-28",
-   "kind": "promising",
-   "strength": 1,
-   "merged": 1,
-   "sources": [
-    {
-     "src": "research/writeups/allstrats-2026-11-28.md",
      "d": "2026-11-28"
     }
    ]
@@ -3798,7 +3802,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797487620,
+   "t": 1797492720,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3819,6 +3823,50 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1797492644,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797492616,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797492607,
+    "s": "Data room (owner 12-16: all the data somewhere in the NQ bot, matched to his two clips): renaissance/dataroom…"
+   },
+   {
+    "t": 1797489553,
+    "s": "JARVIS: 'open the money district' opens the Atlas money district again (a named district beats the Money app)…"
+   },
+   {
+    "t": 1797489530,
+    "s": "Hubs: 12-16 graded now that its full session is in (the brain called 10 of 11 right); 7 hubs rebuilt (tools/h…"
+   },
+   {
+    "t": 1797488729,
+    "s": "data: PC bars to 2026-12-16 (append-only, tools/data_pull.py --commit-data)"
+   },
+   {
+    "t": 1797488175,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797488150,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797488059,
+    "s": "Land night-1217-design: four home + switching directions with shots and walkthroughs (research/design/1217)"
+   },
+   {
+    "t": 1797488059,
+    "s": "Land night-1217-edge-tests: 46 untested rules/variants on NQ + ES, 0 pass; other-markets battery tool + test"
+   },
+   {
+    "t": 1797488059,
+    "s": "Land night-1217-edge-research: real-trader research, ranked untested ideas, prop-allowed markets (research/ed…"
+   },
    {
     "t": 1797487510,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
@@ -3852,8 +3900,20 @@
     "s": "copies take the owner's…"
    },
    {
+    "t": 1797484753,
+    "s": "Design previews 12-17: trade-off line per direction, D1 planner focus card, fresh shots of all four"
+   },
+   {
+    "t": 1797484574,
+    "s": "Design previews 12-17: overview opens on the four homes; way back from every preview; axe-clean"
+   },
+   {
     "t": 1797484206,
     "s": "Planner 12-17 (3): JARVIS's planner actions write the Weekly Command (ren.planner.tasks / ren.planner.v2), no…"
+   },
+   {
+    "t": 1797484121,
+    "s": "Design previews 12-17 round 2: fade-through switching, Data room entry, planner Today, self-contained files"
    },
    {
     "t": 1797484049,
@@ -3862,62 +3922,6 @@
    {
     "t": 1797483920,
     "s": "test_jarvis_hub: the stand-in Planner dates 'today' when it saves (NY, in the page), and p. waits for the fee…"
-   },
-   {
-    "t": 1797483340,
-    "s": "Land night-1217-planner2: the Weekly Command writes planner.today.v1 (hubs, Gate and JARVIS see his real day)…"
-   },
-   {
-    "t": 1797483026,
-    "s": "Planner 12-17 (2): planner.today.v1 events in time order (lead): all-day first, then by start with the 4 day…"
-   },
-   {
-    "t": 1797482843,
-    "s": "test_leak_card b: trading.js / trading.css versions are at least the e5 bump (the exact v29 pin went stale at…"
-   },
-   {
-    "t": 1797482749,
-    "s": "Planner 12-17 (2): planner.today.v1 never written in a ?demo / ?shot=1 run; tests run the readers' own parsin…"
-   },
-   {
-    "t": 1797482447,
-    "s": "Planner 12-17: the Weekly Command writes 'planner.today.v1' (lead's add): the old planner's exact shape for J…"
-   },
-   {
-    "t": 1797482353,
-    "s": "Land night-1217-planner: version bumps (planner modules, wcdepts.css, root cache le-public-v317)"
-   },
-   {
-    "t": 1797482017,
-    "s": "Merge remote-tracking branch 'origin/night-1217-planner' into pc"
-   },
-   {
-    "t": 1797481937,
-    "s": "test_handsfree c1: register the 7 path constants added since 12-07 (all read-only on the PC, checked)"
-   },
-   {
-    "t": 1797481854,
-    "s": "Planner 12-17: AFTER screenshots retaken on the final code"
-   },
-   {
-    "t": 1797481807,
-    "s": "Data catch-up: a half-recorded newest session counts as missing (bars to Wed 04:55 ET no longer read as curre…"
-   },
-   {
-    "t": 1797481775,
-    "s": "Report guard: state + log writes retry on a Windows / OneDrive lock (stdlib twin of fsutil.replace)"
-   },
-   {
-    "t": 1797481766,
-    "s": "Planner 12-17: review fixes: the bots' windows in real instants (phones west of New York see the evening wind…"
-   },
-   {
-    "t": 1797481196,
-    "s": "Planner 12-17: AFTER screenshots retaken with the final type scale (+ calendar week / month)"
-   },
-   {
-    "t": 1797481109,
-    "s": "JARVIS hub reds: answers.js honours the Planner's day (planner.today.v1) and says when it has no data; stale…"
    }
   ],
   "branches": []

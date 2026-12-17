@@ -1,7 +1,7 @@
 {
  "v": 1,
  "title": "ZEUS this week",
- "built": "2026-12-17 01:05 ET",
+ "built": "2026-12-17 02:32 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-12-14",
@@ -10,64 +10,58 @@
   "complete": false,
   "sessions_done": 4
  },
- "pc": "PC last reported Dec 17 0:56 ET",
+ "pc": "PC last reported Dec 17 2:32 ET",
  "accounts": [
   {
    "key": "zlarior",
    "name": "Zlarior",
    "plan": "MFFU Builder 50K",
    "stage": "eval",
-   "end": 51552.92,
-   "src": "PC live, Dec 17 0:56 ET",
-   "room": 1473.82,
-   "to_pass": 1447.08,
-   "trades": 1,
-   "win_pct": 100,
-   "usd_week": 0.3,
-   "best_day": {
-    "day": "2026-12-15",
-    "usd": 0.3
-   },
+   "end": 51551.98,
+   "src": "PC live, Dec 17 2:31 ET",
+   "room": 1472.88,
+   "to_pass": 1448.02,
+   "trades": 0,
+   "win_pct": null,
+   "usd_week": 0,
+   "best_day": null,
    "strat": "Zlarior",
-   "start": 51552.62,
-   "wins": 1,
+   "start": 51551.98,
+   "wins": 0,
    "losses": 0,
-   "r_week": 0.0,
-   "room_start": 1473.52,
-   "to_pass_start": 1447.38,
+   "r_week": null,
+   "room_start": 1472.88,
+   "to_pass_start": 1448.02,
    "consistency": {
     "rule": "Builder eval: no best-day rule",
-    "line": "best day 12-15 +$0: fine (no rule in the eval)."
+    "line": "No trading day this week."
    },
-   "status_line": "$1,447 to pass, $1,474 of room above the floor"
+   "status_line": "$1,448 to pass, $1,473 of room above the floor"
   },
   {
    "key": "atlas",
    "name": "ATLAS",
    "plan": "MFFU Builder 25K (funded)",
    "stage": "funded",
-   "end": 25630.94,
-   "src": "PC live, Dec 17 0:56 ET",
-   "room": 747.98,
+   "end": 25630.0,
+   "src": "PC live, Dec 17 2:31 ET",
+   "room": 747.04,
    "to_pass": null,
-   "trades": 1,
-   "win_pct": 100,
-   "usd_week": 0.1,
-   "best_day": {
-    "day": "2026-12-15",
-    "usd": 0.1
-   },
+   "trades": 0,
+   "win_pct": null,
+   "usd_week": 0,
+   "best_day": null,
    "strat": "ATLAS",
-   "start": 25630.84,
-   "wins": 1,
+   "start": 25630.0,
+   "wins": 0,
    "losses": 0,
-   "r_week": 0.0,
-   "room_start": 747.88,
+   "r_week": null,
+   "room_start": 747.04,
    "consistency": {
     "rule": "funded: best day at most 50% of the cycle profit",
-    "line": "best day 12-15 +$0 = 0% of the cycle profit (OK, max 50%)."
+    "line": "No trading day this week."
    },
-   "status_line": "Payout: Not yet: need $719 more."
+   "status_line": "Payout: Not yet: need $720 more."
   },
   {
    "key": "rapid1",
@@ -75,7 +69,7 @@
    "plan": "MFFU Rapid EOD 25K",
    "stage": "eval",
    "end": 25230.58,
-   "src": "PC live, Dec 17 0:56 ET",
+   "src": "PC live, Dec 17 2:31 ET",
    "room": null,
    "to_pass": 1269.42,
    "trades": 0,
@@ -99,28 +93,25 @@
    "name": "Zlarior 25K #2",
    "plan": "MFFU Builder 25K",
    "stage": "eval",
-   "end": 25441.06,
-   "src": "PC live, Dec 17 0:56 ET",
+   "end": 25440.12,
+   "src": "PC live, Dec 17 2:31 ET",
    "room": null,
-   "to_pass": 1058.94,
-   "trades": 1,
-   "win_pct": 100,
-   "usd_week": 0.2,
-   "best_day": {
-    "day": "2026-12-15",
-    "usd": 0.2
-   },
+   "to_pass": 1059.88,
+   "trades": 0,
+   "win_pct": null,
+   "usd_week": 0,
+   "best_day": null,
    "strat": "Zlarior",
-   "start": 25440.86,
-   "wins": 1,
+   "start": 25440.12,
+   "wins": 0,
    "losses": 0,
    "r_week": null,
-   "to_pass_start": 1059.14,
+   "to_pass_start": 1059.88,
    "consistency": {
     "rule": "Builder eval: no best-day rule",
-    "line": "best day 12-15 +$0: fine (no rule in the eval)."
+    "line": "No trading day this week."
    },
-   "status_line": "$1,059 to pass"
+   "status_line": "$1,060 to pass"
   },
   {
    "key": "rapid2",
@@ -128,7 +119,7 @@
    "plan": "",
    "stage": "eval",
    "end": 24888.86,
-   "src": "PC live, Dec 17 0:56 ET",
+   "src": "PC live, Dec 17 2:31 ET",
    "room": null,
    "to_pass": 1611.14,
    "trades": 0,
@@ -151,11 +142,11 @@
  "strategies": [
   {
    "name": "Zlarior",
-   "trades": 2,
+   "trades": 0,
    "target": "2-4 a week",
-   "pf": "no loss",
-   "usd": 0.5,
-   "win_pct": 100,
+   "pf": null,
+   "usd": 0,
+   "win_pct": null,
    "exp_tpw": [
     2.56,
     3.12
@@ -168,15 +159,15 @@
    "exp_usd_week": 306.0,
    "plan_usd_month": 1656.0,
    "verdict": "on track",
-   "why": "+$0 vs about $306 expected"
+   "why": "$0 vs about $306 expected"
   },
   {
    "name": "ATLAS",
-   "trades": 1,
+   "trades": 0,
    "target": "2-4 a week",
-   "pf": "no loss",
-   "usd": 0.1,
-   "win_pct": 100,
+   "pf": null,
+   "usd": 0,
+   "win_pct": null,
    "exp_tpw": [
     3.12,
     4.38
@@ -189,7 +180,7 @@
    "exp_usd_week": 92.0,
    "plan_usd_month": 500.0,
    "verdict": "on track",
-   "why": "+$0 vs about $92 expected"
+   "why": "$0 vs about $92 expected"
   }
  ],
  "light": {
@@ -201,12 +192,12 @@
   "items": [
    "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)",
    "vault: rebuilt for this landing (tools/obsidian_brain.py)",
+   "Data room (owner 12-16: all the data somewhere in the NQ bot, matched to his two clips):...",
+   "JARVIS: 'open the money district' opens the Atlas money district again (a named district beats the...",
+   "Hubs: 12-16 graded now that its full session is in (the brain called 10 of 11 right); 7 hubs...",
+   "data: PC bars to 2026-12-16 (append-only, tools/data_pull.py --commit-data)",
    "Land night-1217-fixes: extra accounts obey the owner's pause / remote-flatten day / 90 s late...",
-   "Land night-1217-planner3: JARVIS's planner actions write the Weekly Command (tasks added by voice...",
-   "Account kill lifts only on a LATER trading day; test the combined-loss scope with a real 50K loss",
-   "STATE + ledger: the lead's red-team fix",
-   "copies take...",
-   "Planner 12-17 (3): JARVIS's planner actions write the Weekly Command (ren.planner.tasks /..."
+   "Land night-1217-planner3: JARVIS's planner actions write the Weekly Command (tasks added by voice..."
   ]
  },
  "next": {
@@ -236,7 +227,7 @@
  },
  "pace": {
   "usd_month": 0.0,
-  "line": "On pace for $0 a month (estimate: this week's +$1 x 4.3; one week is noise, the plan says about $2,156). Eval $ is not cash until the account passes and pays out.",
+  "line": "On pace for $0 a month (estimate: this week's $0 x 4.3; one week is noise, the plan says about $2,156). Eval $ is not cash until the account passes and pays out.",
   "basis": "this week"
  },
  "twins": {
@@ -257,21 +248,21 @@
       "who": "LIT",
       "twin_exit": "BE",
       "twin_r": 0.01,
-      "status": "matched",
-      "live_r": 0.0,
-      "live_usd": 0.3
+      "status": "missed",
+      "live_r": null,
+      "live_usd": null
      }
     ],
     "n": {
-     "matched": 1,
-     "missed": 0,
+     "matched": 0,
+     "missed": 1,
      "extra": 0,
      "not live yet": 0
     },
     "twin_r": 0.01,
     "live_r": 0,
-    "verdict": "same as the twin",
-    "line": "twin 1 trades +0.01R, live 1 trades +0.00R."
+    "verdict": "differs from the twin",
+    "line": "twin 1 trades +0.01R, live 0 trades +0.00R; 1 missed."
    },
    {
     "name": "ATLAS",
@@ -283,40 +274,37 @@
       "who": "EMA",
       "twin_exit": "BE",
       "twin_r": 0.0,
-      "status": "matched",
-      "live_r": 0.0,
-      "live_usd": 0.1
+      "status": "missed",
+      "live_r": null,
+      "live_usd": null
      }
     ],
     "n": {
-     "matched": 1,
-     "missed": 0,
+     "matched": 0,
+     "missed": 1,
      "extra": 0,
      "not live yet": 0
     },
     "twin_r": 0,
     "live_r": 0,
-    "verdict": "same as the twin",
-    "line": "twin 1 trades +0.00R, live 1 trades +0.00R."
+    "verdict": "differs from the twin",
+    "line": "twin 1 trades +0.00R, live 0 trades +0.00R; 1 missed."
    }
   ],
   "note": "R only (the twin's $ is at the research size). Days after the cloud's last bars are not compared."
  },
- "best": {
-  "acct": "zlarior",
-  "bot": "Zlarior",
-  "day": "2026-12-15",
-  "time": "06:25",
-  "side": "LONG",
-  "usd": 0.3,
-  "r": 0.0,
-  "exit": "BE",
-  "mfe_r": 1.18,
-  "cause": "managed",
-  "lesson": "Closed early by the rules (break-even / time / 15-minute check) with a small gain. Fine: the rules cap risk, not upside."
- },
+ "best": null,
  "worst": null,
- "kalshi": null,
+ "kalshi": {
+  "src": "PC status post (card)",
+  "mode": "paper",
+  "loss_used": 0.0,
+  "loss_stop": 13.75,
+  "last": "LLWLWWWWLL",
+  "bets_total": 44,
+  "won_pct": 61,
+  "line": "K8 (paper): $0 of the $13.75 weekly loss stop used; last 10 bets LLWLWWWWLL; 44 bets so far, 61% won."
+ },
  "calendar": [
   {
    "date": "2026-12-21",
@@ -390,6 +378,6 @@
  "sources": {
   "trades": "PC status post",
   "plan_updated": "2026-11-20",
-  "board_pc": "Dec 17 0:56 ET"
+  "board_pc": "Dec 17 2:32 ET"
  }
 }

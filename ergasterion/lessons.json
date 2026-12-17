@@ -2,7 +2,7 @@
  "v": 1,
  "name": "Ergasterion lessons",
  "asof": "2026-12-07",
- "say": "No new lesson in the 7 days to 2026-12-07. The newest, from 2026-12-15: Tested and rejected: 2026-12-15 night-1215 atlasmore, ATLAS on more accounts from today's real accounts, whole fleet on the same paths (research/night-1215/atlasmore/, DESIGN 5a440938, 5 configs vs t… What changed our mind: The coverage map's -$7.0k at 05:00-06:00 / -$6.8k at 06:30 is mostly ATLAS EMA in 2021-24 (the pick found it: -$11.2k), and it does not hold in Jul-Oct 2026.",
+ "say": "No new lesson in the 7 days to 2026-12-07. The newest, from 2026-12-17: Tested and rejected: 2026-12-17 NIGHT the inventory's last NQ gaps (research/edge_1217/leftovers.py, addendum C 086dd24f, NQ 5m, $2.90/micro; 2021-25 / Jan-Jun / Jul-Oct): DIX as a next-day direction… What changed our mind: The coverage map's -$7.0k at 05:00-06:00 / -$6.8k at 06:30 is mostly ATLAS EMA in 2021-24 (the pick found it: -$11.2k), and it does not hold in Jul-Oct 2026.",
  "week": [],
  "top": [
   {
@@ -17,13 +17,23 @@
    ]
   },
   {
-   "text": "Tested and rejected: 2026-12-11 WAVE 1211 reentry, one second chance after a stop from the bot's own entry logic (research/wave1211/reentry/, DESIGN 9cb24b74, 9 variants: LIT strict/loose, EMA/MACD/NY strict/lo…",
+   "text": "Tested and rejected: 2026-12-15 NIGHT 1215 sessions, one extra NQ session slot on top of the live set (research/night-1215/sessions/, DESIGN 81a354a5, 7 variants, Holm 7): 0 pass. LIT London slot (2nd trade aft…",
    "cat": "NQ strategy",
-   "d": "2026-12-11",
+   "d": "2026-12-15",
    "strength": 2,
    "sources": [
     "docs/TESTED_AND_REJECTED.md",
-    "research/writeups/2026-11-04_second_strategies_night.md"
+    "research/writeups/builder25k-eval-sizing-2026-11-17.md"
+   ]
+  },
+  {
+   "text": "For you: the funded ATLAS 25K can pay in December (median Dec 29 in a Jan-Jun-like market); the 3 evals must pass first, so their first payout is late Jan to mid-Mar, and in a 2021-25-like market every mix loses.",
+   "cat": "NQ strategy",
+   "d": "2026-11-28",
+   "strength": 2,
+   "sources": [
+    "research/writeups/allstrats-2026-11-28.md",
+    "research/writeups/eval-game.md"
    ]
   },
   {
@@ -57,27 +67,18 @@
    ]
   },
   {
-   "text": "Tested and rejected: 2026-12-15 night-1215 atlasmore, ATLAS on more accounts from today's real accounts, whole fleet on the same paths (research/night-1215/atlasmore/, DESIGN 5a440938, 5 configs vs today, Holm…",
+   "text": "Tested and rejected: 2026-12-17 NIGHT the inventory's last NQ gaps (research/edge_1217/leftovers.py, addendum C 086dd24f, NQ 5m, $2.90/micro; 2021-25 / Jan-Jun / Jul-Oct): DIX as a next-day direction (prior DIX…",
    "cat": "NQ strategy",
-   "d": "2026-12-15",
+   "d": "2026-12-17",
    "strength": 1,
    "sources": [
     "docs/TESTED_AND_REJECTED.md"
    ]
   },
   {
-   "text": "Tested and rejected: 2026-12-15 night LIT slump pause / size-down rules (research/night-1215/litslump/RESULT.md, pre-registered PREREG.md b7abadd4, live LIT run to 2026-12-11, costs in, all periods must be bett…",
-   "cat": "NQ strategy",
-   "d": "2026-12-15",
-   "strength": 1,
-   "sources": [
-    "docs/TESTED_AND_REJECTED.md"
-   ]
-  },
-  {
-   "text": "Tested and rejected: 2026-12-15 NQ fades / absorption WITH walk-forward regime gates (research/day-1215-regime-revert/, DESIGN 9b707672 pre-registered; owner window 2024-01..2026-12-11 only, gates learned on th…",
-   "cat": "NQ strategy",
-   "d": "2026-12-15",
+   "text": "Tested and rejected: 2026-12-17 NIGHT own-signal regime switch on tonight's regime-flipping rules (research/edge_1217/switch.py, addendum E 40ac6e94: take a signal only while the rule's last 40 signals, taken o…",
+   "cat": "process",
+   "d": "2026-12-17",
    "strength": 1,
    "sources": [
     "docs/TESTED_AND_REJECTED.md"
@@ -129,10 +130,10 @@
   }
  ],
  "counts": {
-  "NQ strategy": 45,
+  "NQ strategy": 42,
   "Kalshi": 0,
   "money": 1,
-  "process": 14,
+  "process": 17,
   "app": 0
  },
  "note": "Every lesson is a sentence lifted from a file in the repo; strength = how many independent files agree. Research notes, never a trade signal."
