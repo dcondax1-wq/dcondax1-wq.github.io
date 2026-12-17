@@ -1858,7 +1858,7 @@
  ],
  "events": [
   {
-   "t": 1797291120,
+   "t": 1797478380,
    "who": "dev",
    "kind": "run",
    "ok": true,
@@ -1866,7 +1866,7 @@
    "src": "research/runs"
   },
   {
-   "t": 1797291120,
+   "t": 1797478380,
    "who": "atlas",
    "kind": "run",
    "ok": true,
@@ -3432,30 +3432,6 @@
    "ok": true,
    "text": "7 research runs stored (risk): 1 adopted, 2 rejected, 4 open.",
    "src": "research/runs"
-  },
-  {
-   "t": 1793490000,
-   "who": "dev",
-   "kind": "run",
-   "ok": true,
-   "text": "8 research runs stored (risk): 7 rejected, 1 open.",
-   "src": "research/runs"
-  },
-  {
-   "t": 1793448000,
-   "who": "",
-   "kind": "writeup",
-   "ok": true,
-   "text": "Write-up (rejected):",
-   "src": "research/writeups-streak-size-2026-10-31.md"
-  },
-  {
-   "t": 1793448000,
-   "who": "atlas",
-   "kind": "writeup",
-   "ok": true,
-   "text": "Write-up (rejected): ATLAS funded 25K - one trade a day (2026-10-31) - fewer trades on the funded account pays the owner LESS; the…",
-   "src": "research/writeups/atlas-funded-one-a-day-2026-10-31.md"
   }
  ],
  "pipeline": {
@@ -3822,7 +3798,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797482580,
+   "t": 1797487620,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3844,12 +3820,80 @@
   "available": true,
   "commits": [
    {
+    "t": 1797487510,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797487488,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797487483,
+    "s": "Land night-1217-fixes: extra accounts obey the owner's pause / remote-flatten day / 90 s late limit / clock g…"
+   },
+   {
+    "t": 1797486644,
+    "s": "Merge remote-tracking branch 'origin/night-1217-fixes' into pc"
+   },
+   {
+    "t": 1797486613,
+    "s": "Land night-1217-planner3: JARVIS's planner actions write the Weekly Command (tasks added by voice show on Tod…"
+   },
+   {
+    "t": 1797485937,
+    "s": "Account kill lifts only on a LATER trading day; test the combined-loss scope with a real 50K loss"
+   },
+   {
+    "t": 1797485867,
+    "s": "STATE + ledger: the lead's red-team fix (hedge close skipped for an entry no account takes)"
+   },
+   {
+    "t": 1797485009,
+    "s": "copies take the owner's…"
+   },
+   {
+    "t": 1797484206,
+    "s": "Planner 12-17 (3): JARVIS's planner actions write the Weekly Command (ren.planner.tasks / ren.planner.v2), no…"
+   },
+   {
+    "t": 1797484049,
+    "s": "STATE + ledger: night-1217-fixes (bot guards on the extra accounts, account kill lasts its day, edge step bac…"
+   },
+   {
+    "t": 1797483920,
+    "s": "test_jarvis_hub: the stand-in Planner dates 'today' when it saves (NY, in the page), and p. waits for the fee…"
+   },
+   {
+    "t": 1797483340,
+    "s": "Land night-1217-planner2: the Weekly Command writes planner.today.v1 (hubs, Gate and JARVIS see his real day)…"
+   },
+   {
+    "t": 1797483026,
+    "s": "Planner 12-17 (2): planner.today.v1 events in time order (lead): all-day first, then by start with the 4 day…"
+   },
+   {
+    "t": 1797482843,
+    "s": "test_leak_card b: trading.js / trading.css versions are at least the e5 bump (the exact v29 pin went stale at…"
+   },
+   {
+    "t": 1797482749,
+    "s": "Planner 12-17 (2): planner.today.v1 never written in a ?demo / ?shot=1 run; tests run the readers' own parsin…"
+   },
+   {
+    "t": 1797482447,
+    "s": "Planner 12-17: the Weekly Command writes 'planner.today.v1' (lead's add): the old planner's exact shape for J…"
+   },
+   {
     "t": 1797482353,
     "s": "Land night-1217-planner: version bumps (planner modules, wcdepts.css, root cache le-public-v317)"
    },
    {
     "t": 1797482017,
     "s": "Merge remote-tracking branch 'origin/night-1217-planner' into pc"
+   },
+   {
+    "t": 1797481937,
+    "s": "test_handsfree c1: register the 7 path constants added since 12-07 (all read-only on the PC, checked)"
    },
    {
     "t": 1797481854,
@@ -3860,6 +3904,10 @@
     "s": "Data catch-up: a half-recorded newest session counts as missing (bars to Wed 04:55 ET no longer read as curre…"
    },
    {
+    "t": 1797481775,
+    "s": "Report guard: state + log writes retry on a Windows / OneDrive lock (stdlib twin of fsutil.replace)"
+   },
+   {
     "t": 1797481766,
     "s": "Planner 12-17: review fixes: the bots' windows in real instants (phones west of New York see the evening wind…"
    },
@@ -3868,80 +3916,8 @@
     "s": "Planner 12-17: AFTER screenshots retaken with the final type scale (+ calendar week / month)"
    },
    {
-    "t": 1797481064,
-    "s": "Planner 12-17: align with the Olympus house rules (research/design/1217/BRIEF.md): body 17 / secondary 15 / s…"
-   },
-   {
-    "t": 1797480979,
-    "s": "Land night-1217-agency: nightly Agency bot + Agency tab; site cache v316; runner job agency-nightly (daily 22…"
-   },
-   {
-    "t": 1797480353,
-    "s": "Planner 12-17: AFTER screenshots (390x844 @2x: every route, sheets, the week's fold, 10:42 / 5 PM / Saturday…"
-   },
-   {
-    "t": 1797480255,
-    "s": "Agency bot: 'sheet' = the PC's private drafts + phones for the leads the Agency tab shows; one-tap Google che…"
-   },
-   {
-    "t": 1797480242,
-    "s": "Planner 12-17: Today's timeline: the item on now carries the Now chip (no extra line); inside a free gap the…"
-   },
-   {
-    "t": 1797480167,
-    "s": "Planner 12-17: Later / Goals / More readable (48px rows, names wrap, nothing under 12px, one column), Later =…"
-   },
-   {
-    "t": 1797480158,
-    "s": "docs/AGENCY.md: point to the nightly agency bot (docs/AGENCY_BOT.md)"
-   },
-   {
-    "t": 1797480115,
-    "s": "Agency bot: carried-over drafts keep their first day; replay days stay consistent"
-   },
-   {
-    "t": 1797480041,
-    "s": "Agency bot: person-only listing names never public; mark/import work on a machine with no pipeline yet"
-   },
-   {
-    "t": 1797479894,
-    "s": "Agency bot: a fresh machine continues from the last public file; clearer private sheet"
-   },
-   {
-    "t": 1797479551,
-    "s": "Planner 12-17: lazy department imports as plain quoted URLs (bump_versions.py can bump them; one ?v per modul…"
-   },
-   {
-    "t": 1797479479,
-    "s": "Planner 12-17: bots' windows in the pure core (tested in NY + LA time), size floor test (= 12 px, rows = 16 p…"
-   },
-   {
-    "t": 1797479414,
-    "s": "Agency tab shows the real pipeline + tonight's Frederick-area data"
-   },
-   {
-    "t": 1797478879,
-    "s": "Planner 12-17: Today first (next up, focus, top 3, time blocks with the bots' windows, tasks + Later), Week r…"
-   },
-   {
-    "t": 1797478821,
-    "s": "Agency bot: one nightly command, leads - site check - score - drafts - pipeline (never sends)"
-   },
-   {
-    "t": 1797477844,
-    "s": "Planner 12-17: BEFORE screenshots (390x844 @2x, fixture + empty phone)"
-   },
-   {
-    "t": 1797475965,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797475958,
-    "s": "Land hubs nightly 2026-12-16: worker cache le-public-v315 for the rebuilt hub files"
-   },
-   {
-    "t": 1797475674,
-    "s": "Hubs nightly 2026-12-16: 7 hubs rebuilt; grade only days the bars cover through the RTH close"
+    "t": 1797481109,
+    "s": "JARVIS hub reds: answers.js honours the Planner's day (planner.today.v1) and says when it has no data; stale…"
    }
   ],
   "branches": []

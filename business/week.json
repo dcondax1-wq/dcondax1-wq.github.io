@@ -1,16 +1,16 @@
 {
  "v": 1,
  "title": "ZEUS this week",
- "built": "2026-12-16 23:43 ET",
+ "built": "2026-12-17 01:05 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-12-14",
   "to": "2026-12-18",
   "label": "Dec 14 - Dec 18",
   "complete": false,
-  "sessions_done": 3
+  "sessions_done": 4
  },
- "pc": "PC last reported Dec 16 23:37 ET",
+ "pc": "PC last reported Dec 17 0:56 ET",
  "accounts": [
   {
    "key": "zlarior",
@@ -18,7 +18,7 @@
    "plan": "MFFU Builder 50K",
    "stage": "eval",
    "end": 51552.92,
-   "src": "PC live, Dec 16 23:37 ET",
+   "src": "PC live, Dec 17 0:56 ET",
    "room": 1473.82,
    "to_pass": 1447.08,
    "trades": 1,
@@ -47,7 +47,7 @@
    "plan": "MFFU Builder 25K (funded)",
    "stage": "funded",
    "end": 25630.94,
-   "src": "PC live, Dec 16 23:37 ET",
+   "src": "PC live, Dec 17 0:56 ET",
    "room": 747.98,
    "to_pass": null,
    "trades": 1,
@@ -75,7 +75,7 @@
    "plan": "MFFU Rapid EOD 25K",
    "stage": "eval",
    "end": 25230.58,
-   "src": "PC live, Dec 16 23:37 ET",
+   "src": "PC live, Dec 17 0:56 ET",
    "room": null,
    "to_pass": 1269.42,
    "trades": 0,
@@ -100,7 +100,7 @@
    "plan": "MFFU Builder 25K",
    "stage": "eval",
    "end": 25441.06,
-   "src": "PC live, Dec 16 23:37 ET",
+   "src": "PC live, Dec 17 0:56 ET",
    "room": null,
    "to_pass": 1058.94,
    "trades": 1,
@@ -128,7 +128,7 @@
    "plan": "",
    "stage": "eval",
    "end": 24888.86,
-   "src": "PC live, Dec 16 23:37 ET",
+   "src": "PC live, Dec 17 0:56 ET",
    "room": null,
    "to_pass": 1611.14,
    "trades": 0,
@@ -165,10 +165,10 @@
     4.98
    ],
    "exp_src": "backtest_live.json (2026 Jul-Oct / Jan-Jun)",
-   "exp_usd_week": 229.0,
+   "exp_usd_week": 306.0,
    "plan_usd_month": 1656.0,
    "verdict": "on track",
-   "why": "+$0 vs about $229 expected"
+   "why": "+$0 vs about $306 expected"
   },
   {
    "name": "ATLAS",
@@ -186,27 +186,27 @@
     2.75
    ],
    "exp_src": "edge_health.json (40-session medians, 2026)",
-   "exp_usd_week": 69.0,
+   "exp_usd_week": 92.0,
    "plan_usd_month": 500.0,
    "verdict": "on track",
-   "why": "+$0 vs about $69 expected"
+   "why": "+$0 vs about $92 expected"
   }
  ],
  "light": {
   "light": "RED",
-  "line": "Edge health: RED · last 40 sessions PF 0.02 vs 2026 H1 3.91 · data to Dec 11"
+  "line": "Edge health: RED · last 40 sessions PF 0.02 vs 2026 H1 3.91 · data to Dec 16"
  },
  "changes": {
   "n": 200,
   "items": [
-   "Land night-1217-planner: version bumps",
-   "Planner 12-17: AFTER screenshots retaken on the final code",
-   "Data catch-up: a half-recorded newest session counts as missing",
-   "Planner 12-17: review fixes: the bots' windows in real instants (phones west of New York see the...",
-   "Planner 12-17: AFTER screenshots retaken with the final type scale",
-   "Planner 12-17: align with the Olympus house rules (research/design/1217/BRIEF.md): body 17 /...",
-   "Land night-1217-agency: nightly Agency bot + Agency tab; site cache v316; runner job...",
-   "Planner 12-17: AFTER screenshots (390x844 @2x: every route, sheets, the week's fold, 10:42 / 5 PM..."
+   "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)",
+   "vault: rebuilt for this landing (tools/obsidian_brain.py)",
+   "Land night-1217-fixes: extra accounts obey the owner's pause / remote-flatten day / 90 s late...",
+   "Land night-1217-planner3: JARVIS's planner actions write the Weekly Command (tasks added by voice...",
+   "Account kill lifts only on a LATER trading day; test the combined-loss scope with a real 50K loss",
+   "STATE + ledger: the lead's red-team fix",
+   "copies take...",
+   "Planner 12-17 (3): JARVIS's planner actions write the Weekly Command (ren.planner.tasks /..."
   ]
  },
  "next": {
@@ -316,16 +316,7 @@
   "lesson": "Closed early by the rules (break-even / time / 15-minute check) with a small gain. Fine: the rules cap risk, not upside."
  },
  "worst": null,
- "kalshi": {
-  "src": "PC status post (card)",
-  "mode": "paper",
-  "loss_used": 0.0,
-  "loss_stop": 13.75,
-  "last": "LLWLWWWWLL",
-  "bets_total": 44,
-  "won_pct": 61,
-  "line": "K8 (paper): $0 of the $13.75 weekly loss stop used; last 10 bets LLWLWWWWLL; 44 bets so far, 61% won."
- },
+ "kalshi": null,
  "calendar": [
   {
    "date": "2026-12-21",
@@ -399,6 +390,6 @@
  "sources": {
   "trades": "PC status post",
   "plan_updated": "2026-11-20",
-  "board_pc": "Dec 16 23:37 ET"
+  "board_pc": "Dec 17 0:56 ET"
  }
 }

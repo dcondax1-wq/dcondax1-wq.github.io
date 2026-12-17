@@ -8,15 +8,15 @@
  * placeholder and the rest keeps working. One bottom bar only: the global Olympus tab bar (restyled on this page); the Add button above it.
  * Reads: his entries on this phone (plancore.js keys), the live model from ren-live.js ('ren:data'), nq/news_week.json (the economic
  * calendar), his Money savings goals (fincore.js). Writes: only this phone's storage (planui.js). No sample data anywhere. */
-import * as C from './plancore.js?v=4';
+import * as C from './plancore.js?v=5';
 import * as F from './fincore.js?v=1';
-import { A, h, $, clear, now, load, save, backup, commit, snap, btn, iconBtn, field, select, seg, sheet, closeSheet, closeAll, toast, icon, ico, quickAdd, savedEl, savedNote, localEpoch, openTask,
-  wcPanel, wcBtn, wcEmpty, textSheet } from './planui.js?v=4';
-import { renderCal, openEvent, openItem } from './plancal.js?v=5';
-import { renderProjects, openGoal, openProject } from './plangoal.js?v=4';
-import { renderFocus, renderHabits, renderReview, tick, focusTask } from './planlife.js?v=4';
-import { renderWeekly, addWeeklyGoal, editPriorities, addWin, addWaiting, addTaskSheet, editWin, editWaiting } from './wcweek.js?v=3';
-import { renderDaily } from './wcday.js?v=3';
+import { A, h, $, clear, now, load, save, backup, commit, snap, btn, iconBtn, field, select, seg, sheet, closeSheet, closeAll, toast, icon, ico, quickAdd, savedEl, savedNote, localEpoch, openTask, publishToday,
+  wcPanel, wcBtn, wcEmpty, textSheet } from './planui.js?v=5';
+import { renderCal, openEvent, openItem } from './plancal.js?v=6';
+import { renderProjects, openGoal, openProject } from './plangoal.js?v=5';
+import { renderFocus, renderHabits, renderReview, tick, focusTask } from './planlife.js?v=5';
+import { renderWeekly, addWeeklyGoal, editPriorities, addWin, addWaiting, addTaskSheet, editWin, editWaiting } from './wcweek.js?v=4';
+import { renderDaily } from './wcday.js?v=4';
 
 /* ------------------------------------------------------------------ routes */
 const MAIN = {
@@ -72,7 +72,7 @@ A.go = go;
 const MODS = {}, LOADED = {};
 /* plain quoted URLs, so tools/bump_versions.py bumps them together with the static imports of the same files (wcmore.js / wcgoals.js import
    './wctasks.js?v=N'): ONE tag per module, else a phone keeps an old copy or loads a second one (night 12-17) */
-const MOD_URL = { 'wctasks.js': './wctasks.js?v=2', 'wcgoals.js': './wcgoals.js?v=2', 'wcmore.js': './wcmore.js?v=3' };
+const MOD_URL = { 'wctasks.js': './wctasks.js?v=3', 'wcgoals.js': './wcgoals.js?v=3', 'wcmore.js': './wcmore.js?v=4' };
 function mod(name) {
   if (!MODS[name]) MODS[name] = import(MOD_URL[name]).then((m) => { LOADED[name] = m; return m; }).catch((e) => { LOADED[name] = null; console.warn('Planner: ' + name + ' did not load', e); return null; });
   return MODS[name];
@@ -253,6 +253,8 @@ function reminders() {
 }
 function boot() {
   load();
+  publishToday();   // JARVIS / the gate / the hubs read New York's today from 'planner.today.v1' (night 12-17)
+  addEventListener('pagehide', () => publishToday());
   try { A.fin = (F.load().goals || []); } catch (e) { A.fin = []; }
   A.openGoal = A.openGoal || ((id) => openGoal(id)); A.openProject = A.openProject || ((id) => openProject(id));
   A.day = now().day;
@@ -279,6 +281,9 @@ function boot() {
   addEventListener('ren:data', (e) => onLive(e.detail));
   if (window.REN && window.REN.last && window.REN.last.m) onLive(window.REN.last.m);
   addEventListener('storage', (e) => { if (e.key === C.TASKS_KEY || e.key === C.KEY) { load(); render(); } });
+  /* back from another page (JARVIS adds tasks here too): a page restored from the back-forward cache missed the storage events, so it
+     reads the store again before he can change anything (a stale copy would otherwise be saved over what the other page wrote) */
+  addEventListener('pageshow', (e) => { if (e.persisted) { load(); render(); } });
   render();
   /* the other departments warm up in the background once the landing page is drawn (they are small; no request leaves this site) */
   setTimeout(() => { mod('wctasks.js'); mod('wcgoals.js'); mod('wcmore.js'); }, 900);
@@ -288,7 +293,7 @@ function boot() {
   let lastDay = now().day, lastMin = -1;
   setInterval(() => {
     const T = now();
-    if (T.day !== lastDay) { if (A.day === lastDay) A.day = T.day; lastDay = T.day; render(); return; }
+    if (T.day !== lastDay) { if (A.day === lastDay) A.day = T.day; lastDay = T.day; publishToday(); render(); return; }
     if (A.route === 'daily' && T.min !== lastMin && calm()) { lastMin = T.min; if (T.min % 5 === 0) render(); }   // the now-marker and Next Up stay true
   }, 30000);
   window.PLANNER = { ready: () => true, A, C, go };

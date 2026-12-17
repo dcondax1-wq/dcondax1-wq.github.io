@@ -2,7 +2,7 @@
  * WEEKLY COMMAND (2026-12-14): plus the Executive Monochrome builders (wcPanel, wcCheck, wcNum, wcBar, wcChip, wcEmpty, wcTabs, wcStrip ...)
  * every Planner module uses, the monochrome icon set, and the routing state (A.route, A.day). The contract: renaissance/WC_UI.md.
  * Text only: every value from the owner or a data file goes in with textContent / value, never as HTML. */
-import * as C from './plancore.js?v=4';
+import * as C from './plancore.js?v=5';
 
 export const A = { tasks: [], st: C.blank(), M: null, econ: null, fin: [], paid: null, savedAt: 0, saveOk: true, render: () => {}, go: () => {}, route: 'weekly', sub: '', day: '', openGoal: null, openProject: null };
 
@@ -29,8 +29,17 @@ export function save() {
   A.st.updated = Date.now();
   const ok1 = lsSet(C.TASKS_KEY, JSON.stringify(A.tasks)), ok2 = lsSet(C.KEY, JSON.stringify(A.st));
   A.saveOk = ok1 && ok2; if (A.saveOk) A.savedAt = A.st.updated;
+  publishToday();
   document.querySelectorAll('[data-saved]').forEach(savedNote);
   return A.saveOk;
+}
+/** a demo or a screenshot run (?demo, ?shot=1) never writes the owner's day for the other pages */
+function quietRun() { try { const q = new URLSearchParams(location.search); return q.has('demo') || q.get('shot') === '1'; } catch (e) { return false; } }
+/** 'planner.today.v1': New York's today for JARVIS, the gate and the hubs (the old planner's shape, plancore todaySummary); written on every
+ *  save, after load and on pagehide (never in a ?demo / ?shot=1 run). A summary that fails to build never stops a save. */
+export function publishToday() {
+  if (quietRun() || typeof C.todaySummary !== 'function') return false;
+  try { return lsSet(C.TODAY_KEY, JSON.stringify(C.todaySummary(A.tasks, A.st, Date.now()))); } catch (e) { return false; }
 }
 export function backup() { lsSet(C.BACKUP_KEY, JSON.stringify(C.exportObj(A.tasks, A.st, Date.now()))); }
 /* the theme on this phone (night-planner 2026-12-13): 'dark' (OLYMPUS NIGHT, the default) | 'light' | 'auto' (like the phone).
