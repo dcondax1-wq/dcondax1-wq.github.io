@@ -1,82 +1,82 @@
 {
  "v": 1,
- "t": 1797475025,
+ "t": 1797479686,
  "items": [
   {
-   "t": 1797475025,
+   "t": 1797479686,
    "lvl": "warn",
    "k": "watch",
-   "txt": "Claude checked at 9:37 PM ET: 3 things to look at",
+   "txt": "Claude checked at 10:54 PM ET: 2 things to look at",
    "src": "claude"
   },
   {
-   "t": 1797475025,
-   "lvl": "warn",
-   "k": "rd",
-   "txt": "PC says before 02:00 ET: Price bars are stale (1 min feed). Fix: On the PC: NinjaTrader > the MNQ chart with LE_BarFe...",
-   "src": "claude"
-  },
-  {
-   "t": 1797475025,
+   "t": 1797479686,
    "lvl": "warn",
    "k": "feed:trading/trades.json|Zlarior K the PC balance says sinc",
    "txt": "Site file trading/trades.json shows Zlarior 50K at -$100, the PC says $1,553 (pages using the PC report are right)",
    "src": "claude"
   },
   {
-   "t": 1797475025,
+   "t": 1797479686,
    "lvl": "warn",
    "k": "feed:stale",
-   "txt": "Site file not refreshed: edge (oldest 2.1 days)",
+   "txt": "Site file not refreshed: edge (oldest 2.2 days)",
    "src": "claude"
   },
   {
-   "t": 1797475025,
+   "t": 1797479686,
    "lvl": "info",
    "k": "acct:z50k",
    "txt": "Zlarior 50K: $1,447 to pass, room $1,474",
    "src": "claude"
   },
   {
-   "t": 1797475025,
+   "t": 1797479686,
    "lvl": "info",
    "k": "acct:atlas",
    "txt": "ATLAS 25K: $719 to payout, room $748",
    "src": "claude"
   },
   {
-   "t": 1797475025,
+   "t": 1797479686,
    "lvl": "info",
    "k": "acct:rapid1",
    "txt": "Rapid EOD 25K: $1,269 to pass",
    "src": "claude"
   },
   {
-   "t": 1797475025,
+   "t": 1797479686,
    "lvl": "info",
    "k": "acct:fresh25",
    "txt": "Zlarior 25K #2: $1,059 to pass",
    "src": "claude"
   },
   {
-   "t": 1797475025,
+   "t": 1797479686,
    "lvl": "info",
    "k": "acct:rapid2",
    "txt": "Rapid EOD 25K (#2): $1,611 to pass",
    "src": "claude"
   },
   {
-   "t": 1797475025,
+   "t": 1797479686,
    "lvl": "ok",
    "k": "pc",
-   "txt": "PC report 4 min old: fine",
+   "txt": "PC report 3 min old: fine",
    "src": "claude"
   },
   {
-   "t": 1797475025,
+   "t": 1797479686,
    "lvl": "ok",
    "k": "k7",
    "txt": "7-day clocks: all OK, next Dec 22",
+   "src": "claude"
+  },
+  {
+   "t": 1797479686,
+   "lvl": "ok",
+   "k": "fixed:rd",
+   "txt": "Fixed: PC says before 02:00 ET: Price bars are stale (1 min feed). Fix: On the PC: NinjaTrader > the MNQ chart with L...",
    "src": "claude"
   },
   {
@@ -120,17 +120,10 @@
    "k": "fixed:feed:PC status post|ATLAS K is not in the PC's report (plan",
    "txt": "Fixed: ATLAS 25K: not in the PC's report yet",
    "src": "claude"
-  },
-  {
-   "t": 1797392505,
-   "lvl": "ok",
-   "k": "fixed:landed:hubs",
-   "txt": "Fixed: Market Brain hub scores last landed Dec 13: they wait on new NQ bars (the cloud's bars end Dec 14: the PC's da...",
-   "src": "claude"
   }
  ],
  "k7seed": {
-  "t": 1797474780,
+  "t": 1797479449,
   "a": [
    {
     "nm": "ATLAS 25K funded",
