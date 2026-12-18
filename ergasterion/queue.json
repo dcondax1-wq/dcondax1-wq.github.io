@@ -3794,7 +3794,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797628320,
+   "t": 1797628620,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3815,6 +3815,10 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1797628610,
+    "s": "Intro: the fading cover catches taps after a skip (a 4th quick tap no longer opens the card under it)"
+   },
    {
     "t": 1797628332,
     "s": "Intro sound: the cover takes a tap's click too (an iPhone sends click only to an element that listens)"
@@ -3910,10 +3914,6 @@
    {
     "t": 1797620287,
     "s": "test_verify_live: stamp the real-clock report fixture at now (the Nov 4 fixture went stale and failed every d…"
-   },
-   {
-    "t": 1797619649,
-    "s": "Land day-1218-oldstuff: version bumps (le-public-v340, jarvis-v143, kalshi-k85), STATE; intro notes no longer…"
    }
   ],
   "branches": [
