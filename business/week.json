@@ -1,7 +1,7 @@
 {
  "v": 1,
  "title": "ZEUS this week",
- "built": "2026-12-18 10:25 ET",
+ "built": "2026-12-18 10:43 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-12-14",
@@ -169,14 +169,14 @@
  "changes": {
   "n": 200,
   "items": [
-   "MFFU page: a balance off its start counts as a trade, so the saved copy (PC off) no longer calls...",
    "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)",
    "vault: rebuilt for this landing (tools/obsidian_brain.py)",
+   "Planned PC-off days read calm grey 'PC off (your choice)', not the red 'PC silent'",
+   "MFFU page: a balance off its start counts as a trade, so the saved copy (PC off) no longer calls...",
    "Accounts show the PC's last report, not Nov 17: accounts.json next lines (Zlarior $1,544 to pass /...",
    "Land day-1218-moneylive: site worker le-public-v336 for the rebuilt money data",
    "Money pages read the board's numbers, not Nov 17's hand-typed 50K hole",
-   "Home map: every page has a place (Trade journal, Kalshi, Research lab, Ledger, All settings); Data...",
-   "Data reel: no account money (owner 12-18: effects never show balances / to pass); Home map lists..."
+   "Home map: every page has a place (Trade journal, Kalshi, Research lab, Ledger, All settings); Data..."
   ]
  },
  "next": {
