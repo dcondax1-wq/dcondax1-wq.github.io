@@ -3802,7 +3802,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797553260,
+   "t": 1797555420,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3823,6 +3823,46 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1797555303,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797555274,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797555251,
+    "s": "Ledger + STATE: 12-17 evening light round (false 'server not running' fixed on the site and the PC check; 19:…"
+   },
+   {
+    "t": 1797555234,
+    "s": "START: readiness box 20 - 30 s (red-team nit: the patient ping can take ~18 s on a hung server)"
+   },
+   {
+    "t": 1797554732,
+    "s": "PC ready-check probe: red-team fix - drop the 'alive but busy' OK state, keep only a more patient ping"
+   },
+   {
+    "t": 1797554061,
+    "s": "PC ready-check: patient server probe (no false 'Dashboard server is not running' when the server is busy)"
+   },
+   {
+    "t": 1797553964,
+    "s": "Watch: a same-run TRADING verdict outranks the readiness file's 'server not running' (false site warn 12-17 0…"
+   },
+   {
+    "t": 1797553543,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797553517,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797553498,
+    "s": "STATE: Deck Home live (ET date), live check passed"
+   },
    {
     "t": 1797553217,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
@@ -3882,46 +3922,6 @@
    {
     "t": 1797543578,
     "s": "Trading intros: three examples (Summit rise, Candle canyon, Five bots wake)"
-   },
-   {
-    "t": 1797543497,
-    "s": "JARVIS intros: three examples to pick from (Reactor boot, Voice, Neural link)"
-   },
-   {
-    "t": 1797543342,
-    "s": "Planner intros: three examples (Week unfolds, Clock to day, Ink and paper)"
-   },
-   {
-    "t": 1797539768,
-    "s": "finder 12-17 15:30 ET: all fine; December/Christmas pause for LIT checked and refuted (noise, untestable on 2…"
-   },
-   {
-    "t": 1797533349,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797533324,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797533318,
-    "s": "design 1217: Home colorway picker, black + purple-glow rounds (owner: \"keep making more until I tell you when…"
-   },
-   {
-    "t": 1797531280,
-    "s": "finder ledger: 12-17 13:15 ET light round (nothing new in money or risk)"
-   },
-   {
-    "t": 1797531161,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797531137,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797531008,
-    "s": "design 1217: direction 5 Deck (card stack + smart start), on the previews page"
    }
   ],
   "branches": []
