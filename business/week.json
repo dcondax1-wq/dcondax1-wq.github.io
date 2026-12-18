@@ -1,7 +1,7 @@
 {
  "v": 1,
  "title": "ZEUS this week",
- "built": "2026-12-17 23:37 ET",
+ "built": "2026-12-18 01:14 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-12-14",
@@ -201,12 +201,12 @@
   "items": [
    "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)",
    "vault: rebuilt for this landing (tools/obsidian_brain.py)",
+   "Site worker: open every page newest first",
    "Rebuild stale data: Goals page (today's balances + to-do list), agency caller sheet + portal copy,...",
    "Intros: Money + Agency tags on intro.js v2; the page's own motion holds still under a film",
    "Land day-1217-introperf: smoother dashboard intros; the Settings switches stay out of them",
    "Money + Agency intros: the shared intro perf patterns, nav opt-out",
-   "intros: smoother and sharper trading, planner and assistant films",
-   "Money + Agency intros: Sim to real, and The bot's last run (dash-kit.js)"
+   "intros: smoother and sharper trading, planner and assistant films"
   ]
  },
  "next": {
@@ -406,7 +406,7 @@
   }
  ],
  "missing": [
-  "PC live numbers: last report Dec 17 19:56 ET (3 h ago)"
+  "PC live numbers: last report Dec 17 19:56 ET (5 h ago)"
  ],
  "sources": {
   "trades": "PC status post",

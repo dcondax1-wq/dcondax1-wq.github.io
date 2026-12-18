@@ -3794,7 +3794,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797568620,
+   "t": 1797574440,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3815,6 +3815,18 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1797574347,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797574311,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797574303,
+    "s": "Site worker: open every page newest first (the owner's phone drew an old saved Home unstyled)"
+   },
    {
     "t": 1797567933,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
@@ -3902,18 +3914,6 @@
    {
     "t": 1797561131,
     "s": "Merge branch 'day-1218-signin' into pc"
-   },
-   {
-    "t": 1797561131,
-    "s": "Merge remote-tracking branch 'origin/pc' into pc"
-   },
-   {
-    "t": 1797561131,
-    "s": "Opening film on every app open: the worker keeps the film, longer start window, emblem fallback"
-   },
-   {
-    "t": 1797560942,
-    "s": "PC audit: report Windows auto sign-in and the missing no-forced-restart policy"
    }
   ],
   "branches": []
