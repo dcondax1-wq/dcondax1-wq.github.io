@@ -21,9 +21,9 @@
      shown. ?tour=1 still opens the old first-run tour; it never opens by itself and no button offers it any more (12-18, owner: "get rid of all this old stuff"). -->
 <script>(function () { var d = document.documentElement; try { if (window.top !== window) d.classList.add('framed'); } catch (e) { d.classList.add('framed'); } })();</script>
 <link rel="stylesheet" href="../olympus/olympus.css?v=o8">
-<link rel="stylesheet" href="../olympus/agora.css?v=a12"><link rel="stylesheet" href="../olympus/agora-apps.css?v=g3">
-<script src="../olympus/themes.js?v=o12"></script>
-<script src="../olympus/olympus.js?v=o37" data-app="settings"></script>
+<link rel="stylesheet" href="../olympus/agora.css?v=a13"><link rel="stylesheet" href="../olympus/agora-apps.css?v=g3">
+<script src="../olympus/themes.js?v=o13"></script>
+<script src="../olympus/olympus.js?v=o38" data-app="settings"></script>
 <script src="../olympus/intro-app.js?v=i16" defer></script>
 <script src="../olympus/sfx.js?v=s4" defer></script>
 <script src="../olympus/fx-core.js?v=f2"></script><script src="../olympus/fx-ui.js?v=f2"></script><script src="../olympus/fx-text.js?v=f2"></script><script src="../olympus/fx-burst.js?v=f2"></script>
@@ -31,8 +31,8 @@
 <link rel="stylesheet" href="../age.css?v=2">
 <link rel="stylesheet" href="settings.css?v=s6aqde">
 <link rel="stylesheet" href="../olympus/a11y.css?v=a4">
-<script src="../olympus/a11y.js?v=a20" defer></script>
-<script src="../olympus/agora-ui.js?v=23" defer></script><!-- the AGORA shell: back row, Go to, compact bar -->
+<script src="../olympus/a11y.js?v=a21" defer></script>
+<script src="../olympus/agora-ui.js?v=24" defer></script><!-- the AGORA shell: back row, Go to, compact bar -->
 <link rel="stylesheet" href="../olympus/dash3d.css?v=d2">
 <link rel="stylesheet" href="../olympus/shell.css?v=s7">
 <script src="../olympus/dash3d.js?v=d3" defer></script><!-- night-dash3dB 2026-12-07: the moving 3D header (olympus/dash3d.js kind emblem) -->
@@ -67,9 +67,9 @@
       <p class="row ro"><span><b>Big text</b><small id="bigNote">Text at normal size</small></span><button type="button" class="mini tog" id="bigText" data-oly-a11y="big-text" aria-pressed="false">Big text: off</button></p>
       <p class="row ro"><span><b>Stronger contrast</b><small id="conNote">Normal lines and ink</small></span><button type="button" class="mini tog" id="moreContrast" data-oly-a11y="more-contrast" aria-pressed="false">Contrast: normal</button></p>
       <p class="sample" id="readSample">Sample: this is how the text in every app looks now.</p></article>
-    <article class="ag-card card" id="c-theme"><h2>Theme</h2><p class="hint">Tap one: the whole page changes now, and every app follows.</p>
-      <div class="themes" id="themes" role="radiogroup" aria-label="Theme"></div>
-      <label class="row"><span><b>Film grain</b><small>Fine scanlines and grain over everything</small></span><input type="checkbox" class="sw" id="grain" role="switch"></label></article>
+    <article class="ag-card card" id="c-theme"><h2>Light or dark</h2><p class="hint">One choice for every page: the same as the light / dark button at the top.</p>
+      <div class="seg" id="schemeSeg" role="radiogroup" aria-label="Light or dark"></div>
+      <p class="note" id="schemeNote"></p></article>
     <article class="ag-card card" id="c-motion"><h2>Motion and battery</h2>
       <p class="row ro"><span><b>Reduce motion</b><small id="rmNote">Your phone setting</small></span><button type="button" class="mini" id="still">Make everything still</button></p>
       <label class="row"><span><b>Battery saver</b><small>LITE quality, no intro films, sounds off. Turn it off to get your old choices back.</small></span><input type="checkbox" class="sw" id="saver" role="switch"></label>
@@ -173,7 +173,7 @@
     <div class="tour-a"><button type="button" class="go ghost" id="tourBack">Back</button><button type="button" class="go" id="tourNext">Next</button></div>
   </div>
 </div>
-<script type="module" src="settings.js?v=s9"></script>
+<script type="module" src="settings.js?v=s10"></script>
 <script src="../age.js?v=2" defer></script>
 <script src="extras.js?v=2" defer></script>
 <script>addEventListener('load',function(){setTimeout(function(){var s=document.createElement('script');s.src='../olympus/motion3d.js?v=3';s.dataset.page='settings';document.body.appendChild(s)},400)})</script><!-- olyfx -->

@@ -3794,7 +3794,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797629820,
+   "t": 1797633900,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3815,6 +3815,34 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1797633900,
+    "s": "land day-1218-themes: one look everywhere (old looks gone from Settings and every page), Payouts shows the la…"
+   },
+   {
+    "t": 1797632827,
+    "s": "Merge branch 'day-1218-themes' into pc"
+   },
+   {
+    "t": 1797632744,
+    "s": "One look: retire the old look picker; Payouts falls back to the last PC report"
+   },
+   {
+    "t": 1797630321,
+    "s": "Kalshi cloud paper: 2026-12-18 (18 live-leg bets +$2.46; all legs 30 bets -$5.45)"
+   },
+   {
+    "t": 1797630169,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797630143,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797630132,
+    "s": "STATE: old-look cleanup live (le-public-v347), leftovers listed (Settings theme picker, Payouts fallback, Ora…"
+   },
    {
     "t": 1797629837,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
@@ -3886,34 +3914,6 @@
    {
     "t": 1797623771,
     "s": "STATE: every intro silent three-tap skip LIVE (le-public-v342); open: supercore section 3 + gate links (pre-e…"
-   },
-   {
-    "t": 1797623726,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797623702,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797623619,
-    "s": "land day-1218-introtap: no skip words in any intro, three quick taps skip silently (bumps: le-public-v342, ki…"
-   },
-   {
-    "t": 1797623150,
-    "s": "Merge branch 'day-1218-introtap' into pc"
-   },
-   {
-    "t": 1797623134,
-    "s": "STATE: app-open intro with his song LIVE 14:45 ET (one film, silent three-tap skip, iPhone shape); next: dash…"
-   },
-   {
-    "t": 1797622965,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797622907,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
    }
   ],
   "branches": [
