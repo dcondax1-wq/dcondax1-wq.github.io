@@ -3794,7 +3794,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797628080,
+   "t": 1797628320,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3815,6 +3815,10 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1797628332,
+    "s": "Intro sound: the cover takes a tap's click too (an iPhone sends click only to an element that listens)"
+   },
    {
     "t": 1797628044,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
@@ -3910,10 +3914,6 @@
    {
     "t": 1797619649,
     "s": "Land day-1218-oldstuff: version bumps (le-public-v340, jarvis-v143, kalshi-k85), STATE; intro notes no longer…"
-   },
-   {
-    "t": 1797619529,
-    "s": "Merge branch 'day-1218-oldstuff' into pc"
    }
   ],
   "branches": [
