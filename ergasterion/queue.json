@@ -3794,7 +3794,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797563460,
+   "t": 1797563820,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3816,6 +3816,14 @@
   "available": true,
   "commits": [
    {
+    "t": 1797563803,
+    "s": "Worker cache le-public-v329 for the 12-17 nightly hub data"
+   },
+   {
+    "t": 1797563733,
+    "s": "Merge branch 'hubs-nightly-20261217b' of https://github.com/dcondax1-wq/olympus into pc"
+   },
+   {
     "t": 1797563436,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    },
@@ -3826,6 +3834,10 @@
    {
     "t": 1797563389,
     "s": "Home = 5 plain cards + the owner's picked opening film on every phone"
+   },
+   {
+    "t": 1797561943,
+    "s": "Hubs nightly 2026-12-17: 7 hubs rebuilt; 12-16 graded on its full session (10 of 11)"
    },
    {
     "t": 1797561131,
@@ -3902,18 +3914,6 @@
    {
     "t": 1797553185,
     "s": "The Deck card stack is Home (Neon purple, live numbers); classic Home - today.html"
-   },
-   {
-    "t": 1797550137,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797550108,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797550101,
-    "s": "STATE: neon + light/dark + intros published 18:22 ET, live check passed"
    }
   ],
   "branches": []
