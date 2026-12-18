@@ -1,7 +1,7 @@
 {
  "v": 1,
  "title": "ZEUS this week",
- "built": "2026-12-18 13:59 ET",
+ "built": "2026-12-18 14:43 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-12-14",
@@ -171,12 +171,12 @@
   "items": [
    "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)",
    "vault: rebuilt for this landing (tools/obsidian_brain.py)",
+   "App-open intro: one film with his song, silent three-tap skip, iPhone-shaped (1080x2348)",
    "Land day-1218-oldstuff: version bumps (le-public-v340, jarvis-v143, kalshi-k85), STATE; intro...",
    "No way back into the old screens: one JARVIS page (More), old shells forward a person, guard test",
    "accounts.json: Rapid EOD 25K is live (traded since Nov 20), Rapid EOD 25K #2 added (pc rapid2,...",
    "Money plan: ATLAS's first payout follows the live rule",
-   "LEDGER: 12-18 12:30 ET finder round skipped (old-screens landing running)",
-   "The reel in the iPhone's own shape (1080x2340, 19.5:9): fills the screen, no text cut at the sides"
+   "LEDGER: 12-18 12:30 ET finder round skipped (old-screens landing running)"
   ]
  },
  "next": {
