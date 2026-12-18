@@ -1,7 +1,7 @@
 {
  "v": 1,
  "title": "ZEUS this week",
- "built": "2026-12-18 14:53 ET",
+ "built": "2026-12-18 15:37 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-12-14",
@@ -169,14 +169,14 @@
  "changes": {
   "n": 200,
   "items": [
-   "land day-1218-introtap: no skip words in any intro, three quick taps skip silently",
    "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)",
    "vault: rebuilt for this landing (tools/obsidian_brain.py)",
+   "Intro plays every time the app opens, on both Homes (iPhone resume fix)",
+   "land day-1218-introtap: no skip words in any intro, three quick taps skip silently",
    "App-open intro: one film with his song, silent three-tap skip, iPhone-shaped (1080x2348)",
    "intros: no skip text anywhere, three quick taps skip silently (owner 12-18)",
    "Land day-1218-oldstuff: version bumps (le-public-v340, jarvis-v143, kalshi-k85), STATE; intro...",
-   "No way back into the old screens: one JARVIS page (More), old shells forward a person, guard test",
-   "accounts.json: Rapid EOD 25K is live (traded since Nov 20), Rapid EOD 25K #2 added (pc rapid2,..."
+   "No way back into the old screens: one JARVIS page (More), old shells forward a person, guard test"
   ]
  },
  "next": {

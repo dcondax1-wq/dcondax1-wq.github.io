@@ -3794,7 +3794,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797623580,
+   "t": 1797626220,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3815,6 +3815,30 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1797626232,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797626197,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797626191,
+    "s": "Intro plays every time the app opens, on both Homes (iPhone resume fix)"
+   },
+   {
+    "t": 1797623771,
+    "s": "STATE: every intro silent three-tap skip LIVE (le-public-v342); open: supercore section 3 + gate links (pre-e…"
+   },
+   {
+    "t": 1797623726,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797623702,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
    {
     "t": 1797623619,
     "s": "land day-1218-introtap: no skip words in any intro, three quick taps skip silently (bumps: le-public-v342, ki…"
@@ -3890,30 +3914,6 @@
    {
     "t": 1797615616,
     "s": "LEDGER: 12-18 12:30 ET finder round skipped (old-screens landing running)"
-   },
-   {
-    "t": 1797614548,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797614523,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797614502,
-    "s": "STATE: the reel is live (12:21 ET, iPhone shape)"
-   },
-   {
-    "t": 1797614309,
-    "s": "The reel in the iPhone's own shape (1080x2340, 19.5:9): fills the screen, no text cut at the sides"
-   },
-   {
-    "t": 1797613295,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797613268,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
    }
   ],
   "branches": [
