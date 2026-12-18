@@ -3794,7 +3794,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797574440,
+   "t": 1797605700,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3815,6 +3815,74 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1797605583,
+    "s": "Home map: every page has a place (Trade journal, Kalshi, Research lab, Ledger, All settings); Data hubs keep…"
+   },
+   {
+    "t": 1797605099,
+    "s": "Merge branch 'day-1218-planner' into pc"
+   },
+   {
+    "t": 1797605093,
+    "s": "Data reel: no account money (owner 12-18: effects never show balances / to pass); Home map lists the 4 Data h…"
+   },
+   {
+    "t": 1797604888,
+    "s": "Planner: glass-lit Add button and lifted date-bar buttons (day-1218-planner)"
+   },
+   {
+    "t": 1797604613,
+    "s": "Merge branch 'day-1218-hubs' into pc"
+   },
+   {
+    "t": 1797604590,
+    "s": "Strategy health: count each signal once (ATLAS's 8 signals were 23 rows, one per copied account: the panel sa…"
+   },
+   {
+    "t": 1797604460,
+    "s": "Data hubs: terrain level labels held at the screen edge like a price axis"
+   },
+   {
+    "t": 1797604435,
+    "s": "test_money_health: pin the Renaissance money look (no violet) and the payday line's shape, not one night's nu…"
+   },
+   {
+    "t": 1797604385,
+    "s": "Data hubs: 4 full-screen 3D hubs after the Data intro (terrain, volatility, event clock, research galaxy)"
+   },
+   {
+    "t": 1797604342,
+    "s": "Planner: Today's hero is a 3D day arc, deeper cards, a quiet tick, a gliding nav (day-1218-planner)"
+   },
+   {
+    "t": 1797604210,
+    "s": "Home: Everything map; dashboards: 3D settle + press (no colour)"
+   },
+   {
+    "t": 1797603514,
+    "s": "Intros: no account money in any film (owner 12-18); PC off for the weekend"
+   },
+   {
+    "t": 1797589840,
+    "s": "Kalshi cloud paper: 2026-12-18 (18 live-leg bets +$2.46; all legs 29 bets -$3.10)"
+   },
+   {
+    "t": 1797575876,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797575848,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797575841,
+    "s": "STATE: PC silent since 12-17 19:57 ET, all accounts flat in its last report; owner step before the open"
+   },
+   {
+    "t": 1797574527,
+    "s": "site data: news week as the 12-18 publish rebuilt it (already live on Pages)"
+   },
    {
     "t": 1797574347,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
@@ -3846,76 +3914,24 @@
    {
     "t": 1797567566,
     "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797567558,
-    "s": "STATE: dashboard intros landed (Money + Agency new, all smoother, page motion holds under a film)"
-   },
-   {
-    "t": 1797567546,
-    "s": "Intros: Money + Agency tags on intro.js v2; the page's own motion holds still under a film"
-   },
-   {
-    "t": 1797566547,
-    "s": "Merge branch 'day-1217-intronew' into pc"
-   },
-   {
-    "t": 1797566547,
-    "s": "Land day-1217-introperf: smoother dashboard intros; the Settings switches stay out of them"
-   },
-   {
-    "t": 1797566467,
-    "s": "Money + Agency intros: the shared intro perf patterns, nav opt-out"
-   },
-   {
-    "t": 1797565526,
-    "s": "Merge branch 'day-1217-introperf' into pc"
-   },
-   {
-    "t": 1797565413,
-    "s": "intros: smoother and sharper trading, planner and assistant films"
-   },
-   {
-    "t": 1797564129,
-    "s": "Money + Agency intros: Sim to real, and The bot's last run (dash-kit.js)"
-   },
-   {
-    "t": 1797563915,
-    "s": "Merge remote-tracking branch 'origin/pc' into pc"
-   },
-   {
-    "t": 1797563803,
-    "s": "Worker cache le-public-v329 for the 12-17 nightly hub data"
-   },
-   {
-    "t": 1797563749,
-    "s": "Agency bot 2026-12-17"
-   },
-   {
-    "t": 1797563733,
-    "s": "Merge branch 'hubs-nightly-20261217b' of https://github.com/dcondax1-wq/olympus into pc"
-   },
-   {
-    "t": 1797563436,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797563396,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797563389,
-    "s": "Home = 5 plain cards + the owner's picked opening film on every phone"
-   },
-   {
-    "t": 1797561943,
-    "s": "Hubs nightly 2026-12-17: 7 hubs rebuilt; 12-16 graded on its full session (10 of 11)"
-   },
-   {
-    "t": 1797561131,
-    "s": "Merge branch 'day-1218-signin' into pc"
    }
   ],
-  "branches": []
+  "branches": [
+   {
+    "name": "worktree-agent-a280f8518b471d0aa",
+    "t": 1794697955,
+    "s": "OLYMPUS backup: the code is on branch pc"
+   },
+   {
+    "name": "worktree-agent-ab0f2d86185974d78",
+    "t": 1794697955,
+    "s": "OLYMPUS backup: the code is on branch pc"
+   },
+   {
+    "name": "worktree-agent-aba68264ffde19812",
+    "t": 1794697955,
+    "s": "OLYMPUS backup: the code is on branch pc"
+   }
+  ]
  }
 }

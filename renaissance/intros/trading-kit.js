@@ -49,7 +49,6 @@ export const H = {
   rng(seed) { let s = (seed >>> 0) || 1; return () => { s = (s + 0x6D2B79F5) >>> 0; let t = s; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; },
   px0: (x) => (x == null || !isFinite(x) ? '' : 'NQ ' + (+x).toLocaleString('en-US', { maximumFractionDigits: 0 })),   // the Trading page's own header text
   pts: (x) => (x == null || !isFinite(x) ? '' : (+x).toLocaleString('en-US', { maximumFractionDigits: 2 })),
-  usd: (x) => (x == null || !isFinite(x) ? '' : (x < 0 ? '−' : '') + '$' + Math.abs(Math.round(x)).toLocaleString('en-US')),
   et(t, o) { try { return new Date(t * 1000).toLocaleString('en-US', Object.assign({ timeZone: 'America/New_York' }, o || { hour: 'numeric', minute: '2-digit' })); } catch (e) { return ''; } },
 };
 let _glow = null;
@@ -145,7 +144,7 @@ const hidden = (k) => { const s = String(k == null ? '' : k); try { if (W.OLY_HI
 /** the PC's live numbers (ren-live.js), never longer than 1.2 s; null when it is not there in time */
 async function live() {
   try {
-    const drP = import('../dataroom/core.js?v=4').catch(() => null);
+    const drP = import('../dataroom/core.js?v=5').catch(() => null);
     /* framed over a page that runs ren-live.js (its window.REN, same origin): its own numbers, the very ones the page under the intro
        shows, at once when it has them, else as soon as it does (<= 1.2 s). Never a second load in here: importing ren-live.js in the frame
        started the whole load again (home, the PC report, bars, the kept copy written to storage) while the film played. */
