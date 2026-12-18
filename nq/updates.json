@@ -1,61 +1,54 @@
 {
  "v": 1,
- "t": 1797554512,
+ "t": 1797558189,
  "items": [
   {
-   "t": 1797554512,
-   "lvl": "ok",
+   "t": 1797558189,
+   "lvl": "warn",
    "k": "watch",
-   "txt": "Claude checked at 7:41 PM ET: all fine",
+   "txt": "Claude checked at 8:43 PM ET: 1 thing to look at",
    "src": "claude"
   },
   {
-   "t": 1797554512,
+   "t": 1797558189,
+   "lvl": "warn",
+   "k": "pc",
+   "txt": "PC report 47 min old: late (it posts every 15 min)",
+   "src": "claude"
+  },
+  {
+   "t": 1797558189,
    "lvl": "info",
    "k": "acct:z50k",
    "txt": "Zlarior 50K: $1,544 to pass, room $1,377",
    "src": "claude"
   },
   {
-   "t": 1797554512,
+   "t": 1797558189,
    "lvl": "info",
    "k": "acct:atlas",
-   "txt": "ATLAS 25K: $818 to payout, room $649",
+   "txt": "ATLAS 25K: funded, room $649",
    "src": "claude"
   },
   {
-   "t": 1797554512,
+   "t": 1797558189,
    "lvl": "info",
    "k": "acct:rapid1",
    "txt": "Rapid EOD 25K: $1,269 to pass",
    "src": "claude"
   },
   {
-   "t": 1797554512,
+   "t": 1797558189,
    "lvl": "info",
    "k": "acct:fresh25",
    "txt": "Zlarior 25K #2: $1,162 to pass",
    "src": "claude"
   },
   {
-   "t": 1797554512,
+   "t": 1797558189,
    "lvl": "info",
    "k": "acct:rapid2",
    "txt": "Rapid EOD 25K (#2): $1,611 to pass",
-   "src": "claude"
-  },
-  {
-   "t": 1797554512,
-   "lvl": "ok",
-   "k": "pc",
-   "txt": "PC report 7 min old: fine",
-   "src": "claude"
-  },
-  {
-   "t": 1797554512,
-   "lvl": "ok",
-   "k": "k7",
-   "txt": "7-day clocks: all OK, next Dec 22",
    "src": "claude"
   },
   {
@@ -70,13 +63,6 @@
    "lvl": "ok",
    "k": "fixed:feed:trading/trades.json|Zlarior K the PC balance says sinc",
    "txt": "Fixed: Site file trading/trades.json shows Zlarior 50K at -$100, the PC says $1,456 (pages using the PC report are ri...",
-   "src": "claude"
-  },
-  {
-   "t": 1797518494,
-   "lvl": "ok",
-   "k": "fixed:pc",
-   "txt": "Fixed: PC bars a few min late (flat, last bar 5 min old, still arriving): nothing to do unless it passes 9 min",
    "src": "claude"
   },
   {
@@ -105,13 +91,6 @@
    "lvl": "ok",
    "k": "fixed:data:bars",
    "txt": "Fixed: Cloud NQ/ES bars end Mon Dec 14, over 1 session old: nightly learning idle (data_pull --catchup fetches)",
-   "src": "claude"
-  },
-  {
-   "t": 1797471714,
-   "lvl": "ok",
-   "k": "fixed:k7",
-   "txt": "Fixed: 7-day clock: 5 accounts last day Dec 22 (in 5 days). PC off since Tue 7:17 PM: on by Dec 21 3 PM ET for keep-a...",
    "src": "claude"
   }
  ],
