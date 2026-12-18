@@ -3794,7 +3794,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797622980,
+   "t": 1797623580,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3816,6 +3816,18 @@
   "available": true,
   "commits": [
    {
+    "t": 1797623619,
+    "s": "land day-1218-introtap: no skip words in any intro, three quick taps skip silently (bumps: le-public-v342, ki…"
+   },
+   {
+    "t": 1797623150,
+    "s": "Merge branch 'day-1218-introtap' into pc"
+   },
+   {
+    "t": 1797623134,
+    "s": "STATE: app-open intro with his song LIVE 14:45 ET (one film, silent three-tap skip, iPhone shape); next: dash…"
+   },
+   {
     "t": 1797622965,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    },
@@ -3826,6 +3838,10 @@
    {
     "t": 1797622901,
     "s": "App-open intro: one film with his song, silent three-tap skip, iPhone-shaped (1080x2348)"
+   },
+   {
+    "t": 1797622882,
+    "s": "intros: no skip text anywhere, three quick taps skip silently (owner 12-18)"
    },
    {
     "t": 1797620698,
@@ -3898,22 +3914,6 @@
    {
     "t": 1797613268,
     "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797613261,
-    "s": "Home: the 30 s dashboard reel right after the opening film, with music"
-   },
-   {
-    "t": 1797611114,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797611090,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797611067,
-    "s": "Trading + Home numbers with the PC off: the PC's last report (board copy), labelled"
    }
   ],
   "branches": [
