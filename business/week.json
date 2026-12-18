@@ -1,7 +1,7 @@
 {
  "v": 1,
  "title": "ZEUS this week",
- "built": "2026-12-17 22:19 ET",
+ "built": "2026-12-17 23:20 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-12-14",
@@ -199,14 +199,14 @@
  "changes": {
   "n": 200,
   "items": [
-   "Worker cache le-public-v329 for the 12-17 nightly hub data",
-   "Agency bot 2026-12-17",
    "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)",
    "vault: rebuilt for this landing (tools/obsidian_brain.py)",
-   "Home = 5 plain cards + the owner's picked opening film on every phone",
-   "Hubs nightly 2026-12-17: 7 hubs rebuilt; 12-16 graded on its full session (10 of 11)",
-   "Opening film on every app open: the worker keeps the film, longer start window, emblem fallback",
-   "PC audit: report Windows auto sign-in and the missing no-forced-restart policy"
+   "Intros: Money + Agency tags on intro.js v2; the page's own motion holds still under a film",
+   "Land day-1217-introperf: smoother dashboard intros; the Settings switches stay out of them",
+   "Money + Agency intros: the shared intro perf patterns, nav opt-out",
+   "intros: smoother and sharper trading, planner and assistant films",
+   "Money + Agency intros: Sim to real, and The bot's last run (dash-kit.js)",
+   "Worker cache le-public-v329 for the 12-17 nightly hub data"
   ]
  },
  "next": {
@@ -408,7 +408,7 @@
   }
  ],
  "missing": [
-  "PC live numbers: last report Dec 17 19:56 ET (2 h ago)"
+  "PC live numbers: last report Dec 17 19:56 ET (3 h ago)"
  ],
  "sources": {
   "trades": "PC status post",

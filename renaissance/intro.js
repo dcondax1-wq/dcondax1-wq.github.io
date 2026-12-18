@@ -1,14 +1,17 @@
 /* DASHBOARD INTROS (owner 2026-12-17: "I also want an intro specific to each dashboard ... we need a really well made one for planner,
  * Jarvis, and trading"). One classic script at the TOP of <body> (not deferred, so the cover is up before the page's first paint):
- *   <script src="intro.js?v=1" data-intro="intros/trading-b.html" data-intro-id="trading"></script>
+ *   <script src="intro.js?v=2" data-intro="intros/trading-b.html" data-intro-id="trading"></script>
  * It plays that intro full screen in a frame over the page the first time the tab opens after the app is launched (sessionStorage;
  * data-intro-every = every open, like the Data room). The intro is one of renaissance/intros/*.html: it posts {dr:'intro-start'} on its
  * first drawn frame and {dr:'intro-done', id} when it ends (the end, a tap, Skip, Reduce Motion, no WebGL), both to location.origin.
  * Until intro-start the cover is the page's own background colour (so the page never flashes first); then it turns transparent, because
  * every intro draws its own background and dissolves itself into the page underneath at the end. On intro-done the frame fades (0.35 s)
  * and is removed. A frame that never starts gives the page back after 3.5 s; nothing holds the page past 9 s.
- * Off: ?intro=0, Reduce Motion, the still perf tier, offline, framed pages, test browsers (unless ?intro=1). The intro gets the page's
- * theme (theme.js data-scheme: ?theme=light|dark), so a light page gets the light ending. Never throws. */
+ * Off: ?intro=0, Reduce Motion, the still perf tier (OlyPerf), offline, framed pages, test browsers (unless ?intro=1). Lead 12-18: NOT
+ * the Settings switches (Intros off / battery saver 'oly.intro', 3D Off 'jfx') - the owner asked for these films on every dashboard on
+ * 12-17 and a switch set long ago must not silently hide them (to honour them later: add ls('oly.intro') === 'off' to the off test).
+ * The intro gets the page's theme (theme.js data-scheme: ?theme=light|dark), so a light page gets the light ending.
+ * While it plays, <html> has the class oly-intro-on (a page may hold back work nobody sees under it). Never throws. */
 (function () {
   'use strict';
   var me = document.currentScript, W = window, d = document.documentElement;
@@ -45,9 +48,11 @@
   fr.src = src + (src.indexOf('?') < 0 ? '?' : '&') + 'theme=' + theme;
   box.appendChild(fr);
   (document.body || d).appendChild(box);
+  d.classList.add('oly-intro-on');
   function end() {
     if (done) return; done = true;
     W.removeEventListener('message', on);
+    d.classList.remove('oly-intro-on');
     box.classList.add('is-out');
     setTimeout(function () { try { box.remove(); } catch (e) { /* */ } }, 450);
   }
