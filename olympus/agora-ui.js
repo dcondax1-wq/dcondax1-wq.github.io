@@ -1,5 +1,5 @@
 /* AGORA v2 behaviour (tools/web_public/olympus/agora-ui.js; docs/DESIGN_AGORA.md "v2"). Classic script, no dependencies, no network, no storage.
- * Load it deferred after the kit: <script src="../olympus/agora-ui.js?v=22" defer></script>. It exposes window.AGORA:
+ * Load it deferred after the kit: <script src="../olympus/agora-ui.js?v=23" defer></script>. It exposes window.AGORA:
  *   AGORA.icon(name, {cls, label})        one 24 px line icon (SVG element); AGORA.ICONS lists the names. [data-ag-icon="name"] elements get theirs on load.
  *   AGORA.chart(el, opts)                 one shared mini chart: {type: 'line' | 'area' | 'bar' | 'spark', values, labels, fmt, height, label, tone}
  *   AGORA.toast(text, {kind, ms, icon})   a short message above the bottom edge (kind ok | bad | info)
@@ -277,8 +277,19 @@
 
   /* ------------------------------------------------------------------------------------------ the app shell */
   var shelled = false;
+  /* THE NEW CHROME (day-1218-oldlook, owner 2026-12-18: "getting rid of all this old stuff"): a page of the current app (the same folders
+     as gate-nav.js KEEP: nq, journal, kalshi, ledger, business, settings, pc ...) gets no shell back row and no compact bar: it wears the
+     Renaissance pages' own frame (../renaissance/chrome.js, loaded by gate-nav.js: "‹ <area>" + the light / dark button, the tab bar).
+     The old shells and the retired apps keep the shell for their own suites. */
+  var CURRENT = /^(nq|journal|ledger|planner|jarvis|business|settings|kalshi|agency|alerts|widget|pc)$/;
+  function currentApp() {
+    try {
+      var base = new URL('../', meSrc || location.href).href, here = location.href.indexOf(base) === 0 ? location.href.slice(base.length).split(/[?#]/)[0] : '';
+      return CURRENT.test(here.split('/')[0]) && !/^jarvis\/(index\.html)?$/.test(here);
+    } catch (e) { return false; }
+  }
   function shell() {
-    if (shelled || root.hasAttribute('data-ag-noshell')) return;
+    if (shelled || root.hasAttribute('data-ag-noshell') || currentApp()) return;
     var head = d.querySelector('main#app > header.top');   // the AGORA app base: its title is h1.ag-title (other layouts keep their own header)
     if (!head || !head.querySelector('h1.ag-title')) return;
     shelled = true;
@@ -313,7 +324,7 @@
      already has its own tag or runs inside Jarvis's frame. A failed load leaves the shell's own back link. */
   function gateNav() {
     if (framed || window.OLYMPUS_GATE_NAV || !meSrc || root.hasAttribute('data-ag-nonav') || d.querySelector('script[src*="gate-nav.js"]')) return;
-    var s = el('script', ''); s.src = new URL('gate-nav.js?v=g24', meSrc).href; s.async = true; (d.head || d.documentElement).appendChild(s);
+    var s = el('script', ''); s.src = new URL('gate-nav.js?v=g25', meSrc).href; s.async = true; (d.head || d.documentElement).appendChild(s);
   }
   var boot = function () { try { shell(); } catch (e) { /* the page works without the shell */ } try { hydrateIcons(d); } catch (e) { /* plain labels stay */ } try { gateNav(); } catch (e) { /* the shell's back link stays */ } };
   if (d.readyState === 'loading') d.addEventListener('DOMContentLoaded', boot); else boot();
