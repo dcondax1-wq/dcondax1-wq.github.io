@@ -1,8 +1,8 @@
 {
  "v": 1,
  "kind": "olympus-money-truth",
- "built": 1797614347,
- "asof": "2026-12-18T12:19:07-05:00",
+ "built": 1797620363,
+ "asof": "2026-12-18T13:59:23-05:00",
  "stale_after_h": 36,
  "rule": "Four buckets, never added together: paid (realized), spent (purchases), open (sim, not money), projections (ESTIMATES).",
  "realized": {
@@ -113,21 +113,21 @@
     "asof": "2026-12-17T19:56:04-05:00"
    },
    {
+    "name": "Rapid EOD 25K #2",
+    "plan": "MFFU Rapid EOD 25K",
+    "stage": "eval",
+    "start": 25000.0,
+    "balance": 24888.86,
+    "profit": -111.14,
+    "asof": "2026-12-17T19:56:04-05:00"
+   },
+   {
     "name": "Zlarior 25K #2",
     "plan": "MFFU Builder 25K",
     "stage": "eval",
     "start": 25000.0,
     "balance": 25338.18,
     "profit": 338.18,
-    "asof": "2026-12-17T19:56:04-05:00"
-   },
-   {
-    "name": "Rapid EOD 25K (#2)",
-    "plan": null,
-    "stage": "eval",
-    "start": 25000.0,
-    "balance": 24888.86,
-    "profit": -111.14,
     "asof": "2026-12-17T19:56:04-05:00"
    }
   ],

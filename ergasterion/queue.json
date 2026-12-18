@@ -3794,7 +3794,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797614340,
+   "t": 1797620340,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3815,6 +3815,62 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1797620314,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797620292,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797620287,
+    "s": "test_verify_live: stamp the real-clock report fixture at now (the Nov 4 fixture went stale and failed every d…"
+   },
+   {
+    "t": 1797619649,
+    "s": "Land day-1218-oldstuff: version bumps (le-public-v340, jarvis-v143, kalshi-k85), STATE; intro notes no longer…"
+   },
+   {
+    "t": 1797619529,
+    "s": "Merge branch 'day-1218-oldstuff' into pc"
+   },
+   {
+    "t": 1797619393,
+    "s": "No way back into the old screens: one JARVIS page (More), old shells forward a person, guard test"
+   },
+   {
+    "t": 1797617087,
+    "s": "test_business_pages b: the MFFU view shows no account digits (removed for privacy 12-03), not 'account …NNNN'"
+   },
+   {
+    "t": 1797616927,
+    "s": "Merge branch 'day-1218-rapidrows' into pc"
+   },
+   {
+    "t": 1797616883,
+    "s": "accounts.json: Rapid EOD 25K is live (traded since Nov 20), Rapid EOD 25K #2 added (pc rapid2, live eval, $97…"
+   },
+   {
+    "t": 1797615616,
+    "s": "Money plan: ATLAS's first payout follows the live rule (first eligible day, what MFFU allows)"
+   },
+   {
+    "t": 1797615616,
+    "s": "LEDGER: 12-18 12:30 ET finder round skipped (old-screens landing running)"
+   },
+   {
+    "t": 1797614548,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797614523,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797614502,
+    "s": "STATE: the reel is live (12:21 ET, iPhone shape)"
+   },
    {
     "t": 1797614309,
     "s": "The reel in the iPhone's own shape (1080x2340, 19.5:9): fills the screen, no text cut at the sides"
@@ -3858,62 +3914,6 @@
    {
     "t": 1797608589,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797608567,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797608562,
-    "s": "Planned PC-off days read calm grey 'PC off (your choice)', not the red 'PC silent'"
-   },
-   {
-    "t": 1797607662,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797607637,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797607631,
-    "s": "STATE: 12-18 noon landing (hubs, reel without money, planner, 3D, map, health count, money plan on the PC's l…"
-   },
-   {
-    "t": 1797607427,
-    "s": "MFFU page: a balance off its start counts as a trade, so the saved copy (PC off) no longer calls ATLAS's 7-da…"
-   },
-   {
-    "t": 1797606919,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797606898,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797606892,
-    "s": "Accounts show the PC's last report, not Nov 17: accounts.json next lines (Zlarior $1,544 to pass / $1,377 roo…"
-   },
-   {
-    "t": 1797605983,
-    "s": "Land day-1218-moneylive: site worker le-public-v336 for the rebuilt money data (payday, plan, goals, fleet, d…"
-   },
-   {
-    "t": 1797605826,
-    "s": "Merge commit '70ca9a378' into pc"
-   },
-   {
-    "t": 1797605680,
-    "s": "Money pages read the board's numbers, not Nov 17's hand-typed 50K hole"
-   },
-   {
-    "t": 1797605583,
-    "s": "Home map: every page has a place (Trade journal, Kalshi, Research lab, Ledger, All settings); Data hubs keep…"
-   },
-   {
-    "t": 1797605099,
-    "s": "Merge branch 'day-1218-planner' into pc"
    }
   ],
   "branches": [

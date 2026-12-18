@@ -3,16 +3,30 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<script>/* HOME FIRST (2026-11-22, owner: "when I open Olympus it goes to More... I want 6 main dashboards"; 2026-12-10: "when I open it, it should open on
-   the home page"): the site address (this page) and the installed icon's saved address both land on the new Olympus Home, renaissance/home.html, once per
-   launch. Not when Home already opened this launch ('olympus.home.v1', set by every renaissance page: its "Full JARVIS" link opens Jarvis), not with a
-   #app link or ?stay=1, never in a frame, and an automated browser in a normal tab (Jarvis's own tests) keeps Jarvis. */
+<script>/* NEVER THE OLD SHELL FOR A PERSON (owner 2026-12-18: "get rid of all this old stuff, there's still ways to get to it and I don't want
+   anything with it"): this old JARVIS screen is retired. A person (the iPhone app, Safari, any browser) always lands on the new Olympus, every
+   time, never once per launch: ?ask=X (Siri shortcuts, an old "Open Jarvis") -> renaissance/more.html?ask=X (the new JARVIS answers it),
+   #pushCard -> More's notifications card, ?open=nq / #nq (a tapped trade notification) -> Trading, anything else -> Home. Kept only for
+   automation (this page's own test suites: navigator.webdriver), with ?stay=1, and inside a frame; an automated installed app keeps the
+   old once-per-launch Home rule ('olympus.home.v1'). Nothing is deleted. Guards: tests.test_no_old_nav, tests.test_home_six. */
 (function () { try {
+  var q = location.search, h = location.hash;
+  if (window.top !== window || /[?&]stay=1/.test(q)) return;
+  if (!navigator.webdriver) {
+    var to = '../renaissance/home.html', ask = /[?&]ask=([^&#]*)/.exec(q), t = '';
+    if (ask) {
+      try { t = decodeURIComponent(ask[1].replace(/\+/g, ' ')); } catch (e) { t = ''; }
+      t = t.replace(/[\u0000-\u001f<>]/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 200);
+      to = '../renaissance/more.html' + (t ? '?ask=' + encodeURIComponent(t) : '');
+    } else if (/^#push/i.test(h)) to = '../renaissance/more.html#alerts';
+    else if (/[?&]open=(nq|zenith|trading)\b/.test(q) || /^#(nq|zenith|trading)\b/.test(h)) to = '../renaissance/trading.html';
+    var st = document.createElement('style'); st.textContent = 'body{display:none!important}'; document.head.appendChild(st);   // never a flash of the old screen
+    location.replace(to); return;
+  }
   var sa = (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
-  if (window.top !== window || location.hash || /[?&]stay=1/.test(location.search) || (!sa && navigator.webdriver)) return;
-  if (sessionStorage.getItem('olympus.home.v1')) return;
-  sessionStorage.setItem('olympus.home.v1', '1'); location.replace('../renaissance/home.html');   // RENAISSANCE 2026-12-08: the new Olympus is the app
-} catch (e) { /* stay on Jarvis */ } })();</script>
+  if (h || !sa || sessionStorage.getItem('olympus.home.v1')) return;
+  sessionStorage.setItem('olympus.home.v1', '1'); location.replace('../renaissance/home.html');
+} catch (e) { /* stay */ } })();</script>
 <script>addEventListener('load',function(){var s=document.createElement('script');s.src='../olympus/perf.js?v=p3';document.head.appendChild(s)})</script><!-- day-olyperf: OlyPerf after load (eager-JS budget); the globe + frame probe use it -->
 <script src="../renaissance/theme.js?v=1"></script><!-- the light / dark switch (owner 2026-12-17): ONE choice for the whole app (localStorage 'ren.theme'), on <html data-scheme> before the first paint (parser-blocking, before every stylesheet); JARVIS keeps its own data-theme (data-theme-own). After the launch guard (the first script: tests.test_home_six) and the perf.js loader (before the first external script: tests.test_oly_perf) -->
 <title>Jarvis</title>
@@ -1507,7 +1521,7 @@ ready.vault = Promise.all([load('obsidian', './obsidian.js', (m) => typeof m.cre
 ready.biz = load('biz', './biz.js?v=b14', (m) => typeof m.ask === 'function' && typeof m.match === 'function');
 // the dashboards' answers (night-jarvis 2026-12-13, answers.js): the same files Trading / MFFU / Planner / Agency / Money read, the exact number
 // and a one-tap "Open <page>" link, asked FIRST for what they own; unsure = the search index's top hits instead of "I don't know"
-ready.answers = load('answers', './answers.js?v=7', (m) => typeof m.createAnswers === 'function');
+ready.answers = load('answers', './answers.js?v=8', (m) => typeof m.createAnswers === 'function');
 let jAns = null;
 // the Planner's day through Jarvis's own reader (data.js plannerDay: its 'planner.today.v1' summary when it is today's, else what the Planner
 // saved / synced), so "what's on today" says the same day whichever of answers.js and the brain answers
@@ -3760,7 +3774,7 @@ window.__jarvisReadyMs = Math.round(performance.now());     // when the start fi
 // night-jarvis: the HUD (hud.js) once the start is done; its numbers = the dashboards' live model (answers.js -> renaissance/ren-live.js 'ren:data')
 safe(() => {
   const host = $('#jhudHost'); if (!host) return;
-  import('./hud.js?v=4').then((m) => {
+  import('./hud.js?v=5').then((m) => {
     const h = m.mountHud(host, {}); if (!h) return;
     window.__jhud = h; h.setState(state);
     // keep the HUD's top panels clear of the sticky header + app chips (12-14 landing: the chips covered them)
@@ -3919,7 +3933,7 @@ if ('serviceWorker' in navigator) {
 <script type="module" src="./home-cards.js?v=hc3"></script>
 <script src="./home-motion.js?v=m2" defer></script><!-- night-dash3dB 2026-12-07: the home cards float, lean and flip in 3D (no extra WebGL) -->
 <script type="module" src="./copilot-card.js?v=cp3"></script>
-<script src="./push-ui.js?v=pu3" defer></script>
+<script src="./push-ui.js?v=pu5" defer></script>
 <link rel="stylesheet" href="./globe.css?v=g3" media="print" onload="this.media='all'"><script>(function () {   /* the market globe: its code (globe.js, three.js after it) comes in an idle slice after the first paint, never eager */
   var go = function () { import('./globe.js?v=g1p').catch(function () { /* no globe: the card keeps its painted planet */ }); };
   window.addEventListener('load', function () { (window.requestIdleCallback || function (f) { setTimeout(f, 200); })(go, { timeout: 2000 }); });

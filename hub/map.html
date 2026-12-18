@@ -2,6 +2,11 @@
 <html lang="en" data-theme="agora">
 <head>
 <meta charset="utf-8">
+<script>/* NO OLD SCREENS (owner 2026-12-18: "get rid of all this old stuff, there's still ways to get to it and I don't want anything with it"):
+   a person never sees this old map: it opens the new Olympus (Home's Everything list). ?stay=1 keeps it; never inside a frame; an automated browser
+   (this page's own tests) keeps it. Nothing is deleted. Guard: tests/test_no_old_nav.py */
+(function () { try { if (window.top !== window || /[?&]stay=1/.test(location.search) || navigator.webdriver) return;
+  location.replace('../renaissance/home.html?from=hub#map'); } catch (e) { /* stay */ } })();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Where is everything? · Olympus</title>
 <meta name="description" content="The map of Olympus: every group as an island with every app and page inside, then one A to Z list with search.">
@@ -16,7 +21,7 @@
 <link rel="stylesheet" href="map.css?v=3">
 <script src="../olympus/gate-catalog.js?v=nv21"></script>
 <script src="../olympus/a11y.js" defer></script>
-<script src="../olympus/gate-nav.js?v=g23" data-app="map-page" defer></script>
+<script src="../olympus/gate-nav.js?v=g24" data-app="map-page" defer></script>
 <script src="map.js?v=3" defer></script>
 </head>
 <body>

@@ -1,7 +1,7 @@
 {
  "v": 1,
  "title": "ZEUS this week",
- "built": "2026-12-18 12:19 ET",
+ "built": "2026-12-18 13:59 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-12-14",
@@ -76,6 +76,27 @@
    "status_line": "$1,269 to pass, $845 of room above the floor"
   },
   {
+   "key": "rapid2",
+   "name": "Rapid EOD 25K #2",
+   "plan": "MFFU Rapid EOD 25K",
+   "stage": "eval",
+   "end": 24888.86,
+   "src": "PC last report, Dec 17 19:56 ET",
+   "room": 869.0,
+   "to_pass": 1611.14,
+   "trades": null,
+   "win_pct": null,
+   "usd_week": null,
+   "best_day": null,
+   "strat": "Zlarior",
+   "start": null,
+   "consistency": {
+    "rule": "Rapid EOD eval: best day at most 30% of the profit",
+    "line": "No trading day this week."
+   },
+   "status_line": "$1,611 to pass, $869 of room above the floor"
+  },
+  {
    "key": "fresh25",
    "name": "Zlarior 25K #2",
    "plan": "MFFU Builder 25K",
@@ -95,27 +116,6 @@
     "line": "No trading day this week."
    },
    "status_line": "$1,162 to pass, $457 of room above the floor"
-  },
-  {
-   "key": "rapid2",
-   "name": "Rapid EOD 25K (#2)",
-   "plan": "",
-   "stage": "eval",
-   "end": 24888.86,
-   "src": "PC last report, Dec 17 19:56 ET",
-   "room": 869.0,
-   "to_pass": 1611.14,
-   "trades": null,
-   "win_pct": null,
-   "usd_week": null,
-   "best_day": null,
-   "strat": "Zlarior",
-   "start": null,
-   "consistency": {
-    "rule": "Builder eval: no best-day rule",
-    "line": "No trading day this week."
-   },
-   "status_line": "$1,611 to pass, $869 of room above the floor"
   }
  ],
  "strategies": [
@@ -135,8 +135,8 @@
     4.98
    ],
    "exp_src": "backtest_live.json (2026 Jul-Oct / Jan-Jun)",
-   "exp_usd_week": 306.0,
-   "plan_usd_month": 1656.0,
+   "exp_usd_week": 491.0,
+   "plan_usd_month": 2656.0,
    "verdict": "unknown",
    "why": "No trade list this week (see what is missing)."
   },
@@ -169,14 +169,14 @@
  "changes": {
   "n": 200,
   "items": [
-   "The reel in the iPhone's own shape (1080x2340, 19.5:9): fills the screen, no text cut at the sides",
    "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)",
    "vault: rebuilt for this landing (tools/obsidian_brain.py)",
-   "Home: the 30 s dashboard reel right after the opening film, with music",
-   "Trading + Home numbers with the PC off: the PC's last report (board copy), labelled",
-   "PC status: 'last heard' = the PC's real last report, never the cloud's check time; planned day...",
-   "Planned PC-off days read calm grey 'PC off (your choice)', not the red 'PC silent'",
-   "MFFU page: a balance off its start counts as a trade, so the saved copy (PC off) no longer calls..."
+   "Land day-1218-oldstuff: version bumps (le-public-v340, jarvis-v143, kalshi-k85), STATE; intro...",
+   "No way back into the old screens: one JARVIS page (More), old shells forward a person, guard test",
+   "accounts.json: Rapid EOD 25K is live (traded since Nov 20), Rapid EOD 25K #2 added (pc rapid2,...",
+   "Money plan: ATLAS's first payout follows the live rule",
+   "LEDGER: 12-18 12:30 ET finder round skipped (old-screens landing running)",
+   "The reel in the iPhone's own shape (1080x2340, 19.5:9): fills the screen, no text cut at the sides"
   ]
  },
  "next": {
@@ -205,7 +205,7 @@
  "pace": {
   "usd_month": -7650.0,
   "basis": "balances",
-  "line": "On pace for -$7,650 a month (estimate from balance changes only; no trade list). The plan says about $2,156."
+  "line": "On pace for -$7,650 a month (estimate from balance changes only; no trade list). The plan says about $3,156."
  },
  "twins": {
   "to": "2026-12-16",
