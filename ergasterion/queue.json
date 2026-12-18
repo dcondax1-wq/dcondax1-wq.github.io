@@ -3794,7 +3794,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797613320,
+   "t": 1797614340,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3815,6 +3815,10 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1797614309,
+    "s": "The reel in the iPhone's own shape (1080x2340, 19.5:9): fills the screen, no text cut at the sides"
+   },
    {
     "t": 1797613295,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
@@ -3910,10 +3914,6 @@
    {
     "t": 1797605099,
     "s": "Merge branch 'day-1218-planner' into pc"
-   },
-   {
-    "t": 1797605093,
-    "s": "Data reel: no account money (owner 12-18: effects never show balances / to pass); Home map lists the 4 Data h…"
    }
   ],
   "branches": [

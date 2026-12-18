@@ -1,7 +1,7 @@
 {
  "v": 1,
  "title": "ZEUS this week",
- "built": "2026-12-18 12:02 ET",
+ "built": "2026-12-18 12:19 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-12-14",
@@ -169,14 +169,14 @@
  "changes": {
   "n": 200,
   "items": [
+   "The reel in the iPhone's own shape (1080x2340, 19.5:9): fills the screen, no text cut at the sides",
    "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)",
    "vault: rebuilt for this landing (tools/obsidian_brain.py)",
    "Home: the 30 s dashboard reel right after the opening film, with music",
    "Trading + Home numbers with the PC off: the PC's last report (board copy), labelled",
    "PC status: 'last heard' = the PC's real last report, never the cloud's check time; planned day...",
    "Planned PC-off days read calm grey 'PC off (your choice)', not the red 'PC silent'",
-   "MFFU page: a balance off its start counts as a trade, so the saved copy (PC off) no longer calls...",
-   "Accounts show the PC's last report, not Nov 17: accounts.json next lines (Zlarior $1,544 to pass /..."
+   "MFFU page: a balance off its start counts as a trade, so the saved copy (PC off) no longer calls..."
   ]
  },
  "next": {
