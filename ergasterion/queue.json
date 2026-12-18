@@ -3794,7 +3794,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797608580,
+   "t": 1797609060,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3815,6 +3815,18 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1797609087,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797609064,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797609059,
+    "s": "PC status: 'last heard' = the PC's real last report, never the cloud's check time; planned day with nothing h…"
+   },
    {
     "t": 1797608589,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
@@ -3902,18 +3914,6 @@
    {
     "t": 1797604385,
     "s": "Data hubs: 4 full-screen 3D hubs after the Data intro (terrain, volatility, event clock, research galaxy)"
-   },
-   {
-    "t": 1797604342,
-    "s": "Planner: Today's hero is a 3D day arc, deeper cards, a quiet tick, a gliding nav (day-1218-planner)"
-   },
-   {
-    "t": 1797604210,
-    "s": "Home: Everything map; dashboards: 3D settle + press (no colour)"
-   },
-   {
-    "t": 1797603514,
-    "s": "Intros: no account money in any film (owner 12-18); PC off for the weekend"
    }
   ],
   "branches": [
