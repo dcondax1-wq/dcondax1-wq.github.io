@@ -3794,7 +3794,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797606900,
+   "t": 1797607500,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3815,6 +3815,10 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1797607427,
+    "s": "MFFU page: a balance off its start counts as a trade, so the saved copy (PC off) no longer calls ATLAS's 7-da…"
+   },
    {
     "t": 1797606919,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
@@ -3910,10 +3914,6 @@
    {
     "t": 1797574347,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797574311,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
    }
   ],
   "branches": [
