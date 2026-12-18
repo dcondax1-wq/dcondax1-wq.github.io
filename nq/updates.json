@@ -1,79 +1,79 @@
 {
  "v": 1,
- "t": 1797609511,
+ "t": 1797613215,
  "items": [
   {
-   "t": 1797609511,
+   "t": 1797613215,
    "lvl": "warn",
    "k": "watch",
-   "txt": "Claude checked at 10:58 AM ET: 2 things to look at",
+   "txt": "Claude checked at 12:00 PM ET: 2 things to look at",
    "src": "claude"
   },
   {
-   "t": 1797609511,
+   "t": 1797613215,
    "lvl": "warn",
    "k": "k7",
    "txt": "7-day clock: 2 accounts last day Dec 22 (in 4 days). PC off since Thu 7:56 PM: on by Dec 21 3 PM ET for keep-alive",
    "src": "claude"
   },
   {
-   "t": 1797609511,
+   "t": 1797613215,
    "lvl": "warn",
    "k": "landed:hubs",
    "txt": "Market Brain hub scores last landed Dec 17: they wait on new NQ bars (the cloud's bars end Dec 16: the PC's data push)",
    "src": "claude"
   },
   {
-   "t": 1797609511,
+   "t": 1797613215,
    "lvl": "info",
    "k": "pc",
    "txt": "PC off today on purpose (owner turned it off for the day (12-16); owner 12-18 09:00 E): no alerts until it is back",
    "src": "claude"
   },
   {
-   "t": 1797609511,
+   "t": 1797613215,
    "lvl": "info",
    "k": "acct:zlarior",
    "txt": "Zlarior: $1,544 to pass, room $1,377",
    "src": "claude"
   },
   {
-   "t": 1797609511,
+   "t": 1797613215,
    "lvl": "info",
    "k": "acct:atlas",
    "txt": "ATLAS: funded, room $649",
    "src": "claude"
   },
   {
-   "t": 1797609511,
+   "t": 1797613215,
    "lvl": "info",
    "k": "acct:rapid1",
    "txt": "Rapid EOD 25K: $1,269 to pass, room $845",
    "src": "claude"
   },
   {
-   "t": 1797609511,
+   "t": 1797613215,
    "lvl": "info",
    "k": "acct:fresh25",
    "txt": "Zlarior 25K #2: $1,162 to pass, room $457",
    "src": "claude"
   },
   {
-   "t": 1797609511,
+   "t": 1797613215,
    "lvl": "info",
    "k": "acct:rapid2",
    "txt": "Rapid EOD 25K (#2): $1,611 to pass, room $869",
    "src": "claude"
   },
   {
-   "t": 1797609511,
+   "t": 1797613215,
    "lvl": "info",
    "k": "feed:PC status post|Zlarior K is not in the PC's report (pl",
    "txt": "Zlarior 50K: no PC numbers today (PC off on purpose)",
    "src": "claude"
   },
   {
-   "t": 1797609511,
+   "t": 1797613215,
    "lvl": "info",
    "k": "feed:PC status post|ATLAS K is not in the PC's report (plan",
    "txt": "ATLAS 25K: no PC numbers today (PC off on purpose)",
@@ -119,13 +119,6 @@
    "lvl": "ok",
    "k": "fixed:rd",
    "txt": "Fixed: PC says before 02:00 ET: Dashboard server is not running. Fix: Double-click START DASHBOARD (it starts the bot...",
-   "src": "claude"
-  },
-  {
-   "t": 1797526632,
-   "lvl": "ok",
-   "k": "fixed:feed:trading/trades.json|Zlarior K the PC balance says sinc",
-   "txt": "Fixed: Site file trading/trades.json shows Zlarior 50K at -$100, the PC says $1,456 (pages using the PC report are ri...",
    "src": "claude"
   }
  ],
