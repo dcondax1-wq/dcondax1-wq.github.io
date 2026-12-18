@@ -1,51 +1,72 @@
 {
  "v": 1,
- "t": 1797558189,
+ "t": 1797563680,
  "items": [
   {
-   "t": 1797558189,
-   "lvl": "warn",
+   "t": 1797563680,
+   "lvl": "bad",
    "k": "watch",
-   "txt": "Claude checked at 8:43 PM ET: 1 thing to look at",
+   "txt": "Claude checked at 10:14 PM ET: 4 things to look at",
    "src": "claude"
   },
   {
-   "t": 1797558189,
-   "lvl": "warn",
+   "t": 1797563680,
+   "lvl": "bad",
    "k": "pc",
-   "txt": "PC report 47 min old: late (it posts every 15 min)",
+   "txt": "PC report 2.3 h old (heartbeat): the PC is quiet, check it is on",
    "src": "claude"
   },
   {
-   "t": 1797558189,
+   "t": 1797563680,
+   "lvl": "warn",
+   "k": "k7",
+   "txt": "7-day clock: 2 accounts last day Dec 22 (in 4 days). PC off since Thu 7:56 PM: on by Dec 21 3 PM ET for keep-alive",
+   "src": "claude"
+  },
+  {
+   "t": 1797563680,
+   "lvl": "warn",
+   "k": "feed:PC status post|Zlarior K is not in the PC's report (pl",
+   "txt": "Zlarior 50K: not in the PC's report yet",
+   "src": "claude"
+  },
+  {
+   "t": 1797563680,
+   "lvl": "warn",
+   "k": "feed:PC status post|ATLAS K is not in the PC's report (plan",
+   "txt": "ATLAS 25K: not in the PC's report yet",
+   "src": "claude"
+  },
+  {
+   "t": 1797563680,
    "lvl": "info",
-   "k": "acct:z50k",
-   "txt": "Zlarior 50K: $1,544 to pass, room $1,377",
+   "k": "acct:zlarior",
+   "txt": "Zlarior: $1,544 to pass, room $1,377",
    "src": "claude"
   },
   {
-   "t": 1797558189,
+   "t": 1797563680,
    "lvl": "info",
    "k": "acct:atlas",
-   "txt": "ATLAS 25K: funded, room $649",
+   "txt": "ATLAS: funded, room $649",
    "src": "claude"
   },
   {
-   "t": 1797558189,
+   "t": 1797563680,
    "lvl": "info",
    "k": "acct:rapid1",
    "txt": "Rapid EOD 25K: $1,269 to pass",
    "src": "claude"
   },
   {
-   "t": 1797558189,
+   "t": 1797563680,
    "lvl": "info",
    "k": "acct:fresh25",
    "txt": "Zlarior 25K #2: $1,162 to pass",
    "src": "claude"
   },
   {
-   "t": 1797558189,
+   "t": 1797563680,
    "lvl": "info",
    "k": "acct:rapid2",
    "txt": "Rapid EOD 25K (#2): $1,611 to pass",
@@ -71,31 +92,10 @@
    "k": "fixed:feed:stale",
    "txt": "Fixed: Site file not refreshed: edge (oldest 2.2 days)",
    "src": "claude"
-  },
-  {
-   "t": 1797474741,
-   "lvl": "ok",
-   "k": "fixed:feed:PC status post|Zlarior K is not in the PC's report (pl",
-   "txt": "Fixed: Zlarior 25K #2: not in the PC's report yet",
-   "src": "claude"
-  },
-  {
-   "t": 1797474741,
-   "lvl": "ok",
-   "k": "fixed:feed:PC status post|Rapid EOD K is not in the PC's report",
-   "txt": "Fixed: Rapid EOD 25K #2: not in the PC's report yet",
-   "src": "claude"
-  },
-  {
-   "t": 1797474741,
-   "lvl": "ok",
-   "k": "fixed:data:bars",
-   "txt": "Fixed: Cloud NQ/ES bars end Mon Dec 14, over 1 session old: nightly learning idle (data_pull --catchup fetches)",
-   "src": "claude"
   }
  ],
  "k7seed": {
-  "t": 1797554087,
+  "t": 1797555367,
   "a": [
    {
     "nm": "Rapid EOD 25K",
