@@ -1862,7 +1862,7 @@
  ],
  "events": [
   {
-   "t": 1797478380,
+   "t": 1797559200,
    "who": "dev",
    "kind": "run",
    "ok": true,
@@ -1870,7 +1870,7 @@
    "src": "research/runs"
   },
   {
-   "t": 1797478380,
+   "t": 1797559200,
    "who": "atlas",
    "kind": "run",
    "ok": true,
@@ -3428,14 +3428,6 @@
    "ok": true,
    "text": "7 research runs stored (other): 7 rejected.",
    "src": "research/runs"
-  },
-  {
-   "t": 1793668200,
-   "who": "dev",
-   "kind": "run",
-   "ok": true,
-   "text": "7 research runs stored (risk): 1 adopted, 2 rejected, 4 open.",
-   "src": "research/runs"
   }
  ],
  "pipeline": {
@@ -3802,7 +3794,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797555420,
+   "t": 1797561180,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3823,6 +3815,30 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1797561131,
+    "s": "Merge branch 'day-1218-signin' into pc"
+   },
+   {
+    "t": 1797561131,
+    "s": "Merge remote-tracking branch 'origin/pc' into pc"
+   },
+   {
+    "t": 1797561131,
+    "s": "Opening film on every app open: the worker keeps the film, longer start window, emblem fallback"
+   },
+   {
+    "t": 1797560942,
+    "s": "PC audit: report Windows auto sign-in and the missing no-forced-restart policy"
+   },
+   {
+    "t": 1797559393,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797559385,
+    "s": "Nightly learning 2026-12-17"
+   },
    {
     "t": 1797555303,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
@@ -3898,30 +3914,6 @@
    {
     "t": 1797549695,
     "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797549688,
-    "s": "Light/dark button on every page, neon purple look, dashboard intros (Trading C, Planner B, JARVIS A) + test f…"
-   },
-   {
-    "t": 1797545223,
-    "s": "Land day-1217-intro-jarvis: three intro examples for the jarvis tab (files only, not wired yet)"
-   },
-   {
-    "t": 1797545222,
-    "s": "Land day-1217-intro-trading: three intro examples for the trading tab (files only, not wired yet)"
-   },
-   {
-    "t": 1797544840,
-    "s": "Kalshi cloud paper: 2026-12-17 (17 live-leg bets +$4.49; all legs 27 bets +$1.42)"
-   },
-   {
-    "t": 1797543591,
-    "s": "JARVIS intros: hand-off checked on the JARVIS tab (renaissance/more.html) too"
-   },
-   {
-    "t": 1797543578,
-    "s": "Trading intros: three examples (Summit rise, Candle canyon, Five bots wake)"
    }
   ],
   "branches": []
