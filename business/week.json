@@ -1,7 +1,7 @@
 {
  "v": 1,
  "title": "ZEUS this week",
- "built": "2026-12-17 21:33 ET",
+ "built": "2026-12-17 22:11 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-12-14",
@@ -199,14 +199,14 @@
  "changes": {
   "n": 200,
   "items": [
+   "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)",
+   "vault: rebuilt for this landing (tools/obsidian_brain.py)",
+   "Home = 5 plain cards + the owner's picked opening film on every phone",
    "Opening film on every app open: the worker keeps the film, longer start window, emblem fallback",
    "PC audit: report Windows auto sign-in and the missing no-forced-restart policy",
-   "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)",
    "Nightly learning 2026-12-17",
-   "vault: rebuilt for this landing (tools/obsidian_brain.py)",
    "Ledger + STATE: 12-17 evening light round",
-   "START: readiness box 20 - 30 s",
-   "PC ready-check probe: red-team fix - drop the 'alive but busy' OK state, keep only a more patient..."
+   "START: readiness box 20 - 30 s"
   ]
  },
  "next": {
@@ -408,7 +408,7 @@
   }
  ],
  "missing": [
-  "PC live numbers: last report Dec 17 19:56 ET (1 h ago)"
+  "PC live numbers: last report Dec 17 19:56 ET (2 h ago)"
  ],
  "sources": {
   "trades": "PC status post",
