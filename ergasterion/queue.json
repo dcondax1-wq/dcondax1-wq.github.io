@@ -3802,7 +3802,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797549840,
+   "t": 1797553260,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3823,6 +3823,30 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1797553217,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797553191,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797553185,
+    "s": "The Deck card stack is Home (Neon purple, live numbers); classic Home - today.html"
+   },
+   {
+    "t": 1797550137,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797550108,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797550101,
+    "s": "STATE: neon + light/dark + intros published 18:22 ET, live check passed"
+   },
    {
     "t": 1797549738,
     "s": "Merge remote-tracking branch 'origin/pc' into pc"
@@ -3898,30 +3922,6 @@
    {
     "t": 1797531008,
     "s": "design 1217: direction 5 Deck (card stack + smart start), on the previews page"
-   },
-   {
-    "t": 1797526612,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797526582,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797526575,
-    "s": "site data: as published 11:54 ET (Data tab intro); STATE: Data tab plays the reel"
-   },
-   {
-    "t": 1797526406,
-    "s": "Data tab: the Data room reel plays full screen as its intro on every open, then fades into the Data page"
-   },
-   {
-    "t": 1797525849,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797525817,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
    }
   ],
   "branches": []

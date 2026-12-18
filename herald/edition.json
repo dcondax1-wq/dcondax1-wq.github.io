@@ -1,13 +1,13 @@
 {
  "v": 1,
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "number": 2,
- "built": "2026-12-17T23:24:25Z",
+ "built": "2026-12-18T00:21:52Z",
  "demo": false,
  "masthead": {
   "title": "The Olympus Herald",
   "motto": "Only what the files say",
-  "date_words": "Thursday, 17 December 2026"
+  "date_words": "Friday, 18 December 2026"
  },
  "label": "Some stories rest on sample data and say so.",
  "lead": {
@@ -149,9 +149,9 @@
    "standfirst": "Who is building what today, straight from the lead's roster.",
    "body": [
     "The roster the lead keeps lists 10 build agents at work on OLYMPUS, each on a branch of its own.",
-    "On the bench today: Fixer: Fixing the broken tests and phone-layout bugs in old apps.",
-    "Next to it: Jarvis brain: Search everything, follow-up questions, briefings, tours.",
-    "And a third: NQ bot: The NQ page and the kit that updates the PC's bot folder.",
+    "On the bench today: Pinakes: A browser for every table of data OLYMPUS has.",
+    "Next to it: Fixer: Fixing the broken tests and phone-layout bugs in old apps.",
+    "And a third: Jarvis brain: Search everything, follow-up questions, briefings, tours.",
     "Between them they cover 9 areas: arena, cities, data, design, factory, jarvis, quality, research, trading.",
     "The roster was last updated at 2026-11-11T01:10:00Z."
    ],
@@ -161,6 +161,16 @@
      "src": "handoff/agents_now.json",
      "calc": "count of agents",
      "raw": 10
+    },
+    {
+     "t": "Pinakes",
+     "src": "handoff/agents_now.json",
+     "quote": true
+    },
+    {
+     "t": "A browser for every table of data OLYMPUS has",
+     "src": "handoff/agents_now.json",
+     "quote": true
     },
     {
      "t": "Fixer",
@@ -179,16 +189,6 @@
     },
     {
      "t": "Search everything, follow-up questions, briefings, tours",
-     "src": "handoff/agents_now.json",
-     "quote": true
-    },
-    {
-     "t": "NQ bot",
-     "src": "handoff/agents_now.json",
-     "quote": true
-    },
-    {
-     "t": "The NQ page and the kit that updates the PC's bot folder",
      "src": "handoff/agents_now.json",
      "quote": true
     },
@@ -934,48 +934,54 @@
   "note": "Savings are estimates. Sample offers, not real ones."
  },
  "weather": {
-  "level": "calm",
-  "text": "Calm: nothing rated medium or high is on today's calendar.",
+  "level": "busy",
+  "text": "Busy: a medium-impact release is on today's calendar.",
   "src": "pythia/events.json",
-  "events": [],
+  "events": [
+   {
+    "time": "09:30",
+    "title": "Quad witching and December NQ expiry",
+    "impact": "med"
+   }
+  ],
   "note": "From the saved calendar. It is not a forecast of price."
  },
  "quiz": [
   {
-   "id": "g1",
-   "topic": "greed",
-   "q": "You are up on the day and a new setup appears. The plan allows",
-   "o": [
-    "One trade a day, so no",
-    "As many as show up",
-    "A bigger one to finish strong"
-   ],
-   "a": 0,
-   "why": "One trade a day. Quiet days and early finishes are normal: the plan wants 2 to 4 trades a week."
-  },
-  {
-   "id": "f3",
+   "id": "f4",
    "topic": "flat",
-   "q": "A trade is open at 15:50 and looks great. You",
+   "q": "A trade has not moved in 15 minutes. The plan says",
    "o": [
-    "Let it close at 15:55",
-    "Hold it overnight",
-    "Add to it"
+    "Cut it (the 15-minute cut)",
+    "Wait all day",
+    "Widen the stop"
    ],
    "a": 0,
-   "why": "Flat at 15:55, every day. Overnight is not part of the plan."
+   "why": "The 15-minute cut frees you from a trade that is not working."
   },
   {
-   "id": "z1",
+   "id": "z2",
    "topic": "size",
-   "q": "The stop is wide today. How many micros?",
+   "q": "The stop is tight today. The rules allow",
    "o": [
-    "Fewer: size follows the stop",
-    "The same as always",
-    "More, to make the money back"
+    "More micros, up to the risk cap",
+    "Fewer micros",
+    "Exactly the same number"
    ],
    "a": 0,
-   "why": "A wide stop means less risk per micro, so you carry fewer. The dollars risked stay inside the plan."
+   "why": "A small stop allows more micros, but never above the cap the account rules give you."
+  },
+  {
+   "id": "t4",
+   "topic": "target",
+   "q": "At 1R in profit the stop goes to",
+   "o": [
+    "Break-even, plus the costs (+1.25 points)",
+    "The target",
+    "Further away"
+   ],
+   "a": 0,
+   "why": "At 1R the stop moves to break-even plus costs. That is the only stop move allowed."
   }
  ],
  "interviews": [
@@ -1021,22 +1027,22 @@
    ]
   },
   {
-   "id": "builder:a8fa04fb",
-   "name": "Theme finisher",
-   "title": "Build agent, design",
+   "id": "builder:aa29a7de",
+   "name": "Kalshi team C",
+   "title": "Build agent, research",
    "src": "handoff/agents_now.json",
    "qa": [
     {
      "q": "What are you building?",
-     "a": "One calm AGORA look in every app; a unique accent per app."
+     "a": "Hunting for a real Kalshi edge in weather and index markets."
     },
     {
      "q": "Where does your work live?",
-     "a": "On my own branch, worktree-agent-a8fa04fb59e01df25. The lead merges it when it is ready."
+     "a": "On my own branch, worktree-agent-aa29a7ded798881ae. The lead merges it when it is ready."
     },
     {
      "q": "Which part of OLYMPUS is yours?",
-     "a": "The design area."
+     "a": "The research area."
     }
    ]
   }
