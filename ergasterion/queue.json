@@ -3794,7 +3794,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797611160,
+   "t": 1797613320,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3815,6 +3815,18 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1797613295,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797613268,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797613261,
+    "s": "Home: the 30 s dashboard reel right after the opening film, with music"
+   },
    {
     "t": 1797611114,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
@@ -3902,18 +3914,6 @@
    {
     "t": 1797605093,
     "s": "Data reel: no account money (owner 12-18: effects never show balances / to pass); Home map lists the 4 Data h…"
-   },
-   {
-    "t": 1797604888,
-    "s": "Planner: glass-lit Add button and lifted date-bar buttons (day-1218-planner)"
-   },
-   {
-    "t": 1797604613,
-    "s": "Merge branch 'day-1218-hubs' into pc"
-   },
-   {
-    "t": 1797604590,
-    "s": "Strategy health: count each signal once (ATLAS's 8 signals were 23 rows, one per copied account: the panel sa…"
    }
   ],
   "branches": [
