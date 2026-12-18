@@ -1,7 +1,7 @@
 {
  "v": 1,
  "title": "ZEUS this week",
- "built": "2026-12-17 23:20 ET",
+ "built": "2026-12-17 23:26 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-12-14",
@@ -201,12 +201,12 @@
   "items": [
    "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)",
    "vault: rebuilt for this landing (tools/obsidian_brain.py)",
+   "Rebuild stale data: Goals page (today's balances + to-do list), agency caller sheet + portal copy,...",
    "Intros: Money + Agency tags on intro.js v2; the page's own motion holds still under a film",
    "Land day-1217-introperf: smoother dashboard intros; the Settings switches stay out of them",
    "Money + Agency intros: the shared intro perf patterns, nav opt-out",
    "intros: smoother and sharper trading, planner and assistant films",
-   "Money + Agency intros: Sim to real, and The bot's last run (dash-kit.js)",
-   "Worker cache le-public-v329 for the 12-17 nightly hub data"
+   "Money + Agency intros: Sim to real, and The bot's last run (dash-kit.js)"
   ]
  },
  "next": {
@@ -228,9 +228,7 @@
   "decisions": [
    "At the PC: make the GitHub repo olympus private, then double-click tools/bat/GITHUB_SIGNIN.bat",
    "Phone alerts from the phone: PC link + :8444/alerts/ - BotFather token - Paste - Connect - START (or ALERTS_SETUP.bat)",
-   "Before ATLAS's first payout: free brokerage + Treasury fund for the tax pot; ask parents about HSA / dependent",
-   "At the PC: STOP BOT, then START_BOT.bat, type I ACCEPT LIVE RISK; check 'Rapid EOD 25K ... armed'",
-   "Sunday before 6 PM: KEEPALIVE_ON.bat, type KEEP ALIVE ON (the 7-day rule on every MFFU account)"
+   "Before ATLAS's first payout: free brokerage + Treasury fund for the tax pot; ask parents about HSA / dependent"
   ],
   "steps": []
  },
