@@ -3794,7 +3794,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797605700,
+   "t": 1797606900,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3815,6 +3815,30 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1797606919,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797606898,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797606892,
+    "s": "Accounts show the PC's last report, not Nov 17: accounts.json next lines (Zlarior $1,544 to pass / $1,377 roo…"
+   },
+   {
+    "t": 1797605983,
+    "s": "Land day-1218-moneylive: site worker le-public-v336 for the rebuilt money data (payday, plan, goals, fleet, d…"
+   },
+   {
+    "t": 1797605826,
+    "s": "Merge commit '70ca9a378' into pc"
+   },
+   {
+    "t": 1797605680,
+    "s": "Money pages read the board's numbers, not Nov 17's hand-typed 50K hole"
+   },
    {
     "t": 1797605583,
     "s": "Home map: every page has a place (Trade journal, Kalshi, Research lab, Ledger, All settings); Data hubs keep…"
@@ -3889,30 +3913,6 @@
    },
    {
     "t": 1797574311,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797574303,
-    "s": "Site worker: open every page newest first (the owner's phone drew an old saved Home unstyled)"
-   },
-   {
-    "t": 1797567933,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797567909,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797567903,
-    "s": "Rebuild stale data: Goals page (today's balances + to-do list), agency caller sheet + portal copy, business D…"
-   },
-   {
-    "t": 1797567589,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797567566,
     "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
    }
   ],
