@@ -3794,7 +3794,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797609060,
+   "t": 1797611160,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3815,6 +3815,18 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1797611114,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797611090,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797611067,
+    "s": "Trading + Home numbers with the PC off: the PC's last report (board copy), labelled"
+   },
    {
     "t": 1797609087,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
@@ -3902,18 +3914,6 @@
    {
     "t": 1797604590,
     "s": "Strategy health: count each signal once (ATLAS's 8 signals were 23 rows, one per copied account: the panel sa…"
-   },
-   {
-    "t": 1797604460,
-    "s": "Data hubs: terrain level labels held at the screen edge like a price axis"
-   },
-   {
-    "t": 1797604435,
-    "s": "test_money_health: pin the Renaissance money look (no violet) and the payday line's shape, not one night's nu…"
-   },
-   {
-    "t": 1797604385,
-    "s": "Data hubs: 4 full-screen 3D hubs after the Data intro (terrain, volatility, event clock, research galaxy)"
    }
   ],
   "branches": [
