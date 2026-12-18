@@ -3794,7 +3794,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797563820,
+   "t": 1797563940,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3816,8 +3816,16 @@
   "available": true,
   "commits": [
    {
+    "t": 1797563915,
+    "s": "Merge remote-tracking branch 'origin/pc' into pc"
+   },
+   {
     "t": 1797563803,
     "s": "Worker cache le-public-v329 for the 12-17 nightly hub data"
+   },
+   {
+    "t": 1797563749,
+    "s": "Agency bot 2026-12-17"
    },
    {
     "t": 1797563733,
@@ -3906,14 +3914,6 @@
    {
     "t": 1797553217,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797553191,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797553185,
-    "s": "The Deck card stack is Home (Neon purple, live numbers); classic Home - today.html"
    }
   ],
   "branches": []
