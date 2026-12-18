@@ -3794,7 +3794,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797626220,
+   "t": 1797628080,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3815,6 +3815,30 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1797628044,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797628022,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797628017,
+    "s": "Truth check refresh (finder 12-18 15:30 ET round; PC off on purpose)"
+   },
+   {
+    "t": 1797628011,
+    "s": "Intro sound: his song is now the film's own sound track (owner 12-18: \"I don't hear the sound\")"
+   },
+   {
+    "t": 1797626686,
+    "s": "Finder 12-18 15:30 ET: light round after the intro landing (PC off on purpose, nothing at risk)"
+   },
+   {
+    "t": 1797626445,
+    "s": "STATE: intro on every app open, live"
+   },
    {
     "t": 1797626232,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
@@ -3890,30 +3914,6 @@
    {
     "t": 1797619529,
     "s": "Merge branch 'day-1218-oldstuff' into pc"
-   },
-   {
-    "t": 1797619393,
-    "s": "No way back into the old screens: one JARVIS page (More), old shells forward a person, guard test"
-   },
-   {
-    "t": 1797617087,
-    "s": "test_business_pages b: the MFFU view shows no account digits (removed for privacy 12-03), not 'account …NNNN'"
-   },
-   {
-    "t": 1797616927,
-    "s": "Merge branch 'day-1218-rapidrows' into pc"
-   },
-   {
-    "t": 1797616883,
-    "s": "accounts.json: Rapid EOD 25K is live (traded since Nov 20), Rapid EOD 25K #2 added (pc rapid2, live eval, $97…"
-   },
-   {
-    "t": 1797615616,
-    "s": "Money plan: ATLAS's first payout follows the live rule (first eligible day, what MFFU allows)"
-   },
-   {
-    "t": 1797615616,
-    "s": "LEDGER: 12-18 12:30 ET finder round skipped (old-screens landing running)"
    }
   ],
   "branches": [
