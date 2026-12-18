@@ -1,68 +1,68 @@
 {
  "v": 1,
- "t": 1797553635,
+ "t": 1797554512,
  "items": [
   {
-   "t": 1797553635,
-   "lvl": "warn",
+   "t": 1797554512,
+   "lvl": "ok",
    "k": "watch",
-   "txt": "Claude checked at 7:27 PM ET: 1 thing to look at",
+   "txt": "Claude checked at 7:41 PM ET: all fine",
    "src": "claude"
   },
   {
-   "t": 1797553635,
-   "lvl": "warn",
-   "k": "rd",
-   "txt": "PC says before 02:00 ET: Dashboard server is not running. Fix: Double-click START DASHBOARD (it starts the bot server).",
-   "src": "claude"
-  },
-  {
-   "t": 1797553635,
+   "t": 1797554512,
    "lvl": "info",
    "k": "acct:z50k",
    "txt": "Zlarior 50K: $1,544 to pass, room $1,377",
    "src": "claude"
   },
   {
-   "t": 1797553635,
+   "t": 1797554512,
    "lvl": "info",
    "k": "acct:atlas",
    "txt": "ATLAS 25K: $818 to payout, room $649",
    "src": "claude"
   },
   {
-   "t": 1797553635,
+   "t": 1797554512,
    "lvl": "info",
    "k": "acct:rapid1",
    "txt": "Rapid EOD 25K: $1,269 to pass",
    "src": "claude"
   },
   {
-   "t": 1797553635,
+   "t": 1797554512,
    "lvl": "info",
    "k": "acct:fresh25",
    "txt": "Zlarior 25K #2: $1,162 to pass",
    "src": "claude"
   },
   {
-   "t": 1797553635,
+   "t": 1797554512,
    "lvl": "info",
    "k": "acct:rapid2",
    "txt": "Rapid EOD 25K (#2): $1,611 to pass",
    "src": "claude"
   },
   {
-   "t": 1797553635,
+   "t": 1797554512,
    "lvl": "ok",
    "k": "pc",
    "txt": "PC report 7 min old: fine",
    "src": "claude"
   },
   {
-   "t": 1797553635,
+   "t": 1797554512,
    "lvl": "ok",
    "k": "k7",
    "txt": "7-day clocks: all OK, next Dec 22",
+   "src": "claude"
+  },
+  {
+   "t": 1797554512,
+   "lvl": "ok",
+   "k": "fixed:rd",
+   "txt": "Fixed: PC says before 02:00 ET: Dashboard server is not running. Fix: Double-click START DASHBOARD (it starts the bot...",
    "src": "claude"
   },
   {
@@ -116,7 +116,7 @@
   }
  ],
  "k7seed": {
-  "t": 1797553191,
+  "t": 1797554087,
   "a": [
    {
     "nm": "Rapid EOD 25K",
