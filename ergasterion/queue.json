@@ -3714,7 +3714,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797655440,
+   "t": 1797670260,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3735,6 +3735,42 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1797670238,
+    "s": "One map: every app page has one home in 6 rooms (renaissance/rooms.js)"
+   },
+   {
+    "t": 1797661641,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797661610,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797661603,
+    "s": "bars_fresh: a day is complete at the 16:00 ET close (the PC export ends there by design)"
+   },
+   {
+    "t": 1797660886,
+    "s": "STATE: owner's new asks (4 more data hubs, crawler, session coach) and this chat's size"
+   },
+   {
+    "t": 1797660607,
+    "s": "STATE: owner's plan to Sat 7 PM ET (design only) and the intro notes"
+   },
+   {
+    "t": 1797655711,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797655689,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797655683,
+    "s": "STATE: PC on, NinjaTrader closed; the Rapids' keep-alive trades Mon 3:30-4 PM ET once NinjaTrader is open"
+   },
    {
     "t": 1797654964,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
@@ -3798,44 +3834,24 @@
    {
     "t": 1797646719,
     "s": "App-open film re-cut: every shot once (JARVIS link, Data scenes, NQ mountain, candle canyon on the drop, ring…"
-   },
-   {
-    "t": 1797645877,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797645865,
-    "s": "Nightly learning 2026-12-18"
-   },
-   {
-    "t": 1797643546,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797643524,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797643518,
-    "s": "App-open intro re-cut: no light edges, one Olympus part, the Data intro in the film"
-   },
-   {
-    "t": 1797636999,
-    "s": "Finder 12-18 18:30 ET: MFFU rules checked from the cloud once a day (the PC's own check skips its off days)"
-   },
-   {
-    "t": 1797634151,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797634127,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797634121,
-    "s": "STATE: one look everywhere + Payouts fallback live (le-public-v348); leftovers listed"
    }
   ],
-  "branches": []
+  "branches": [
+   {
+    "name": "worktree-agent-a280f8518b471d0aa",
+    "t": 1794697955,
+    "s": "OLYMPUS backup: the code is on branch pc"
+   },
+   {
+    "name": "worktree-agent-ab0f2d86185974d78",
+    "t": 1794697955,
+    "s": "OLYMPUS backup: the code is on branch pc"
+   },
+   {
+    "name": "worktree-agent-aba68264ffde19812",
+    "t": 1794697955,
+    "s": "OLYMPUS backup: the code is on branch pc"
+   }
+  ]
  }
 }
