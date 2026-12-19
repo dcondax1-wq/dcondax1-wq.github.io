@@ -1,8 +1,8 @@
 {
  "v": 1,
  "kind": "olympus-money-truth",
- "built": 1797699479,
- "asof": "2026-12-19T11:57:59-05:00",
+ "built": 1797701041,
+ "asof": "2026-12-19T12:24:01-05:00",
  "stale_after_h": 36,
  "rule": "Four buckets, never added together: paid (realized), spent (purchases), open (sim, not money), projections (ESTIMATES).",
  "realized": {
@@ -83,7 +83,7 @@
   "label": "Open account profit (sim / eval): NOT money until a payout reaches your bank",
   "sim": true,
   "state": "ok",
-  "total": 2108,
+  "total": 2446,
   "items": [
    {
     "name": "Zlarior",
@@ -92,7 +92,7 @@
     "start": 50000.0,
     "balance": 51456.04,
     "profit": 1456.04,
-    "asof": "2026-12-19T11:48:54-05:00"
+    "asof": "2026-12-19T12:19:56-05:00"
    },
    {
     "name": "ATLAS",
@@ -101,7 +101,7 @@
     "start": 25000.0,
     "balance": 25532.06,
     "profit": 532.06,
-    "asof": "2026-12-19T11:48:54-05:00"
+    "asof": "2026-12-19T12:19:56-05:00"
    },
    {
     "name": "Rapid EOD 25K",
@@ -110,7 +110,7 @@
     "start": 25000.0,
     "balance": 25230.58,
     "profit": 230.58,
-    "asof": "2026-12-17T19:56:04-05:00"
+    "asof": "2026-12-19T12:19:56-05:00"
    },
    {
     "name": "Rapid EOD 25K #2",
@@ -119,10 +119,19 @@
     "start": 25000.0,
     "balance": 24888.86,
     "profit": -111.14,
-    "asof": "2026-12-17T19:56:04-05:00"
+    "asof": "2026-12-19T12:19:56-05:00"
+   },
+   {
+    "name": "Zlarior 25K #2",
+    "plan": "MFFU Builder 25K",
+    "stage": "eval",
+    "start": 25000.0,
+    "balance": 25338.18,
+    "profit": 338.18,
+    "asof": "2026-12-19T12:19:56-05:00"
    }
   ],
-  "asof": "2026-12-17T19:56:04-05:00",
+  "asof": "2026-12-19T12:19:56-05:00",
   "source": "the PC's status report (tools/board.py: heartbeat + signed ntfy post)",
   "note": "Balances on MFFU's sim and eval accounts. A payout turns part of it into real money; a lost account turns it into $0."
  },
