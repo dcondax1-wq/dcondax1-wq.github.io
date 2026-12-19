@@ -3714,7 +3714,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797646740,
+   "t": 1797647760,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3735,6 +3735,18 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1797647756,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797647741,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797647737,
+    "s": "Forecast: Rapid EOD 25K #2 gets its own pass odds (94.5%, its $869 room); money test compares odds within 1e-9"
+   },
    {
     "t": 1797646749,
     "s": "Merge branch 'pc' of https://github.com/dcondax1-wq/Olympus into pc"
@@ -3822,18 +3834,6 @@
    {
     "t": 1797629808,
     "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797629801,
-    "s": "land day-1218-oldlook: the old chrome is off every page Home opens (one Renaissance frame: back link + light/…"
-   },
-   {
-    "t": 1797628816,
-    "s": "Merge branch 'day-1218-oldlook' into pc"
-   },
-   {
-    "t": 1797628803,
-    "s": "STATE: intro sound fixed (song inside the film), live"
    }
   ],
   "branches": [
