@@ -1,68 +1,61 @@
 {
  "v": 1,
- "t": 1797655625,
+ "t": 1797662491,
  "items": [
   {
-   "t": 1797655625,
-   "lvl": "ok",
+   "t": 1797662491,
+   "lvl": "warn",
    "k": "watch",
-   "txt": "Claude checked at 11:47 PM ET: all fine",
+   "txt": "Claude checked at 1:41 AM ET: 1 thing to look at",
    "src": "claude"
   },
   {
-   "t": 1797655625,
+   "t": 1797662491,
+   "lvl": "warn",
+   "k": "pc",
+   "txt": "PC report 56 min old: late (it posts every 15 min)",
+   "src": "claude"
+  },
+  {
+   "t": 1797662491,
    "lvl": "info",
    "k": "acct:z50k",
    "txt": "Zlarior 50K: $1,544 to pass, room $1,377",
    "src": "claude"
   },
   {
-   "t": 1797655625,
+   "t": 1797662491,
    "lvl": "info",
    "k": "acct:atlas",
-   "txt": "ATLAS 25K: $818 to payout, room $649",
+   "txt": "ATLAS 25K: funded, room $649",
    "src": "claude"
   },
   {
-   "t": 1797655625,
+   "t": 1797662491,
    "lvl": "info",
    "k": "acct:rapid1",
    "txt": "Rapid EOD 25K: $1,269 to pass",
    "src": "claude"
   },
   {
-   "t": 1797655625,
+   "t": 1797662491,
    "lvl": "info",
    "k": "acct:rapid2",
    "txt": "Rapid EOD 25K #2: $1,611 to pass",
    "src": "claude"
   },
   {
-   "t": 1797655625,
+   "t": 1797662491,
    "lvl": "info",
    "k": "acct:fresh25",
    "txt": "Zlarior 25K #2: $1,162 to pass, room $457",
    "src": "claude"
   },
   {
-   "t": 1797655625,
-   "lvl": "info",
-   "k": "k7",
-   "txt": "7-day clock: Rapid EOD 25K last day Dec 22 (in 3 days) (+1 more), keep-alive ON: it trades 1 micro Dec 21 3:30-4 PM E...",
-   "src": "claude"
-  },
-  {
-   "t": 1797655625,
+   "t": 1797662491,
    "lvl": "info",
    "k": "rules",
-   "txt": "MFFU rules: 46/46 match their help pages (Claude checked Fri 6:43 PM ET)",
-   "src": "claude"
-  },
-  {
-   "t": 1797655625,
-   "lvl": "ok",
-   "k": "pc",
-   "txt": "PC report 4 min old: fine",
+   "txt": "MFFU rules: 46/46 match their help pages (Claude checked Sat 12:41 AM ET)",
    "src": "claude"
   },
   {
@@ -77,13 +70,6 @@
    "lvl": "ok",
    "k": "fixed:landed:hubs",
    "txt": "Fixed: Market Brain hub scores last landed Dec 17: they wait on new NQ bars (the cloud's bars end Dec 16: the PC's da...",
-   "src": "claude"
-  },
-  {
-   "t": 1797609511,
-   "lvl": "ok",
-   "k": "fixed:pc",
-   "txt": "Fixed: PC SILENT IN TRADING HOURS: no PC report since Thu 7:57 PM ET (12.7 h ago): is the PC on and the bot running?",
    "src": "claude"
   },
   {
