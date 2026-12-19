@@ -3714,7 +3714,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797696240,
+   "t": 1797699420,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3735,6 +3735,50 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1797699449,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797699426,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797699419,
+    "s": "Land Scout 2.0 the Hive (day-1219-hive): tile text, versions (sw le-public-v358), STATE"
+   },
+   {
+    "t": 1797699103,
+    "s": "Merge branch 'day-1219-hive' of https://github.com/dcondax1-wq/olympus into pc"
+   },
+   {
+    "t": 1797699067,
+    "s": "Scout 2.0, the Hive: 4 spiders on 4 pages at once (Scout, Jumper, Weaver, Runner)"
+   },
+   {
+    "t": 1797697548,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797697525,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797697517,
+    "s": "STATE: no money tonight; wave 1219 (crawler 2.0, hubs 09-10, hubs 01-07 stronger) running"
+   },
+   {
+    "t": 1797696528,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797696505,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797696500,
+    "s": "STATE: owner direction (tonight + tomorrow = strategy) and the data-hub money brainstorm"
+   },
    {
     "t": 1797696082,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
@@ -3790,50 +3834,6 @@
    {
     "t": 1797690750,
     "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797690727,
-    "s": "Ledger: 12-19 09:30 ET light finder round"
-   },
-   {
-    "t": 1797680677,
-    "s": "STATE: Sat 12-19 morning brief"
-   },
-   {
-    "t": 1797680581,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797680557,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797680551,
-    "s": "STATE: today's plan for the morning chat (design items all done; what comes after the 7 PM reset)"
-   },
-   {
-    "t": 1797674593,
-    "s": "Scout hub: 'Link found' when there is exactly one (was '1 LINKS FOUND')"
-   },
-   {
-    "t": 1797674146,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797674123,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797674117,
-    "s": "Agency Offers + Showcase: no serif, no violet (the Websites indigo); STATE: hubs landed"
-   },
-   {
-    "t": 1797673998,
-    "s": "Land day-1219-hubs: 4 new Data hubs (liquidity map, gamma field, twin days, scout) + one upgrade each for the…"
-   },
-   {
-    "t": 1797673901,
-    "s": "Merge branch 'day-1219-hubs' of https://github.com/dcondax1-wq/olympus into pc"
    }
   ],
   "branches": [

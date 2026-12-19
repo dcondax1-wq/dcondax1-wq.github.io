@@ -1,8 +1,8 @@
 {
  "v": 1,
  "kind": "olympus-money-truth",
- "built": 1797696264,
- "asof": "2026-12-19T11:04:24-05:00",
+ "built": 1797699479,
+ "asof": "2026-12-19T11:57:59-05:00",
  "stale_after_h": 36,
  "rule": "Four buckets, never added together: paid (realized), spent (purchases), open (sim, not money), projections (ESTIMATES).",
  "realized": {
@@ -92,7 +92,7 @@
     "start": 50000.0,
     "balance": 51456.04,
     "profit": 1456.04,
-    "asof": "2026-12-19T11:01:17-05:00"
+    "asof": "2026-12-19T11:48:54-05:00"
    },
    {
     "name": "ATLAS",
@@ -101,7 +101,7 @@
     "start": 25000.0,
     "balance": 25532.06,
     "profit": 532.06,
-    "asof": "2026-12-19T11:01:17-05:00"
+    "asof": "2026-12-19T11:48:54-05:00"
    },
    {
     "name": "Rapid EOD 25K",
