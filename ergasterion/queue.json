@@ -3714,7 +3714,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797709800,
+   "t": 1797710340,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3735,6 +3735,26 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1797710296,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797710270,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797710264,
+    "s": "STATE: landed day-1219-hubfix (Scout strip on hubs 09/10, drag hint pill)"
+   },
+   {
+    "t": 1797710052,
+    "s": "Merge branch 'day-1219-hubfix' of https://github.com/dcondax1-wq/olympus into pc"
+   },
+   {
+    "t": 1797710021,
+    "s": "hubs: Scout strip + Today line on 09 Earnings / 10 Rates; drag-to-turn hint clear of 3D labels"
+   },
    {
     "t": 1797709798,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
@@ -3814,26 +3834,6 @@
    {
     "t": 1797705451,
     "s": "Merge branch 'day-1219-homeprev' of https://github.com/dcondax1-wq/olympus into pc"
-   },
-   {
-    "t": 1797705281,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797705258,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797705252,
-    "s": "Land no-gold re-skin (day-1219-gold): lead-only APPS tables, apps-list l17 / launcher l29, doors d16, zenith…"
-   },
-   {
-    "t": 1797704640,
-    "s": "Spider ideas preview: 10 live mockups (sample data) with hearts + copy picks"
-   },
-   {
-    "t": 1797704612,
-    "s": "Home ideas preview: 9 live Home-screen mockups to pick from (preview only, not linked)"
    }
   ],
   "branches": [
