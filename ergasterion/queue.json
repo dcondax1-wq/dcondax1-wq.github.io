@@ -3714,7 +3714,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797716760,
+   "t": 1797723660,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3735,6 +3735,34 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1797723640,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797723620,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797723600,
+    "s": "Finder 12-19: bot light and truth check say when NinjaTrader does not list an armed account (both Rapids miss…"
+   },
+   {
+    "t": 1797716939,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797716917,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797716912,
+    "s": "Board: 12-19 wave note"
+   },
+   {
+    "t": 1797716906,
+    "s": "STATE: 12-19 wave live; Google setup step on the owner's list"
+   },
    {
     "t": 1797716763,
     "s": "Land day-1219-scoutweb3d: 3D web of the vault + Before the bell card; new source colours in the 3D web; bell…"
@@ -3806,34 +3834,6 @@
    {
     "t": 1797715205,
     "s": "Personal: Home's 7th wallet card + personal.html (shifts into the Planner, bills, dates, notes, quick links,…"
-   },
-   {
-    "t": 1797715031,
-    "s": "Personal Google: live Gmail + Calendar panel (own sign-in), read-only Google calendar in the Planner, setup g…"
-   },
-   {
-    "t": 1797715020,
-    "s": "Scout: hunter, diver, sentinel, courier spiders + schedule, catches, bell card, --wake, scout-wake workflow"
-   },
-   {
-    "t": 1797714301,
-    "s": "Scout ideas preview (prototype wall: colony, silk, queen) for the 12-19 wave"
-   },
-   {
-    "t": 1797713157,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797713138,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797713124,
-    "s": "Bot light: grey on a planned PC-off day when the market is shut"
-   },
-   {
-    "t": 1797712649,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    }
   ],
   "branches": [
