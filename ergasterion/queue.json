@@ -3714,7 +3714,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797705480,
+   "t": 1797707940,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3735,6 +3735,26 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1797707957,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797707933,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797707926,
+    "s": "Home preview: last gold literal (#FF9F1C) - orange #FF8A3D (test_no_gold 366/366)"
+   },
+   {
+    "t": 1797707460,
+    "s": "Scout on the PC: spiders always crawl (reduce-motion/effects-off only calm them), marks in each spider's colo…"
+   },
+   {
+    "t": 1797706247,
+    "s": "STATE: owner picked the Wallet Home, helper running"
+   },
    {
     "t": 1797705513,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
@@ -3814,26 +3834,6 @@
    {
     "t": 1797700982,
     "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797700972,
-    "s": "Land hubs 01-07 stronger (day-1219-hubplus): versioned hubs.js import, scout hubs.css v2, sw le-public-v359,…"
-   },
-   {
-    "t": 1797700689,
-    "s": "Data hubs 09 Earnings radar + 10 Rates & Fed (day-1219-newhubs)"
-   },
-   {
-    "t": 1797700578,
-    "s": "Merge branch 'day-1219-hubplus' of https://github.com/dcondax1-wq/olympus into pc"
-   },
-   {
-    "t": 1797700456,
-    "s": "Data hubs 01-07 made stronger (owner 12-19: \"the ones we currently have made stronger\")"
-   },
-   {
-    "t": 1797699449,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    }
   ],
   "branches": [
