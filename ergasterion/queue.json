@@ -3714,7 +3714,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797712680,
+   "t": 1797713160,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3735,6 +3735,18 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1797713157,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797713138,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797713124,
+    "s": "Bot light: grey on a planned PC-off day when the market is shut"
+   },
    {
     "t": 1797712649,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
@@ -3822,18 +3834,6 @@
    {
     "t": 1797706722,
     "s": "Films: no gold (owner 12-19) - opening film core/title/underline neon purple, both films re-rendered; film mo…"
-   },
-   {
-    "t": 1797706247,
-    "s": "STATE: owner picked the Wallet Home, helper running"
-   },
-   {
-    "t": 1797705513,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797705490,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
    }
   ],
   "branches": [
