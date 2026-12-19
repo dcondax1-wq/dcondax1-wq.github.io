@@ -2,15 +2,15 @@
 // Forty-eight named-by-coordinate clusters are kept in one InstancedMesh; quality profiles thin towers
 // evenly across every town so even LITE retains the complete outer network.
 import * as THREE from '../jarvis/three.module.min.js';
-import * as SH from './shaders.js?v=dcgfx19';
-import { archUniforms, towerGeo } from './skyline.js?v=dcgfx23';
+import * as SH from './shaders.js?v=dcgfx20';
+import { archUniforms, towerGeo } from './skyline.js?v=dcgfx24';
 import { PROFILES } from './caps.js?v=dcgfx3';
 import { SATELLITE_TOWNS } from './satellites.js?v=dcgfx1';
 import { NEON } from './look-mode.js';   // the two looks of the Data City (look-mode.js): neon night (default) or AGORA marble
 
 const MAX_PER_TOWN = 12;
 const POSITIONS = [[0,0],[-1,0],[1,0],[0,-1],[0,1],[-1,-1],[1,-1],[-1,1],[1,1],[0,-2],[-1,2],[1,2]];
-const PALETTE = [(NEON ? 0xff8737 : 0xd39657), (NEON ? 0xffa243 : 0xd5995c), (NEON ? 0xffbf57 : 0xd79e64), (NEON ? 0xf77e35 : 0xd29353), (NEON ? 0xffd06a : 0xd9a26b)];
+const PALETTE = [(NEON ? 0xff8737 : 0xd39657), (NEON ? 0xffa243 : 0xd5995c), (NEON ? 0x57bcff : 0xd79e64), (NEON ? 0xf77e35 : 0xd29353), (NEON ? 0x6ac3ff : 0xd9a26b)];
 const hash = (n) => { const x = Math.sin(n * 127.1 + 311.7) * 43758.5453123; return x - Math.floor(x); };
 
 export class SatelliteTowns {

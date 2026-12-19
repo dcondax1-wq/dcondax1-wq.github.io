@@ -8,17 +8,17 @@
 import { $, el, store, clamp, lerp, hash32, rng, cityOfDay, todayStr, seedOfDay, fmtField, plain } from './util.js';
 import { DATASETS, loadDataset, fieldMap } from './datasets.js?v=atlas2';
 import { generate, validateSpec, Picker, evalExpr, parseExpr } from './generator.js';
-import { mountWorld } from './world.js?v=w4';
+import { mountWorld } from './world.js?v=w5';
 import { cityRoutes } from './routes.js?v=r3';
-import { cityResultPage, planCityNetwork } from './network-layout.js?v=n2';
-import { openDistrictWorld } from './district-world.js?v=d4';
+import { cityResultPage, planCityNetwork } from './network-layout.js?v=n3';
+import { openDistrictWorld } from './district-world.js?v=d5';
 import { insight } from './insight.js';
 import { randomSpec, seedDataset, newSeed, cleanSeed } from './procedural.js';
 import { AgoraMap } from './agoramap.js?v=g8p';
 // Do not load/compile the 3D pipeline until this device has a usable context.
 let Stage, TIERS, BUDGETS, Rig, makePath, safeFlight, warmHex = (h) => h;
 
-const GROUPS = { trading: ['Trading', '#4b7a99'], research: ['Research', '#c9a06a'], money: ['Money', '#ff9f43'], kalshi: ['Kalshi', '#ff6b9a'], life: ['Life', '#7f8a52'], obsidian: ['Obsidian', '#7fa6bd'] };
+const GROUPS = { trading: ['Trading', '#4b7a99'], research: ['Research', '#6aa3c9'], money: ['Money', '#ff9f43'], kalshi: ['Kalshi', '#ff6b9a'], life: ['Life', '#7f8a52'], obsidian: ['Obsidian', '#7fa6bd'] };
 const GROUP_ORDER = Object.keys(GROUPS);
 const ICON = {
   tour: 'M7 4l13 8-13 8z', find: 'M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM21 21l-4.5-4.5', surprise: 'M12 2l2.6 6.3L21 9l-5 4.4L17.5 20 12 16.7 6.5 20 8 13.4 3 9l6.4-.7z',
@@ -838,7 +838,7 @@ function drawMiniBase() {
     g.fillStyle = `rgb(${Math.round((city.col[k * 3] * 0.62 + 0.30) * 255 * t)},${Math.round((city.col[k * 3 + 1] * 0.62 + 0.25) * 255 * t)},${Math.round((city.col[k * 3 + 2] * 0.62 + 0.17) * 255 * t)})`;
     g.fillRect((city.x[k] + half) * miniScale - r / 2, (city.z[k] + half) * miniScale - r / 2, r, r);
   }
-  g.fillStyle = '#e0b060'; g.beginPath(); g.arc((city.site.x + half) * miniScale, (city.site.z + half) * miniScale, 3.5, 0, 7); g.fill();
+  g.fillStyle = '#60ade0'; g.beginPath(); g.arc((city.site.x + half) * miniScale, (city.site.z + half) * miniScale, 3.5, 0, 7); g.fill();
   miniBase = { c, half };
 }
 function drawMini() {
@@ -846,7 +846,7 @@ function drawMini() {
   const W = mini.width, { half } = miniBase, cam = S.stage.camera.position, t = S.rig.t;
   mg.clearRect(0, 0, W, W); mg.drawImage(miniBase.c, 0, 0);
   const cx = (cam.x + half) * miniScale, cz = (cam.z + half) * miniScale, tx = (t.x + half) * miniScale, tz = (t.z + half) * miniScale;
-  mg.strokeStyle = '#ffc94a'; mg.fillStyle = '#ffc94a'; mg.lineWidth = 2;
+  mg.strokeStyle = '#4ab7ff'; mg.fillStyle = '#4ab7ff'; mg.lineWidth = 2;
   mg.beginPath(); mg.moveTo(cx, cz); mg.lineTo(tx, tz); mg.stroke();
   mg.beginPath(); mg.arc(cx, cz, 5, 0, 7); mg.fill();
 }
@@ -1085,7 +1085,7 @@ async function boot() {
   let importTimer;
   try {
     const modules = await Promise.race([
-      Promise.all([import('./scene.js?v=g7'), import('./rig.js?v=r2')]),
+      Promise.all([import('./scene.js?v=g8'), import('./rig.js?v=r2')]),
       new Promise((_, reject) => { importTimer = setTimeout(() => reject(Error('3D startup timed out')), 8000); }),
     ]);
     ({ Stage, TIERS, BUDGETS, warmHex } = modules[0]); ({ Rig, makePath, safeFlight } = modules[1]);

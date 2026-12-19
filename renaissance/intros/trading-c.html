@@ -10,7 +10,7 @@
      film needs is fetched in parallel (modulepreload) instead of one level after another; names.js no longer holds the parser -->
 <script>window.__introGet = {}; try { window.__introGet['nq/dataroom.json'] = fetch('../../nq/dataroom.json?m=' + Math.floor(Date.now() / 300000)).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }); } catch (e) { /* the kit fetches it */ }</script>
 <link rel="modulepreload" href="../../jarvis/three.module.min.js" fetchpriority="high">
-<link rel="modulepreload" href="trading-kit.js?v=6">
+<link rel="modulepreload" href="trading-kit.js?v=7">
 <link rel="modulepreload" href="../../olympus/three-addons/EffectComposer.js">
 <link rel="modulepreload" href="../../olympus/three-addons/RenderPass.js">
 <link rel="modulepreload" href="../../olympus/three-addons/UnrealBloomPass.js">
@@ -19,7 +19,7 @@
 <link rel="modulepreload" href="../../olympus/three-addons/ShaderPass.js">
 <link rel="modulepreload" href="../../olympus/three-addons/MaskPass.js">
 <link rel="modulepreload" href="../../olympus/three-addons/LuminosityHighPassShader.js">
-<link rel="modulepreload" href="../dataroom/core.js?v=7">
+<link rel="modulepreload" href="../dataroom/core.js?v=8">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600&display=swap" rel="stylesheet">
@@ -32,7 +32,7 @@
      Engine: trading-kit.js. Real data only (nq/dataroom.json + the PC's live report through ren-live.js: price, per-account on / armed). -->
 <body>
 <script type="module">
-import { run, THREE, H } from './trading-kit.js?v=6';
+import { run, THREE, H } from './trading-kit.js?v=7';
 
 const DUR = 4.3;
 run({ id: 'trading-c', dur: DUR, veilUnder: true, build(ctx) {
@@ -67,7 +67,7 @@ run({ id: 'trading-c', dur: DUR, veilUnder: true, build(ctx) {
 
   /* ---- the lights: every account the PC runs (the hidden paper bot never), in its real state */
   const bots = (L && L.bots) || [];
-  const STATE = (b) => (b.trade ? { c: 0xff4fa0, w: 'in a trade' } : !b.on ? { c: 0x6b6f76, w: 'off' } : b.armed ? { c: 0x77db89, w: 'armed' } : { c: 0xf5b041, w: 'on, not armed' });
+  const STATE = (b) => (b.trade ? { c: 0xff4fa0, w: 'in a trade' } : !b.on ? { c: 0x6b6f76, w: 'off' } : b.armed ? { c: 0x77db89, w: 'armed' } : { c: 0x41adf5, w: 'on, not armed' });
   const lights = [], NB = Math.min(6, bots.length), col0 = ctx.col();
   const rowH = portrait ? Math.min(62, ctx.h * 0.074) : Math.min(70, ctx.h * 0.1);
   const rx = portrait ? col0.x + 34 : ctx.w * 0.62, ry0 = portrait ? ctx.h * 0.6 : ctx.h * 0.5 - (NB - 1) * rowH / 2;

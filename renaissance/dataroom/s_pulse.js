@@ -2,7 +2,7 @@
  * REAL DATA: one ray per hour of the newest 24 h of NQ 1-minute bars (nq/dataroom.json nq1): ray length = that hour's range in points,
  * ray width = its volume. Fibers = every 1-minute bar of those 24 h converging on the burst: teal = the minute closed up, red = down,
  * brightness = its volume. Labels = the biggest hour and the newest hour. */
-import { panelWall } from './panels.js?v=1';
+import { panelWall } from './panels.js?v=2';
 
 export default {
   id: 'pulse', kicker: 'NQ / The last 24 hours', title: 'Pulse', accent: 'cyan',
@@ -151,7 +151,7 @@ export default {
 /* the wall's cards (design px on a 390 x 844 screen, origin = centre): top strip of mini charts, two typed cards behind the burst, a
  * banner, three dim cards under the caption. Values only from D; a missing source = its card left out, never a made-up value. */
 function cards(D, H, hrs) {
-  const T = '#2fd8e0', R = '#c23a5a', G = '#3ee08f', GOLD = '#ffc24a', out = [];
+  const T = '#2fd8e0', R = '#c23a5a', G = '#3ee08f', GOLD = '#4ab7ff', out = [];
   const M = (v) => (v >= 1e6 ? (v / 1e6).toFixed(2) + 'M' : v >= 1e3 ? (v / 1e3).toFixed(1) + 'K' : String(Math.round(v)));
   const usd = (v, sign) => (v < 0 ? '−' : sign ? '+' : '') + '$' + Math.abs(Math.round(v)).toLocaleString('en-US');
   if (hrs.length) {

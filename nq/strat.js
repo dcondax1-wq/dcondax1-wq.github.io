@@ -11,8 +11,8 @@ const startsW = (cap) => (laneDue() ? (cap ? 'Not reported yet' : 'not reported 
 const S = { s: window.NQ_STRAT || 'lit', d: null, lite: null, of: null, src: 'all', span: '2026', eq: '2026', stat: 0, sel: -1, rows: [], brain: null };
 const NAME = { lit: 'Zlarior', atlas: 'ATLAS', blitz: 'BLITZ', poseidon: 'POSEIDON' };
 const TAG = { live: 'REAL', paper: 'PAPER', backtest: 'BACKTEST', skip: 'SKIPPED' };
-const COL = { live: '#f1c14b', paper: '#9da0a4', backtest: '#878a8e', skip: '#ff5d73' };
-const LIVE_COLS = ['#f1c14b', '#77db89', '#f472b6', '#a5b4fc'];
+const COL = { live: '#4baff1', paper: '#9da0a4', backtest: '#878a8e', skip: '#ff5d73' };
+const LIVE_COLS = ['#4baff1', '#77db89', '#f472b6', '#a5b4fc'];
 const NS = 'http://www.w3.org/2000/svg';
 const $ = (id) => document.getElementById(id);
 function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = String(text); return e; }
@@ -359,7 +359,7 @@ function brain() {
   const go = () => {
     if (S.brainTried) return; S.brainTried = true;
     $('brainChip').textContent = 'loading';
-    import('./brainview.js?v=4').then((M) => {
+    import('./brainview.js?v=5').then((M) => {
       S.brain = M.mount(mount, { s: S.s, getState: () => ({ lite: S.lite, home: null, bars: barsNow() }) });
       $('brainChip').textContent = 'live';
     }).catch(() => { clear(mount); mount.appendChild(el('p', 'sr-empty', 'The decision trace is not on this copy of the site yet.')); $('brainChip').textContent = 'not here yet'; });

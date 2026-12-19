@@ -82,7 +82,7 @@
   }
 
   // ---------- THE CORE: plasma reactor + 4 orbital rings through the ONE shared engine ----------
-  var COL = { ok: '#77db89', bad: '#ff5a6e', open: '#f1c14b', none: '#9d59ee' };
+  var COL = { ok: '#77db89', bad: '#ff5a6e', open: '#4baff1', none: '#9d59ee' };
   // day state -> the core (gl v7 plasmaCore.set): calm mint, agitated red, trade open gold + pulse, no number violet
   var CORE = { ok: { color: 'mint', color2: 'violetDeep', turbulence: 0.2, pulse: 0 }, bad: { color: '#ff4d6a', color2: '#3e0a1a', turbulence: 0.9, pulse: 0 },
     open: { color: 'gold', color2: 'violetMid', turbulence: 0.45, pulse: 1 }, none: { color: 'violet', color2: 'violetDeep', turbulence: 0.3, pulse: 0 } };
@@ -268,7 +268,7 @@
     var N = w.NQF, box = E.brainBox; if (!box || S.brain) return;
     if (!N.have || !N.have('brain')) { S.brain = false; dash(box); return; }
     S.brain = 'wait';
-    (N.have('brainmini') ? N.addJs(N.base + 'x-brain-mini.js?v=3', false).then(function () { return w.NQX && w.NQX.brainMini; }) : N.need('brain')).then(function (B) {
+    (N.have('brainmini') ? N.addJs(N.base + 'x-brain-mini.js?v=4', false).then(function () { return w.NQX && w.NQX.brainMini; }) : N.need('brain')).then(function (B) {
       if (!B || typeof B.mini !== 'function') { S.brain = false; dash(box); return; }
       box.textContent = ''; var host = el('div', 'xc-brainhost'); box.appendChild(host);
       try { S.brain = { h: B.mini(host, N.ctx) }; } catch (e) { S.brain = false; dash(box); }

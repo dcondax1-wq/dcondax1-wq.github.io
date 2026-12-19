@@ -408,7 +408,7 @@
    "district": {
     "id": "market",
     "title": "Market",
-    "colour": "#c8a24a",
+    "colour": "#4a96c8",
     "apps": [
      "zenith",
      "oracle",

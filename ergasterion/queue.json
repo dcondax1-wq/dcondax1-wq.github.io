@@ -3714,7 +3714,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797701580,
+   "t": 1797705300,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3735,6 +3735,34 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1797705281,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797705258,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797705252,
+    "s": "Land no-gold re-skin (day-1219-gold): lead-only APPS tables, apps-list l17 / launcher l29, doors d16, zenith…"
+   },
+   {
+    "t": 1797704277,
+    "s": "Merge branch 'day-1219-gold' of https://github.com/dcondax1-wq/olympus into pc"
+   },
+   {
+    "t": 1797703687,
+    "s": "No gold anywhere (owner 2026-12-19): detector, guard, re-skin, retired lab pages, hub colours"
+   },
+   {
+    "t": 1797701960,
+    "s": "LEDGER: finder round skipped (landing in progress), PC-live reading to check"
+   },
+   {
+    "t": 1797701910,
+    "s": "STATE: owner's no-gold rule, gold helper running, picks pending"
+   },
    {
     "t": 1797701582,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
@@ -3806,34 +3834,6 @@
    {
     "t": 1797697517,
     "s": "STATE: no money tonight; wave 1219 (crawler 2.0, hubs 09-10, hubs 01-07 stronger) running"
-   },
-   {
-    "t": 1797696528,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797696505,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797696500,
-    "s": "STATE: owner direction (tonight + tomorrow = strategy) and the data-hub money brainstorm"
-   },
-   {
-    "t": 1797696082,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797696060,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797696055,
-    "s": "PC desktop icon 'Olympus': the phone site full screen in its own window"
-   },
-   {
-    "t": 1797694843,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    }
   ],
   "branches": [

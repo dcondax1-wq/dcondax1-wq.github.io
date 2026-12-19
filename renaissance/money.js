@@ -4,7 +4,7 @@
  * big numbers up to the exact text, once the money file has answered; the hero's pink particle wave is the one endless effect (asleep off
  * screen, still under reduced motion). The numbers and their text are the same as before: only where they sit and how they look changed. */
 import * as F from './fincore.js?v=1';
-import { el, row, list, monthBars, legend, hbars, barsWithLine } from './ob2ui.js?v=2';
+import { el, row, list, monthBars, legend, hbars, barsWithLine } from './ob2ui.js?v=3';
 
 const $ = (id) => document.getElementById(id);
 const ROOT = new URL('../', import.meta.url).href;
@@ -142,7 +142,7 @@ function freedom() {
   $('fMile').textContent = `${F.money(Math.round(fr.avg3))} of ${F.money(fr.milestone.target)} · ${fr.milestone.pct}%`;
   $('fMileBar').style.width = Math.max(fr.milestone.pct > 0 ? 2 : 0, fr.milestone.pct) + '%';
   barsWithLine($('fChart'), fr.window.months.map((m) => ({ label: m.label, v: m.v, text: F.money(m.v) })), fr.need || 0, { label: 'Real business income, last 6 full months, against what you need', lineLabel: fr.need ? `need ${F.money(fr.need)}` : '' });
-  legend($('fLegend'), fr.need ? [[ACC, 'Real business income'], ['var(--hud-text, #f1c14b)', 'What you need (dashed)']] : [[ACC, 'Real business income']]);
+  legend($('fLegend'), fr.need ? [[ACC, 'Real business income'], ['var(--hud-text, #4baff1)', 'What you need (dashed)']] : [[ACC, 'Real business income']]);
   if (!fr.window.months.some((m) => m.v > 0)) $('fLegend').appendChild(el('span', '', `No real business income recorded ${fr.window.months[0].label}-${fr.window.months[5].label}.`));
   const box = $('fParts'); box.textContent = '';
   fr.parts.forEach((p) => { const d = el('div', 'part'); d.appendChild(el('span', 't-small', p.label)); d.appendChild(el('span', 'pts', `${p.pts} / ${p.max}`));

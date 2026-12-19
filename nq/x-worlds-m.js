@@ -17,7 +17,7 @@ const num = (v) => (v === null || v === undefined || v === '' || !Number.isFinit
 const DASH = '—';
 const holo = (node, z) => { try { if (NS.design && typeof NS.design.holo === 'function') NS.design.holo(node, { z }); } catch (_) { /* plain glass stays */ } };
 const decode = (n, t) => { try { if (NS.design && typeof NS.design.decode === 'function' && !(NS.design.reduced && NS.design.reduced())) NS.design.decode(n, t); } catch (_) { /* plain text stays */ } };
-const COL = { violet: '#9d59ee', deep: '#3e255e', mid: '#4d2e76', gold: '#f1c14b', mint: '#77db89', red: '#ff4d6a', white: '#f6f1ff', mute: '#a89cc0' };
+const COL = { violet: '#9d59ee', deep: '#3e255e', mid: '#4d2e76', gold: '#4baff1', mint: '#77db89', red: '#ff4d6a', white: '#f6f1ff', mute: '#a89cc0' };
 const LVL = { ok: COL.mint, warn: COL.gold, bad: COL.red };
 const usd = (v, sign) => { const x = num(v); if (x === null) return DASH; const a = Math.round(Math.abs(x)).toLocaleString('en-US'); return (x < 0 ? '-' : sign && x > 0 ? '+' : '') + '$' + a; };
 const ago = (s) => { const v = num(s); if (v === null) return DASH; if (v < 90) return 'just now'; if (v < 3600) return Math.round(v / 60) + 'm ago'; if (v < 86400 * 2) return Math.round(v / 3600) + 'h ago'; return Math.round(v / 86400) + 'd ago'; };
@@ -88,7 +88,7 @@ export function planetsFromSnap(S) {
 const REL = (b, p) => new URL(p, b).href;
 export async function accountsApi(base) {
   if (NS.accounts && typeof NS.accounts.build === 'function' && typeof NS.accounts.load === 'function') return NS.accounts;
-  try { await import(REL(base, './x-accounts.js?v=50')); } catch (_) { /* below */ }
+  try { await import(REL(base, './x-accounts.js?v=51')); } catch (_) { /* below */ }
   return NS.accounts && NS.accounts.build ? NS.accounts : null;
 }
 export function loadScript(src, ok) {
@@ -339,7 +339,7 @@ export function mount(host, ctx) {
     if (s3) stage.classList.add('xw-3d');
   };
   const refresh = async () => {
-    await Promise.all([loadScript(REL(base, './x-design.js?v=7'), () => !!(NS.design && NS.design.sheet)),
+    await Promise.all([loadScript(REL(base, './x-design.js?v=9'), () => !!(NS.design && NS.design.sheet)),
       loadScript(REL(base, '../pc_feed.js?v=n14'), () => !!window.PC_FEED), loadScript(REL(base, '../business/payoutcoach.js?v=4'), () => !!window.PAYOUT_COACH)]);
     const A = await accountsApi(base); if (!alive) return;
     if (!demo) LAND.refreshPrice();

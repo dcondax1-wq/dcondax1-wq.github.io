@@ -2,6 +2,8 @@
 <html lang="en" data-ag-nonav>
 <head>
 <meta charset="utf-8">
+<script>/* RETIRED (owner 2026-12-19, "no gold, new pages"): this old page opens its current one for a person. Its own tests (navigator.webdriver) still load it. Guard: tests/test_no_gold.py */
+(function(){try{if(window.top!==window||navigator.webdriver)return;location.replace('../renaissance/trading.html'+location.hash);}catch(e){}})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Accounts Wall lab</title>
 <meta name="description" content="DASH v5 lab: the Accounts Wall alone (one tile per MFFU account + the fleet strip). ?demo=1 = EXAMPLE numbers.">
@@ -10,7 +12,7 @@
 <meta name="robots" content="noindex">
 <link rel="icon" href="icon.svg">
 
-<link rel="stylesheet" href="x-design.css?v=7"><link rel="stylesheet" href="x-gl.css?v=1"><!-- the shared 3D engine (lane gl) --><!-- DASH v5 design kit (branch dash-design; the frame lane loads it on the page) -->
+<link rel="stylesheet" href="x-design.css?v=9"><link rel="stylesheet" href="x-gl.css?v=4"><!-- the shared 3D engine (lane gl) --><!-- DASH v5 design kit (branch dash-design; the frame lane loads it on the page) -->
 <link rel="stylesheet" href="x-accounts.css?v=45">
 <style>
   html, body { margin: 0; background: var(--x-bg0); }
@@ -20,8 +22,8 @@
 </style>
 <script src="../pc_feed.js?v=n12"></script>
 <script src="../business/payoutcoach.js?v=4"></script>
-<script defer src="x-icons.js?v=1"></script><script defer src="x-design.js?v=7"></script>
-<script defer src="x-gl.js?v=1"></script>
+<script defer src="x-icons.js?v=1"></script><script defer src="x-design.js?v=9"></script>
+<script defer src="x-gl.js?v=9"></script>
 </head>
 <body>
 <main class="x-root">
@@ -29,7 +31,7 @@
   <div id="wall" aria-label="Accounts wall"></div>
 </main>
 <script type="module">
-  import './x-accounts.js?v=50';
+  import './x-accounts.js?v=51';
   var q = new URLSearchParams(location.search), demo = q.get('demo') === '1';
   document.getElementById('labMode').textContent = 'lab · accounts · ' + (demo ? 'demo (EXAMPLE numbers)' : 'live');
   window.__wall = window.NQX.accounts.mount(document.getElementById('wall'), { base: './', demo: demo });

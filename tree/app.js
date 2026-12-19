@@ -4,10 +4,10 @@
 // URL: #root=<root id> opens a root, #top opens the top 10, #rules opens the TOP RULES tab. ?at=<ms> freezes the playback
 // clock (screenshots).
 import * as C from './core.js?v=d3';
-import { paint, ancestry, bestPath, GROW_MS, IGNITE_MS, LENS_MS } from './paint.js?v=d4';
-import { startGlow } from './glow.js?v=d3';
-import { startTree3d, SEASON_NAMES } from './tree3d.js?v=d6';
-import { createBranchUI } from './branchui.js?v=d2';
+import { paint, ancestry, bestPath, GROW_MS, IGNITE_MS, LENS_MS } from './paint.js?v=d5';
+import { startGlow } from './glow.js?v=d4';
+import { startTree3d, SEASON_NAMES } from './tree3d.js?v=d7';
+import { createBranchUI } from './branchui.js?v=d3';
 import * as G from './gate.js?v=g2';           // JOB 47: the owner's adoption checks, R beside $, the losing run against the max loss
 
 const O = window.OLYMPUS || null;   // the OLYMPUS kit (../olympus/olympus.js): one 3D quality for every app, the veil, themes
@@ -227,7 +227,7 @@ function drawSeed(cv, id) {
     if (!p) continue;
     const [x1, y1] = C.place(p, geo), [x2, y2] = C.place(n, geo);
     g.lineWidth = Math.max(0.5, 1.6 - 0.25 * n.depth);
-    g.strokeStyle = n.best ? 'rgba(243, 236, 224,.9)' : n.status === C.CUT ? 'rgba(127, 138, 82,.25)' : 'rgba(155, 171, 99,.32)';
+    g.strokeStyle = n.best ? 'rgba(224, 235, 243,.9)' : n.status === C.CUT ? 'rgba(127, 138, 82,.25)' : 'rgba(155, 171, 99,.32)';
     g.beginPath(); g.moveTo(x1, y1); g.quadraticCurveTo(x1, (y1 + y2) / 2, x2, y2); g.stroke();
   }
 }
@@ -327,7 +327,7 @@ function stepFx(now) {
 // names ('--x': value). bg blends into DAPHNE's own phosphor dark by `mix`, the accent into its green by `harmony` (0 in the
 // default theme: nothing changes; missing: as given); the canvas takes the background on its next frame. With the kit's
 // themes (olympus.js theme / onTheme) the kit paints the CSS tokens itself: the canvas then reads the kit's --bg.
-const OWN = { bg: '#17130f', accent: '#c8a24a' };
+const OWN = { bg: '#17130f', accent: '#4a96c8' };
 const THEME_VARS = { text: '--text', dim: '--dim', glass: '--panel', panel: '--panel', line: '--line' };
 // '#rrggbb' a -> b by t (0 = a untouched); anything else: b when t > 0 (the OLYMPUS themes' own mix rule, kept local)
 function mixHex(a, b, t) {
