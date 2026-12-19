@@ -1,7 +1,7 @@
 {
  "v": 1,
  "title": "ZEUS this week",
- "built": "2026-12-19 04:56 ET",
+ "built": "2026-12-19 05:03 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-12-14",
@@ -200,14 +200,14 @@
  "changes": {
   "n": 200,
   "items": [
+   "Scout hub: 'Link found' when there is exactly one (was '1 LINKS FOUND')",
    "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)",
    "vault: rebuilt for this landing (tools/obsidian_brain.py)",
    "Agency Offers + Showcase: no serif, no violet (the Websites indigo); STATE: hubs landed",
    "Land day-1219-hubs: 4 new Data hubs (liquidity map, gamma field, twin days, scout) + one upgrade...",
    "Intro film v5: no beat pulse, light-dissolve cuts, a dive into the data, 3 Data hub slides, light...",
    "Data hubs 01-04: one visible upgrade each (day-1219-hubs)",
-   "Data hubs 05-08: Liquidity map, Gamma field, Twin days, Scout",
-   "Morning chat: a fresh owner chat every day at 6:41 ET (docs/MORNING_CHAT.md); STATE: jobs stay in..."
+   "Data hubs 05-08: Liquidity map, Gamma field, Twin days, Scout"
   ]
  },
  "next": {

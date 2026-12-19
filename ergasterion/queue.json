@@ -3714,7 +3714,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797674160,
+   "t": 1797674580,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3735,6 +3735,10 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1797674593,
+    "s": "Scout hub: 'Link found' when there is exactly one (was '1 LINKS FOUND')"
+   },
    {
     "t": 1797674146,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
@@ -3830,10 +3834,6 @@
    {
     "t": 1797655683,
     "s": "STATE: PC on, NinjaTrader closed; the Rapids' keep-alive trades Mon 3:30-4 PM ET once NinjaTrader is open"
-   },
-   {
-    "t": 1797654964,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    }
   ],
   "branches": [
