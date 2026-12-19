@@ -1,7 +1,7 @@
 {
  "v": 1,
  "title": "ZEUS this week",
- "built": "2026-12-19 15:46 ET",
+ "built": "2026-12-19 16:46 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-12-14",
@@ -10,7 +10,7 @@
   "complete": true,
   "sessions_done": 5
  },
- "pc": "PC last reported Dec 19 15:39 ET",
+ "pc": "PC last reported Dec 19 16:42 ET",
  "accounts": [
   {
    "key": "zlarior",
@@ -18,7 +18,7 @@
    "plan": "MFFU Builder 50K",
    "stage": "eval",
    "end": 51456.04,
-   "src": "PC live, Dec 19 15:38 ET",
+   "src": "PC live, Dec 19 16:42 ET",
    "room": 1376.94,
    "to_pass": 1543.96,
    "trades": 1,
@@ -47,7 +47,7 @@
    "plan": "MFFU Builder 25K (funded)",
    "stage": "funded",
    "end": 25532.06,
-   "src": "PC live, Dec 19 15:38 ET",
+   "src": "PC live, Dec 19 16:42 ET",
    "room": 649.1,
    "to_pass": null,
    "trades": 1,
@@ -75,7 +75,7 @@
    "plan": "MFFU Rapid EOD 25K",
    "stage": "eval",
    "end": 25230.58,
-   "src": "PC live, Dec 19 15:38 ET",
+   "src": "PC live, Dec 19 16:42 ET",
    "room": null,
    "to_pass": 1269.42,
    "trades": 0,
@@ -100,7 +100,7 @@
    "plan": "MFFU Rapid EOD 25K",
    "stage": "eval",
    "end": 24888.86,
-   "src": "PC live, Dec 19 15:38 ET",
+   "src": "PC live, Dec 19 16:42 ET",
    "room": null,
    "to_pass": 1611.14,
    "trades": 0,
@@ -125,7 +125,7 @@
    "plan": "MFFU Builder 25K",
    "stage": "eval",
    "end": 25338.18,
-   "src": "PC live, Dec 19 15:38 ET",
+   "src": "PC live, Dec 19 16:42 ET",
    "room": 457.0,
    "to_pass": 1161.82,
    "trades": 1,
@@ -200,14 +200,14 @@
  "changes": {
   "n": 200,
   "items": [
-   "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)",
-   "vault: rebuilt for this landing (tools/obsidian_brain.py)",
-   "Bot light: grey on a planned PC-off day when the market is shut",
-   "Scout vault rebuilt as the hive, Data intro only on tap, hubs at full quality",
-   "hubs: Scout strip + Today line on 09 Earnings / 10 Rates; drag-to-turn hint clear of 3D labels",
-   "Land the Wallet Home (day-1219-wallet): 6 stacked area cards, Find anything, rooms.js the one map;...",
-   "Scout vault (bottom left): everything collected as a star map + list + Copy for Obsidian; land the...",
-   "Home = the Wallet: 6 stacked area cards, Find anything, one map (rooms.js) in card order +..."
+   "Land day-1219-scoutweb3d: 3D web of the vault + Before the bell card; new source colours in the 3D...",
+   "Before the bell: read the real bell.json (for, lines); fixture cases",
+   "Land day-1219-google (Gmail + Calendar on Personal, setup guide, Google calendar in the Planner);...",
+   "Scout: 3D web of the vault (lazy s_web3d.js); Data: Before the bell card",
+   "Land day-1219-scoutwall fix: big-catch dims the other pages, poster with new data",
+   "Scout wall: big-catch dim fixed (the page stays bright, the rest dims); crawler.json from...",
+   "Land day-1219-scoutwall: colony, cross-page silk, queen, big catch, replay, records, 8 species",
+   "Scout wall: colony, cross-page silk, queen, big catch, time-lapse + records, 8 species, up to 8..."
   ]
  },
  "next": {
@@ -467,6 +467,6 @@
  "sources": {
   "trades": "PC status post",
   "plan_updated": "2026-12-18",
-  "board_pc": "Dec 19 15:39 ET"
+  "board_pc": "Dec 19 16:42 ET"
  }
 }
