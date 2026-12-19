@@ -1,7 +1,7 @@
 {
  "v": 1,
  "title": "ZEUS this week",
- "built": "2026-12-19 04:48 ET",
+ "built": "2026-12-19 04:56 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-12-14",
@@ -202,12 +202,12 @@
   "items": [
    "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)",
    "vault: rebuilt for this landing (tools/obsidian_brain.py)",
+   "Agency Offers + Showcase: no serif, no violet (the Websites indigo); STATE: hubs landed",
+   "Land day-1219-hubs: 4 new Data hubs (liquidity map, gamma field, twin days, scout) + one upgrade...",
    "Intro film v5: no beat pulse, light-dissolve cuts, a dive into the data, 3 Data hub slides, light...",
-   "Morning chat: a fresh owner chat every day at 6:41 ET (docs/MORNING_CHAT.md); STATE: jobs stay in...",
-   "Watch: print NEW BAD lines (bad lines the last pushed copy lacks) for the fresh-session hourly job",
-   "Session coach: one plain line when a chat gets heavy (UserPromptSubmit hook)",
-   "One map: every app page has one home in 6 rooms (renaissance/rooms.js)",
-   "bars_fresh: a day is complete at the 16:00 ET close (the PC export ends there by design)"
+   "Data hubs 01-04: one visible upgrade each (day-1219-hubs)",
+   "Data hubs 05-08: Liquidity map, Gamma field, Twin days, Scout",
+   "Morning chat: a fresh owner chat every day at 6:41 ET (docs/MORNING_CHAT.md); STATE: jobs stay in..."
   ]
  },
  "next": {
