@@ -1,13 +1,13 @@
 {
  "v": 1,
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "number": 2,
- "built": "2026-12-18T22:45:41Z",
+ "built": "2026-12-19T01:26:17Z",
  "demo": false,
  "masthead": {
   "title": "The Olympus Herald",
   "motto": "Only what the files say",
-  "date_words": "Friday, 18 December 2026"
+  "date_words": "Saturday, 19 December 2026"
  },
  "label": "Some stories rest on sample data and say so.",
  "lead": {
@@ -149,9 +149,9 @@
    "standfirst": "Who is building what today, straight from the lead's roster.",
    "body": [
     "The roster the lead keeps lists 10 build agents at work on OLYMPUS, each on a branch of its own.",
-    "On the bench today: Pinakes: A browser for every table of data OLYMPUS has.",
-    "Next to it: Fixer: Fixing the broken tests and phone-layout bugs in old apps.",
-    "And a third: Jarvis brain: Search everything, follow-up questions, briefings, tours.",
+    "On the bench today: Hellas: A world of 200+ cities built from the real research data.",
+    "Next to it: Pinakes: A browser for every table of data OLYMPUS has.",
+    "And a third: Fixer: Fixing the broken tests and phone-layout bugs in old apps.",
     "Between them they cover 9 areas: arena, cities, data, design, factory, jarvis, quality, research, trading.",
     "The roster was last updated at 2026-11-11T01:10:00Z."
    ],
@@ -161,6 +161,16 @@
      "src": "handoff/agents_now.json",
      "calc": "count of agents",
      "raw": 10
+    },
+    {
+     "t": "Hellas",
+     "src": "handoff/agents_now.json",
+     "quote": true
+    },
+    {
+     "t": "A world of 200+ cities built from the real research data",
+     "src": "handoff/agents_now.json",
+     "quote": true
     },
     {
      "t": "Pinakes",
@@ -179,16 +189,6 @@
     },
     {
      "t": "Fixing the broken tests and phone-layout bugs in old apps",
-     "src": "handoff/agents_now.json",
-     "quote": true
-    },
-    {
-     "t": "Jarvis brain",
-     "src": "handoff/agents_now.json",
-     "quote": true
-    },
-    {
-     "t": "Search everything, follow-up questions, briefings, tours",
      "src": "handoff/agents_now.json",
      "quote": true
     },
@@ -555,39 +555,17 @@
   {
    "id": "calendar",
    "kicker": "Market calendar",
-   "headline": "Next on the calendar: Quad witching and December NQ expiry",
+   "headline": "Next on the calendar: Christmas Eve: early close 1:15 PM ET",
    "standfirst": "The next dated market events, from Pythia's calendar.",
    "body": [
-    "Quad witching and December NQ expiry: 2026-12-18 at 09:30 New York time, impact med.",
     "Christmas Eve: early close 1:15 PM ET: 2026-12-24 at 13:15 New York time, impact med, to be confirmed on the official page.",
     "Christmas Day: US markets closed: 2026-12-25, impact low, to be confirmed on the official page.",
     "New Year's Day: US markets closed: 2027-01-01, impact low, to be confirmed on the official page.",
+    "Monthly options expiration (third Friday): 2027-01-15 at 09:30 New York time, impact low.",
     "Nothing on this short list is rated high impact.",
     "The calendar was last rebuilt on 2026-11-10; agencies move dates, so check the official page."
    ],
    "facts": [
-    {
-     "t": "Quad witching and December NQ expiry",
-     "src": "pythia/events.json",
-     "quote": true
-    },
-    {
-     "t": "2026-12-18",
-     "src": "pythia/events.json",
-     "at": "events/25/date",
-     "raw": "2026-12-18"
-    },
-    {
-     "t": "09:30",
-     "src": "pythia/events.json",
-     "at": "events/25/time",
-     "raw": "09:30"
-    },
-    {
-     "t": "med",
-     "src": "pythia/events.json",
-     "quote": true
-    },
     {
      "t": "Christmas Eve: early close 1:15 PM ET",
      "src": "pythia/events.json",
@@ -643,13 +621,35 @@
      "quote": true
     },
     {
+     "t": "Monthly options expiration (third Friday)",
+     "src": "pythia/events.json",
+     "quote": true
+    },
+    {
+     "t": "2027-01-15",
+     "src": "pythia/events.json",
+     "at": "events/29/date",
+     "raw": "2027-01-15"
+    },
+    {
+     "t": "09:30",
+     "src": "pythia/events.json",
+     "at": "events/29/time",
+     "raw": "09:30"
+    },
+    {
+     "t": "low",
+     "src": "pythia/events.json",
+     "quote": true
+    },
+    {
      "t": "2026-11-10",
      "src": "pythia/events.json",
      "at": "updated",
      "raw": "2026-11-10"
     },
     {
-     "t": "Quad witching and December NQ expiry",
+     "t": "Christmas Eve: early close 1:15 PM ET",
      "src": "pythia/events.json",
      "quote": true
     }
@@ -867,8 +867,8 @@
    "article": "archive"
   },
   {
-   "value": "2026-12-18",
-   "label": "Next on the calendar: Quad witching and December NQ expiry",
+   "value": "2026-12-24",
+   "label": "Next on the calendar: Christmas Eve: early close 1:15 PM ET",
    "src": "pythia/events.json",
    "article": "calendar"
   }
@@ -934,54 +934,48 @@
   "note": "Savings are estimates. Sample offers, not real ones."
  },
  "weather": {
-  "level": "busy",
-  "text": "Busy: a medium-impact release is on today's calendar.",
+  "level": "calm",
+  "text": "Calm: nothing rated medium or high is on today's calendar.",
   "src": "pythia/events.json",
-  "events": [
-   {
-    "time": "09:30",
-    "title": "Quad witching and December NQ expiry",
-    "impact": "med"
-   }
-  ],
+  "events": [],
   "note": "From the saved calendar. It is not a forecast of price."
  },
  "quiz": [
   {
-   "id": "f4",
-   "topic": "flat",
-   "q": "A trade has not moved in 15 minutes. The plan says",
-   "o": [
-    "Cut it (the 15-minute cut)",
-    "Wait all day",
-    "Widen the stop"
-   ],
-   "a": 0,
-   "why": "The 15-minute cut frees you from a trade that is not working."
-  },
-  {
-   "id": "z2",
+   "id": "z3",
    "topic": "size",
-   "q": "The stop is tight today. The rules allow",
+   "q": "What do you decide first?",
    "o": [
-    "More micros, up to the risk cap",
-    "Fewer micros",
-    "Exactly the same number"
+    "The stop, then the size from it",
+    "The size, then fit a stop to it",
+    "The target, then skip the stop"
    ],
    "a": 0,
-   "why": "A small stop allows more micros, but never above the cap the account rules give you."
+   "why": "Stop first. The size is worked out from the stop distance and the dollars you may risk (1R)."
   },
   {
-   "id": "t4",
-   "topic": "target",
-   "q": "At 1R in profit the stop goes to",
+   "id": "g1",
+   "topic": "greed",
+   "q": "You are up on the day and a new setup appears. The plan allows",
    "o": [
-    "Break-even, plus the costs (+1.25 points)",
-    "The target",
-    "Further away"
+    "One trade a day, so no",
+    "As many as show up",
+    "A bigger one to finish strong"
    ],
    "a": 0,
-   "why": "At 1R the stop moves to break-even plus costs. That is the only stop move allowed."
+   "why": "One trade a day. Quiet days and early finishes are normal: the plan wants 2 to 4 trades a week."
+  },
+  {
+   "id": "f3",
+   "topic": "flat",
+   "q": "A trade is open at 15:50 and looks great. You",
+   "o": [
+    "Let it close at 15:55",
+    "Hold it overnight",
+    "Add to it"
+   ],
+   "a": 0,
+   "why": "Flat at 15:55, every day. Overnight is not part of the plan."
   }
  ],
  "interviews": [
@@ -1027,22 +1021,22 @@
    ]
   },
   {
-   "id": "builder:aa29a7de",
-   "name": "Kalshi team C",
-   "title": "Build agent, research",
+   "id": "builder:a1d36b03",
+   "name": "Ergasterion",
+   "title": "Build agent, factory",
    "src": "handoff/agents_now.json",
    "qa": [
     {
      "q": "What are you building?",
-     "a": "Hunting for a real Kalshi edge in weather and index markets."
+     "a": "The agent factory: watch every worker and what it learned."
     },
     {
      "q": "Where does your work live?",
-     "a": "On my own branch, worktree-agent-aa29a7ded798881ae. The lead merges it when it is ready."
+     "a": "On my own branch, worktree-agent-a1d36b031da943214. The lead merges it when it is ready."
     },
     {
      "q": "Which part of OLYMPUS is yours?",
-     "a": "The research area."
+     "a": "The factory area."
     }
    ]
   }

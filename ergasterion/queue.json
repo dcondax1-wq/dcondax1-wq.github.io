@@ -3794,7 +3794,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797633900,
+   "t": 1797643560,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3815,6 +3815,34 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1797643546,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797643524,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797643518,
+    "s": "App-open intro re-cut: no light edges, one Olympus part, the Data intro in the film"
+   },
+   {
+    "t": 1797636999,
+    "s": "Finder 12-18 18:30 ET: MFFU rules checked from the cloud once a day (the PC's own check skips its off days)"
+   },
+   {
+    "t": 1797634151,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797634127,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797634121,
+    "s": "STATE: one look everywhere + Payouts fallback live (le-public-v348); leftovers listed"
+   },
    {
     "t": 1797633900,
     "s": "land day-1218-themes: one look everywhere (old looks gone from Settings and every page), Payouts shows the la…"
@@ -3886,34 +3914,6 @@
    {
     "t": 1797628011,
     "s": "Intro sound: his song is now the film's own sound track (owner 12-18: \"I don't hear the sound\")"
-   },
-   {
-    "t": 1797627824,
-    "s": "day-1218-oldlook: the old chrome is gone from every page Home still opens; one new frame (Renaissance top row…"
-   },
-   {
-    "t": 1797626686,
-    "s": "Finder 12-18 15:30 ET: light round after the intro landing (PC off on purpose, nothing at risk)"
-   },
-   {
-    "t": 1797626445,
-    "s": "STATE: intro on every app open, live"
-   },
-   {
-    "t": 1797626232,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797626197,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797626191,
-    "s": "Intro plays every time the app opens, on both Homes (iPhone resume fix)"
-   },
-   {
-    "t": 1797623771,
-    "s": "STATE: every intro silent three-tap skip LIVE (le-public-v342); open: supercore section 3 + gate links (pre-e…"
    }
   ],
   "branches": [

@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "markets-daily",
- "built": "2026-12-18 17:45 ET",
+ "built": "2026-12-18 20:26 ET",
  "delayed": "daily closes of complete sessions only",
  "src": {
   "nq": "data/NQ_1d.csv (TradingView CME NQ1! + the PC's NinjaTrader bars)",
@@ -573,10 +573,6 @@
  "vxn": {
   "rows": [
    [
-    "2026-11-05",
-    38.26
-   ],
-   [
     "2026-11-06",
     34.02
    ],
@@ -691,6 +687,10 @@
    [
     "2026-12-17",
     27.11
+   ],
+   [
+    "2026-12-18",
+    23.53
    ]
   ]
  },
