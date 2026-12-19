@@ -3714,7 +3714,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797707940,
+   "t": 1797709260,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3736,6 +3736,22 @@
   "available": true,
   "commits": [
    {
+    "t": 1797709274,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797709255,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797709250,
+    "s": "Scout vault (bottom left): everything collected as a star map + list + Copy for Obsidian; land the no-gold fi…"
+   },
+   {
+    "t": 1797708175,
+    "s": "Merge branch 'day-1219-film' of https://github.com/dcondax1-wq/olympus into pc"
+   },
+   {
     "t": 1797707957,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    },
@@ -3750,6 +3766,10 @@
    {
     "t": 1797707460,
     "s": "Scout on the PC: spiders always crawl (reduce-motion/effects-off only calm them), marks in each spider's colo…"
+   },
+   {
+    "t": 1797706722,
+    "s": "Films: no gold (owner 12-19) - opening film core/title/underline neon purple, both films re-rendered; film mo…"
    },
    {
     "t": 1797706247,
@@ -3814,26 +3834,6 @@
    {
     "t": 1797701582,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797701558,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797701552,
-    "s": "10 data hubs live: versions (home rooms.js?v=5, sw le-public-v360), STATE"
-   },
-   {
-    "t": 1797701223,
-    "s": "Land data hubs 09 Earnings radar + 10 Rates & Fed (day-1219-newhubs): all hubs say / 10 with 10 dots, Scout -…"
-   },
-   {
-    "t": 1797701006,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797700982,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
    }
   ],
   "branches": [
