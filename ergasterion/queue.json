@@ -3714,7 +3714,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797670260,
+   "t": 1797673680,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3735,6 +3735,38 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1797673690,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797673666,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797673660,
+    "s": "Intro film v5: no beat pulse, light-dissolve cuts, a dive into the data, 3 Data hub slides, light trails"
+   },
+   {
+    "t": 1797671898,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797671876,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797671870,
+    "s": "Morning chat: a fresh owner chat every day at 6:41 ET (docs/MORNING_CHAT.md); STATE: jobs stay in the old cha…"
+   },
+   {
+    "t": 1797671184,
+    "s": "Watch: print NEW BAD lines (bad lines the last pushed copy lacks) for the fresh-session hourly job"
+   },
+   {
+    "t": 1797670820,
+    "s": "Session coach: one plain line when a chat gets heavy (UserPromptSubmit hook)"
+   },
    {
     "t": 1797670238,
     "s": "One map: every app page has one home in 6 rooms (renaissance/rooms.js)"
@@ -3802,38 +3834,6 @@
    {
     "t": 1797648612,
     "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797648607,
-    "s": "Finder 12-18 21:30 ET: Rapid cards say $ to pass while the PC is off; forecast never silently assumes the ful…"
-   },
-   {
-    "t": 1797647756,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797647741,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797647737,
-    "s": "Forecast: Rapid EOD 25K #2 gets its own pass odds (94.5%, its $869 room); money test compares odds within 1e-9"
-   },
-   {
-    "t": 1797646749,
-    "s": "Merge branch 'pc' of https://github.com/dcondax1-wq/Olympus into pc"
-   },
-   {
-    "t": 1797646740,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797646724,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797646719,
-    "s": "App-open film re-cut: every shot once (JARVIS link, Data scenes, NQ mountain, candle canyon on the drop, ring…"
    }
   ],
   "branches": [
