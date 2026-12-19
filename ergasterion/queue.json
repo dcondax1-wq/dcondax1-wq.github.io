@@ -3714,7 +3714,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797710340,
+   "t": 1797712680,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3735,6 +3735,18 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1797712649,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797712625,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797712611,
+    "s": "Scout vault rebuilt as the hive, Data intro only on tap, hubs at full quality"
+   },
    {
     "t": 1797710296,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
@@ -3822,18 +3834,6 @@
    {
     "t": 1797705490,
     "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797705485,
-    "s": "Land home + spider idea previews (day-1219-homeprev, day-1219-spiderprev): sw le-public-v362, STATE"
-   },
-   {
-    "t": 1797705452,
-    "s": "Merge branch 'day-1219-spiderprev' of https://github.com/dcondax1-wq/olympus into pc"
-   },
-   {
-    "t": 1797705451,
-    "s": "Merge branch 'day-1219-homeprev' of https://github.com/dcondax1-wq/olympus into pc"
    }
   ],
   "branches": [
