@@ -1,7 +1,7 @@
 {
  "v": 1,
  "title": "ZEUS this week",
- "built": "2026-12-19 13:35 ET",
+ "built": "2026-12-19 13:38 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-12-14",
@@ -10,7 +10,7 @@
   "complete": true,
   "sessions_done": 5
  },
- "pc": "PC last reported Dec 19 13:21 ET",
+ "pc": "PC last reported Dec 19 13:37 ET",
  "accounts": [
   {
    "key": "zlarior",
@@ -18,7 +18,7 @@
    "plan": "MFFU Builder 50K",
    "stage": "eval",
    "end": 51456.04,
-   "src": "PC live, Dec 19 13:21 ET",
+   "src": "PC live, Dec 19 13:37 ET",
    "room": 1376.94,
    "to_pass": 1543.96,
    "trades": 1,
@@ -47,7 +47,7 @@
    "plan": "MFFU Builder 25K (funded)",
    "stage": "funded",
    "end": 25532.06,
-   "src": "PC live, Dec 19 13:21 ET",
+   "src": "PC live, Dec 19 13:37 ET",
    "room": 649.1,
    "to_pass": null,
    "trades": 1,
@@ -75,7 +75,7 @@
    "plan": "MFFU Rapid EOD 25K",
    "stage": "eval",
    "end": 25230.58,
-   "src": "PC live, Dec 19 13:21 ET",
+   "src": "PC live, Dec 19 13:37 ET",
    "room": null,
    "to_pass": 1269.42,
    "trades": 0,
@@ -100,7 +100,7 @@
    "plan": "MFFU Rapid EOD 25K",
    "stage": "eval",
    "end": 24888.86,
-   "src": "PC live, Dec 19 13:21 ET",
+   "src": "PC live, Dec 19 13:37 ET",
    "room": null,
    "to_pass": 1611.14,
    "trades": 0,
@@ -125,7 +125,7 @@
    "plan": "MFFU Builder 25K",
    "stage": "eval",
    "end": 25338.18,
-   "src": "PC live, Dec 19 13:21 ET",
+   "src": "PC live, Dec 19 13:37 ET",
    "room": 457.0,
    "to_pass": 1161.82,
    "trades": 1,
@@ -202,12 +202,12 @@
   "items": [
    "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)",
    "vault: rebuilt for this landing (tools/obsidian_brain.py)",
+   "Land home + spider idea previews (day-1219-homeprev, day-1219-spiderprev): sw le-public-v362, STATE",
    "Land no-gold re-skin (day-1219-gold): lead-only APPS tables, apps-list l17 / launcher l29, doors...",
+   "Spider ideas preview: 10 live mockups (sample data) with hearts + copy picks",
+   "Home ideas preview: 9 live Home-screen mockups to pick from (preview only, not linked)",
    "No gold anywhere (owner 2026-12-19): detector, guard, re-skin, retired lab pages, hub colours",
-   "LEDGER: finder round skipped (landing in progress), PC-live reading to check",
-   "10 data hubs live: versions (home rooms.js?v=5, sw le-public-v360), STATE",
-   "Land hubs 01-07 stronger (day-1219-hubplus): versioned hubs.js import, scout hubs.css v2, sw...",
-   "Data hubs 09 Earnings radar + 10 Rates & Fed (day-1219-newhubs)"
+   "LEDGER: finder round skipped (landing in progress), PC-live reading to check"
   ]
  },
  "next": {
@@ -467,6 +467,6 @@
  "sources": {
   "trades": "PC status post",
   "plan_updated": "2026-12-18",
-  "board_pc": "Dec 19 13:21 ET"
+  "board_pc": "Dec 19 13:37 ET"
  }
 }

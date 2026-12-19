@@ -3714,7 +3714,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797705300,
+   "t": 1797705480,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3736,6 +3736,26 @@
   "available": true,
   "commits": [
    {
+    "t": 1797705513,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797705490,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797705485,
+    "s": "Land home + spider idea previews (day-1219-homeprev, day-1219-spiderprev): sw le-public-v362, STATE"
+   },
+   {
+    "t": 1797705452,
+    "s": "Merge branch 'day-1219-spiderprev' of https://github.com/dcondax1-wq/olympus into pc"
+   },
+   {
+    "t": 1797705451,
+    "s": "Merge branch 'day-1219-homeprev' of https://github.com/dcondax1-wq/olympus into pc"
+   },
+   {
     "t": 1797705281,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    },
@@ -3746,6 +3766,14 @@
    {
     "t": 1797705252,
     "s": "Land no-gold re-skin (day-1219-gold): lead-only APPS tables, apps-list l17 / launcher l29, doors d16, zenith…"
+   },
+   {
+    "t": 1797704640,
+    "s": "Spider ideas preview: 10 live mockups (sample data) with hearts + copy picks"
+   },
+   {
+    "t": 1797704612,
+    "s": "Home ideas preview: 9 live Home-screen mockups to pick from (preview only, not linked)"
    },
    {
     "t": 1797704277,
@@ -3806,34 +3834,6 @@
    {
     "t": 1797699449,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797699426,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797699419,
-    "s": "Land Scout 2.0 the Hive (day-1219-hive): tile text, versions (sw le-public-v358), STATE"
-   },
-   {
-    "t": 1797699103,
-    "s": "Merge branch 'day-1219-hive' of https://github.com/dcondax1-wq/olympus into pc"
-   },
-   {
-    "t": 1797699067,
-    "s": "Scout 2.0, the Hive: 4 spiders on 4 pages at once (Scout, Jumper, Weaver, Runner)"
-   },
-   {
-    "t": 1797697548,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797697525,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797697517,
-    "s": "STATE: no money tonight; wave 1219 (crawler 2.0, hubs 09-10, hubs 01-07 stronger) running"
    }
   ],
   "branches": [
