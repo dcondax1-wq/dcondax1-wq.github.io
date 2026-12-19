@@ -3714,7 +3714,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797654960,
+   "t": 1797655440,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3836,22 +3836,6 @@
     "s": "STATE: one look everywhere + Payouts fallback live (le-public-v348); leftovers listed"
    }
   ],
-  "branches": [
-   {
-    "name": "worktree-agent-a280f8518b471d0aa",
-    "t": 1794697955,
-    "s": "OLYMPUS backup: the code is on branch pc"
-   },
-   {
-    "name": "worktree-agent-ab0f2d86185974d78",
-    "t": 1794697955,
-    "s": "OLYMPUS backup: the code is on branch pc"
-   },
-   {
-    "name": "worktree-agent-aba68264ffde19812",
-    "t": 1794697955,
-    "s": "OLYMPUS backup: the code is on branch pc"
-   }
-  ]
+  "branches": []
  }
 }
