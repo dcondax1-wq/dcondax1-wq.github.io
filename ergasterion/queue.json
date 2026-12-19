@@ -3714,7 +3714,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797647760,
+   "t": 1797648600,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3735,6 +3735,18 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1797648629,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797648612,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797648607,
+    "s": "Finder 12-18 21:30 ET: Rapid cards say $ to pass while the PC is off; forecast never silently assumes the ful…"
+   },
    {
     "t": 1797647756,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
@@ -3821,18 +3833,6 @@
    },
    {
     "t": 1797630143,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797630132,
-    "s": "STATE: old-look cleanup live (le-public-v347), leftovers listed (Settings theme picker, Payouts fallback, Ora…"
-   },
-   {
-    "t": 1797629837,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797629808,
     "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
    }
   ],
