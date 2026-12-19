@@ -3714,7 +3714,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797694560,
+   "t": 1797696240,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3735,6 +3735,30 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1797696082,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797696060,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797696055,
+    "s": "PC desktop icon 'Olympus': the phone site full screen in its own window"
+   },
+   {
+    "t": 1797694843,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797694821,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797694815,
+    "s": "Runner nightly-learning builds Scout's crawler.json every weeknight"
+   },
    {
     "t": 1797694585,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
@@ -3810,30 +3834,6 @@
    {
     "t": 1797673901,
     "s": "Merge branch 'day-1219-hubs' of https://github.com/dcondax1-wq/olympus into pc"
-   },
-   {
-    "t": 1797673690,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797673666,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797673660,
-    "s": "Intro film v5: no beat pulse, light-dissolve cuts, a dive into the data, 3 Data hub slides, light trails"
-   },
-   {
-    "t": 1797673371,
-    "s": "Data hubs 01-04: one visible upgrade each (day-1219-hubs)"
-   },
-   {
-    "t": 1797673020,
-    "s": "Data hubs 05-08: Liquidity map, Gamma field, Twin days, Scout (3D, market + research files only)"
-   },
-   {
-    "t": 1797671898,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    }
   ],
   "branches": [
