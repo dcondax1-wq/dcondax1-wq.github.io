@@ -1,7 +1,7 @@
 {
  "v": 1,
  "title": "ZEUS this week",
- "built": "2026-12-18 20:26 ET",
+ "built": "2026-12-18 21:19 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-12-14",
@@ -171,12 +171,12 @@
   "items": [
    "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)",
    "vault: rebuilt for this landing (tools/obsidian_brain.py)",
+   "App-open film re-cut: every shot once (JARVIS link, Data scenes, NQ mountain, candle canyon on the...",
+   "Nightly learning 2026-12-18",
    "App-open intro re-cut: no light edges, one Olympus part, the Data intro in the film",
    "Finder 12-18 18:30 ET: MFFU rules checked from the cloud once a day",
    "land day-1218-themes: one look everywhere (old looks gone from Settings and every page), Payouts...",
-   "One look: retire the old look picker; Payouts falls back to the last PC report",
-   "Kalshi cloud paper: 2026-12-18 (18 live-leg bets +$2.46; all legs 30 bets -$5.45)",
-   "land day-1218-oldlook: the old chrome is off every page Home opens"
+   "One look: retire the old look picker; Payouts falls back to the last PC report"
   ]
  },
  "next": {
