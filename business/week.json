@@ -1,7 +1,7 @@
 {
  "v": 1,
  "title": "ZEUS this week",
- "built": "2026-12-19 14:41 ET",
+ "built": "2026-12-19 14:50 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-12-14",
@@ -202,12 +202,12 @@
   "items": [
    "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)",
    "vault: rebuilt for this landing (tools/obsidian_brain.py)",
+   "Land the Wallet Home (day-1219-wallet): 6 stacked area cards, Find anything, rooms.js the one map;...",
    "Scout vault (bottom left): everything collected as a star map + list + Copy for Obsidian; land the...",
+   "Home = the Wallet: 6 stacked area cards, Find anything, one map (rooms.js) in card order +...",
    "Home preview: last gold literal () - orange (test_no_gold 366/366)",
    "Scout on the PC: spiders always crawl (reduce-motion/effects-off only calm them), marks in each...",
-   "Films: no gold (owner 12-19) - opening film core/title/underline neon purple, both films...",
-   "Land home + spider idea previews (day-1219-homeprev, day-1219-spiderprev): sw le-public-v362, STATE",
-   "Land no-gold re-skin (day-1219-gold): lead-only APPS tables, apps-list l17 / launcher l29, doors..."
+   "Films: no gold (owner 12-19) - opening film core/title/underline neon purple, both films..."
   ]
  },
  "next": {

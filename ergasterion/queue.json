@@ -3714,7 +3714,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797709260,
+   "t": 1797709800,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3736,6 +3736,22 @@
   "available": true,
   "commits": [
    {
+    "t": 1797709798,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797709776,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797709770,
+    "s": "Land the Wallet Home (day-1219-wallet): 6 stacked area cards, Find anything, rooms.js the one map; versions b…"
+   },
+   {
+    "t": 1797709470,
+    "s": "Merge branch 'day-1219-wallet' of https://github.com/dcondax1-wq/olympus into pc"
+   },
+   {
     "t": 1797709274,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    },
@@ -3746,6 +3762,10 @@
    {
     "t": 1797709250,
     "s": "Scout vault (bottom left): everything collected as a star map + list + Copy for Obsidian; land the no-gold fi…"
+   },
+   {
+    "t": 1797708333,
+    "s": "Home = the Wallet: 6 stacked area cards, Find anything, one map (rooms.js) in card order + WHERE_EVERYTHING_I…"
    },
    {
     "t": 1797708175,
@@ -3814,26 +3834,6 @@
    {
     "t": 1797704612,
     "s": "Home ideas preview: 9 live Home-screen mockups to pick from (preview only, not linked)"
-   },
-   {
-    "t": 1797704277,
-    "s": "Merge branch 'day-1219-gold' of https://github.com/dcondax1-wq/olympus into pc"
-   },
-   {
-    "t": 1797703687,
-    "s": "No gold anywhere (owner 2026-12-19): detector, guard, re-skin, retired lab pages, hub colours"
-   },
-   {
-    "t": 1797701960,
-    "s": "LEDGER: finder round skipped (landing in progress), PC-live reading to check"
-   },
-   {
-    "t": 1797701910,
-    "s": "STATE: owner's no-gold rule, gold helper running, picks pending"
-   },
-   {
-    "t": 1797701582,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    }
   ],
   "branches": [
