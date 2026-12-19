@@ -3714,7 +3714,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797674580,
+   "t": 1797694560,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3735,6 +3735,58 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1797694585,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797694564,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797694558,
+    "s": "Scout, the crawler: Data hub 08 reads filings, the Fed and NQ like the owner's TikTok"
+   },
+   {
+    "t": 1797691844,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797691819,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797691813,
+    "s": "Owner rules 12-19: short to-the-point messages (CLAUDE.md); hourly watch paused (STATE)"
+   },
+   {
+    "t": 1797690775,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797690750,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797690727,
+    "s": "Ledger: 12-19 09:30 ET light finder round"
+   },
+   {
+    "t": 1797680677,
+    "s": "STATE: Sat 12-19 morning brief"
+   },
+   {
+    "t": 1797680581,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797680557,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797680551,
+    "s": "STATE: today's plan for the morning chat (design items all done; what comes after the 7 PM reset)"
+   },
    {
     "t": 1797674593,
     "s": "Scout hub: 'Link found' when there is exactly one (was '1 LINKS FOUND')"
@@ -3782,58 +3834,6 @@
    {
     "t": 1797671898,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797671876,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797671870,
-    "s": "Morning chat: a fresh owner chat every day at 6:41 ET (docs/MORNING_CHAT.md); STATE: jobs stay in the old cha…"
-   },
-   {
-    "t": 1797671184,
-    "s": "Watch: print NEW BAD lines (bad lines the last pushed copy lacks) for the fresh-session hourly job"
-   },
-   {
-    "t": 1797670820,
-    "s": "Session coach: one plain line when a chat gets heavy (UserPromptSubmit hook)"
-   },
-   {
-    "t": 1797670238,
-    "s": "One map: every app page has one home in 6 rooms (renaissance/rooms.js)"
-   },
-   {
-    "t": 1797661641,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797661610,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797661603,
-    "s": "bars_fresh: a day is complete at the 16:00 ET close (the PC export ends there by design)"
-   },
-   {
-    "t": 1797660886,
-    "s": "STATE: owner's new asks (4 more data hubs, crawler, session coach) and this chat's size"
-   },
-   {
-    "t": 1797660607,
-    "s": "STATE: owner's plan to Sat 7 PM ET (design only) and the intro notes"
-   },
-   {
-    "t": 1797655711,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797655689,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797655683,
-    "s": "STATE: PC on, NinjaTrader closed; the Rapids' keep-alive trades Mon 3:30-4 PM ET once NinjaTrader is open"
    }
   ],
   "branches": [
