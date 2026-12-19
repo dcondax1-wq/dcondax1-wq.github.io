@@ -1,79 +1,79 @@
 {
  "v": 1,
- "t": 1797666111,
+ "t": 1797676915,
  "items": [
   {
-   "t": 1797666111,
+   "t": 1797676915,
    "lvl": "warn",
    "k": "watch",
-   "txt": "Claude checked at 2:41 AM ET: 1 thing to look at",
+   "txt": "Claude checked at 5:41 AM ET: 1 thing to look at",
    "src": "claude"
   },
   {
-   "t": 1797666111,
+   "t": 1797676915,
    "lvl": "warn",
    "k": "k7",
    "txt": "7-day clock: 2 accounts last day Dec 22 (in 3 days). PC off since Sat 12:45 AM: on by Dec 21 3 PM ET for keep-alive",
    "src": "claude"
   },
   {
-   "t": 1797666111,
+   "t": 1797676915,
    "lvl": "info",
    "k": "pc",
    "txt": "PC off today on purpose (owner turned it off for the day (12-16); owner 12-18 09:00 E): no alerts until it is back",
    "src": "claude"
   },
   {
-   "t": 1797666111,
+   "t": 1797676915,
    "lvl": "info",
    "k": "acct:zlarior",
    "txt": "Zlarior: $1,544 to pass, room $1,377",
    "src": "claude"
   },
   {
-   "t": 1797666111,
+   "t": 1797676915,
    "lvl": "info",
    "k": "acct:atlas",
    "txt": "ATLAS: funded, room $649",
    "src": "claude"
   },
   {
-   "t": 1797666111,
+   "t": 1797676915,
    "lvl": "info",
    "k": "acct:rapid1",
    "txt": "Rapid EOD 25K: $1,269 to pass",
    "src": "claude"
   },
   {
-   "t": 1797666111,
+   "t": 1797676915,
    "lvl": "info",
    "k": "acct:rapid2",
    "txt": "Rapid EOD 25K #2: $1,611 to pass",
    "src": "claude"
   },
   {
-   "t": 1797666111,
+   "t": 1797676915,
    "lvl": "info",
    "k": "acct:fresh25",
    "txt": "Zlarior 25K #2: $1,162 to pass, room $457",
    "src": "claude"
   },
   {
-   "t": 1797666111,
+   "t": 1797676915,
    "lvl": "info",
    "k": "feed:PC status post|Zlarior K is not in the PC's report (pl",
    "txt": "Zlarior 50K: no PC numbers today (PC off on purpose)",
    "src": "claude"
   },
   {
-   "t": 1797666111,
+   "t": 1797676915,
    "lvl": "info",
    "k": "feed:PC status post|ATLAS K is not in the PC's report (plan",
    "txt": "ATLAS 25K: no PC numbers today (PC off on purpose)",
    "src": "claude"
   },
   {
-   "t": 1797666111,
+   "t": 1797676915,
    "lvl": "info",
    "k": "rules",
    "txt": "MFFU rules: 46/46 match their help pages (Claude checked Sat 12:41 AM ET)",
