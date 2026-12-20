@@ -1,7 +1,7 @@
 {
  "v": 1,
  "title": "ZEUS this week",
- "built": "2026-12-20 01:50 ET",
+ "built": "2026-12-20 01:55 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-12-14",
@@ -202,12 +202,12 @@
   "items": [
    "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)",
    "vault: rebuilt for this landing (tools/obsidian_brain.py)",
+   "JARVIS fix-it: the inbox topic file publishes (jarvis/inbox.json - fixit_feed.json)",
    "JARVIS finished: phases 2-5",
    "Board note: JARVIS Phase 1 live, NinjaTrader-closed wording fixed",
    "JARVIS says \"NinjaTrader closed\", not \"live\", when NinjaTrader is shut",
    "Agency bot 2026-12-19",
-   "JARVIS is back: the JARVIS tab answers through the full brain (chain.js)",
-   "Board bot light names armed accounts NinjaTrader does not list; STATE: owner plan"
+   "JARVIS is back: the JARVIS tab answers through the full brain (chain.js)"
   ]
  },
  "next": {

@@ -3714,7 +3714,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797749400,
+   "t": 1797749700,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3735,6 +3735,18 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1797749705,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797749684,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797749679,
+    "s": "JARVIS fix-it: the inbox topic file publishes (jarvis/inbox.json - fixit_feed.json)"
+   },
    {
     "t": 1797749378,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
@@ -3822,18 +3834,6 @@
    {
     "t": 1797716906,
     "s": "STATE: 12-19 wave live; Google setup step on the owner's list"
-   },
-   {
-    "t": 1797716763,
-    "s": "Land day-1219-scoutweb3d: 3D web of the vault + Before the bell card; new source colours in the 3D web; bell…"
-   },
-   {
-    "t": 1797716273,
-    "s": "Merge branch 'day-1219-scoutweb3d' of https://github.com/dcondax1-wq/olympus into pc"
-   },
-   {
-    "t": 1797716195,
-    "s": "Before the bell: read the real bell.json (for, lines); fixture cases"
    }
   ],
   "branches": [
