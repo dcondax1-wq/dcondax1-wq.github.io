@@ -3714,7 +3714,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797723660,
+   "t": 1797736140,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3735,6 +3735,22 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1797736061,
+    "s": "JARVIS is back: the JARVIS tab answers through the full brain (chain.js)"
+   },
+   {
+    "t": 1797731868,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797731848,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797731839,
+    "s": "Board bot light names armed accounts NinjaTrader does not list; STATE: owner plan (tweaks now, strategy from…"
+   },
    {
     "t": 1797723640,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
@@ -3818,22 +3834,6 @@
    {
     "t": 1797715383,
     "s": "Merge branch 'day-1219-personal' of https://github.com/dcondax1-wq/olympus into pc"
-   },
-   {
-    "t": 1797715369,
-    "s": "Personal: Quick launch tiles get line icons (envelope, two calendars, key, candles, bank, phone, chat, link),…"
-   },
-   {
-    "t": 1797715285,
-    "s": "Land day-1219-personal: 7th wallet card + Personal page (sw cache v367)"
-   },
-   {
-    "t": 1797715222,
-    "s": "Merge branch 'day-1219-personal' of https://github.com/dcondax1-wq/olympus into pc"
-   },
-   {
-    "t": 1797715205,
-    "s": "Personal: Home's 7th wallet card + personal.html (shifts into the Planner, bills, dates, notes, quick links,…"
    }
   ],
   "branches": [
