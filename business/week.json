@@ -1,7 +1,7 @@
 {
  "v": 1,
  "title": "ZEUS this week",
- "built": "2026-12-19 22:26 ET",
+ "built": "2026-12-20 01:50 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-12-14",
@@ -10,7 +10,7 @@
   "complete": true,
   "sessions_done": 5
  },
- "pc": "PC last reported Dec 19 22:20 ET",
+ "pc": "PC last reported Dec 20 1:48 ET",
  "accounts": [
   {
    "key": "zlarior",
@@ -18,7 +18,7 @@
    "plan": "MFFU Builder 50K",
    "stage": "eval",
    "end": 51456.04,
-   "src": "PC live, Dec 19 22:20 ET",
+   "src": "PC live, Dec 20 1:48 ET",
    "room": 1376.94,
    "to_pass": 1543.96,
    "trades": 1,
@@ -47,7 +47,7 @@
    "plan": "MFFU Builder 25K (funded)",
    "stage": "funded",
    "end": 25532.06,
-   "src": "PC live, Dec 19 22:20 ET",
+   "src": "PC live, Dec 20 1:48 ET",
    "room": 649.1,
    "to_pass": null,
    "trades": 1,
@@ -75,7 +75,7 @@
    "plan": "MFFU Rapid EOD 25K",
    "stage": "eval",
    "end": 25230.58,
-   "src": "PC live, Dec 19 22:20 ET",
+   "src": "PC live, Dec 20 1:48 ET",
    "room": null,
    "to_pass": 1269.42,
    "trades": 0,
@@ -100,7 +100,7 @@
    "plan": "MFFU Rapid EOD 25K",
    "stage": "eval",
    "end": 24888.86,
-   "src": "PC live, Dec 19 22:20 ET",
+   "src": "PC live, Dec 20 1:48 ET",
    "room": null,
    "to_pass": 1611.14,
    "trades": 0,
@@ -125,7 +125,7 @@
    "plan": "MFFU Builder 25K",
    "stage": "eval",
    "end": 25338.18,
-   "src": "PC live, Dec 19 22:20 ET",
+   "src": "PC live, Dec 20 1:48 ET",
    "room": 457.0,
    "to_pass": 1161.82,
    "trades": 1,
@@ -202,12 +202,12 @@
   "items": [
    "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)",
    "vault: rebuilt for this landing (tools/obsidian_brain.py)",
+   "JARVIS finished: phases 2-5",
+   "Board note: JARVIS Phase 1 live, NinjaTrader-closed wording fixed",
    "JARVIS says \"NinjaTrader closed\", not \"live\", when NinjaTrader is shut",
    "Agency bot 2026-12-19",
    "JARVIS is back: the JARVIS tab answers through the full brain (chain.js)",
-   "Board bot light names armed accounts NinjaTrader does not list; STATE: owner plan",
-   "Finder 12-19: bot light and truth check say when NinjaTrader does not list an armed account",
-   "Board: 12-19 wave note"
+   "Board bot light names armed accounts NinjaTrader does not list; STATE: owner plan"
   ]
  },
  "next": {
@@ -467,6 +467,6 @@
  "sources": {
   "trades": "PC status post",
   "plan_updated": "2026-12-18",
-  "board_pc": "Dec 19 22:20 ET"
+  "board_pc": "Dec 20 1:48 ET"
  }
 }

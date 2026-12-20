@@ -3714,7 +3714,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797737160,
+   "t": 1797749400,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3735,6 +3735,30 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1797749378,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797749355,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797749331,
+    "s": "JARVIS finished: phases 2-5 (connected to every hub with sources, fix-it mode + phone-to-Claude inbox, JARVIS…"
+   },
+   {
+    "t": 1797737352,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797737331,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797737326,
+    "s": "Board note: JARVIS Phase 1 live, NinjaTrader-closed wording fixed"
+   },
    {
     "t": 1797737172,
     "s": "Merge branch 'pc' of https://github.com/dcondax1-wq/Olympus into pc"
@@ -3810,30 +3834,6 @@
    {
     "t": 1797716195,
     "s": "Before the bell: read the real bell.json (for, lines); fixture cases"
-   },
-   {
-    "t": 1797716193,
-    "s": "Land day-1219-google (Gmail + Calendar on Personal, setup guide, Google calendar in the Planner); Personal ca…"
-   },
-   {
-    "t": 1797716128,
-    "s": "Merge branch 'day-1219-google' of https://github.com/dcondax1-wq/olympus into pc"
-   },
-   {
-    "t": 1797715813,
-    "s": "Scout: 3D web of the vault (lazy s_web3d.js); Data: Before the bell card"
-   },
-   {
-    "t": 1797715631,
-    "s": "Land day-1219-scoutwall fix: big-catch dims the other pages, poster with new data (versions bumped)"
-   },
-   {
-    "t": 1797715621,
-    "s": "Merge branch 'day-1219-scoutwall' of https://github.com/dcondax1-wq/olympus into pc"
-   },
-   {
-    "t": 1797715504,
-    "s": "Scout wall: big-catch dim fixed (the page stays bright, the rest dims); crawler.json from day-1219-scoutdata;…"
    }
   ],
   "branches": [
