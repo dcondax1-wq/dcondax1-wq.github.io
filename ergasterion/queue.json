@@ -1,6 +1,6 @@
 {
  "v": 2,
- "asof": "2026-12-07",
+ "asof": "2026-12-20",
  "note": "Built from handoff/QUEUE.md, research/writeups, research/runs, the Archive index, the Mind's proposals and git (when present) by tools/ergasterion_build.py. Plain text only; nothing here is a trade.",
  "queue": {
   "total": 67,
@@ -190,8 +190,15 @@
   ]
  },
  "writeups": {
-  "count": 309,
+  "count": 310,
   "latest": [
+   {
+    "date": "2026-12-20",
+    "title": "Do the bots trade worse on CPI / Fed / jobs / earnings days? (owner idea 10, 2026-12-20, research only)",
+    "status": "",
+    "summary": "",
+    "file": "research/writeups/day-1220-quant-events.md"
+   },
    {
     "date": "2026-12-07",
     "title": "K8 on its most profitable conditions (2026-12-07): the live set already is; nothing narrower won in both halv…",
@@ -268,13 +275,6 @@
     "status": "finding",
     "summary": "WATCH (bugs found and fixed on a branch, landing pending).",
     "file": "research/writeups/money-audit-2026-11-27.md"
-   },
-   {
-    "date": "2026-11-27",
-    "title": "Every live-vs-twin gap, Oct 23 - Nov 26 2026: what live missed, why, and what it cost",
-    "status": "finding",
-    "summary": "On Fri Nov 20 03:45 ET ATLAS's EMA member went short and hit its +6.6R target.",
-    "file": "research/writeups/missed-trades-2026-11-27.md"
    }
   ]
  },
@@ -347,6 +347,8 @@
   }
  ],
  "rejected_ref": [
+  "2026-12-20 Event days with a COMPLETE bar-verified calendar, LIT + ATLAS (research/quant/events/RESULT.md, PREREG 9decace4; CPI / NFP / PPI 2021-11..2023-09 rebuilt from BLS schedules, 68 o…",
+  "2026-12-20 Event-day strategies, 4 pre-registered, 1 MNQ, costs in, flat 15:55 (same study; PF 2021-25 / Jan-Jun / Jul-Oct / fresh): S1 CPI/NFP/PPI afternoon continuation (12:00 move from 0…",
   "2026-12-17 NIGHT own-signal regime switch on tonight's regime-flipping rules (research/edge_1217/switch.py, addendum E 40ac6e94: take a signal only while the rule's last 40 signals, taken o…",
   "2026-12-17 NIGHT helper CANDIDATES v2.1 testable now (research/edge_1217/helper_v2.py, addendum D 865f183d + acced62b, NQ 5m / ES 5m, costs in; per micro 2021-25 / Jan-Jun / Jul-Oct): C11 S…",
   "2026-12-17 NIGHT the inventory's last NQ gaps (research/edge_1217/leftovers.py, addendum C 086dd24f, NQ 5m, $2.90/micro; 2021-25 / Jan-Jun / Jul-Oct): DIX as a next-day direction (prior DIX…",
@@ -358,9 +360,7 @@
   "2026-12-15 night LIT slump pause / size-down rules (research/night-1215/litslump/RESULT.md, pre-registered PREREG.md b7abadd4, live LIT run to 2026-12-11, costs in, all periods must be bett…",
   "2026-12-15 NIGHT esmarket: ES (MES) as a second market for the SAME LIT / ATLAS rules, data to 2026-12-11 (research/night-1215/esmarket/RESULT.md, pre-registered DESIGN.md 1bebe5b2 (it said…",
   "2026-12-15 NIGHT 1215 sessions, one extra NQ session slot on top of the live set (research/night-1215/sessions/, DESIGN 81a354a5, 7 variants, Holm 7): 0 pass. LIT London slot (2nd trade aft…",
-  "2026-12-15 Edge scan, 5 published intraday edges not tried before (research/night-1215/edgescan/RESULT.md, pre-registered DESIGN.md 2172178e, 15 variants, $250 risk, Holm 15; $/mo 2021-25 /…",
-  "2026-12-15 night-1215 atlasmore, ATLAS on more accounts from today's real accounts, whole fleet on the same paths (research/night-1215/atlasmore/, DESIGN 5a440938, 5 configs vs today, Holm…",
-  "2026-12-15 AMT / Market Profile lane (research/day-1215-amt/, DESIGN e8f33f9c, 7 rules, Holm 7, 1,000-seed coin-flip placebo; NQ 5m, $2.90/micro, 2021-25 / 2026 H1 / H2 to Dec 11): Dalton O…"
+  "2026-12-15 Edge scan, 5 published intraday edges not tried before (research/night-1215/edgescan/RESULT.md, pre-registered DESIGN.md 2172178e, 15 variants, $250 risk, Holm 15; $/mo 2021-25 /…"
  ],
  "learnings": [
   {
@@ -849,6 +849,36 @@
  ],
  "lessons": [
   {
+   "text": "Tested and rejected: 2026-12-20 Event-day strategies, 4 pre-registered, 1 MNQ, costs in, flat 15:55 (same study; PF 2021-25 / Jan-Jun / Jul-Oct / fresh): S1 CPI/NFP/PPI afternoon continuation (12:00 move from 0…",
+   "cat": "process",
+   "who": "dev",
+   "d": "2026-12-20",
+   "kind": "rejected",
+   "strength": 1,
+   "merged": 1,
+   "sources": [
+    {
+     "src": "docs/TESTED_AND_REJECTED.md",
+     "d": "2026-12-20"
+    }
+   ]
+  },
+  {
+   "text": "Tested and rejected: 2026-12-20 Event days with a COMPLETE bar-verified calendar, LIT + ATLAS (research/quant/events/RESULT.md, PREREG 9decace4; CPI / NFP / PPI 2021-11..2023-09 rebuilt from BLS schedules, 68 o…",
+   "cat": "NQ strategy",
+   "who": "atlas",
+   "d": "2026-12-20",
+   "kind": "rejected",
+   "strength": 1,
+   "merged": 1,
+   "sources": [
+    {
+     "src": "docs/TESTED_AND_REJECTED.md",
+     "d": "2026-12-20"
+    }
+   ]
+  },
+  {
    "text": "Tested and rejected: 2026-12-17 NIGHT the inventory's last NQ gaps (research/edge_1217/leftovers.py, addendum C 086dd24f, NQ 5m, $2.90/micro; 2021-25 / Jan-Jun / Jul-Oct): DIX as a next-day direction (prior DIX…",
    "cat": "NQ strategy",
    "who": "dev",
@@ -988,21 +1018,6 @@
    ]
   },
   {
-   "text": "Tested and rejected: 2026-12-15 night-1215 atlasmore, ATLAS on more accounts from today's real accounts, whole fleet on the same paths (research/night-1215/atlasmore/, DESIGN 5a440938, 5 configs vs today, Holm…",
-   "cat": "NQ strategy",
-   "who": "atlas",
-   "d": "2026-12-15",
-   "kind": "rejected",
-   "strength": 1,
-   "merged": 1,
-   "sources": [
-    {
-     "src": "docs/TESTED_AND_REJECTED.md",
-     "d": "2026-12-15"
-    }
-   ]
-  },
-  {
    "text": "Tested and rejected: 2026-12-15 night LIT slump pause / size-down rules (research/night-1215/litslump/RESULT.md, pre-registered PREREG.md b7abadd4, live LIT run to 2026-12-11, costs in, all periods must be bett…",
    "cat": "NQ strategy",
    "who": "dev",
@@ -1035,21 +1050,6 @@
   {
    "text": "Tested and rejected: 2026-12-15 Edge scan, 5 published intraday edges not tried before (research/night-1215/edgescan/RESULT.md, pre-registered DESIGN.md 2172178e, 15 variants, $250 risk, Holm 15; $/mo 2021-25 /…",
    "cat": "process",
-   "who": "dev",
-   "d": "2026-12-15",
-   "kind": "rejected",
-   "strength": 1,
-   "merged": 1,
-   "sources": [
-    {
-     "src": "docs/TESTED_AND_REJECTED.md",
-     "d": "2026-12-15"
-    }
-   ]
-  },
-  {
-   "text": "Tested and rejected: 2026-12-15 AMT / Market Profile lane (research/day-1215-amt/, DESIGN e8f33f9c, 7 rules, Holm 7, 1,000-seed coin-flip placebo; NQ 5m, $2.90/micro, 2021-25 / 2026 H1 / H2 to Dec 11): Dalton O…",
-   "cat": "NQ strategy",
    "who": "dev",
    "d": "2026-12-15",
    "kind": "rejected",
@@ -1861,6 +1861,14 @@
   }
  ],
  "events": [
+  {
+   "t": 1797768000,
+   "who": "dev",
+   "kind": "writeup",
+   "ok": true,
+   "text": "Write-up: Do the bots trade worse on CPI / Fed / jobs / earnings days? (owner idea 10, 2026-12-20, research only)",
+   "src": "research/writeups/day-1220-quant-events.md"
+  },
   {
    "t": 1797645660,
    "who": "dev",
@@ -3260,94 +3268,6 @@
    "ok": true,
    "text": "Write-up (rejected): Kalshi edge, team A (calibration / base rate): NO EDGE FOUND",
    "src": "research/writeups/kalshi_edge_A.md"
-  },
-  {
-   "t": 1793793600,
-   "who": "lit",
-   "kind": "writeup",
-   "ok": true,
-   "text": "Write-up (rejected): LIT ideas round 3 (48 versions of 10 new ideas - quarterly / monthly / weekly levels, inside day, overnight-r…",
-   "src": "research/writeups/2026-11-04_lit_ideas_round3.md"
-  },
-  {
-   "t": 1793793600,
-   "who": "lit",
-   "kind": "writeup",
-   "ok": true,
-   "text": "Write-up (rejected): LIT ideas round 2 - scale-in again (bootstrap by session, best trades removed in steps) and six more new idea…",
-   "src": "research/writeups/2026-11-04_lit_ideas_round2.md"
-  },
-  {
-   "t": 1793793600,
-   "who": "lit",
-   "kind": "writeup",
-   "ok": true,
-   "text": "Write-up (rejected): LIT ideas night - 16 new ideas (165 versions) on the live LIT - partials and stair stops, a second cut check,…",
-   "src": "research/writeups/2026-11-04_lit_ideas_night.md"
-  },
-  {
-   "t": 1793793600,
-   "who": "kalshi",
-   "kind": "writeup",
-   "ok": true,
-   "text": "Write-up (finding): Kalshi Edge v2: why it loses, and what (if anything) works",
-   "src": "research/writeups/2026-11-04_kalshi_edges.md"
-  },
-  {
-   "t": 1793793600,
-   "who": "chrysos",
-   "kind": "writeup",
-   "ok": true,
-   "text": "Write-up (finding): Money roadmap: the next 12 months (2026-11-04)",
-   "src": "research/writeups/2026-11-04_money_roadmap.md"
-  },
-  {
-   "t": 1793793600,
-   "who": "atlas",
-   "kind": "writeup",
-   "ok": true,
-   "text": "Write-up (rejected): Second strategies night - ATLAS the 25K accounts (72 new versions, none beats today), how they c…",
-   "src": "research/writeups/2026-11-04_second_strategies_night.md"
-  },
-  {
-   "t": 1793793600,
-   "who": "atlas",
-   "kind": "writeup",
-   "ok": true,
-   "text": "Write-up (rejected): ATLAS round 3 - why the funded 25K pays about $580 a month and what could raise it (39 versions), plus the BL…",
-   "src": "research/writeups/2026-11-04_atlas_round3.md"
-  },
-  {
-   "t": 1793776740,
-   "who": "dev",
-   "kind": "run",
-   "ok": true,
-   "text": "11 research runs stored (other): 7 rejected, 4 open.",
-   "src": "research/runs"
-  },
-  {
-   "t": 1793766720,
-   "who": "",
-   "kind": "run",
-   "ok": true,
-   "text": "4 research runs stored (other): 2 rejected, 2 open.",
-   "src": "research/runs"
-  },
-  {
-   "t": 1793766720,
-   "who": "atlas",
-   "kind": "run",
-   "ok": true,
-   "text": "1 research run stored (other): 1 rejected.",
-   "src": "research/runs"
-  },
-  {
-   "t": 1793764140,
-   "who": "dev",
-   "kind": "run",
-   "ok": true,
-   "text": "10 research runs stored (other): 7 rejected, 3 open.",
-   "src": "research/runs"
   }
  ],
  "pipeline": {
@@ -3606,49 +3526,49 @@
   {
    "name": "CBOE_vol_1d.csv",
    "last": "2026-09-17",
-   "days": 81,
+   "days": 94,
    "file": "data/CBOE_vol_1d.csv"
   },
   {
    "name": "ES_15m.csv",
    "last": "2026-10-16",
-   "days": 52,
+   "days": 65,
    "file": "data/ES_15m.csv"
   },
   {
    "name": "ES_1d.csv",
    "last": "2026-10-16",
-   "days": 52,
+   "days": 65,
    "file": "data/ES_1d.csv"
   },
   {
    "name": "ES_1h.csv",
    "last": "2026-10-16",
-   "days": 52,
+   "days": 65,
    "file": "data/ES_1h.csv"
   },
   {
    "name": "ES_5m.csv",
    "last": "2026-10-16",
-   "days": 52,
+   "days": 65,
    "file": "data/ES_5m.csv"
   },
   {
    "name": "GEX_1d.csv",
    "last": "2026-10-16",
-   "days": 52,
+   "days": 65,
    "file": "data/GEX_1d.csv"
   },
   {
    "name": "NQ_1d.csv",
    "last": "2026-10-16",
-   "days": 52,
+   "days": 65,
    "file": "data/NQ_1d.csv"
   },
   {
    "name": "tv_mnq_5m_2026-10-16.csv",
    "last": "2026-10-16",
-   "days": 52,
+   "days": 65,
    "file": "data/tv_mnq_5m_2026-10-16.csv"
   }
  ],
@@ -3714,7 +3634,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797749700,
+   "t": 1797784140,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3736,104 +3656,104 @@
   "available": true,
   "commits": [
    {
-    "t": 1797749705,
+    "t": 1797784114,
+    "s": "JARVIS worker cache bump for the new search index"
+   },
+   {
+    "t": 1797784097,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    },
    {
-    "t": 1797749684,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+    "t": 1797784087,
+    "s": "JARVIS search index rebuilt after the hub landing"
    },
    {
-    "t": 1797749679,
-    "s": "JARVIS fix-it: the inbox topic file publishes (jarvis/inbox.json - fixit_feed.json)"
+    "t": 1797784083,
+    "s": "Land wave-1220 hubs + quant-events: Obsidian Scout, strip on 10 hubs, rebuilt posters/vault/kgraph, rejected…"
    },
    {
-    "t": 1797749378,
+    "t": 1797782648,
+    "s": "Merge branch 'day-1220-quant-events' of https://github.com/dcondax1-wq/olympus into pc"
+   },
+   {
+    "t": 1797782648,
+    "s": "Merge branch 'day-1220-scout' of https://github.com/dcondax1-wq/olympus into pc"
+   },
+   {
+    "t": 1797782637,
+    "s": "Merge branch 'day-1220-hubs-rates' of https://github.com/dcondax1-wq/olympus into pc"
+   },
+   {
+    "t": 1797782618,
+    "s": "Merge branch 'day-1220-hubs-twins' of https://github.com/dcondax1-wq/olympus into pc"
+   },
+   {
+    "t": 1797782615,
+    "s": "Merge branch 'day-1220-hubs-liquidity' of https://github.com/dcondax1-wq/olympus into pc"
+   },
+   {
+    "t": 1797782604,
+    "s": "Merge branch 'day-1220-hubs-events' of https://github.com/dcondax1-wq/olympus into pc"
+   },
+   {
+    "t": 1797782590,
+    "s": "Merge branch 'day-1220-hubs-terrain' of https://github.com/dcondax1-wq/olympus into pc"
+   },
+   {
+    "t": 1797782580,
+    "s": "Merge branch 'day-1220-dataflow' of https://github.com/dcondax1-wq/olympus into pc"
+   },
+   {
+    "t": 1797782489,
+    "s": "quant events: event-day study (LIT/ATLAS vs CPI/NFP/PPI/FOMC/earnings days, 8 bot variants, 4 event strategie…"
+   },
+   {
+    "t": 1797782446,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    },
    {
-    "t": 1797749355,
+    "t": 1797782418,
     "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
    },
    {
-    "t": 1797749331,
-    "s": "JARVIS finished: phases 2-5 (connected to every hub with sources, fix-it mode + phone-to-Claude inbox, JARVIS…"
+    "t": 1797782412,
+    "s": "Quant program start: 4 research lanes, ChatGPT quant brief + 3 Bridge jobs, Bridge points at Olympus pc"
    },
    {
-    "t": 1797737352,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+    "t": 1797782097,
+    "s": "quant events: PREREG (4 bot variants, 4 event strategies) + verified event calendar + harness copy"
    },
    {
-    "t": 1797737331,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+    "t": 1797781324,
+    "s": "Land day-1220-brain: one Obsidian brain (Scout facts, hub stats, findings, business) + brain_summary.json + J…"
    },
    {
-    "t": 1797737326,
-    "s": "Board note: JARVIS Phase 1 live, NinjaTrader-closed wording fixed"
+    "t": 1797781318,
+    "s": "day-1220-dataflow: live trades 12-17 reach trades.json + vault; truth_check ages every hub; docs/DATA_FLOW.md…"
    },
    {
-    "t": 1797737172,
-    "s": "Merge branch 'pc' of https://github.com/dcondax1-wq/Olympus into pc"
+    "t": 1797780775,
+    "s": "Data hubs: shared strip on all 10 hubs (freshness dot, how right, what it means) + Rates & Fed upgrade (smoot…"
    },
    {
-    "t": 1797737159,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+    "t": 1797780643,
+    "s": "Data hubs 01 + 02: light-mode weekday bars in ink, cache bump"
    },
    {
-    "t": 1797737138,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+    "t": 1797780464,
+    "s": "JARVIS: no hidden-bot name in public code (connect.js, fixit.js use the bot light's hidden rule)"
    },
    {
-    "t": 1797737133,
-    "s": "JARVIS says \"NinjaTrader closed\", not \"live\", when NinjaTrader is shut"
+    "t": 1797780396,
+    "s": "Data hubs 07 Twin days + 09 Earnings radar: more information (day-1220-hubs-twins)"
    },
    {
-    "t": 1797736571,
-    "s": "Agency bot 2026-12-19"
+    "t": 1797780386,
+    "s": "Data hubs 01 + 02: session sky, expected-range corridor, flags, weekday norms; vol term structure, 5-day outl…"
    },
    {
-    "t": 1797736061,
-    "s": "JARVIS is back: the JARVIS tab answers through the full brain (chain.js)"
-   },
-   {
-    "t": 1797731868,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797731848,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797731839,
-    "s": "Board bot light names armed accounts NinjaTrader does not list; STATE: owner plan (tweaks now, strategy from…"
-   },
-   {
-    "t": 1797723640,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797723620,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797723600,
-    "s": "Finder 12-19: bot light and truth check say when NinjaTrader does not list an armed account (both Rapids miss…"
-   },
-   {
-    "t": 1797716939,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797716917,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797716912,
-    "s": "Board: 12-19 wave note"
-   },
-   {
-    "t": 1797716906,
-    "s": "STATE: 12-19 wave live; Google setup step on the owner's list"
+    "t": 1797780380,
+    "s": "Data hubs 03 + 04: Event clock by impact (heat ring, NQ reactions, forecast/previous, countdown to the next b…"
    }
   ],
   "branches": [
