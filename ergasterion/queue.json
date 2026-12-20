@@ -3714,7 +3714,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797736140,
+   "t": 1797737160,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3735,6 +3735,26 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1797737172,
+    "s": "Merge branch 'pc' of https://github.com/dcondax1-wq/Olympus into pc"
+   },
+   {
+    "t": 1797737159,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797737138,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797737133,
+    "s": "JARVIS says \"NinjaTrader closed\", not \"live\", when NinjaTrader is shut"
+   },
+   {
+    "t": 1797736571,
+    "s": "Agency bot 2026-12-19"
+   },
    {
     "t": 1797736061,
     "s": "JARVIS is back: the JARVIS tab answers through the full brain (chain.js)"
@@ -3814,26 +3834,6 @@
    {
     "t": 1797715504,
     "s": "Scout wall: big-catch dim fixed (the page stays bright, the rest dims); crawler.json from day-1219-scoutdata;…"
-   },
-   {
-    "t": 1797715489,
-    "s": "Land day-1219-scoutwall: colony, cross-page silk, queen, big catch, replay, records, 8 species (sw cache v369)"
-   },
-   {
-    "t": 1797715422,
-    "s": "Merge branch 'day-1219-scoutwall' of https://github.com/dcondax1-wq/olympus into pc"
-   },
-   {
-    "t": 1797715403,
-    "s": "Land day-1219-personal icon polish (line icons on Quick launch; sw cache bump)"
-   },
-   {
-    "t": 1797715391,
-    "s": "Scout wall: colony, cross-page silk, queen, big catch, time-lapse + records, 8 species, up to 8 pages (walls…"
-   },
-   {
-    "t": 1797715383,
-    "s": "Merge branch 'day-1219-personal' of https://github.com/dcondax1-wq/olympus into pc"
    }
   ],
   "branches": [
