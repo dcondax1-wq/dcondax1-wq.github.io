@@ -1454,7 +1454,7 @@
   {
    "id": "villager:datacity",
    "name": "Leda",
-   "title": "Lives in Data City",
+   "title": "Lives in Combo City",
    "kind": "villager",
    "area": "data",
    "app": "datacity",
@@ -1472,7 +1472,7 @@
     "place": "datacity"
    },
    "bio": "Every combo tested, as a city",
-   "appName": "Data City"
+   "appName": "Combo City"
   },
   {
    "id": "villager:observatory",

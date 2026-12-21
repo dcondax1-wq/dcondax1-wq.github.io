@@ -1,6 +1,6 @@
 {
  "breaches": 19,
- "built": "2026-12-21T00:09:00Z",
+ "built": "2026-12-21T00:20:14Z",
  "files": {
   "aegis/data/health.json": {
    "age_h": null,
@@ -27,7 +27,7 @@
    "weekday": true
   },
   "business/decisions.json": {
-   "age_h": 43.2,
+   "age_h": 43.4,
    "asof": "2026-12-19T04:59:00Z",
    "label": "Decisions",
    "max_h": 312.0,
@@ -35,7 +35,7 @@
    "weekday": false
   },
   "business/fleet_plan.json": {
-   "age_h": 43.2,
+   "age_h": 43.4,
    "asof": "2026-12-19T04:59:00Z",
    "label": "Fleet plan",
    "max_h": 720.0,
@@ -44,7 +44,7 @@
   },
   "business/week.json": {
    "age_h": 0.0,
-   "asof": "2026-12-21T00:07:00Z",
+   "asof": "2026-12-21T00:20:00Z",
    "label": "Week review",
    "max_h": 156.0,
    "status": "fresh",
@@ -83,7 +83,7 @@
    "weekday": true
   },
   "jarvis/agents-now.json": {
-   "age_h": 959.0,
+   "age_h": 959.2,
    "asof": "2026-11-11T01:10:00Z",
    "label": "Agents list",
    "max_h": 24.0,
@@ -91,7 +91,7 @@
    "weekday": false
   },
   "kalshi/k8.json": {
-   "age_h": 0.4,
+   "age_h": 0.6,
    "asof": "2026-12-20T23:44:36Z",
    "label": "Kalshi K8",
    "max_h": 156.0,
@@ -99,7 +99,7 @@
    "weekday": false
   },
   "kalshicity/edges.json": {
-   "age_h": 1125.5,
+   "age_h": 1125.7,
    "asof": "2026-11-04T02:39:03Z",
    "label": "Kalshi edges",
    "max_h": 36.0,
@@ -107,7 +107,7 @@
    "weekday": false
   },
   "kalshicity/hypotheses.json": {
-   "age_h": 1125.5,
+   "age_h": 1125.7,
    "asof": "2026-11-04T02:39:03Z",
    "label": "kalshicity",
    "max_h": 36.0,
@@ -179,7 +179,7 @@
    "weekday": true
   },
   "olympus/people.json": {
-   "age_h": 715.2,
+   "age_h": 715.4,
    "asof": "2026-11-21T04:59:00Z",
    "label": "People roster",
    "max_h": 720.0,
