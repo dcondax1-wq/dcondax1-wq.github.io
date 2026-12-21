@@ -2,7 +2,7 @@
  "v": 1,
  "name": "Ergasterion lessons",
  "asof": "2026-12-20",
- "say": "This week we wrote down 14 lessons. The strongest (2 files agree): LIT run through it on ES loses -$1,056 per micro (-$13k at LIT size): no edge, as twice before. What changed our mind: The coverage map's -$7.0k at 05:00-06:00 / -$6.8k at 06:30 is mostly ATLAS EMA in 2021-24 (the pick found it: -$11.2k), and it does not hold in Jul-Oct 2026.",
+ "say": "This week we wrote down 9 lessons. The strongest (2 files agree): LIT run through it on ES loses -$1,056 per micro (-$13k at LIT size): no edge, as twice before. What changed our mind: The coverage map's -$7.0k at 05:00-06:00 / -$6.8k at 06:30 is mostly ATLAS EMA in 2021-24 (the pick found it: -$11.2k), and it does not hold in Jul-Oct 2026.",
  "week": [
   {
    "text": "LIT run through it on ES loses -$1,056 per micro (-$13k at LIT size): no edge, as twice before.",
@@ -24,7 +24,7 @@
    ]
   },
   {
-   "text": "Tested and rejected: 2026-12-20 day-1220-quant-money, LIT only on the evals (combo ATLAS x0.5 lane off, plan A-LIT, same run): Jan-Mar $4,364 / $4,021 / $609 / $14 vs today $6,704 / $5,213 / $865 / -$98; in the…",
+   "text": "Tested and rejected: 2026-12-20 day-1220-quant-money, ATLAS at FULL eval size on the 50K next to LIT (plan C, same run): Jan-Mar $7,041 / $5,496 / $1,019 / -$125 vs today $6,704 / $5,213 / $865 / -$98; 50K pass…",
    "cat": "NQ strategy",
    "d": "2026-12-20",
    "strength": 1,
@@ -51,16 +51,7 @@
    ]
   },
   {
-   "text": "Tested and rejected: 2026-12-20 Event-day strategies, 4 pre-registered, 1 MNQ, costs in, flat 15:55 (same study; PF 2021-25 / Jan-Jun / Jul-Oct / fresh): S1 CPI/NFP/PPI afternoon continuation (12:00 move from 0…",
-   "cat": "process",
-   "d": "2026-12-20",
-   "strength": 1,
-   "sources": [
-    "docs/TESTED_AND_REJECTED.md"
-   ]
-  },
-  {
-   "text": "Tested and rejected: 2026-12-20 Event days with a COMPLETE bar-verified calendar, LIT + ATLAS (research/quant/events/RESULT.md, PREREG 9decace4; CPI / NFP / PPI 2021-11..2023-09 rebuilt from BLS schedules, 68 o…",
+   "text": "Tested and rejected: 2026-12-20 DAY quant-edge: volatility level in % / VIX / VXN, sweep-reverses-by-the-close rate, RTH trend efficiency, 30-min autocorrelation and the 0DTE era (2023+) as explanations of the…",
    "cat": "NQ strategy",
    "d": "2026-12-20",
    "strength": 1,
@@ -69,7 +60,16 @@
    ]
   },
   {
-   "text": "Tested and rejected: 2026-12-20 DAY quant-edge: volatility level in % / VIX / VXN, sweep-reverses-by-the-close rate, RTH trend efficiency, 30-min autocorrelation and the 0DTE era (2023+) as explanations of the…",
+   "text": "Tested and rejected: 2026-12-20 DAY quant-edge: edge alarm v1, a 6-bin \"trade shape\" SPRT on each bot's own trades (2026 Jan 1-Oct 16 bin shares vs 2021-11..2025-12, alpha = beta 0.10; tools/quant/edge_alarm.py…",
+   "cat": "process",
+   "d": "2026-12-20",
+   "strength": 1,
+   "sources": [
+    "docs/TESTED_AND_REJECTED.md"
+   ]
+  },
+  {
+   "text": "Tested and rejected: 2026-12-20 DAY quant-edge: H6 data artefact. LIT on 5m-only execution (today's bars, live params, tf 5m): 2021-25 +0.02R / +$2,304, 2026 Jan-Jun +0.13R / +$5,290 (vs +0.77R / +$32,285 with…",
    "cat": "NQ strategy",
    "d": "2026-12-20",
    "strength": 1,
@@ -98,6 +98,16 @@
    "sources": [
     "research/writeups/day-1220-quant-markets.md",
     "research/writeups/newstrat-ict-smt-2026-11-20.md"
+   ]
+  },
+  {
+   "text": "For you: the funded ATLAS 25K can pay in December (median Dec 29 in a Jan-Jun-like market); the 3 evals must pass first, so their first payout is late Jan to mid-Mar, and in a 2021-25-like market every mix loses.",
+   "cat": "NQ strategy",
+   "d": "2026-11-28",
+   "strength": 2,
+   "sources": [
+    "research/writeups/allstrats-2026-11-28.md",
+    "research/writeups/eval-game.md"
    ]
   },
   {
@@ -131,28 +141,18 @@
    ]
   },
   {
-   "text": "Ten genuinely untested Zlarior ideas (time stop, NY-open exit / breakeven, news exit / breakeven, stall exit, breakeven on a close, NR7 size-up, London build-up size-up, 18:00 gap against size-down), one pre-declared ve…",
+   "text": "Tested and rejected: 2026-12-21 NIGHT quant study step 4, market-condition filters for LIT and ATLAS (20 daily signals: GEX z / sign / change, DIX, VIX, VIX change, VXN-VIX, VIX9D/VIX, VIX/VIX3M, VVIX, SKEW, VI…",
    "cat": "NQ strategy",
-   "d": "2026-11-18",
-   "strength": 2,
-   "sources": [
-    "research/writeups/zeus-lab-lit-ideas-2026-11-18.md",
-    "research/writeups/second-sr.md"
-   ]
-  },
-  {
-   "text": "Tested and rejected: 2026-12-20 day-1220-quant-money, more Builder evals for January (research/quant/money/, PREREG b74174d5, 7 plans, AEGIS fleet engine with trades to 12-17, 1,000 paths from today's balances,…",
-   "cat": "process",
-   "d": "2026-12-20",
+   "d": "2026-12-21",
    "strength": 1,
    "sources": [
     "docs/TESTED_AND_REJECTED.md"
    ]
   },
   {
-   "text": "Tested and rejected: 2026-12-20 day-1220-quant-money, LIT only on the evals (combo ATLAS x0.5 lane off, plan A-LIT, same run): Jan-Mar $4,364 / $4,021 / $609 / $14 vs today $6,704 / $5,213 / $865 / -$98; in the…",
+   "text": "Tested and rejected: 2026-12-21 NIGHT quant study F5 VIX1D/VIX direction in the DAY session (step-2's only direction signal: top third long / bottom third short 09:30-15:55, stop 0.5 ATR14): PF 1.16 / 1.06 / 0.…",
    "cat": "NQ strategy",
-   "d": "2026-12-20",
+   "d": "2026-12-21",
    "strength": 1,
    "sources": [
     "docs/TESTED_AND_REJECTED.md"

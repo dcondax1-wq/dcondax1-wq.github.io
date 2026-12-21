@@ -1,7 +1,7 @@
 {
  "v": 1,
  "title": "ZEUS this week",
- "built": "2026-12-20 21:49 ET",
+ "built": "2026-12-20 23:06 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-12-14",
@@ -10,7 +10,7 @@
   "complete": true,
   "sessions_done": 5
  },
- "pc": "PC last reported Dec 20 21:36 ET",
+ "pc": "PC last reported Dec 20 23:04 ET",
  "accounts": [
   {
    "key": "zlarior",
@@ -18,7 +18,7 @@
    "plan": "MFFU Builder 50K",
    "stage": "eval",
    "end": 51456.04,
-   "src": "PC live, Dec 20 21:36 ET",
+   "src": "PC live, Dec 20 23:04 ET",
    "room": 1376.94,
    "to_pass": 1543.96,
    "trades": 1,
@@ -47,7 +47,7 @@
    "plan": "MFFU Builder 25K (funded)",
    "stage": "funded",
    "end": 25532.06,
-   "src": "PC live, Dec 20 21:36 ET",
+   "src": "PC live, Dec 20 23:04 ET",
    "room": 649.1,
    "to_pass": null,
    "trades": 1,
@@ -75,7 +75,7 @@
    "plan": "MFFU Rapid EOD 25K",
    "stage": "eval",
    "end": 25230.58,
-   "src": "PC live, Dec 20 21:36 ET",
+   "src": "PC live, Dec 20 23:04 ET",
    "room": 845.0,
    "to_pass": 1269.42,
    "trades": 0,
@@ -101,7 +101,7 @@
    "plan": "MFFU Rapid EOD 25K",
    "stage": "eval",
    "end": 24888.86,
-   "src": "PC live, Dec 20 21:36 ET",
+   "src": "PC live, Dec 20 23:04 ET",
    "room": 869.0,
    "to_pass": 1611.14,
    "trades": 0,
@@ -127,26 +127,26 @@
    "plan": "MFFU Builder 25K",
    "stage": "eval",
    "end": 25338.18,
-   "src": "PC live, Dec 20 21:36 ET",
+   "src": "PC live, Dec 20 23:04 ET",
    "room": 457.0,
    "to_pass": 1161.82,
-   "trades": 1,
-   "win_pct": 0,
-   "usd_week": -98.9,
+   "trades": 3,
+   "win_pct": 67,
+   "usd_week": -98.6,
    "best_day": {
-    "day": "2026-12-17",
-    "usd": -98.9
+    "day": "2026-12-15",
+    "usd": 0.3
    },
    "strat": "Zlarior",
-   "start": 25437.08,
-   "wins": 0,
+   "start": 25436.78,
+   "wins": 2,
    "losses": 1,
    "r_week": null,
-   "room_start": 555.9,
-   "to_pass_start": 1062.92,
+   "room_start": 555.6,
+   "to_pass_start": 1063.22,
    "consistency": {
     "rule": "Builder eval: no best-day rule",
-    "line": "No winning day this week."
+    "line": "best day 12-15 +$0: fine (no rule in the eval)."
    },
    "status_line": "$1,162 to pass, $457 of room above the floor"
   }
@@ -154,11 +154,11 @@
  "strategies": [
   {
    "name": "Zlarior",
-   "trades": 2,
+   "trades": 4,
    "target": "2-4 a week",
-   "pf": 0.0,
-   "usd": -98.6,
-   "win_pct": 50,
+   "pf": 0.01,
+   "usd": -98.3,
+   "win_pct": 75,
    "exp_tpw": [
     2.56,
     3.12
@@ -171,7 +171,7 @@
    "exp_usd_week": 613.0,
    "plan_usd_month": 2656.0,
    "verdict": "behind",
-   "why": "-$99 this week"
+   "why": "-$98 this week"
   },
   {
    "name": "ATLAS",
@@ -202,14 +202,14 @@
  "changes": {
   "n": 200,
   "items": [
-   "sw: le-public-v384 for the 12-20 nightly hub data",
    "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)",
    "vault: rebuilt for this landing (tools/obsidian_brain.py)",
-   "Hubs nightly 2026-12-20: hubs rebuilt; 12-18 graded 8 of 13",
-   "Ledger: 12-20 21:35 ET light finder round",
-   "STATE + ledger: Quant Terminal live (le-public-v383)",
-   "Quant Terminal: bars fill the width, no label overlaps, steel-blue value area; linked from Trading...",
-   "Quant Terminal layer 3: footprint zoom (readable cells), clipped volume pane, screenshots"
+   "Land night-1221-portfolio (Spider Picks card + page, one-tap Chart on Home) + wire the Replay...",
+   "Land night-1221-replay: Replay Trainer (nq/trainer.html), 250 sessions, LIT quiz, scorecard",
+   "Spider Picks (owner's new brief): real tickers with buy zone / stop / target / weight / why,...",
+   "Land night-1221-spiders pass 2: evidence on every call, 'what each spider thinks now'",
+   "Land night-1221-spiders: 12 spiders, graded call ledger, spider_signals.json; public cache...",
+   "Spiders: every call carries its evidence (value, unit, ref), 'What each spider thinks now' on..."
   ]
  },
  "next": {
@@ -236,8 +236,8 @@
   "steps": []
  },
  "pace": {
-  "usd_month": -860.0,
-  "line": "On pace for -$860 a month (estimate: this week's -$198 x 4.3; one week is noise, the plan says about $3,156). Eval $ is not cash until the account passes and pays out.",
+  "usd_month": -850.0,
+  "line": "On pace for -$850 a month (estimate: this week's -$197 x 4.3; one week is noise, the plan says about $3,156). Eval $ is not cash until the account passes and pays out.",
   "basis": "this week"
  },
  "twins": {
@@ -469,6 +469,6 @@
  "sources": {
   "trades": "PC status post",
   "plan_updated": "2026-12-18",
-  "board_pc": "Dec 20 21:36 ET"
+  "board_pc": "Dec 20 23:04 ET"
  }
 }
