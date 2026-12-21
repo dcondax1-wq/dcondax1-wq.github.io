@@ -3666,7 +3666,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797820320,
+   "t": 1797821400,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3687,6 +3687,46 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1797821371,
+    "s": "sw: le-public-v384 for the 12-20 nightly hub data"
+   },
+   {
+    "t": 1797821348,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797821327,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797821158,
+    "s": "Hubs nightly 2026-12-20: hubs rebuilt; 12-18 graded 8 of 13"
+   },
+   {
+    "t": 1797820580,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797820558,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797820553,
+    "s": "Ledger: 12-20 21:35 ET light finder round"
+   },
+   {
+    "t": 1797820489,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797820469,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797820460,
+    "s": "STATE + ledger: Quant Terminal live (le-public-v383)"
+   },
    {
     "t": 1797820218,
     "s": "Quant Terminal: bars fill the width, no label overlaps, steel-blue value area; linked from Trading + search"
@@ -3746,46 +3786,6 @@
    {
     "t": 1797811926,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797811901,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797811896,
-    "s": "site data refreshed by the 19:15 ET publish (news week, brief, markets daily, business week)"
-   },
-   {
-    "t": 1797811879,
-    "s": "STATE: 19:15 ET publish live (le-public-v380, jarvis-v155); two pre-existing JARVIS reds noted"
-   },
-   {
-    "t": 1797811618,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797811611,
-    "s": "JARVIS search index rebuilt (stale: sources changed), worker jarvis-v155"
-   },
-   {
-    "t": 1797811502,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797811478,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797811473,
-    "s": "One message, everything checked: 'Back - run everything' (skill run-everything + tools/run_everything.py)"
-   },
-   {
-    "t": 1797810819,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797810794,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
    }
   ],
   "branches": [
