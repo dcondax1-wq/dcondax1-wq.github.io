@@ -2,16 +2,52 @@
  "v": 1,
  "name": "Ergasterion lessons",
  "asof": "2026-12-20",
- "say": "This week we wrote down 14 lessons. The strongest (2 files agree): Tested and rejected: 2026-12-15 NIGHT 1215 sessions, one extra NQ session slot on top of the live set (research/night-1215/sessions/, DESIGN 81a354a5, 7 variants, Holm 7): 0 pass. LIT London slot (2n… What changed our mind: The coverage map's -$7.0k at 05:00-06:00 / -$6.8k at 06:30 is mostly ATLAS EMA in 2021-24 (the pick found it: -$11.2k), and it does not hold in Jul-Oct 2026.",
+ "say": "This week we wrote down 14 lessons. The strongest (2 files agree): LIT run through it on ES loses -$1,056 per micro (-$13k at LIT size): no edge, as twice before. What changed our mind: The coverage map's -$7.0k at 05:00-06:00 / -$6.8k at 06:30 is mostly ATLAS EMA in 2021-24 (the pick found it: -$11.2k), and it does not hold in Jul-Oct 2026.",
  "week": [
   {
-   "text": "Tested and rejected: 2026-12-15 NIGHT 1215 sessions, one extra NQ session slot on top of the live set (research/night-1215/sessions/, DESIGN 81a354a5, 7 variants, Holm 7): 0 pass. LIT London slot (2nd trade aft…",
+   "text": "LIT run through it on ES loses -$1,056 per micro (-$13k at LIT size): no edge, as twice before.",
    "cat": "NQ strategy",
-   "d": "2026-12-15",
+   "d": "2026-12-20",
    "strength": 2,
    "sources": [
-    "docs/TESTED_AND_REJECTED.md",
-    "research/writeups/builder25k-eval-sizing-2026-11-17.md"
+    "research/writeups/day-1220-quant-markets.md",
+    "research/writeups/newstrat-ict-smt-2026-11-20.md"
+   ]
+  },
+  {
+   "text": "Tested and rejected: 2026-12-20 day-1220-quant-money, more Builder evals for January (research/quant/money/, PREREG b74174d5, 7 plans, AEGIS fleet engine with trades to 12-17, 1,000 paths from today's balances,…",
+   "cat": "process",
+   "d": "2026-12-20",
+   "strength": 1,
+   "sources": [
+    "docs/TESTED_AND_REJECTED.md"
+   ]
+  },
+  {
+   "text": "Tested and rejected: 2026-12-20 day-1220-quant-money, LIT only on the evals (combo ATLAS x0.5 lane off, plan A-LIT, same run): Jan-Mar $4,364 / $4,021 / $609 / $14 vs today $6,704 / $5,213 / $865 / -$98; in the…",
+   "cat": "NQ strategy",
+   "d": "2026-12-20",
+   "strength": 1,
+   "sources": [
+    "docs/TESTED_AND_REJECTED.md"
+   ]
+  },
+  {
+   "text": "Tested and rejected: 2026-12-20 day-1220-quant-levels: \"LIT / ATLAS fail in 2021-25 because the VIX-band target was computed on back-adjusted (too high) prices\" - REJECTED as the explanation. True-level band (a…",
+   "cat": "NQ strategy",
+   "d": "2026-12-20",
+   "strength": 1,
+   "sources": [
+    "docs/TESTED_AND_REJECTED.md"
+   ]
+  },
+  {
+   "text": "Tested and rejected: 2026-12-20 QUANT-MARKETS ES dry run: live LIT (engine/lit.py via engine/lit_markets.use, MES $5/pt, $1.90 + 1 tick, points x k 0.18 = ES/NQ 5m ATR, ES 5m only, 1 variant of 43 pre-registere…",
+   "cat": "NQ strategy",
+   "d": "2026-12-20",
+   "strength": 1,
+   "sources": [
+    "docs/TESTED_AND_REJECTED.md"
    ]
   },
   {
@@ -33,45 +69,9 @@
    ]
   },
   {
-   "text": "Tested and rejected: 2026-12-17 NIGHT the inventory's last NQ gaps (research/edge_1217/leftovers.py, addendum C 086dd24f, NQ 5m, $2.90/micro; 2021-25 / Jan-Jun / Jul-Oct): DIX as a next-day direction (prior DIX…",
+   "text": "Tested and rejected: 2026-12-20 DAY quant-edge: volatility level in % / VIX / VXN, sweep-reverses-by-the-close rate, RTH trend efficiency, 30-min autocorrelation and the 0DTE era (2023+) as explanations of the…",
    "cat": "NQ strategy",
-   "d": "2026-12-17",
-   "strength": 1,
-   "sources": [
-    "docs/TESTED_AND_REJECTED.md"
-   ]
-  },
-  {
-   "text": "Tested and rejected: 2026-12-17 NIGHT own-signal regime switch on tonight's regime-flipping rules (research/edge_1217/switch.py, addendum E 40ac6e94: take a signal only while the rule's last 40 signals, taken o…",
-   "cat": "process",
-   "d": "2026-12-17",
-   "strength": 1,
-   "sources": [
-    "docs/TESTED_AND_REJECTED.md"
-   ]
-  },
-  {
-   "text": "Tested and rejected: 2026-12-17 NIGHT helper candidate C08, drift before 10:00 ET releases (Kurov et al. 2019 JFQA; ISM mfg / services, CB confidence, UMich prelim by rule, 247 days; addendum B 47eec21e): 5m hi…",
-   "cat": "process",
-   "d": "2026-12-17",
-   "strength": 1,
-   "sources": [
-    "docs/TESTED_AND_REJECTED.md"
-   ]
-  },
-  {
-   "text": "Tested and rejected: 2026-12-17 NIGHT helper candidate C06 NQ + ES noise-area momentum basket (na_vm125_1000_n99_fixed unchanged on MES, 2025-04-14..2026-12-15, $500 risk): NQ +$41,199 (DD -$10,133), ES -$15,43…",
-   "cat": "NQ strategy",
-   "d": "2026-12-17",
-   "strength": 1,
-   "sources": [
-    "docs/TESTED_AND_REJECTED.md"
-   ]
-  },
-  {
-   "text": "Tested and rejected: 2026-12-17 NIGHT helper CANDIDATES v2.1 testable now (research/edge_1217/helper_v2.py, addendum D 865f183d + acced62b, NQ 5m / ES 5m, costs in; per micro 2021-25 / Jan-Jun / Jul-Oct): C11 S…",
-   "cat": "NQ strategy",
-   "d": "2026-12-17",
+   "d": "2026-12-20",
    "strength": 1,
    "sources": [
     "docs/TESTED_AND_REJECTED.md"
@@ -91,23 +91,13 @@
    ]
   },
   {
-   "text": "Tested and rejected: 2026-12-15 NIGHT 1215 sessions, one extra NQ session slot on top of the live set (research/night-1215/sessions/, DESIGN 81a354a5, 7 variants, Holm 7): 0 pass. LIT London slot (2nd trade aft…",
+   "text": "LIT run through it on ES loses -$1,056 per micro (-$13k at LIT size): no edge, as twice before.",
    "cat": "NQ strategy",
-   "d": "2026-12-15",
+   "d": "2026-12-20",
    "strength": 2,
    "sources": [
-    "docs/TESTED_AND_REJECTED.md",
-    "research/writeups/builder25k-eval-sizing-2026-11-17.md"
-   ]
-  },
-  {
-   "text": "For you: the funded ATLAS 25K can pay in December (median Dec 29 in a Jan-Jun-like market); the 3 evals must pass first, so their first payout is late Jan to mid-Mar, and in a 2021-25-like market every mix loses.",
-   "cat": "NQ strategy",
-   "d": "2026-11-28",
-   "strength": 2,
-   "sources": [
-    "research/writeups/allstrats-2026-11-28.md",
-    "research/writeups/eval-game.md"
+    "research/writeups/day-1220-quant-markets.md",
+    "research/writeups/newstrat-ict-smt-2026-11-20.md"
    ]
   },
   {
@@ -118,6 +108,16 @@
    "sources": [
     "research/writeups/nq-speed-fills-2026-11-20.md",
     "research/writeups/nq-live-reliability-2026-11-20.md"
+   ]
+  },
+  {
+   "text": "Every SMT set loses money in all three periods (PF 0.57-0.99, gross PF before costs 0.59-1.05): SMT used as the trigger has no edge, on NQ or on ES.",
+   "cat": "NQ strategy",
+   "d": "2026-11-20",
+   "strength": 2,
+   "sources": [
+    "research/writeups/day-1220-quant-markets.md",
+    "research/writeups/newstrat-ict-smt-2026-11-20.md"
    ]
   },
   {
@@ -141,7 +141,7 @@
    ]
   },
   {
-   "text": "Tested and rejected: 2026-12-20 Event-day strategies, 4 pre-registered, 1 MNQ, costs in, flat 15:55 (same study; PF 2021-25 / Jan-Jun / Jul-Oct / fresh): S1 CPI/NFP/PPI afternoon continuation (12:00 move from 0…",
+   "text": "Tested and rejected: 2026-12-20 day-1220-quant-money, more Builder evals for January (research/quant/money/, PREREG b74174d5, 7 plans, AEGIS fleet engine with trades to 12-17, 1,000 paths from today's balances,…",
    "cat": "process",
    "d": "2026-12-20",
    "strength": 1,
@@ -150,7 +150,7 @@
    ]
   },
   {
-   "text": "Tested and rejected: 2026-12-20 Event days with a COMPLETE bar-verified calendar, LIT + ATLAS (research/quant/events/RESULT.md, PREREG 9decace4; CPI / NFP / PPI 2021-11..2023-09 rebuilt from BLS schedules, 68 o…",
+   "text": "Tested and rejected: 2026-12-20 day-1220-quant-money, LIT only on the evals (combo ATLAS x0.5 lane off, plan A-LIT, same run): Jan-Mar $4,364 / $4,021 / $609 / $14 vs today $6,704 / $5,213 / $865 / -$98; in the…",
    "cat": "NQ strategy",
    "d": "2026-12-20",
    "strength": 1,
@@ -204,10 +204,10 @@
   }
  ],
  "counts": {
-  "NQ strategy": 41,
+  "NQ strategy": 42,
   "Kalshi": 0,
   "money": 1,
-  "process": 18,
+  "process": 17,
   "app": 0
  },
  "note": "Every lesson is a sentence lifted from a file in the repo; strength = how many independent files agree. Research notes, never a trade signal."
