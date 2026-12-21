@@ -3666,7 +3666,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797812400,
+   "t": 1797820320,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3687,6 +3687,58 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1797820218,
+    "s": "Quant Terminal: bars fill the width, no label overlaps, steel-blue value area; linked from Trading + search"
+   },
+   {
+    "t": 1797819415,
+    "s": "Quant Terminal layer 3: footprint zoom (readable cells), clipped volume pane, screenshots"
+   },
+   {
+    "t": 1797819414,
+    "s": "Quant Terminal layer 2: live link (prints, book, depth heatmap), big-print bubbles, light mode, phone tabs, t…"
+   },
+   {
+    "t": 1797819414,
+    "s": "Quant Terminal layer 1: NQ chart, footprint, heatmap, VWAP bands, profile, DOM, tape, CVD, quant strip (repla…"
+   },
+   {
+    "t": 1797818737,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797818717,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797818712,
+    "s": "STATE: 21:00 PC check (bot down, NinjaTrader closed at 20:53 ET)"
+   },
+   {
+    "t": 1797818640,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797818621,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797818612,
+    "s": "PC makeover: one double-click for a faster, sharper, darker, tidier PC (+ undo)"
+   },
+   {
+    "t": 1797812556,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797812531,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797812525,
+    "s": "STATE + ledger: JARVIS fixes live (le-public-v381, jarvis-v156); site data refreshed by the publish"
+   },
    {
     "t": 1797812368,
     "s": "JARVIS: the Builder 25K #2 keeps its name and both Rapids get rows; the combos city is 'Combo City'"
@@ -3734,58 +3786,6 @@
    {
     "t": 1797810794,
     "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797810789,
-    "s": "STATE + ledger: 18:45 post still no live data; the 7-day clock's evening act-day fix"
-   },
-   {
-    "t": 1797810722,
-    "s": "7-day clock: the evening act day is the keep-alive's own day (Sun 12-20 18:45 showed Rapids 'acts Tue 12-22',…"
-   },
-   {
-    "t": 1797810313,
-    "s": "Weekly learning 2026-12-20: no proven change; Kalshi K8 card refreshed"
-   },
-   {
-    "t": 1797809711,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797809683,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797809661,
-    "s": "Finder 18:30: truth check flags the PC's FEED STALE verdict in market hours (no live data since the Sun open)…"
-   },
-   {
-    "t": 1797798857,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797798832,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797798825,
-    "s": "Ledger: finder 15:30 round (Rapids cause, auto-connect idea)"
-   },
-   {
-    "t": 1797796888,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797796858,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797796852,
-    "s": "STATE: why the Rapids are missing (their connection's Connect on startup is off)"
-   },
-   {
-    "t": 1797793106,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    }
   ],
   "branches": [
