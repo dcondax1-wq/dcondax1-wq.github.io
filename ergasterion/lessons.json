@@ -2,7 +2,7 @@
  "v": 1,
  "name": "Ergasterion lessons",
  "asof": "2026-12-20",
- "say": "This week we wrote down 9 lessons. The strongest (2 files agree): LIT run through it on ES loses -$1,056 per micro (-$13k at LIT size): no edge, as twice before. What changed our mind: The coverage map's -$7.0k at 05:00-06:00 / -$6.8k at 06:30 is mostly ATLAS EMA in 2021-24 (the pick found it: -$11.2k), and it does not hold in Jul-Oct 2026.",
+ "say": "This week we wrote down 5 lessons. The strongest (2 files agree): LIT run through it on ES loses -$1,056 per micro (-$13k at LIT size): no edge, as twice before. What changed our mind: The coverage map's -$7.0k at 05:00-06:00 / -$6.8k at 06:30 is mostly ATLAS EMA in 2021-24 (the pick found it: -$11.2k), and it does not hold in Jul-Oct 2026.",
  "week": [
   {
    "text": "LIT run through it on ES loses -$1,056 per micro (-$13k at LIT size): no edge, as twice before.",
@@ -15,34 +15,7 @@
    ]
   },
   {
-   "text": "Tested and rejected: 2026-12-20 day-1220-quant-money, more Builder evals for January (research/quant/money/, PREREG b74174d5, 7 plans, AEGIS fleet engine with trades to 12-17, 1,000 paths from today's balances,…",
-   "cat": "process",
-   "d": "2026-12-20",
-   "strength": 1,
-   "sources": [
-    "docs/TESTED_AND_REJECTED.md"
-   ]
-  },
-  {
-   "text": "Tested and rejected: 2026-12-20 day-1220-quant-money, ATLAS at FULL eval size on the 50K next to LIT (plan C, same run): Jan-Mar $7,041 / $5,496 / $1,019 / -$125 vs today $6,704 / $5,213 / $865 / -$98; 50K pass…",
-   "cat": "NQ strategy",
-   "d": "2026-12-20",
-   "strength": 1,
-   "sources": [
-    "docs/TESTED_AND_REJECTED.md"
-   ]
-  },
-  {
    "text": "Tested and rejected: 2026-12-20 day-1220-quant-levels: \"LIT / ATLAS fail in 2021-25 because the VIX-band target was computed on back-adjusted (too high) prices\" - REJECTED as the explanation. True-level band (a…",
-   "cat": "NQ strategy",
-   "d": "2026-12-20",
-   "strength": 1,
-   "sources": [
-    "docs/TESTED_AND_REJECTED.md"
-   ]
-  },
-  {
-   "text": "Tested and rejected: 2026-12-20 QUANT-MARKETS ES dry run: live LIT (engine/lit.py via engine/lit_markets.use, MES $5/pt, $1.90 + 1 tick, points x k 0.18 = ES/NQ 5m ATR, ES 5m only, 1 variant of 43 pre-registere…",
    "cat": "NQ strategy",
    "d": "2026-12-20",
    "strength": 1,
@@ -69,7 +42,7 @@
    ]
   },
   {
-   "text": "Tested and rejected: 2026-12-20 DAY quant-edge: H6 data artefact. LIT on 5m-only execution (today's bars, live params, tf 5m): 2021-25 +0.02R / +$2,304, 2026 Jan-Jun +0.13R / +$5,290 (vs +0.77R / +$32,285 with…",
+   "text": "Tested and rejected: 2026-12-20 DAY quant-edge: \"2026 works because a fixed cost is a smaller share at NQ 28k\" (H1; monthly mean R vs costs in R, 2021-11..2026-12, Spearman + 2,000 permutations, Holm 10): costs…",
    "cat": "NQ strategy",
    "d": "2026-12-20",
    "strength": 1,
@@ -141,21 +114,23 @@
    ]
   },
   {
-   "text": "Tested and rejected: 2026-12-21 NIGHT quant study step 4, market-condition filters for LIT and ATLAS (20 daily signals: GEX z / sign / change, DIX, VIX, VIX change, VXN-VIX, VIX9D/VIX, VIX/VIX3M, VVIX, SKEW, VI…",
+   "text": "Ten genuinely untested Zlarior ideas (time stop, NY-open exit / breakeven, news exit / breakeven, stall exit, breakeven on a close, NR7 size-up, London build-up size-up, 18:00 gap against size-down), one pre-declared ve…",
    "cat": "NQ strategy",
-   "d": "2026-12-21",
-   "strength": 1,
+   "d": "2026-11-18",
+   "strength": 2,
    "sources": [
-    "docs/TESTED_AND_REJECTED.md"
+    "research/writeups/zeus-lab-lit-ideas-2026-11-18.md",
+    "research/writeups/second-sr.md"
    ]
   },
   {
-   "text": "Tested and rejected: 2026-12-21 NIGHT quant study F5 VIX1D/VIX direction in the DAY session (step-2's only direction signal: top third long / bottom third short 09:30-15:55, stop 0.5 ATR14): PF 1.16 / 1.06 / 0.…",
+   "text": "(b) taking those at 1 micro with the exit limit at the room passes in 28 / 20 sessions vs 31 / 25, first payout 45 / 44 vs 48 / 50 sessions from buying, $2,317 / $1,038 vs $2,312 / $972 a month; costs 60-session fails 1…",
    "cat": "NQ strategy",
-   "d": "2026-12-21",
-   "strength": 1,
+   "d": "2026-11-18",
+   "strength": 2,
    "sources": [
-    "docs/TESTED_AND_REJECTED.md"
+    "research/writeups/rapid25-lit-lane-2026-11-18.md",
+    "research/writeups/builder25k-eval-sizing-2026-11-17.md"
    ]
   }
  ],
@@ -204,10 +179,10 @@
   }
  ],
  "counts": {
-  "NQ strategy": 42,
+  "NQ strategy": 43,
   "Kalshi": 0,
   "money": 1,
-  "process": 17,
+  "process": 16,
   "app": 0
  },
  "note": "Every lesson is a sentence lifted from a file in the repo; strength = how many independent files agree. Research notes, never a trade signal."
