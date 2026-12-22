@@ -1,6 +1,6 @@
 {
- "breaches": 20,
- "built": "2026-12-22T02:37:10Z",
+ "breaches": 17,
+ "built": "2026-12-22T04:38:33Z",
  "files": {
   "aegis/data/health.json": {
    "age_h": null,
@@ -11,7 +11,7 @@
    "weekday": true
   },
   "archive/index.json": {
-   "age_h": 501.6,
+   "age_h": 503.7,
    "asof": "2026-11-21T04:59:00Z",
    "label": "Archive",
    "max_h": 156.0,
@@ -35,7 +35,7 @@
    "weekday": false
   },
   "business/fleet_plan.json": {
-   "age_h": 69.6,
+   "age_h": 71.7,
    "asof": "2026-12-19T04:59:00Z",
    "label": "Fleet plan",
    "max_h": 720.0,
@@ -44,14 +44,14 @@
   },
   "business/week.json": {
    "age_h": 0.0,
-   "asof": "2026-12-22T02:36:00Z",
+   "asof": "2026-12-22T04:38:00Z",
    "label": "Week review",
    "max_h": 156.0,
    "status": "fresh",
    "weekday": true
   },
   "colosseum/extra.json": {
-   "age_h": 501.6,
+   "age_h": 503.7,
    "asof": "2026-11-21T04:59:00Z",
    "label": "Colosseum",
    "max_h": 156.0,
@@ -59,7 +59,7 @@
    "weekday": true
   },
   "colosseum/fixture.json": {
-   "age_h": 669.6,
+   "age_h": 671.7,
    "asof": "2026-11-12T04:59:00Z",
    "label": "Colosseum",
    "max_h": 156.0,
@@ -67,7 +67,7 @@
    "weekday": true
   },
   "datacity/city.json": {
-   "age_h": 707.4,
+   "age_h": 709.4,
    "asof": "2026-11-10T15:15:59Z",
    "label": "datacity",
    "max_h": 36.0,
@@ -75,15 +75,15 @@
    "weekday": true
   },
   "fates/fates.json": {
-   "age_h": 510.9,
-   "asof": "2026-11-20T19:43:31Z",
+   "age_h": 0.1,
+   "asof": "2026-12-22T04:34:15Z",
    "label": "fates",
    "max_h": 36.0,
-   "status": "stale",
+   "status": "fresh",
    "weekday": true
   },
   "jarvis/agents-now.json": {
-   "age_h": 985.5,
+   "age_h": 987.5,
    "asof": "2026-11-11T01:10:00Z",
    "label": "Agents list",
    "max_h": 24.0,
@@ -91,7 +91,7 @@
    "weekday": false
   },
   "kalshi/k8.json": {
-   "age_h": 26.9,
+   "age_h": 28.9,
    "asof": "2026-12-20T23:44:36Z",
    "label": "Kalshi K8",
    "max_h": 156.0,
@@ -99,7 +99,7 @@
    "weekday": false
   },
   "kalshicity/edges.json": {
-   "age_h": 1152.0,
+   "age_h": 1154.0,
    "asof": "2026-11-04T02:39:03Z",
    "label": "Kalshi edges",
    "max_h": 36.0,
@@ -107,7 +107,7 @@
    "weekday": false
   },
   "kalshicity/hypotheses.json": {
-   "age_h": 1152.0,
+   "age_h": 1154.0,
    "asof": "2026-11-04T02:39:03Z",
    "label": "kalshicity",
    "max_h": 36.0,
@@ -123,7 +123,7 @@
    "weekday": false
   },
   "nq/bias.json": {
-   "age_h": 0.7,
+   "age_h": 2.7,
    "asof": "2026-12-22T01:57:58Z",
    "label": "Daily bias",
    "max_h": 36.0,
@@ -132,14 +132,14 @@
   },
   "nq/brief.json": {
    "age_h": 0.0,
-   "asof": "2026-12-22T02:36:53Z",
+   "asof": "2026-12-22T04:37:58Z",
    "label": "NQ brief",
    "max_h": 36.0,
    "status": "fresh",
    "weekday": true
   },
   "nq/core.json": {
-   "age_h": 0.7,
+   "age_h": 2.7,
    "asof": "2026-12-22T01:56:00Z",
    "label": "NQ core numbers",
    "max_h": 156.0,
@@ -147,7 +147,7 @@
    "weekday": true
   },
   "nq/data_health.json": {
-   "age_h": 0.8,
+   "age_h": 2.8,
    "asof": "2026-12-22T01:52:00Z",
    "label": "Data health",
    "max_h": 36.0,
@@ -163,7 +163,7 @@
    "weekday": true
   },
   "nq/weekahead.json": {
-   "age_h": 0.7,
+   "age_h": 2.7,
    "asof": "2026-12-22T01:56:00Z",
    "label": "Week ahead",
    "max_h": 156.0,
@@ -179,7 +179,7 @@
    "weekday": true
   },
   "olympus/people.json": {
-   "age_h": 741.6,
+   "age_h": 743.7,
    "asof": "2026-11-21T04:59:00Z",
    "label": "People roster",
    "max_h": 720.0,
@@ -187,23 +187,23 @@
    "weekday": false
   },
   "pantheon/pantheon.json": {
-   "age_h": 514.7,
-   "asof": "2026-11-20T15:52:50Z",
+   "age_h": 0.0,
+   "asof": "2026-12-22T04:36:59Z",
    "label": "pantheon",
    "max_h": 36.0,
-   "status": "stale",
+   "status": "fresh",
    "weekday": true
   },
   "pantheon/states.json": {
-   "age_h": 514.7,
-   "asof": "2026-11-20T15:52:50Z",
+   "age_h": 0.0,
+   "asof": "2026-12-22T04:36:59Z",
    "label": "pantheon",
    "max_h": 36.0,
-   "status": "stale",
+   "status": "fresh",
    "weekday": true
   },
   "prometheus/forge.json": {
-   "age_h": 582.9,
+   "age_h": 584.9,
    "asof": "2026-11-17T19:43:00Z",
    "label": "prometheus",
    "max_h": 156.0,
@@ -227,7 +227,7 @@
    "weekday": true
   },
   "tree/tree.json": {
-   "age_h": 840.3,
+   "age_h": 842.3,
    "asof": "2026-11-03T02:20:00Z",
    "label": "tree",
    "max_h": 156.0,

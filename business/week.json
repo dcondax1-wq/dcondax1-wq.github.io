@@ -1,7 +1,7 @@
 {
  "v": 1,
  "title": "ZEUS this week",
- "built": "2026-12-21 21:36 ET",
+ "built": "2026-12-21 23:38 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-12-21",
@@ -10,7 +10,7 @@
   "complete": false,
   "sessions_done": 1
  },
- "pc": "PC last reported Dec 21 21:26 ET",
+ "pc": "PC last reported Dec 21 23:30 ET",
  "accounts": [
   {
    "key": "zlarior",
@@ -18,18 +18,26 @@
    "plan": "MFFU Builder 50K",
    "stage": "eval",
    "end": 51350.66,
-   "src": "PC live, Dec 21 21:26 ET",
+   "src": "PC live, Dec 21 23:30 ET",
    "room": 1271.56,
    "to_pass": 1649.34,
-   "trades": null,
-   "win_pct": null,
-   "usd_week": null,
-   "best_day": null,
+   "trades": 1,
+   "win_pct": 0,
+   "usd_week": -98.9,
+   "best_day": {
+    "day": "2026-12-21",
+    "usd": -98.9
+   },
    "strat": "Zlarior",
-   "start": null,
+   "start": 51449.56,
+   "wins": 0,
+   "losses": 1,
+   "r_week": -0.99,
+   "room_start": 1370.46,
+   "to_pass_start": 1550.44,
    "consistency": {
     "rule": "Builder eval: no best-day rule",
-    "line": "No trading day this week."
+    "line": "No winning day this week."
    },
    "status_line": "$1,649 to pass, $1,272 of room above the floor"
   },
@@ -39,18 +47,25 @@
    "plan": "MFFU Builder 25K (funded)",
    "stage": "funded",
    "end": 25429.18,
-   "src": "PC live, Dec 21 21:26 ET",
+   "src": "PC live, Dec 21 23:30 ET",
    "room": 546.22,
    "to_pass": null,
-   "trades": null,
-   "win_pct": null,
-   "usd_week": -1516.92,
-   "best_day": null,
+   "trades": 1,
+   "win_pct": 0,
+   "usd_week": -98.9,
+   "best_day": {
+    "day": "2026-12-21",
+    "usd": -98.9
+   },
    "strat": "ATLAS",
-   "start": 26946.1,
+   "start": 25528.08,
+   "wins": 0,
+   "losses": 1,
+   "r_week": -1.02,
+   "room_start": 645.12,
    "consistency": {
     "rule": "funded: best day at most 50% of the cycle profit",
-    "line": "No trading day this week."
+    "line": "No winning day this week."
    },
    "status_line": "Payout: Not yet: need $921 more."
   },
@@ -60,15 +75,20 @@
    "plan": "MFFU Rapid EOD 25K",
    "stage": "eval",
    "end": 25238.2,
-   "src": "PC live, Dec 21 21:26 ET",
+   "src": "PC live, Dec 21 23:30 ET",
    "room": 852.0,
    "to_pass": 1261.8,
-   "trades": null,
+   "trades": 0,
    "win_pct": null,
-   "usd_week": null,
+   "usd_week": 0,
    "best_day": null,
    "strat": "Zlarior",
-   "start": null,
+   "start": 25238.2,
+   "wins": 0,
+   "losses": 0,
+   "r_week": null,
+   "room_start": 852.0,
+   "to_pass_start": 1261.8,
    "consistency": {
     "rule": "Rapid EOD eval: best day at most 30% of the profit",
     "line": "No trading day this week."
@@ -81,15 +101,20 @@
    "plan": "MFFU Rapid EOD 25K",
    "stage": "eval",
    "end": 24888.86,
-   "src": "PC live, Dec 21 21:26 ET",
+   "src": "PC live, Dec 21 23:30 ET",
    "room": 869.0,
    "to_pass": 1611.14,
-   "trades": null,
+   "trades": 0,
    "win_pct": null,
-   "usd_week": null,
+   "usd_week": 0,
    "best_day": null,
    "strat": "Zlarior",
-   "start": null,
+   "start": 24888.86,
+   "wins": 0,
+   "losses": 0,
+   "r_week": null,
+   "room_start": 869.0,
+   "to_pass_start": 1611.14,
    "consistency": {
     "rule": "Rapid EOD eval: best day at most 30% of the profit",
     "line": "No trading day this week."
@@ -102,18 +127,26 @@
    "plan": "MFFU Builder 25K",
    "stage": "eval",
    "end": 25238.8,
-   "src": "PC live, Dec 21 21:26 ET",
+   "src": "PC live, Dec 21 23:30 ET",
    "room": 357.0,
    "to_pass": 1261.2,
-   "trades": null,
-   "win_pct": null,
-   "usd_week": null,
-   "best_day": null,
+   "trades": 1,
+   "win_pct": 0,
+   "usd_week": -98.9,
+   "best_day": {
+    "day": "2026-12-21",
+    "usd": -98.9
+   },
    "strat": "Zlarior",
-   "start": null,
+   "start": 25337.7,
+   "wins": 0,
+   "losses": 1,
+   "r_week": null,
+   "room_start": 455.9,
+   "to_pass_start": 1162.3,
    "consistency": {
     "rule": "Builder eval: no best-day rule",
-    "line": "No trading day this week."
+    "line": "No winning day this week."
    },
    "status_line": "$1,261 to pass, $357 of room above the floor"
   }
@@ -121,11 +154,11 @@
  "strategies": [
   {
    "name": "Zlarior",
-   "trades": null,
+   "trades": 2,
    "target": "2-4 a week",
-   "pf": null,
-   "usd": null,
-   "win_pct": null,
+   "pf": 0.0,
+   "usd": -197.8,
+   "win_pct": 0,
    "exp_tpw": [
     2.56,
     3.12
@@ -137,16 +170,16 @@
    "exp_src": "backtest_live.json (2026 Jul-Oct / Jan-Jun)",
    "exp_usd_week": 123.0,
    "plan_usd_month": 2656.0,
-   "verdict": "unknown",
-   "why": "No trade list this week (see what is missing)."
+   "verdict": "behind",
+   "why": "-$198 this week"
   },
   {
    "name": "ATLAS",
-   "trades": null,
+   "trades": 1,
    "target": "2-4 a week",
-   "pf": null,
-   "usd": null,
-   "win_pct": null,
+   "pf": 0.0,
+   "usd": -98.9,
+   "win_pct": 0,
    "exp_tpw": [
     3.12,
     4.38
@@ -158,8 +191,8 @@
    "exp_src": "edge_health.json (40-session medians, 2026)",
    "exp_usd_week": 23.0,
    "plan_usd_month": 500.0,
-   "verdict": "unknown",
-   "why": "No trade list this week (see what is missing)."
+   "verdict": "behind",
+   "why": "-$99 this week"
   }
  ],
  "light": {
@@ -167,16 +200,16 @@
   "line": "Edge health: RED · last 40 sessions PF 0.02 vs 2026 H1 3.91 · data to Dec 21"
  },
  "changes": {
-  "n": 137,
+  "n": 200,
   "items": [
+   "Land night-1222-d-trading (Every trade on Trading chrome, light mode, folds; Bots live readable in...",
+   "Land night-1222-d-data: calmer data hubs (calm.css), Data page one effect, 12px+ text; worker...",
+   "d-spiders: one calm effect on the Scout wall, what each spider thinks first, flat Spider Picks",
+   "Foundry page fix: leaderboard.json had bare Infinity (PF) - JSON.parse failed on the phone; write...",
    "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)",
    "vault: rebuilt for this landing (tools/obsidian_brain.py)",
-   "Owner to-do on the site: EXPORT_ALL.bat + sign in (drop the stale 'make the repo private' step);...",
-   "LEDGER: the nightly's z50k SIZE -$108.54 is a livegap label error (ATLAS combo row tagged LIT),...",
-   "Nightly learning 2026-12-21",
-   "data: PC bars to 2026-12-21 (append-only, tools/data_pull.py --commit-data)",
-   "site data refresh",
-   "JARVIS search index rebuilt before publish"
+   "STATE + ledger: night-1222 strategy wave result (0 STRONG, 2 to forward paper)",
+   "Design wave 12-22 (d-trading): Every trade gets the Trading chrome + light mode and folds its deep..."
   ]
  },
  "next": {
@@ -204,9 +237,9 @@
   "steps": []
  },
  "pace": {
-  "usd_month": -32840.0,
-  "basis": "balances",
-  "line": "On pace for -$32,840 a month (estimate from balance changes only; no trade list). The plan says about $3,156."
+  "usd_month": -6420.0,
+  "line": "On pace for -$6,420 a month (estimate: this week's -$297 x 4.3; one week is noise, the plan says about $3,156). Eval $ is not cash until the account passes and pays out.",
+  "basis": "this week"
  },
  "twins": {
   "to": "2026-12-21",
@@ -224,21 +257,21 @@
       "who": "LIT",
       "twin_exit": "STOP",
       "twin_r": -1.02,
-      "status": "missed",
-      "live_r": null,
-      "live_usd": null
+      "status": "matched",
+      "live_r": -0.99,
+      "live_usd": -98.9
      }
     ],
     "n": {
-     "matched": 0,
-     "missed": 1,
+     "matched": 1,
+     "missed": 0,
      "extra": 0,
      "not live yet": 0
     },
     "twin_r": -1.02,
-    "live_r": 0,
-    "verdict": "differs from the twin",
-    "line": "twin 1 trades -1.02R, live 0 trades +0.00R; 1 missed."
+    "live_r": -0.99,
+    "verdict": "same as the twin",
+    "line": "twin 1 trades -1.02R, live 1 trades -0.99R."
    },
    {
     "name": "ATLAS",
@@ -250,28 +283,49 @@
       "who": "MACD",
       "twin_exit": "STOP",
       "twin_r": -1.02,
-      "status": "missed",
-      "live_r": null,
-      "live_usd": null
+      "status": "matched",
+      "live_r": -1.02,
+      "live_usd": -98.9
      }
     ],
     "n": {
-     "matched": 0,
-     "missed": 1,
+     "matched": 1,
+     "missed": 0,
      "extra": 0,
      "not live yet": 0
     },
     "twin_r": -1.02,
-    "live_r": 0,
-    "verdict": "differs from the twin",
-    "line": "twin 1 trades -1.02R, live 0 trades +0.00R; 1 missed."
+    "live_r": -1.02,
+    "verdict": "same as the twin",
+    "line": "twin 1 trades -1.02R, live 1 trades -1.02R."
    }
   ],
   "note": "R only (the twin's $ is at the research size). Days after the cloud's last bars are not compared."
  },
  "best": null,
- "worst": null,
- "kalshi": null,
+ "worst": {
+  "acct": "zlarior",
+  "bot": "Zlarior",
+  "day": "2026-12-21",
+  "time": "03:20",
+  "side": "SHORT",
+  "usd": -98.9,
+  "r": -0.99,
+  "exit": "STOP",
+  "mfe_r": 0.34,
+  "cause": "never",
+  "lesson": "It never worked: a clean 1R loss, the normal cost of the setup. Only worth a look if 3 or more in a row."
+ },
+ "kalshi": {
+  "src": "PC status post (card)",
+  "mode": "paper",
+  "loss_used": 0.0,
+  "loss_stop": 13.75,
+  "last": "WWLLWWWLWW",
+  "bets_total": 50,
+  "won_pct": 64,
+  "line": "K8 (paper): $0 of the $13.75 weekly loss stop used; last 10 bets WWLLWWWLWW; 50 bets so far, 64% won."
+ },
  "calendar": [
   {
    "date": "2026-12-28",
@@ -316,12 +370,10 @@
   }
  ],
  "weekend": [],
- "missing": [
-  "trade list: no PC ledger here and no data pipe days yet (on the PC this fills itself; in the cloud run python tools/data_pull.py once the PC's data branch exists)"
- ],
+ "missing": [],
  "sources": {
-  "trades": "none",
+  "trades": "PC status post",
   "plan_updated": "2026-12-18",
-  "board_pc": "Dec 21 21:26 ET"
+  "board_pc": "Dec 21 23:30 ET"
  }
 }

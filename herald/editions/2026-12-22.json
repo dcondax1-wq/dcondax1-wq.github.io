@@ -2,7 +2,7 @@
  "v": 1,
  "date": "2026-12-22",
  "number": 2,
- "built": "2026-12-22T02:36:58Z",
+ "built": "2026-12-22T04:38:16Z",
  "demo": false,
  "masthead": {
   "title": "The Olympus Herald",
@@ -667,7 +667,7 @@
    "body": [
     "The build queue holds 67 tasks: 67 open and 0 done.",
     "First in line (P0): cities/ renders almost nothing after 30 s (only 160 characters of text, a few dots, no labels, no cards). It is the worst app. Find why (console, fet…",
-    "The research shelf now counts 322 write-ups.",
+    "The research shelf now counts 332 write-ups.",
     "The newest lesson on file, dated 2026-12-21, reads: The best-known published order-flow setups (CVD divergence, absorption, stacked imbalances, exhaustion print, CVD confirmation, book OFI, book imbalance, DOM pulling, walls/icebergs, block following,…",
     "It was filed under \"pending\" and comes from research/writeups/foundry-orderflow-2026-12-21.md."
    ],
@@ -701,10 +701,10 @@
      "quote": true
     },
     {
-     "t": "322",
+     "t": "332",
      "src": "ergasterion/queue.json",
      "at": "writeups/count",
-     "raw": 322
+     "raw": 332
     },
     {
      "t": "2026-12-21",

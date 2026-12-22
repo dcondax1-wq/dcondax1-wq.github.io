@@ -1,6 +1,6 @@
 {
  "v": 2,
- "asof": "2026-12-21",
+ "asof": "2026-12-22",
  "note": "Built from handoff/QUEUE.md, research/writeups, research/runs, the Archive index, the Mind's proposals and git (when present) by tools/ergasterion_build.py. Plain text only; nothing here is a trade.",
  "queue": {
   "total": 67,
@@ -190,8 +190,78 @@
   ]
  },
  "writeups": {
-  "count": 322,
+  "count": 332,
   "latest": [
+   {
+    "date": "2026-12-22",
+    "title": "Calendar effects, wave 2 (2026-12-22): 0 of 5 rules survive",
+    "status": "",
+    "summary": "",
+    "file": "research/writeups/s-calendar2-2026-12-22.md"
+   },
+   {
+    "date": "2026-12-22",
+    "title": "s-volbreak result (wave 2, 2026-12-22): swing 0 STRONG / 0 WATCH / 6 FAIL; single-session (MFFU) 0 / 0 / 6 (p…",
+    "status": "",
+    "summary": "",
+    "file": "research/writeups/foundry-w2-s-volbreak-2026-12-22.md"
+   },
+   {
+    "date": "2026-12-22",
+    "title": "Foundry wave 2: VWAP family (2026-12-22)",
+    "status": "",
+    "summary": "",
+    "file": "research/writeups/foundry-s-vwap-2026-12-22.md"
+   },
+   {
+    "date": "2026-12-22",
+    "title": "Foundry wave 2: volume / VSA / Wyckoff (2026-12-22)",
+    "status": "",
+    "summary": "",
+    "file": "research/writeups/foundry-s-volume-2026-12-22.md"
+   },
+   {
+    "date": "2026-12-22",
+    "title": "Foundry wave 2: CTA trend following (2026-12-22)",
+    "status": "",
+    "summary": "",
+    "file": "research/writeups/foundry-s-trend-2026-12-22.md"
+   },
+   {
+    "date": "2026-12-22",
+    "title": "Foundry wave 2: intraday momentum + dealer gamma (s-momentum), 2026-12-22",
+    "status": "",
+    "summary": "",
+    "file": "research/writeups/foundry-s-momentum-2026-12-22.md"
+   },
+   {
+    "date": "2026-12-22",
+    "title": "Foundry wave 2, s-ml: machine learning done honestly (2026-12-22)",
+    "status": "",
+    "summary": "",
+    "file": "research/writeups/foundry-s-ml-2026-12-22.md"
+   },
+   {
+    "date": "2026-12-22",
+    "title": "Foundry wave 2: daily mean reversion (2026-12-22)",
+    "status": "",
+    "summary": "",
+    "file": "research/writeups/foundry-s-dailyrev-2026-12-22.md"
+   },
+   {
+    "date": "2026-12-22",
+    "title": "Foundry wave 2, s-book: a book of the wave-1 near-misses (2026-12-22)",
+    "status": "",
+    "summary": "",
+    "file": "research/writeups/foundry-s-book-2026-12-22.md"
+   },
+   {
+    "date": "2026-12-22",
+    "title": "ATLAS members in other sessions (foundry wave 2, lane s-atlasx, 2026-12-22)",
+    "status": "",
+    "summary": "",
+    "file": "research/writeups/2026-12-22-s-atlasx.md"
+   },
    {
     "date": "2026-12-21",
     "title": "Foundry: cross-market / relative value (2026-12-21)",
@@ -205,76 +275,6 @@
     "status": "",
     "summary": "",
     "file": "research/writeups/foundry-trend-2026-12-21.md"
-   },
-   {
-    "date": "2026-12-21",
-    "title": "Foundry: mean reversion and VWAP, 10 published rules, 0 survivors (2026-12-21)",
-    "status": "",
-    "summary": "",
-    "file": "research/writeups/foundry-revert-2026-12-21.md"
-   },
-   {
-    "date": "2026-12-21",
-    "title": "Foundry order-flow lane - 11 textbook order-flow strategies pre-registered and built; verdict on the PC's year",
-    "status": "pending",
-    "summary": "The best-known published order-flow setups (CVD divergence, absorption, stacked imbalances, exhaustion print, CVD confirmation, book OFI, book imbalance, DOM pulling, walls/icebergs, block following, failed IB break wit…",
-    "file": "research/writeups/foundry-orderflow-2026-12-21.md"
-   },
-   {
-    "date": "2026-12-21",
-    "title": "Foundry ORB lane: 10 published opening-range / session breakouts (2026-12-21)",
-    "status": "",
-    "summary": "",
-    "file": "research/writeups/foundry-orb-2026-12-21.md"
-   },
-   {
-    "date": "2026-12-21",
-    "title": "Foundry ICT lane (2026-12-21): 10 public ICT / smart-money models, 5m and 1m, no tuning",
-    "status": "",
-    "summary": "",
-    "file": "research/writeups/foundry-ict-2026-12-21.md"
-   },
-   {
-    "date": "2026-12-21",
-    "title": "Foundry calendar / events / volatility regimes - 5 new published effects, 0 survivors",
-    "status": "rejected",
-    "summary": "All are long-only session holds that earn NQ's 2026 up-drift and fail 2021-25 or Jul-Oct; best placebo p 0.065.",
-    "file": "research/writeups/foundry-calendar-2026-12-21.md"
-   },
-   {
-    "date": "2026-12-21",
-    "title": "Foundry: Auction Market Theory / Market Profile (2026-12-21, lane day-1221-f-auction)",
-    "status": "",
-    "summary": "",
-    "file": "research/writeups/2026-12-21-foundry-auction.md"
-   },
-   {
-    "date": "2026-12-20",
-    "title": "How much can we make a month from January? (day-1220-quant-money, 2026-12-20)",
-    "status": "",
-    "summary": "",
-    "file": "research/writeups/day-1220-quant-money.md"
-   },
-   {
-    "date": "2026-12-20",
-    "title": "New markets (gold, crude, euro, Russell, Dow, 10-year) - built and waiting for the export; ES dry run = no ed…",
-    "status": "ready",
-    "summary": "LIT run through it on ES loses -$1,056 per micro (-$13k at LIT size): no edge, as twice before.",
-    "file": "research/writeups/day-1220-quant-markets.md"
-   },
-   {
-    "date": "2026-12-20",
-    "title": "Were the old backtests aiming at the wrong target? (2026-12-20, lane day-1220-quant-levels)",
-    "status": "finding",
-    "summary": "ATLAS: 2022 +$0.3k, 2023 +$5.8k, 2024 +$0.9k, 2025 +$10.0k (2024 turns from -$2.2k to +$0.9k).",
-    "file": "research/writeups/day-1220-quant-levels.md"
-   },
-   {
-    "date": "2026-12-20",
-    "title": "Do the bots trade worse on CPI / Fed / jobs / earnings days? (owner idea 10, 2026-12-20, research only)",
-    "status": "",
-    "summary": "",
-    "file": "research/writeups/day-1220-quant-events.md"
    }
   ]
  },
@@ -347,20 +347,20 @@
   }
  ],
  "rejected_ref": [
-  "2026-12-21 FOUNDRY cross-market / relative value (research/foundry/xmarket/, PREREG c55c4b94, 22 variants, per micro, costs in; ES 5m only 2025-04-14+ so ES-based rules = 2025-04..12 in the…",
-  "2026-12-21 FOUNDRY auction D80 80% rule (research/foundry/auction/, PREREG 98a17de7, NQ 5m-built profile, $250/trade, costs in; 2021-25 / 2026H1 / Jul-Oct / fresh): PF 0.93 / 0.79 / 1.65 /…",
-  "2026-12-21 FOUNDRY auction VAA Value-area acceptance (research/foundry/auction/, PREREG 98a17de7, NQ 5m-built profile, $250/trade, costs in; 2021-25 / 2026H1 / Jul-Oct / fresh): PF 0.93 / 1…",
-  "2026-12-21 FOUNDRY auction POC POC magnet inside value (research/foundry/auction/, PREREG 98a17de7, NQ 5m-built profile, $250/trade, costs in; 2021-25 / 2026H1 / Jul-Oct / fresh): PF 1.8 /…",
-  "2026-12-21 FOUNDRY auction SPF Single-print fill (research/foundry/auction/, PREREG 98a17de7, NQ 5m-built profile, $250/trade, costs in; 2021-25 / 2026H1 / Jul-Oct / fresh): PF 1.06 / 0.23…",
-  "2026-12-21 FOUNDRY auction PHL Poor high / low repair (research/foundry/auction/, PREREG 98a17de7, NQ 5m-built profile, $250/trade, costs in; 2021-25 / 2026H1 / Jul-Oct / fresh): PF 0.91 /…",
-  "2026-12-21 FOUNDRY auction OD Open-Drive (research/foundry/auction/, PREREG 98a17de7, NQ 5m-built profile, $250/trade, costs in; 2021-25 / 2026H1 / Jul-Oct / fresh): PF 1.4 / 1.13 / 2.71 /…",
-  "2026-12-21 FOUNDRY auction OTD Open-Test-Drive (research/foundry/auction/, PREREG 98a17de7, NQ 5m-built profile, $250/trade, costs in; 2021-25 / 2026H1 / Jul-Oct / fresh): PF 1.18 / 0.42 /…",
-  "2026-12-21 FOUNDRY auction ORR Open-Rejection-Reverse (research/foundry/auction/, PREREG 98a17de7, NQ 5m-built profile, $250/trade, costs in; 2021-25 / 2026H1 / Jul-Oct / fresh): PF 1.08 /…",
-  "2026-12-21 FOUNDRY auction IBN Narrow IB - range extension (research/foundry/auction/, PREREG 98a17de7, NQ 5m-built profile, $250/trade, costs in; 2021-25 / 2026H1 / Jul-Oct / fresh): PF 1.…",
-  "2026-12-21 FOUNDRY auction IBW Wide IB - contained day, fade the break (research/foundry/auction/, PREREG 98a17de7, NQ 5m-built profile, $250/trade, costs in; 2021-25 / 2026H1 / Jul-Oct / f…",
-  "2026-12-21 FOUNDRY auction ONI Overnight inventory correction (research/foundry/auction/, PREREG 98a17de7, NQ 5m-built profile, $250/trade, costs in; 2021-25 / 2026H1 / Jul-Oct / fresh): PF…",
-  "2026-12-21 FOUNDRY mean reversion / VWAP, 10 published rules as written, no tuning (research/foundry/revert/, PREREG b701e5b4, 30 variants, $250 risk, $1.90 + 1 tick, flat 15:55; PF and $/m…",
-  "2026-12-21 FOUNDRY calendar C1 macro announcement-day premium (Savor-Wilson 2013; long the 18:00-15:55 session of every CPI/PPI/NFP/FOMC day, stop 1 ATR14) (research/foundry/calendar/, PRER…"
+  "2026-12-22 FOUNDRY wave 2 s-trend C1 (research/foundry/s-trend/, PREREG 84f1a39f + addendum A e6b20c47, 64 variants, 1h-bar sim, $250 risk, costs in; 2021-25 / 2026H1 / Jul1-Oct16 / fresh O…",
+  "2026-12-22 FOUNDRY wave 2 s-trend C2 (research/foundry/s-trend/, PREREG 84f1a39f + addendum A e6b20c47, 64 variants, 1h-bar sim, $250 risk, costs in; 2021-25 / 2026H1 / Jul1-Oct16 / fresh O…",
+  "2026-12-22 FOUNDRY wave 2 s-trend C3 (research/foundry/s-trend/, PREREG 84f1a39f + addendum A e6b20c47, 64 variants, 1h-bar sim, $250 risk, costs in; 2021-25 / 2026H1 / Jul1-Oct16 / fresh O…",
+  "2026-12-22 FOUNDRY wave 2 s-trend C4 (research/foundry/s-trend/, PREREG 84f1a39f + addendum A e6b20c47, 64 variants, 1h-bar sim, $250 risk, costs in; 2021-25 / 2026H1 / Jul1-Oct16 / fresh O…",
+  "2026-12-22 FOUNDRY wave 2 s-trend C5 (research/foundry/s-trend/, PREREG 84f1a39f + addendum A e6b20c47, 64 variants, 1h-bar sim, $250 risk, costs in; 2021-25 / 2026H1 / Jul1-Oct16 / fresh O…",
+  "2026-12-22 FOUNDRY wave 2 s-trend C6 (research/foundry/s-trend/, PREREG 84f1a39f + addendum A e6b20c47, 64 variants, 1h-bar sim, $250 risk, costs in; 2021-25 / 2026H1 / Jul1-Oct16 / fresh O…",
+  "2026-12-22 FOUNDRY wave 2 s-trend C7 (research/foundry/s-trend/, PREREG 84f1a39f + addendum A e6b20c47, 64 variants, 1h-bar sim, $250 risk, costs in; 2021-25 / 2026H1 / Jul1-Oct16 / fresh O…",
+  "2026-12-22 FOUNDRY W2 s-volbreak WVBD Williams volatility breakout, single CME session (18:00 open +/- 0.5 x prior session range) (research/foundry/s-volbreak/, PREREG2 e2c99411, 36 lane va…",
+  "2026-12-22 FOUNDRY W2 s-volbreak NR7D Crabel NR7 breakout, next CME session only (research/foundry/s-volbreak/, PREREG2 e2c99411, 36 lane variants, NQ 5m, $250 risk, costs in, one CME sessi…",
+  "2026-12-22 FOUNDRY W2 s-volbreak NR4D Crabel NR4 breakout, next CME session only (research/foundry/s-volbreak/, PREREG2 e2c99411, 36 lane variants, NQ 5m, $250 risk, costs in, one CME sessi…",
+  "2026-12-22 FOUNDRY W2 s-volbreak IDNR4D ID/NR4 breakout, next CME session only (research/foundry/s-volbreak/, PREREG2 e2c99411, 36 lane variants, NQ 5m, $250 risk, costs in, one CME session…",
+  "2026-12-22 FOUNDRY W2 s-volbreak KC10D Keltner 10-day rule signal, one CME session (research/foundry/s-volbreak/, PREREG2 e2c99411, 36 lane variants, NQ 5m, $250 risk, costs in, one CME ses…",
+  "2026-12-22 FOUNDRY W2 s-volbreak ATRCD ATR channel EMA20 +/- 2 ATR10 signal, one CME session (research/foundry/s-volbreak/, PREREG2 e2c99411, 36 lane variants, NQ 5m, $250 risk, costs in, o…",
+  "2026-12-22 FOUNDRY W2 s-volbreak WVB Williams volatility breakout, swing (first profitable open) (research/foundry/s-volbreak/, PREREG 5b53cf56, 18 variants, NQ 5m, $250 risk, costs in, mul…"
  ],
  "learnings": [
   {
@@ -849,6 +849,66 @@
  ],
  "lessons": [
   {
+   "text": "Tested and rejected: 2026-12-22 FOUNDRY wave 2 s-trend C7 (research/foundry/s-trend/, PREREG 84f1a39f + addendum A e6b20c47, 64 variants, 1h-bar sim, $250 risk, costs in; 2021-25 / 2026H1 / Jul1-Oct16 / fresh O…",
+   "cat": "process",
+   "who": "dev",
+   "d": "2026-12-22",
+   "kind": "rejected",
+   "strength": 1,
+   "merged": 7,
+   "sources": [
+    {
+     "src": "docs/TESTED_AND_REJECTED.md",
+     "d": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "text": "Tested and rejected: 2026-12-22 FOUNDRY W2 s-volbreak WVBD Williams volatility breakout, single CME session (18:00 open +/- 0.5 x prior session range) (research/foundry/s-volbreak/, PREREG2 e2c99411, 36 lane va…",
+   "cat": "NQ strategy",
+   "who": "dev",
+   "d": "2026-12-22",
+   "kind": "rejected",
+   "strength": 1,
+   "merged": 2,
+   "sources": [
+    {
+     "src": "docs/TESTED_AND_REJECTED.md",
+     "d": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "text": "Tested and rejected: 2026-12-22 FOUNDRY W2 s-volbreak WVB Williams volatility breakout, swing (first profitable open) (research/foundry/s-volbreak/, PREREG 5b53cf56, 18 variants, NQ 5m, $250 risk, costs in, mul…",
+   "cat": "NQ strategy",
+   "who": "dev",
+   "d": "2026-12-22",
+   "kind": "rejected",
+   "strength": 1,
+   "merged": 1,
+   "sources": [
+    {
+     "src": "docs/TESTED_AND_REJECTED.md",
+     "d": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "text": "Tested and rejected: 2026-12-22 FOUNDRY W2 s-volbreak NR7D Crabel NR7 breakout, next CME session only (research/foundry/s-volbreak/, PREREG2 e2c99411, 36 lane variants, NQ 5m, $250 risk, costs in, one CME sessi…",
+   "cat": "NQ strategy",
+   "who": "dev",
+   "d": "2026-12-22",
+   "kind": "rejected",
+   "strength": 1,
+   "merged": 4,
+   "sources": [
+    {
+     "src": "docs/TESTED_AND_REJECTED.md",
+     "d": "2026-12-22"
+    }
+   ]
+  },
+  {
    "text": "The best-known published order-flow setups (CVD divergence, absorption, stacked imbalances, exhaustion print, CVD confirmation, book OFI, book imbalance, DOM pulling, walls/icebergs, block following, failed IB break wit…",
    "cat": "process",
    "who": "dev",
@@ -874,66 +934,6 @@
    "sources": [
     {
      "src": "research/writeups/foundry-calendar-2026-12-21.md",
-     "d": "2026-12-21"
-    }
-   ]
-  },
-  {
-   "text": "Tested and rejected: 2026-12-21 FOUNDRY mean reversion / VWAP, 10 published rules as written, no tuning (research/foundry/revert/, PREREG b701e5b4, 30 variants, $250 risk, $1.90 + 1 tick, flat 15:55; PF and $/m…",
-   "cat": "process",
-   "who": "dev",
-   "d": "2026-12-21",
-   "kind": "rejected",
-   "strength": 1,
-   "merged": 1,
-   "sources": [
-    {
-     "src": "docs/TESTED_AND_REJECTED.md",
-     "d": "2026-12-21"
-    }
-   ]
-  },
-  {
-   "text": "Tested and rejected: 2026-12-21 FOUNDRY cross-market / relative value (research/foundry/xmarket/, PREREG c55c4b94, 22 variants, per micro, costs in; ES 5m only 2025-04-14+ so ES-based rules = 2025-04..12 in the…",
-   "cat": "NQ strategy",
-   "who": "dev",
-   "d": "2026-12-21",
-   "kind": "rejected",
-   "strength": 1,
-   "merged": 1,
-   "sources": [
-    {
-     "src": "docs/TESTED_AND_REJECTED.md",
-     "d": "2026-12-21"
-    }
-   ]
-  },
-  {
-   "text": "Tested and rejected: 2026-12-21 FOUNDRY calendar C1 macro announcement-day premium (Savor-Wilson 2013; long the 18:00-15:55 session of every CPI/PPI/NFP/FOMC day, stop 1 ATR14) (research/foundry/calendar/, PRER…",
-   "cat": "NQ strategy",
-   "who": "dev",
-   "d": "2026-12-21",
-   "kind": "rejected",
-   "strength": 1,
-   "merged": 1,
-   "sources": [
-    {
-     "src": "docs/TESTED_AND_REJECTED.md",
-     "d": "2026-12-21"
-    }
-   ]
-  },
-  {
-   "text": "Tested and rejected: 2026-12-21 FOUNDRY auction VAA Value-area acceptance (research/foundry/auction/, PREREG 98a17de7, NQ 5m-built profile, $250/trade, costs in; 2021-25 / 2026H1 / Jul-Oct / fresh): PF 0.93 / 1…",
-   "cat": "NQ strategy",
-   "who": "dev",
-   "d": "2026-12-21",
-   "kind": "rejected",
-   "strength": 1,
-   "merged": 11,
-   "sources": [
-    {
-     "src": "docs/TESTED_AND_REJECTED.md",
      "d": "2026-12-21"
     }
    ]
@@ -1877,6 +1877,86 @@
   }
  ],
  "events": [
+  {
+   "t": 1797940800,
+   "who": "dev",
+   "kind": "writeup",
+   "ok": true,
+   "text": "Write-up: s-volbreak result (wave 2, 2026-12-22): swing 0 STRONG / 0 WATCH / 6 FAIL; single-session (MFFU) 0 / 0 / 6 (p…",
+   "src": "research/writeups/foundry-w2-s-volbreak-2026-12-22.md"
+  },
+  {
+   "t": 1797940800,
+   "who": "dev",
+   "kind": "writeup",
+   "ok": true,
+   "text": "Write-up: Foundry wave 2: volume / VSA / Wyckoff (2026-12-22)",
+   "src": "research/writeups/foundry-s-volume-2026-12-22.md"
+  },
+  {
+   "t": 1797940800,
+   "who": "dev",
+   "kind": "writeup",
+   "ok": true,
+   "text": "Write-up: Foundry wave 2: intraday momentum + dealer gamma (s-momentum), 2026-12-22",
+   "src": "research/writeups/foundry-s-momentum-2026-12-22.md"
+  },
+  {
+   "t": 1797940800,
+   "who": "dev",
+   "kind": "writeup",
+   "ok": true,
+   "text": "Write-up: Foundry wave 2: daily mean reversion (2026-12-22)",
+   "src": "research/writeups/foundry-s-dailyrev-2026-12-22.md"
+  },
+  {
+   "t": 1797940800,
+   "who": "dev",
+   "kind": "writeup",
+   "ok": true,
+   "text": "Write-up: Foundry wave 2: VWAP family (2026-12-22)",
+   "src": "research/writeups/foundry-s-vwap-2026-12-22.md"
+  },
+  {
+   "t": 1797940800,
+   "who": "dev",
+   "kind": "writeup",
+   "ok": true,
+   "text": "Write-up: Foundry wave 2: CTA trend following (2026-12-22)",
+   "src": "research/writeups/foundry-s-trend-2026-12-22.md"
+  },
+  {
+   "t": 1797940800,
+   "who": "dev",
+   "kind": "writeup",
+   "ok": true,
+   "text": "Write-up: Foundry wave 2, s-ml: machine learning done honestly (2026-12-22)",
+   "src": "research/writeups/foundry-s-ml-2026-12-22.md"
+  },
+  {
+   "t": 1797940800,
+   "who": "dev",
+   "kind": "writeup",
+   "ok": true,
+   "text": "Write-up: Foundry wave 2, s-book: a book of the wave-1 near-misses (2026-12-22)",
+   "src": "research/writeups/foundry-s-book-2026-12-22.md"
+  },
+  {
+   "t": 1797940800,
+   "who": "dev",
+   "kind": "writeup",
+   "ok": true,
+   "text": "Write-up: Calendar effects, wave 2 (2026-12-22): 0 of 5 rules survive",
+   "src": "research/writeups/s-calendar2-2026-12-22.md"
+  },
+  {
+   "t": 1797940800,
+   "who": "atlas",
+   "kind": "writeup",
+   "ok": true,
+   "text": "Write-up: ATLAS members in other sessions (foundry wave 2, lane s-atlasx, 2026-12-22)",
+   "src": "research/writeups/2026-12-22-s-atlasx.md"
+  },
   {
    "t": 1797904500,
    "who": "dev",
@@ -3638,49 +3718,49 @@
   {
    "name": "CBOE_vol_1d.csv",
    "last": "2026-09-17",
-   "days": 95,
+   "days": 96,
    "file": "data/CBOE_vol_1d.csv"
   },
   {
    "name": "ES_15m.csv",
    "last": "2026-10-16",
-   "days": 66,
+   "days": 67,
    "file": "data/ES_15m.csv"
   },
   {
    "name": "ES_1d.csv",
    "last": "2026-10-16",
-   "days": 66,
+   "days": 67,
    "file": "data/ES_1d.csv"
   },
   {
    "name": "ES_1h.csv",
    "last": "2026-10-16",
-   "days": 66,
+   "days": 67,
    "file": "data/ES_1h.csv"
   },
   {
    "name": "ES_5m.csv",
    "last": "2026-10-16",
-   "days": 66,
+   "days": 67,
    "file": "data/ES_5m.csv"
   },
   {
    "name": "GEX_1d.csv",
    "last": "2026-10-16",
-   "days": 66,
+   "days": 67,
    "file": "data/GEX_1d.csv"
   },
   {
    "name": "NQ_1d.csv",
    "last": "2026-10-16",
-   "days": 66,
+   "days": 67,
    "file": "data/NQ_1d.csv"
   },
   {
    "name": "tv_mnq_5m_2026-10-16.csv",
    "last": "2026-10-16",
-   "days": 66,
+   "days": 67,
    "file": "data/tv_mnq_5m_2026-10-16.csv"
   }
  ],
@@ -3746,7 +3826,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797906960,
+   "t": 1797914280,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3768,122 +3848,106 @@
   "available": true,
   "commits": [
    {
-    "t": 1797906936,
+    "t": 1797913351,
+    "s": "Land night-1222-d-trading (Every trade on Trading chrome, light mode, folds; Bots live readable in light; MFF…"
+   },
+   {
+    "t": 1797913285,
+    "s": "Merge branch 'night-1222-d-spiders' of https://github.com/dcondax1-wq/Olympus into pc"
+   },
+   {
+    "t": 1797913284,
+    "s": "Merge branch 'night-1222-d-trading' of https://github.com/dcondax1-wq/Olympus into pc"
+   },
+   {
+    "t": 1797912093,
+    "s": "test_nqdeep: privacy check flags a balance key or number, not the word in a sentence (was a false red on pc)"
+   },
+   {
+    "t": 1797911583,
+    "s": "Land night-1222-d-data: calmer data hubs (calm.css), Data page one effect, 12px+ text; worker cache le-public…"
+   },
+   {
+    "t": 1797911549,
+    "s": "d-spiders: one calm effect on the Scout wall, what each spider thinks first, flat Spider Picks"
+   },
+   {
+    "t": 1797911491,
+    "s": "Merge branch 'night-1222-d-data' of https://github.com/dcondax1-wq/Olympus into pc"
+   },
+   {
+    "t": 1797911489,
+    "s": "Foundry page fix: leaderboard.json had bare Infinity (PF) - JSON.parse failed on the phone; write inf as text…"
+   },
+   {
+    "t": 1797911254,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    },
    {
-    "t": 1797906910,
+    "t": 1797911216,
     "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
    },
    {
-    "t": 1797906891,
-    "s": "Owner to-do on the site: EXPORT_ALL.bat + sign in (drop the stale 'make the repo private' step); finder 21:30…"
+    "t": 1797911208,
+    "s": "STATE + ledger: night-1222 strategy wave result (0 STRONG, 2 to forward paper)"
    },
    {
-    "t": 1797905854,
+    "t": 1797911207,
+    "s": "Design wave 12-22 (d-trading): Every trade gets the Trading chrome + light mode and folds its deep cards (22.…"
+   },
+   {
+    "t": 1797911187,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    },
    {
-    "t": 1797905814,
+    "t": 1797911150,
     "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
    },
    {
-    "t": 1797905756,
-    "s": "LEDGER: the nightly's z50k SIZE -$108.54 is a livegap label error (ATLAS combo row tagged LIT), not a leak"
+    "t": 1797911142,
+    "s": "Foundry 2: land s-momentum (0 of 5); all 10 strategy lanes landed; leaderboard rebuilt"
    },
    {
-    "t": 1797905592,
+    "t": 1797911142,
+    "s": "Merge branch 'night-1222-s-momentum' of https://github.com/dcondax1-wq/Olympus into pc"
+   },
+   {
+    "t": 1797911124,
+    "s": "foundry s-momentum: 5 rules / 15 variants, 0 STRONG / 0 WATCH (RESULT, results.json, rejected line)"
+   },
+   {
+    "t": 1797911042,
+    "s": "Nightly: run the wave-2 forward paper log (Turtle 1h + Williams day breakout)"
+   },
+   {
+    "t": 1797911006,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    },
    {
-    "t": 1797905544,
-    "s": "Nightly learning 2026-12-21"
-   },
-   {
-    "t": 1797904281,
-    "s": "data: PC bars to 2026-12-21 (append-only, tools/data_pull.py --commit-data)"
-   },
-   {
-    "t": 1797898658,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797898623,
+    "t": 1797910970,
     "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
    },
    {
-    "t": 1797898616,
-    "s": "site data refresh"
+    "t": 1797910962,
+    "s": "Foundry 2: land forward2 paper log (Turtle 1h session form + Williams day breakout, frozen from 12-22) and s-…"
    },
    {
-    "t": 1797898610,
-    "s": "STATE: 12-21 evening (published v393, F7 paper on, Rapid #2 keep-alive due Tue)"
+    "t": 1797910951,
+    "s": "Merge branch 'night-1222-s-dailyrev' of https://github.com/dcondax1-wq/Olympus into pc"
    },
    {
-    "t": 1797898456,
-    "s": "JARVIS search index rebuilt before publish"
+    "t": 1797910950,
+    "s": "Merge branch 'night-1222-s-trend' of https://github.com/dcondax1-wq/Olympus into pc"
    },
    {
-    "t": 1797896030,
+    "t": 1797910934,
+    "s": "foundry s-dailyrev: judge the pre-registered MFFU form (lead note), still 0 STRONG / 0 WATCH"
+   },
+   {
+    "t": 1797910930,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797895995,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797895987,
-    "s": "Finder 18:30 ET: PC took the retry update (sign-in fix in); owner step back to one click"
-   },
-   {
-    "t": 1797893387,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797893354,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797893347,
-    "s": "STATE + LEDGER: PC not reading control commands since the 16:14 update; owner step = UPDATE.bat then EXPORT_A…"
-   },
-   {
-    "t": 1797891842,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797891806,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797891797,
-    "s": "STATE: 12-21 17:25 ET (export sign-in = the owner's one step when home)"
-   },
-   {
-    "t": 1797891457,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797891429,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
    }
   ],
-  "branches": [
-   {
-    "name": "worktree-agent-a280f8518b471d0aa",
-    "t": 1794697955,
-    "s": "OLYMPUS backup: the code is on branch pc"
-   },
-   {
-    "name": "worktree-agent-ab0f2d86185974d78",
-    "t": 1794697955,
-    "s": "OLYMPUS backup: the code is on branch pc"
-   },
-   {
-    "name": "worktree-agent-aba68264ffde19812",
-    "t": 1794697955,
-    "s": "OLYMPUS backup: the code is on branch pc"
-   }
-  ]
+  "branches": []
  }
 }
