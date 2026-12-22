@@ -1878,6 +1878,22 @@
  ],
  "events": [
   {
+   "t": 1797904500,
+   "who": "dev",
+   "kind": "run",
+   "ok": true,
+   "text": "1 research run stored (baseline): 1 open.",
+   "src": "research/runs"
+  },
+  {
+   "t": 1797904440,
+   "who": "atlas",
+   "kind": "run",
+   "ok": true,
+   "text": "1 research run stored (other): 1 open.",
+   "src": "research/runs"
+  },
+  {
    "t": 1797854400,
    "who": "dev",
    "kind": "writeup",
@@ -1980,22 +1996,6 @@
    "ok": true,
    "text": "Write-up: How much can we make a month from January? (day-1220-quant-money, 2026-12-20)",
    "src": "research/writeups/day-1220-quant-money.md"
-  },
-  {
-   "t": 1797645660,
-   "who": "dev",
-   "kind": "run",
-   "ok": true,
-   "text": "1 research run stored (baseline): 1 open.",
-   "src": "research/runs"
-  },
-  {
-   "t": 1797645600,
-   "who": "atlas",
-   "kind": "run",
-   "ok": true,
-   "text": "1 research run stored (other): 1 open.",
-   "src": "research/runs"
   },
   {
    "t": 1796644800,
@@ -3746,7 +3746,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797898440,
+   "t": 1797906960,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3767,6 +3767,58 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1797906936,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797906910,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797906891,
+    "s": "Owner to-do on the site: EXPORT_ALL.bat + sign in (drop the stale 'make the repo private' step); finder 21:30…"
+   },
+   {
+    "t": 1797905854,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797905814,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797905756,
+    "s": "LEDGER: the nightly's z50k SIZE -$108.54 is a livegap label error (ATLAS combo row tagged LIT), not a leak"
+   },
+   {
+    "t": 1797905592,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797905544,
+    "s": "Nightly learning 2026-12-21"
+   },
+   {
+    "t": 1797904281,
+    "s": "data: PC bars to 2026-12-21 (append-only, tools/data_pull.py --commit-data)"
+   },
+   {
+    "t": 1797898658,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797898623,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797898616,
+    "s": "site data refresh"
+   },
+   {
+    "t": 1797898610,
+    "s": "STATE: 12-21 evening (published v393, F7 paper on, Rapid #2 keep-alive due Tue)"
+   },
    {
     "t": 1797898456,
     "s": "JARVIS search index rebuilt before publish"
@@ -3814,60 +3866,24 @@
    {
     "t": 1797891429,
     "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797891422,
-    "s": "EXPORT ALL: a dead saved GitHub sign-in no longer blocks the window at the PC (owner 12-21 17:15 ET)"
-   },
-   {
-    "t": 1797890820,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797890791,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797890784,
-    "s": "run_everything: never ask for 'Connect on startup' (owner's NinjaTrader has no Configure; owner 12-21)"
-   },
-   {
-    "t": 1797890442,
-    "s": "Kalshi cloud paper: 2026-12-21 (21 live-leg bets +$2.83; all legs 35 bets -$9.75)"
-   },
-   {
-    "t": 1797888876,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797888849,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797888842,
-    "s": "LEDGER: 12-21 16:33 ET check (update in, LIT paused, export running, upload waits on sign-in)"
-   },
-   {
-    "t": 1797887696,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797887661,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797887652,
-    "s": "LEDGER: 12-21 16:15 ET landing (LIT pause + EXPORT ALL + cloud go)"
-   },
-   {
-    "t": 1797887611,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797887578,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
    }
   ],
-  "branches": []
+  "branches": [
+   {
+    "name": "worktree-agent-a280f8518b471d0aa",
+    "t": 1794697955,
+    "s": "OLYMPUS backup: the code is on branch pc"
+   },
+   {
+    "name": "worktree-agent-ab0f2d86185974d78",
+    "t": 1794697955,
+    "s": "OLYMPUS backup: the code is on branch pc"
+   },
+   {
+    "name": "worktree-agent-aba68264ffde19812",
+    "t": 1794697955,
+    "s": "OLYMPUS backup: the code is on branch pc"
+   }
+  ]
  }
 }
