@@ -1,8 +1,8 @@
 {
  "v": 1,
  "kind": "olympus-money-truth",
- "built": 1797916311,
- "asof": "2026-12-22T00:11:51-05:00",
+ "built": 1797919746,
+ "asof": "2026-12-22T01:09:06-05:00",
  "stale_after_h": 36,
  "rule": "Four buckets, never added together: paid (realized), spent (purchases), open (sim, not money), projections (ESTIMATES).",
  "realized": {
@@ -59,16 +59,7 @@
   ],
   "draft_total": 0,
   "drafts": [],
-  "questions": [
-   {
-    "date": null,
-    "what": "Rapid EOD 50K #3 (only if bought), one-time",
-    "type": "Eval purchase",
-    "usd": 165.0,
-    "status": "unknown: owner to say if bought",
-    "note": "the PC shows a Rapid EOD 50K slot at $50,000 with no trades; STATE calls it an empty slot to switch off. Bought or not?"
-   }
-  ],
+  "questions": [],
   "source": "research/business/expenses.csv",
   "draft_source": "research/business/expenses_draft.csv",
   "asof": "2026-12-21",
@@ -87,7 +78,7 @@
     "start": 50000.0,
     "balance": 51350.66,
     "profit": 1350.66,
-    "asof": "2026-12-22T00:00:01-05:00"
+    "asof": "2026-12-22T00:59:39-05:00"
    },
    {
     "name": "ATLAS",
@@ -96,7 +87,7 @@
     "start": 25000.0,
     "balance": 25429.18,
     "profit": 429.18,
-    "asof": "2026-12-22T00:00:01-05:00"
+    "asof": "2026-12-22T00:59:39-05:00"
    },
    {
     "name": "Rapid EOD 25K",
@@ -105,7 +96,7 @@
     "start": 25000.0,
     "balance": 25238.2,
     "profit": 238.2,
-    "asof": "2026-12-22T00:00:01-05:00"
+    "asof": "2026-12-22T00:59:39-05:00"
    },
    {
     "name": "Rapid EOD 25K #2",
@@ -114,7 +105,7 @@
     "start": 25000.0,
     "balance": 24888.86,
     "profit": -111.14,
-    "asof": "2026-12-22T00:00:01-05:00"
+    "asof": "2026-12-22T00:59:39-05:00"
    },
    {
     "name": "Zlarior 25K #2",
@@ -123,10 +114,10 @@
     "start": 25000.0,
     "balance": 25238.8,
     "profit": 238.8,
-    "asof": "2026-12-22T00:00:01-05:00"
+    "asof": "2026-12-22T00:59:39-05:00"
    }
   ],
-  "asof": "2026-12-22T00:00:01-05:00",
+  "asof": "2026-12-22T00:59:39-05:00",
   "source": "the PC's status report (tools/board.py: heartbeat + signed ntfy post)",
   "note": "Balances on MFFU's sim and eval accounts. A payout turns part of it into real money; a lost account turns it into $0."
  },

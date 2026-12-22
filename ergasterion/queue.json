@@ -3826,7 +3826,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797916260,
+   "t": 1797919740,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3847,6 +3847,46 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1797919700,
+    "s": "Land night-1222-d-reds: 18 pre-existing red suites green (real fixes: research pages kept in the frame, money…"
+   },
+   {
+    "t": 1797919368,
+    "s": "Merge branch 'night-1222-d-reds' of https://github.com/dcondax1-wq/Olympus into pc"
+   },
+   {
+    "t": 1797919133,
+    "s": "night-1222-d-reds: version bumps (bump_versions --apply --base origin/pc), sw.js left to the lead"
+   },
+   {
+    "t": 1797918188,
+    "s": "night-1222-d-reds batch 4: jarvis suites green"
+   },
+   {
+    "t": 1797917723,
+    "s": "night-1222-d-reds batch 3: vault scroll timing, cleandash to the 11-23 payout rule"
+   },
+   {
+    "t": 1797917536,
+    "s": "night-1222-d-reds batch 2: obsidian accent pins, money truth answered rows, botlight = 34 KB, biz fixture"
+   },
+   {
+    "t": 1797917332,
+    "s": "night-1222-d-reds batch 1: stale pins + way home on research/, nq terminal/trainer"
+   },
+   {
+    "t": 1797916516,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797916485,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797916478,
+    "s": "STATE: design wave landed + live (v397), d-reds fix lane started"
+   },
    {
     "t": 1797916194,
     "s": "DATA_FLOW: Foundry leaderboard row (test_data_flow 12/12)"
@@ -3906,46 +3946,6 @@
    {
     "t": 1797911491,
     "s": "Merge branch 'night-1222-d-data' of https://github.com/dcondax1-wq/Olympus into pc"
-   },
-   {
-    "t": 1797911489,
-    "s": "Foundry page fix: leaderboard.json had bare Infinity (PF) - JSON.parse failed on the phone; write inf as text…"
-   },
-   {
-    "t": 1797911254,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797911216,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797911208,
-    "s": "STATE + ledger: night-1222 strategy wave result (0 STRONG, 2 to forward paper)"
-   },
-   {
-    "t": 1797911207,
-    "s": "Design wave 12-22 (d-trading): Every trade gets the Trading chrome + light mode and folds its deep cards (22.…"
-   },
-   {
-    "t": 1797911187,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797911150,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797911142,
-    "s": "Foundry 2: land s-momentum (0 of 5); all 10 strategy lanes landed; leaderboard rebuilt"
-   },
-   {
-    "t": 1797911142,
-    "s": "Merge branch 'night-1222-s-momentum' of https://github.com/dcondax1-wq/Olympus into pc"
-   },
-   {
-    "t": 1797911124,
-    "s": "foundry s-momentum: 5 rules / 15 variants, 0 STRONG / 0 WATCH (RESULT, results.json, rejected line)"
    }
   ],
   "branches": [
