@@ -1,8 +1,8 @@
 {
  "v": 1,
  "name": "Ergasterion lessons",
- "asof": "2026-12-20",
- "say": "This week we wrote down 5 lessons. The strongest (2 files agree): LIT run through it on ES loses -$1,056 per micro (-$13k at LIT size): no edge, as twice before. What changed our mind: The coverage map's -$7.0k at 05:00-06:00 / -$6.8k at 06:30 is mostly ATLAS EMA in 2021-24 (the pick found it: -$11.2k), and it does not hold in Jul-Oct 2026.",
+ "asof": "2026-12-21",
+ "say": "This week we wrote down 7 lessons. The strongest (2 files agree): LIT run through it on ES loses -$1,056 per micro (-$13k at LIT size): no edge, as twice before. What changed our mind: The coverage map's -$7.0k at 05:00-06:00 / -$6.8k at 06:30 is mostly ATLAS EMA in 2021-24 (the pick found it: -$11.2k), and it does not hold in Jul-Oct 2026.",
  "week": [
   {
    "text": "LIT run through it on ES loses -$1,056 per micro (-$13k at LIT size): no edge, as twice before.",
@@ -15,39 +15,57 @@
    ]
   },
   {
-   "text": "Tested and rejected: 2026-12-20 day-1220-quant-levels: \"LIT / ATLAS fail in 2021-25 because the VIX-band target was computed on back-adjusted (too high) prices\" - REJECTED as the explanation. True-level band (a…",
-   "cat": "NQ strategy",
-   "d": "2026-12-20",
-   "strength": 1,
-   "sources": [
-    "docs/TESTED_AND_REJECTED.md"
-   ]
-  },
-  {
-   "text": "Tested and rejected: 2026-12-20 DAY quant-edge: volatility level in % / VIX / VXN, sweep-reverses-by-the-close rate, RTH trend efficiency, 30-min autocorrelation and the 0DTE era (2023+) as explanations of the…",
-   "cat": "NQ strategy",
-   "d": "2026-12-20",
-   "strength": 1,
-   "sources": [
-    "docs/TESTED_AND_REJECTED.md"
-   ]
-  },
-  {
-   "text": "Tested and rejected: 2026-12-20 DAY quant-edge: edge alarm v1, a 6-bin \"trade shape\" SPRT on each bot's own trades (2026 Jan 1-Oct 16 bin shares vs 2021-11..2025-12, alpha = beta 0.10; tools/quant/edge_alarm.py…",
+   "text": "The best-known published order-flow setups (CVD divergence, absorption, stacked imbalances, exhaustion print, CVD confirmation, book OFI, book imbalance, DOM pulling, walls/icebergs, block following, failed IB break wit…",
    "cat": "process",
-   "d": "2026-12-20",
+   "d": "2026-12-21",
+   "strength": 1,
+   "sources": [
+    "research/writeups/foundry-orderflow-2026-12-21.md"
+   ]
+  },
+  {
+   "text": "Tested and rejected: 2026-12-21 FOUNDRY mean reversion / VWAP, 10 published rules as written, no tuning (research/foundry/revert/, PREREG b701e5b4, 30 variants, $250 risk, $1.90 + 1 tick, flat 15:55; PF and $/m…",
+   "cat": "process",
+   "d": "2026-12-21",
    "strength": 1,
    "sources": [
     "docs/TESTED_AND_REJECTED.md"
    ]
   },
   {
-   "text": "Tested and rejected: 2026-12-20 DAY quant-edge: \"2026 works because a fixed cost is a smaller share at NQ 28k\" (H1; monthly mean R vs costs in R, 2021-11..2026-12, Spearman + 2,000 permutations, Holm 10): costs…",
+   "text": "Tested and rejected: 2026-12-21 FOUNDRY cross-market / relative value (research/foundry/xmarket/, PREREG c55c4b94, 22 variants, per micro, costs in; ES 5m only 2025-04-14+ so ES-based rules = 2025-04..12 in the…",
    "cat": "NQ strategy",
-   "d": "2026-12-20",
+   "d": "2026-12-21",
    "strength": 1,
    "sources": [
     "docs/TESTED_AND_REJECTED.md"
+   ]
+  },
+  {
+   "text": "Tested and rejected: 2026-12-21 FOUNDRY calendar C1 macro announcement-day premium (Savor-Wilson 2013; long the 18:00-15:55 session of every CPI/PPI/NFP/FOMC day, stop 1 ATR14) (research/foundry/calendar/, PRER…",
+   "cat": "NQ strategy",
+   "d": "2026-12-21",
+   "strength": 1,
+   "sources": [
+    "docs/TESTED_AND_REJECTED.md"
+   ]
+  },
+  {
+   "text": "Tested and rejected: 2026-12-21 FOUNDRY auction VAA Value-area acceptance (research/foundry/auction/, PREREG 98a17de7, NQ 5m-built profile, $250/trade, costs in; 2021-25 / 2026H1 / Jul-Oct / fresh): PF 0.93 / 1…",
+   "cat": "NQ strategy",
+   "d": "2026-12-21",
+   "strength": 1,
+   "sources": [
+    "docs/TESTED_AND_REJECTED.md"
+   ]
+  },
+  {
+   "text": "All are long-only session holds that earn NQ's 2026 up-drift and fail 2021-25 or Jul-Oct; best placebo p 0.065.",
+   "cat": "NQ strategy",
+   "d": "2026-12-21",
+   "strength": 1,
+   "sources": [
+    "research/writeups/foundry-calendar-2026-12-21.md"
    ]
   }
  ],

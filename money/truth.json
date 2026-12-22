@@ -1,8 +1,8 @@
 {
  "v": 1,
  "kind": "olympus-money-truth",
- "built": 1797849822,
- "asof": "2026-12-21T05:43:42-05:00",
+ "built": 1797898479,
+ "asof": "2026-12-21T19:14:39-05:00",
  "stale_after_h": 36,
  "rule": "Four buckets, never added together: paid (realized), spent (purchases), open (sim, not money), projections (ESTIMATES).",
  "realized": {
@@ -12,14 +12,14 @@
   "n": 0,
   "items": [],
   "source": "research/business/payouts.csv",
-  "asof": "2026-12-16"
+  "asof": "2026-12-20"
  },
  "spent": {
   "label": "Spent on evals: purchases you made",
   "state": "ok",
-  "total": 91.8,
-  "confirmed_total": 91.8,
-  "n": 1,
+  "total": 392.2,
+  "confirmed_total": 392.2,
+  "n": 5,
   "items": [
    {
     "date": "2026-10-19",
@@ -27,43 +27,38 @@
     "type": "Eval purchase",
     "usd": 91.8,
     "status": "confirmed"
-   }
-  ],
-  "draft_total": 300.4,
-  "drafts": [
+   },
    {
     "date": "2026-10-26",
     "what": "ATLAS: Builder 25K eval, one-time",
     "type": "Eval purchase",
     "usd": 43.0,
-    "status": "draft: owner to confirm",
-    "note": "date + price from CLAUDE_REFERENCE ('the ATLAS 25K of 2026-10-26 $43'); passed Nov 17, funded $0 activation"
+    "status": "confirmed"
    },
    {
     "date": "2026-11-18",
     "what": "Zlarior 25K #2: Builder 25K eval, one-time",
     "type": "Eval purchase",
     "usd": 63.0,
-    "status": "draft: owner to confirm",
-    "note": "STATE: started Nov 18 (bought Nov 17 or 18?); $63 CLUB or the $43 deal?"
+    "status": "confirmed"
    },
    {
     "date": "2026-11-19",
-    "what": "Rapid EOD 25K #1 (daily-loss version), one-time",
+    "what": "Rapid EOD 25K #1, one-time",
     "type": "Eval purchase",
     "usd": 97.2,
-    "status": "draft: owner to confirm",
-    "note": "STATE_HISTORY: owner bought it 2026-11-19 20:15 ET, the DLL version ('get its $ amount from him': may be under $97.20)"
+    "status": "confirmed"
    },
    {
     "date": "2026-12-03",
     "what": "Rapid EOD 25K #2, one-time",
     "type": "Eval purchase",
     "usd": 97.2,
-    "status": "draft: owner to confirm",
-    "note": "STATE 12-03 20:32 ET: 'Owner buying ONE Rapid EOD 25K tonight ($97.20 CLUB)'; on the PC since then"
+    "status": "confirmed"
    }
   ],
+  "draft_total": 0,
+  "drafts": [],
   "questions": [
    {
     "date": null,
@@ -76,14 +71,14 @@
   ],
   "source": "research/business/expenses.csv",
   "draft_source": "research/business/expenses_draft.csv",
-  "asof": "2026-12-16",
+  "asof": "2026-12-21",
   "note": "Only confirmed purchases are in the total. Drafts wait for your yes (research/business/expenses_draft.csv)."
  },
  "open": {
   "label": "Open account profit (sim / eval): NOT money until a payout reaches your bank",
   "sim": true,
   "state": "ok",
-  "total": 2138,
+  "total": 2146,
   "items": [
    {
     "name": "Zlarior",
@@ -92,7 +87,7 @@
     "start": 50000.0,
     "balance": 51350.66,
     "profit": 1350.66,
-    "asof": "2026-12-21T05:42:09-05:00"
+    "asof": "2026-12-21T19:02:04-05:00"
    },
    {
     "name": "ATLAS",
@@ -101,16 +96,16 @@
     "start": 25000.0,
     "balance": 25429.18,
     "profit": 429.18,
-    "asof": "2026-12-21T05:42:09-05:00"
+    "asof": "2026-12-21T19:02:04-05:00"
    },
    {
     "name": "Rapid EOD 25K",
     "plan": "MFFU Rapid EOD 25K",
     "stage": "eval",
     "start": 25000.0,
-    "balance": 25230.58,
-    "profit": 230.58,
-    "asof": "2026-12-21T05:42:09-05:00"
+    "balance": 25238.2,
+    "profit": 238.2,
+    "asof": "2026-12-21T19:02:04-05:00"
    },
    {
     "name": "Rapid EOD 25K #2",
@@ -119,7 +114,7 @@
     "start": 25000.0,
     "balance": 24888.86,
     "profit": -111.14,
-    "asof": "2026-12-21T05:42:09-05:00"
+    "asof": "2026-12-21T19:02:04-05:00"
    },
    {
     "name": "Zlarior 25K #2",
@@ -128,10 +123,10 @@
     "start": 25000.0,
     "balance": 25238.8,
     "profit": 238.8,
-    "asof": "2026-12-21T05:42:09-05:00"
+    "asof": "2026-12-21T19:02:04-05:00"
    }
   ],
-  "asof": "2026-12-21T05:42:09-05:00",
+  "asof": "2026-12-21T19:02:04-05:00",
   "source": "the PC's status report (tools/board.py: heartbeat + signed ntfy post)",
   "note": "Balances on MFFU's sim and eval accounts. A payout turns part of it into real money; a lost account turns it into $0."
  },
@@ -176,6 +171,6 @@
  "net": {
   "label": "Net real money = paid - spent (confirmed). Open profit and estimates are not in it.",
   "state": "ok",
-  "usd": -91.8
+  "usd": -392.2
  }
 }

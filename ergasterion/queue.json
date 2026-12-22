@@ -1,6 +1,6 @@
 {
  "v": 2,
- "asof": "2026-12-20",
+ "asof": "2026-12-21",
  "note": "Built from handoff/QUEUE.md, research/writeups, research/runs, the Archive index, the Mind's proposals and git (when present) by tools/ergasterion_build.py. Plain text only; nothing here is a trade.",
  "queue": {
   "total": 67,
@@ -190,8 +190,64 @@
   ]
  },
  "writeups": {
-  "count": 314,
+  "count": 322,
   "latest": [
+   {
+    "date": "2026-12-21",
+    "title": "Foundry: cross-market / relative value (2026-12-21)",
+    "status": "",
+    "summary": "",
+    "file": "research/writeups/foundry-xmarket-2026-12-21.md"
+   },
+   {
+    "date": "2026-12-21",
+    "title": "Foundry: trend and intraday momentum (2026-12-21)",
+    "status": "",
+    "summary": "",
+    "file": "research/writeups/foundry-trend-2026-12-21.md"
+   },
+   {
+    "date": "2026-12-21",
+    "title": "Foundry: mean reversion and VWAP, 10 published rules, 0 survivors (2026-12-21)",
+    "status": "",
+    "summary": "",
+    "file": "research/writeups/foundry-revert-2026-12-21.md"
+   },
+   {
+    "date": "2026-12-21",
+    "title": "Foundry order-flow lane - 11 textbook order-flow strategies pre-registered and built; verdict on the PC's year",
+    "status": "pending",
+    "summary": "The best-known published order-flow setups (CVD divergence, absorption, stacked imbalances, exhaustion print, CVD confirmation, book OFI, book imbalance, DOM pulling, walls/icebergs, block following, failed IB break wit…",
+    "file": "research/writeups/foundry-orderflow-2026-12-21.md"
+   },
+   {
+    "date": "2026-12-21",
+    "title": "Foundry ORB lane: 10 published opening-range / session breakouts (2026-12-21)",
+    "status": "",
+    "summary": "",
+    "file": "research/writeups/foundry-orb-2026-12-21.md"
+   },
+   {
+    "date": "2026-12-21",
+    "title": "Foundry ICT lane (2026-12-21): 10 public ICT / smart-money models, 5m and 1m, no tuning",
+    "status": "",
+    "summary": "",
+    "file": "research/writeups/foundry-ict-2026-12-21.md"
+   },
+   {
+    "date": "2026-12-21",
+    "title": "Foundry calendar / events / volatility regimes - 5 new published effects, 0 survivors",
+    "status": "rejected",
+    "summary": "All are long-only session holds that earn NQ's 2026 up-drift and fail 2021-25 or Jul-Oct; best placebo p 0.065.",
+    "file": "research/writeups/foundry-calendar-2026-12-21.md"
+   },
+   {
+    "date": "2026-12-21",
+    "title": "Foundry: Auction Market Theory / Market Profile (2026-12-21, lane day-1221-f-auction)",
+    "status": "",
+    "summary": "",
+    "file": "research/writeups/2026-12-21-foundry-auction.md"
+   },
    {
     "date": "2026-12-20",
     "title": "How much can we make a month from January? (day-1220-quant-money, 2026-12-20)",
@@ -219,66 +275,16 @@
     "status": "",
     "summary": "",
     "file": "research/writeups/day-1220-quant-events.md"
-   },
-   {
-    "date": "2026-12-20",
-    "title": "Does the edge still hold? (lane day-1220-quant-edge, 2026-12-20)",
-    "status": "",
-    "summary": "",
-    "file": "research/writeups/day-1220-quant-edge.md"
-   },
-   {
-    "date": "2026-12-07",
-    "title": "K8 on its most profitable conditions (2026-12-07): the live set already is; nothing narrower won in both halv…",
-    "status": "",
-    "summary": "",
-    "file": "research/writeups/kalshi-k8-conditions-2026-12-07.md"
-   },
-   {
-    "date": "2026-12-02",
-    "title": "Tier-1 news days: skip the release hour / RTH / whole day (ATLAS, LIT). RESULT 2026-12-02",
-    "status": "",
-    "summary": "",
-    "file": "research/writeups/newsday-skip-2026-12-02.md"
-   },
-   {
-    "date": "2026-11-30",
-    "title": "EMPIRE breakout result (2026-11-30, research only, paper)",
-    "status": "",
-    "summary": "",
-    "file": "research/writeups/empire-breakout-2026-11-30.md"
-   },
-   {
-    "date": "2026-11-28",
-    "title": "Setup grades A+/A/B/C + conviction sizing for LIT, ATLAS",
-    "status": "rejected",
-    "summary": "For you: the grade only works on the months it was fitted on, so betting bigger on 'good' setups is betting bigger on noise; keep today's size.",
-    "file": "research/writeups/setup-grades-2026-11-28.md"
-   },
-   {
-    "date": "2026-11-28",
-    "title": "First payout, account by account: what MFFU needs, how far away, and when",
-    "status": "finding",
-    "summary": "ATLAS 25K funded needs $1,350 profit for its first payout and has $401, so $949 to go: about Dec 28 at $50 a session, the full $1,000 ask about Jan 19.",
-    "file": "research/writeups/payout-ready-2026-11-28.md"
-   },
-   {
-    "date": "2026-11-28",
-    "title": "NQ order flow lane A: full-year out-of-sample check (did not run)",
-    "status": "pending",
-    "summary": "The year of new tick days never reached the cloud (the PC answered neither ask), so lane A has no out-of-sample score yet; the in-sample rerun is +$2,931 at 1 micro over 43 days, and under the $50-a-trade cap only 16 of…",
-    "file": "research/writeups/orderflow-oos-2026-11-28.md"
-   },
-   {
-    "date": "2026-11-28",
-    "title": "All strategies on our 4 accounts: fastest first payout (LIT + ATLAS mixes)",
-    "status": "promising",
-    "summary": "For you: the funded ATLAS 25K can pay in December (median Dec 29 in a Jan-Jun-like market); the 3 evals must pass first, so their first payout is late Jan to mid-Mar, and in a 2021-25-like market every mix loses.",
-    "file": "research/writeups/allstrats-2026-11-28.md"
    }
   ]
  },
  "rejected": [
+  {
+   "date": "2026-12-21",
+   "title": "Foundry calendar / events / volatility regimes - 5 new published effects, 0 survivors",
+   "file": "research/writeups/foundry-calendar-2026-12-21.md",
+   "summary": "All are long-only session holds that earn NQ's 2026 up-drift and fail 2021-25 or Jul-Oct; best placebo p 0.065."
+  },
   {
    "date": "2026-11-28",
    "title": "Setup grades A+/A/B/C + conviction sizing for LIT, ATLAS",
@@ -338,31 +344,39 @@
    "title": "Edge hunt lane B (2026-11-22) - cross-asset NQ triggers (dealer gamma, vol term structure, ES/NQ relative str…",
    "file": "research/writeups/edge-b-cross-2026-11-22.md",
    "summary": "The gamma day-type switch (negative gamma = trend, positive gamma = fade) fails in both 2026 halves and 2021-24."
-  },
-  {
-   "date": "2026-11-21",
-   "title": "Thanksgiving week, roll weeks, Dec 15 - Jan 5 and FOMC days for LIT and ATLAS - sit out / half size beats tra…",
-   "file": "research/writeups/holidays-2026-11-21.md",
-   "summary": "LIT roll window and holiday-thin days were already rejected (S2 edge 2026-11-15) - shown only."
   }
  ],
  "rejected_ref": [
-  "2026-12-21 NIGHT beyond-NQ E1 F7 VIX1D/VIX overnight long on ES, unchanged rule (research/quant/beyond1221/, PREREG a3c406d9; 1 micro, $1.90 + 1 tick; P1 2021-25 (ES: 2025 Apr-Dec) / Jan-Ju…",
-  "2026-12-21 NIGHT beyond-NQ L1 LIT port on ES, live settings scaled, no tuning (research/quant/beyond1221/, PREREG a3c406d9; 1 micro, $1.90 + 1 tick; P1 2021-25 (ES: 2025 Apr-Dec) / Jan-Jun…",
-  "2026-12-21 NIGHT beyond-NQ A1-A3 ATLAS port on ES (EMA / SR / MD, k_of(MES), no tuning) (research/quant/beyond1221/, PREREG a3c406d9; 1 micro, $1.90 + 1 tick; P1 2021-25 (ES: 2025 Apr-Dec)…",
-  "2026-12-21 NIGHT beyond-NQ structural flows (research/quant/beyond1221/, PREREG a3c406d9; 1 micro, $1.90 + 1 tick; P1 2021-25 (ES: 2025 Apr-Dec) / Jan-Jun / Jul-Oct16 / fresh): triple-witch…",
-  "2026-12-21 NIGHT quant study F1 range-forecast ORB break (research/quant/study1221/, PREREG 86f2a269; walk-forward ridge forecast of next-day excess range from VIX, VXN-VIX, VIX9D/VIX, VIX/…",
-  "2026-12-21 NIGHT quant study F2 range-forecast failed-break fade (same study; bottom-third forecast days, 09:30-10:00 range close outside then back inside within 3 bars before 12:00, fade t…",
-  "2026-12-21 NIGHT quant study F3 pre-FOMC drift (Lucca-Moench 2015; long 14:00 ET the day before each FOMC decision to 13:55 decision day, stop 1x ATR14): PF 3.21 / 0.87 / 0.68 / inf, net +$…",
-  "2026-12-21 NIGHT quant study F4 NQ-ES overnight residual fade (ES 2025-04+; 09:30 fade of NQ's overnight move net of beta x ES when |z| 1.5, stop 0.5 ATR14, flat 11:30): PF 0.69 / 0.99 / 0.…",
-  "2026-12-21 NIGHT quant study F5 VIX1D/VIX direction in the DAY session (step-2's only direction signal: top third long / bottom third short 09:30-15:55, stop 0.5 ATR14): PF 1.16 / 1.06 / 0.…",
-  "2026-12-21 NIGHT quant study step 4, market-condition filters for LIT and ATLAS (20 daily signals: GEX z / sign / change, DIX, VIX, VIX change, VXN-VIX, VIX9D/VIX, VIX/VIX3M, VVIX, SKEW, VI…",
-  "2026-12-20 day-1220-quant-levels: \"LIT / ATLAS fail in 2021-25 because the VIX-band target was computed on back-adjusted (too high) prices\" - REJECTED as the explanation. True-level band (a…",
-  "2026-12-20 DAY quant-edge: edge alarm v1, a 6-bin \"trade shape\" SPRT on each bot's own trades (2026 Jan 1-Oct 16 bin shares vs 2021-11..2025-12, alpha = beta 0.10; tools/quant/edge_alarm.py…",
-  "2026-12-20 DAY quant-edge: \"2026 works because a fixed cost is a smaller share at NQ 28k\" (H1; monthly mean R vs costs in R, 2021-11..2026-12, Spearman + 2,000 permutations, Holm 10): costs…",
-  "2026-12-20 DAY quant-edge: volatility level in % / VIX / VXN, sweep-reverses-by-the-close rate, RTH trend efficiency, 30-min autocorrelation and the 0DTE era (2023+) as explanations of the…"
+  "2026-12-21 FOUNDRY cross-market / relative value (research/foundry/xmarket/, PREREG c55c4b94, 22 variants, per micro, costs in; ES 5m only 2025-04-14+ so ES-based rules = 2025-04..12 in the…",
+  "2026-12-21 FOUNDRY auction D80 80% rule (research/foundry/auction/, PREREG 98a17de7, NQ 5m-built profile, $250/trade, costs in; 2021-25 / 2026H1 / Jul-Oct / fresh): PF 0.93 / 0.79 / 1.65 /…",
+  "2026-12-21 FOUNDRY auction VAA Value-area acceptance (research/foundry/auction/, PREREG 98a17de7, NQ 5m-built profile, $250/trade, costs in; 2021-25 / 2026H1 / Jul-Oct / fresh): PF 0.93 / 1…",
+  "2026-12-21 FOUNDRY auction POC POC magnet inside value (research/foundry/auction/, PREREG 98a17de7, NQ 5m-built profile, $250/trade, costs in; 2021-25 / 2026H1 / Jul-Oct / fresh): PF 1.8 /…",
+  "2026-12-21 FOUNDRY auction SPF Single-print fill (research/foundry/auction/, PREREG 98a17de7, NQ 5m-built profile, $250/trade, costs in; 2021-25 / 2026H1 / Jul-Oct / fresh): PF 1.06 / 0.23…",
+  "2026-12-21 FOUNDRY auction PHL Poor high / low repair (research/foundry/auction/, PREREG 98a17de7, NQ 5m-built profile, $250/trade, costs in; 2021-25 / 2026H1 / Jul-Oct / fresh): PF 0.91 /…",
+  "2026-12-21 FOUNDRY auction OD Open-Drive (research/foundry/auction/, PREREG 98a17de7, NQ 5m-built profile, $250/trade, costs in; 2021-25 / 2026H1 / Jul-Oct / fresh): PF 1.4 / 1.13 / 2.71 /…",
+  "2026-12-21 FOUNDRY auction OTD Open-Test-Drive (research/foundry/auction/, PREREG 98a17de7, NQ 5m-built profile, $250/trade, costs in; 2021-25 / 2026H1 / Jul-Oct / fresh): PF 1.18 / 0.42 /…",
+  "2026-12-21 FOUNDRY auction ORR Open-Rejection-Reverse (research/foundry/auction/, PREREG 98a17de7, NQ 5m-built profile, $250/trade, costs in; 2021-25 / 2026H1 / Jul-Oct / fresh): PF 1.08 /…",
+  "2026-12-21 FOUNDRY auction IBN Narrow IB - range extension (research/foundry/auction/, PREREG 98a17de7, NQ 5m-built profile, $250/trade, costs in; 2021-25 / 2026H1 / Jul-Oct / fresh): PF 1.…",
+  "2026-12-21 FOUNDRY auction IBW Wide IB - contained day, fade the break (research/foundry/auction/, PREREG 98a17de7, NQ 5m-built profile, $250/trade, costs in; 2021-25 / 2026H1 / Jul-Oct / f…",
+  "2026-12-21 FOUNDRY auction ONI Overnight inventory correction (research/foundry/auction/, PREREG 98a17de7, NQ 5m-built profile, $250/trade, costs in; 2021-25 / 2026H1 / Jul-Oct / fresh): PF…",
+  "2026-12-21 FOUNDRY mean reversion / VWAP, 10 published rules as written, no tuning (research/foundry/revert/, PREREG b701e5b4, 30 variants, $250 risk, $1.90 + 1 tick, flat 15:55; PF and $/m…",
+  "2026-12-21 FOUNDRY calendar C1 macro announcement-day premium (Savor-Wilson 2013; long the 18:00-15:55 session of every CPI/PPI/NFP/FOMC day, stop 1 ATR14) (research/foundry/calendar/, PRER…"
  ],
  "learnings": [
+  {
+   "d": "2026-12-21",
+   "who": "dev",
+   "text": "The best-known published order-flow setups (CVD divergence, absorption, stacked imbalances, exhaustion print, CVD confirmation, book OFI, book imbalance, DOM pulling, walls/icebergs, block following, failed IB break wit…",
+   "src": "research/writeups/foundry-orderflow-2026-12-21.md",
+   "kind": "pending"
+  },
+  {
+   "d": "2026-12-21",
+   "who": "dev",
+   "text": "All are long-only session holds that earn NQ's 2026 up-drift and fail 2021-25 or Jul-Oct; best placebo p 0.065.",
+   "src": "research/writeups/foundry-calendar-2026-12-21.md",
+   "kind": "rejected"
+  },
   {
    "d": "2026-12-20",
    "who": "dev",
@@ -831,40 +845,26 @@
    "text": "Five genuinely new single versions were written down and committed before any run (research/lit/litedge_design_2026-11-20.md), scored exactly like the 2026-11-19 batch - the live LIT trades, costs in, LIT size, the live…",
    "src": "research/writeups/lit-edge-2026-11-20.md",
    "kind": "rejected"
-  },
-  {
-   "d": "2026-11-20",
-   "who": "dev",
-   "text": "Owner 17:00 ET \"what's something huge I haven't thought of?\".",
-   "src": "research/writeups/huge-idea-2026-11-20.md",
-   "kind": "research"
-  },
-  {
-   "d": "2026-11-20",
-   "who": "kalshi",
-   "text": "Owner \"maximize how much we keep\" / \"fundeds paying next month\".",
-   "src": "research/writeups/fleet-plan-2026-11-20.md",
-   "kind": "done"
   }
  ],
  "lessons": [
   {
-   "text": "Tested and rejected: 2026-12-21 NIGHT quant study step 4, market-condition filters for LIT and ATLAS (20 daily signals: GEX z / sign / change, DIX, VIX, VIX change, VXN-VIX, VIX9D/VIX, VIX/VIX3M, VVIX, SKEW, VI…",
-   "cat": "NQ strategy",
-   "who": "atlas",
+   "text": "The best-known published order-flow setups (CVD divergence, absorption, stacked imbalances, exhaustion print, CVD confirmation, book OFI, book imbalance, DOM pulling, walls/icebergs, block following, failed IB break wit…",
+   "cat": "process",
+   "who": "dev",
    "d": "2026-12-21",
-   "kind": "rejected",
+   "kind": "pending",
    "strength": 1,
    "merged": 1,
    "sources": [
     {
-     "src": "docs/TESTED_AND_REJECTED.md",
+     "src": "research/writeups/foundry-orderflow-2026-12-21.md",
      "d": "2026-12-21"
     }
    ]
   },
   {
-   "text": "Tested and rejected: 2026-12-21 NIGHT quant study F5 VIX1D/VIX direction in the DAY session (step-2's only direction signal: top third long / bottom third short 09:30-15:55, stop 0.5 ATR14): PF 1.16 / 1.06 / 0.…",
+   "text": "All are long-only session holds that earn NQ's 2026 up-drift and fail 2021-25 or Jul-Oct; best placebo p 0.065.",
    "cat": "NQ strategy",
    "who": "dev",
    "d": "2026-12-21",
@@ -873,43 +873,13 @@
    "merged": 1,
    "sources": [
     {
-     "src": "docs/TESTED_AND_REJECTED.md",
+     "src": "research/writeups/foundry-calendar-2026-12-21.md",
      "d": "2026-12-21"
     }
    ]
   },
   {
-   "text": "Tested and rejected: 2026-12-21 NIGHT quant study F4 NQ-ES overnight residual fade (ES 2025-04+; 09:30 fade of NQ's overnight move net of beta x ES when |z| 1.5, stop 0.5 ATR14, flat 11:30): PF 0.69 / 0.99 / 0.…",
-   "cat": "NQ strategy",
-   "who": "dev",
-   "d": "2026-12-21",
-   "kind": "rejected",
-   "strength": 1,
-   "merged": 1,
-   "sources": [
-    {
-     "src": "docs/TESTED_AND_REJECTED.md",
-     "d": "2026-12-21"
-    }
-   ]
-  },
-  {
-   "text": "Tested and rejected: 2026-12-21 NIGHT quant study F3 pre-FOMC drift (Lucca-Moench 2015; long 14:00 ET the day before each FOMC decision to 13:55 decision day, stop 1x ATR14): PF 3.21 / 0.87 / 0.68 / inf, net +$…",
-   "cat": "NQ strategy",
-   "who": "dev",
-   "d": "2026-12-21",
-   "kind": "rejected",
-   "strength": 1,
-   "merged": 1,
-   "sources": [
-    {
-     "src": "docs/TESTED_AND_REJECTED.md",
-     "d": "2026-12-21"
-    }
-   ]
-  },
-  {
-   "text": "Tested and rejected: 2026-12-21 NIGHT quant study F2 range-forecast failed-break fade (same study; bottom-third forecast days, 09:30-10:00 range close outside then back inside within 3 bars before 12:00, fade t…",
+   "text": "Tested and rejected: 2026-12-21 FOUNDRY mean reversion / VWAP, 10 published rules as written, no tuning (research/foundry/revert/, PREREG b701e5b4, 30 variants, $250 risk, $1.90 + 1 tick, flat 15:55; PF and $/m…",
    "cat": "process",
    "who": "dev",
    "d": "2026-12-21",
@@ -924,8 +894,8 @@
    ]
   },
   {
-   "text": "Tested and rejected: 2026-12-21 NIGHT quant study F1 range-forecast ORB break (research/quant/study1221/, PREREG 86f2a269; walk-forward ridge forecast of next-day excess range from VIX, VXN-VIX, VIX9D/VIX, VIX/…",
-   "cat": "process",
+   "text": "Tested and rejected: 2026-12-21 FOUNDRY cross-market / relative value (research/foundry/xmarket/, PREREG c55c4b94, 22 variants, per micro, costs in; ES 5m only 2025-04-14+ so ES-based rules = 2025-04..12 in the…",
+   "cat": "NQ strategy",
    "who": "dev",
    "d": "2026-12-21",
    "kind": "rejected",
@@ -939,13 +909,28 @@
    ]
   },
   {
-   "text": "Tested and rejected: 2026-12-21 NIGHT beyond-NQ structural flows (research/quant/beyond1221/, PREREG a3c406d9; 1 micro, $1.90 + 1 tick; P1 2021-25 (ES: 2025 Apr-Dec) / Jan-Jun / Jul-Oct16 / fresh): triple-witch…",
+   "text": "Tested and rejected: 2026-12-21 FOUNDRY calendar C1 macro announcement-day premium (Savor-Wilson 2013; long the 18:00-15:55 session of every CPI/PPI/NFP/FOMC day, stop 1 ATR14) (research/foundry/calendar/, PRER…",
    "cat": "NQ strategy",
    "who": "dev",
    "d": "2026-12-21",
    "kind": "rejected",
    "strength": 1,
-   "merged": 4,
+   "merged": 1,
+   "sources": [
+    {
+     "src": "docs/TESTED_AND_REJECTED.md",
+     "d": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "text": "Tested and rejected: 2026-12-21 FOUNDRY auction VAA Value-area acceptance (research/foundry/auction/, PREREG 98a17de7, NQ 5m-built profile, $250/trade, costs in; 2021-25 / 2026H1 / Jul-Oct / fresh): PF 0.93 / 1…",
+   "cat": "NQ strategy",
+   "who": "dev",
+   "d": "2026-12-21",
+   "kind": "rejected",
+   "strength": 1,
+   "merged": 11,
    "sources": [
     {
      "src": "docs/TESTED_AND_REJECTED.md",
@@ -969,66 +954,6 @@
     {
      "src": "research/writeups/newstrat-ict-smt-2026-11-20.md",
      "d": "2026-11-20"
-    }
-   ]
-  },
-  {
-   "text": "Tested and rejected: 2026-12-20 day-1220-quant-levels: \"LIT / ATLAS fail in 2021-25 because the VIX-band target was computed on back-adjusted (too high) prices\" - REJECTED as the explanation. True-level band (a…",
-   "cat": "NQ strategy",
-   "who": "atlas",
-   "d": "2026-12-20",
-   "kind": "rejected",
-   "strength": 1,
-   "merged": 1,
-   "sources": [
-    {
-     "src": "docs/TESTED_AND_REJECTED.md",
-     "d": "2026-12-20"
-    }
-   ]
-  },
-  {
-   "text": "Tested and rejected: 2026-12-20 DAY quant-edge: volatility level in % / VIX / VXN, sweep-reverses-by-the-close rate, RTH trend efficiency, 30-min autocorrelation and the 0DTE era (2023+) as explanations of the…",
-   "cat": "NQ strategy",
-   "who": "dev",
-   "d": "2026-12-20",
-   "kind": "rejected",
-   "strength": 1,
-   "merged": 1,
-   "sources": [
-    {
-     "src": "docs/TESTED_AND_REJECTED.md",
-     "d": "2026-12-20"
-    }
-   ]
-  },
-  {
-   "text": "Tested and rejected: 2026-12-20 DAY quant-edge: edge alarm v1, a 6-bin \"trade shape\" SPRT on each bot's own trades (2026 Jan 1-Oct 16 bin shares vs 2021-11..2025-12, alpha = beta 0.10; tools/quant/edge_alarm.py…",
-   "cat": "process",
-   "who": "dev",
-   "d": "2026-12-20",
-   "kind": "rejected",
-   "strength": 1,
-   "merged": 1,
-   "sources": [
-    {
-     "src": "docs/TESTED_AND_REJECTED.md",
-     "d": "2026-12-20"
-    }
-   ]
-  },
-  {
-   "text": "Tested and rejected: 2026-12-20 DAY quant-edge: \"2026 works because a fixed cost is a smaller share at NQ 28k\" (H1; monthly mean R vs costs in R, 2021-11..2026-12, Spearman + 2,000 permutations, Holm 10): costs…",
-   "cat": "NQ strategy",
-   "who": "dev",
-   "d": "2026-12-20",
-   "kind": "rejected",
-   "strength": 1,
-   "merged": 1,
-   "sources": [
-    {
-     "src": "docs/TESTED_AND_REJECTED.md",
-     "d": "2026-12-20"
     }
    ]
   },
@@ -1768,6 +1693,89 @@
      "d": "2026-11-18"
     }
    ]
+  },
+  {
+   "text": "Owner - \"I expect all of our strategies to be better\", \"high win rate / profit\".",
+   "cat": "NQ strategy",
+   "who": "",
+   "d": "2026-11-18",
+   "kind": "rejected",
+   "strength": 1,
+   "merged": 1,
+   "sources": [
+    {
+     "src": "research/writeups-review-2026-11-18.md",
+     "d": "2026-11-18"
+    }
+   ]
+  },
+  {
+   "text": "At a fixed size those 40 sessions were still +8.0R (PF 1.89, 3 trades a week) and the equity was only 1R under its high - ATLAS made less, it did not lose.",
+   "cat": "NQ strategy",
+   "who": "atlas",
+   "d": "2026-11-18",
+   "kind": "rejected",
+   "strength": 1,
+   "merged": 1,
+   "sources": [
+    {
+     "src": "research/writeups/atlas-health-2026-11-18.md",
+     "d": "2026-11-18"
+    }
+   ]
+  },
+  {
+   "text": "Bigger room shares (45-60%) pass 1-3 sessions sooner but 60-session fails jump to 7-21%. $ caps $150-$400 are all slower.",
+   "cat": "NQ strategy",
+   "who": "atlas",
+   "d": "2026-11-17",
+   "kind": "adopt-candidate",
+   "strength": 2,
+   "merged": 1,
+   "sources": [
+    {
+     "src": "research/writeups/rapid25-lit-lane-2026-11-18.md",
+     "d": "2026-11-18"
+    },
+    {
+     "src": "research/writeups/builder25k-eval-sizing-2026-11-17.md",
+     "d": "2026-11-17"
+    }
+   ]
+  },
+  {
+   "text": "In 2021-25 they halve the failed Builder evals (55% - 28% within 60 sessions) and cut fees ($212 - $166 per 6 months), but the payouts fall by the same amount: the Builder still makes -$7 instead of -$9 a m…",
+   "cat": "NQ strategy",
+   "who": "atlas",
+   "d": "2026-11-17",
+   "kind": "rejected",
+   "strength": 2,
+   "merged": 1,
+   "sources": [
+    {
+     "src": "research/writeups/drift-switch-2026-11-17.md",
+     "d": "2026-11-17"
+    },
+    {
+     "src": "research/writeups/eval-game.md",
+     "d": "2026-10-17"
+    }
+   ]
+  },
+  {
+   "text": "The four that look best on paper (pre-FOMC, RSI(2), 12-month trend, overnight drift) all hold positions overnight, which MFFU does not allow (flat by 16:10 ET), and every one of them lost money in 2026 H2 or in 2021-25.",
+   "cat": "process",
+   "who": "dev",
+   "d": "2026-11-17",
+   "kind": "rejected",
+   "strength": 1,
+   "merged": 1,
+   "sources": [
+    {
+     "src": "research/writeups/public-strategies-2026-11-17.md",
+     "d": "2026-11-17"
+    }
+   ]
   }
  ],
  "changed": [
@@ -1869,6 +1877,70 @@
   }
  ],
  "events": [
+  {
+   "t": 1797854400,
+   "who": "dev",
+   "kind": "writeup",
+   "ok": true,
+   "text": "Write-up: Foundry: trend and intraday momentum (2026-12-21)",
+   "src": "research/writeups/foundry-trend-2026-12-21.md"
+  },
+  {
+   "t": 1797854400,
+   "who": "dev",
+   "kind": "writeup",
+   "ok": true,
+   "text": "Write-up: Foundry: mean reversion and VWAP, 10 published rules, 0 survivors (2026-12-21)",
+   "src": "research/writeups/foundry-revert-2026-12-21.md"
+  },
+  {
+   "t": 1797854400,
+   "who": "dev",
+   "kind": "writeup",
+   "ok": true,
+   "text": "Write-up: Foundry: cross-market / relative value (2026-12-21)",
+   "src": "research/writeups/foundry-xmarket-2026-12-21.md"
+  },
+  {
+   "t": 1797854400,
+   "who": "dev",
+   "kind": "writeup",
+   "ok": true,
+   "text": "Write-up: Foundry: Auction Market Theory / Market Profile (2026-12-21, lane day-1221-f-auction)",
+   "src": "research/writeups/2026-12-21-foundry-auction.md"
+  },
+  {
+   "t": 1797854400,
+   "who": "dev",
+   "kind": "writeup",
+   "ok": true,
+   "text": "Write-up: Foundry ORB lane: 10 published opening-range / session breakouts (2026-12-21)",
+   "src": "research/writeups/foundry-orb-2026-12-21.md"
+  },
+  {
+   "t": 1797854400,
+   "who": "dev",
+   "kind": "writeup",
+   "ok": true,
+   "text": "Write-up: Foundry ICT lane (2026-12-21): 10 public ICT / smart-money models, 5m and 1m, no tuning",
+   "src": "research/writeups/foundry-ict-2026-12-21.md"
+  },
+  {
+   "t": 1797854400,
+   "who": "dev",
+   "kind": "writeup",
+   "ok": true,
+   "text": "Write-up (rejected): Foundry calendar / events / volatility regimes - 5 new published effects, 0 survivors",
+   "src": "research/writeups/foundry-calendar-2026-12-21.md"
+  },
+  {
+   "t": 1797854400,
+   "who": "dev",
+   "kind": "writeup",
+   "ok": true,
+   "text": "Write-up (pending): Foundry order-flow lane - 11 textbook order-flow strategies pre-registered and built; verdict on the PC's year",
+   "src": "research/writeups/foundry-orderflow-2026-12-21.md"
+  },
   {
    "t": 1797768000,
    "who": "dev",
@@ -3566,49 +3638,49 @@
   {
    "name": "CBOE_vol_1d.csv",
    "last": "2026-09-17",
-   "days": 94,
+   "days": 95,
    "file": "data/CBOE_vol_1d.csv"
   },
   {
    "name": "ES_15m.csv",
    "last": "2026-10-16",
-   "days": 65,
+   "days": 66,
    "file": "data/ES_15m.csv"
   },
   {
    "name": "ES_1d.csv",
    "last": "2026-10-16",
-   "days": 65,
+   "days": 66,
    "file": "data/ES_1d.csv"
   },
   {
    "name": "ES_1h.csv",
    "last": "2026-10-16",
-   "days": 65,
+   "days": 66,
    "file": "data/ES_1h.csv"
   },
   {
    "name": "ES_5m.csv",
    "last": "2026-10-16",
-   "days": 65,
+   "days": 66,
    "file": "data/ES_5m.csv"
   },
   {
    "name": "GEX_1d.csv",
    "last": "2026-10-16",
-   "days": 65,
+   "days": 66,
    "file": "data/GEX_1d.csv"
   },
   {
    "name": "NQ_1d.csv",
    "last": "2026-10-16",
-   "days": 65,
+   "days": 66,
    "file": "data/NQ_1d.csv"
   },
   {
    "name": "tv_mnq_5m_2026-10-16.csv",
    "last": "2026-10-16",
-   "days": 65,
+   "days": 66,
    "file": "data/tv_mnq_5m_2026-10-16.csv"
   }
  ],
@@ -3674,7 +3746,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797849780,
+   "t": 1797898440,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3696,122 +3768,106 @@
   "available": true,
   "commits": [
    {
-    "t": 1797849534,
+    "t": 1797898456,
+    "s": "JARVIS search index rebuilt before publish"
+   },
+   {
+    "t": 1797896030,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    },
    {
-    "t": 1797849507,
+    "t": 1797895995,
     "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
    },
    {
-    "t": 1797849477,
-    "s": "STATE + ledger: 12-21 loss diagnosis (no live change), LIT pause on the evals proposed"
+    "t": 1797895987,
+    "s": "Finder 18:30 ET: PC took the retry update (sign-in fix in); owner step back to one click"
    },
    {
-    "t": 1797849041,
-    "s": "Kalshi cloud paper: 2026-12-21 (19 live-leg bets +$0.23; all legs 32 bets -$10.06)"
-   },
-   {
-    "t": 1797839153,
+    "t": 1797893387,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    },
    {
-    "t": 1797839115,
+    "t": 1797893354,
     "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
    },
    {
-    "t": 1797839088,
-    "s": "Scout wall: 12 pages so every spider species shows (tracker, mole, spinner, watcher were never on the wall)"
+    "t": 1797893347,
+    "s": "STATE + LEDGER: PC not reading control commands since the 16:14 update; owner step = UPDATE.bat then EXPORT_A…"
    },
    {
-    "t": 1797827164,
+    "t": 1797891842,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    },
    {
-    "t": 1797827141,
+    "t": 1797891806,
     "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
    },
    {
-    "t": 1797827136,
-    "s": "Land night-1221-flow3d: 3D Flow (Skyline/Canyon/Terrain) in the Quant Terminal, cache bump, STATE"
+    "t": 1797891797,
+    "s": "STATE: 12-21 17:25 ET (export sign-in = the owner's one step when home)"
    },
    {
-    "t": 1797826985,
-    "s": "Merge branch 'night-1221-flow3d' of https://github.com/dcondax1-wq/olympus into pc"
-   },
-   {
-    "t": 1797826954,
+    "t": 1797891457,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    },
    {
-    "t": 1797826933,
+    "t": 1797891429,
     "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
    },
    {
-    "t": 1797826928,
-    "s": "STATE + ledger: correct tonight's ET times"
+    "t": 1797891422,
+    "s": "EXPORT ALL: a dead saved GitHub sign-in no longer blocks the window at the PC (owner 12-21 17:15 ET)"
    },
    {
-    "t": 1797826903,
+    "t": 1797890820,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    },
    {
-    "t": 1797826878,
+    "t": 1797890791,
     "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
    },
    {
-    "t": 1797826873,
-    "s": "STATE: owner to-do 2 rewritten (feed back 12-20 22:01 ET; Mon keep-alive + late entry), stock price + new mar…"
+    "t": 1797890784,
+    "s": "run_everything: never ask for 'Connect on startup' (owner's NinjaTrader has no Configure; owner 12-21)"
    },
    {
-    "t": 1797826844,
+    "t": 1797890442,
+    "s": "Kalshi cloud paper: 2026-12-21 (21 live-leg bets +$2.83; all legs 35 bets -$9.75)"
+   },
+   {
+    "t": 1797888876,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    },
    {
-    "t": 1797826822,
+    "t": 1797888849,
     "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
    },
    {
-    "t": 1797826817,
-    "s": "Fear + calendar forward paper log (rules frozen 12-21, trades from 12-22, card at 25), nightly step 4; STATE…"
+    "t": 1797888842,
+    "s": "LEDGER: 12-21 16:33 ET check (update in, LIT paused, export running, upload waits on sign-in)"
    },
    {
-    "t": 1797826660,
+    "t": 1797887696,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    },
    {
-    "t": 1797826637,
+    "t": 1797887661,
     "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
    },
    {
-    "t": 1797826632,
-    "s": "Land night-1221 stocklab + beyond + Spider Picks pass 2: Spider Picks re-runs after the stock lab, cache bump"
+    "t": 1797887652,
+    "s": "LEDGER: 12-21 16:15 ET landing (LIT pause + EXPORT ALL + cloud go)"
    },
    {
-    "t": 1797826391,
-    "s": "Merge branch 'night-1221-beyond' of https://github.com/dcondax1-wq/olympus into pc"
+    "t": 1797887611,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    },
    {
-    "t": 1797826390,
-    "s": "Spider Picks: stock lab's top 5 names in the watch list with the lab's own numbers (quality 'weak', not price…"
+    "t": 1797887578,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
    }
   ],
-  "branches": [
-   {
-    "name": "worktree-agent-a280f8518b471d0aa",
-    "t": 1794697955,
-    "s": "OLYMPUS backup: the code is on branch pc"
-   },
-   {
-    "name": "worktree-agent-ab0f2d86185974d78",
-    "t": 1794697955,
-    "s": "OLYMPUS backup: the code is on branch pc"
-   },
-   {
-    "name": "worktree-agent-aba68264ffde19812",
-    "t": 1794697955,
-    "s": "OLYMPUS backup: the code is on branch pc"
-   }
-  ]
+  "branches": []
  }
 }
