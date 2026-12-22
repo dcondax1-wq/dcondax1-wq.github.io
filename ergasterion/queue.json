@@ -3826,7 +3826,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797979740,
+   "t": 1797981480,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3848,6 +3848,34 @@
   "available": true,
   "commits": [
    {
+    "t": 1797981062,
+    "s": "test_dataroom: the reel plays once per app open (owner 12-22 'one time only'), again on a new app open"
+   },
+   {
+    "t": 1797980425,
+    "s": "sw.js cache v400 for the f-motion landing (once.js on every page)"
+   },
+   {
+    "t": 1797980415,
+    "s": "Land day-1222-f-motion: intros, reels and entrance animations play once per app open; going back shows the pa…"
+   },
+   {
+    "t": 1797979857,
+    "s": "Land day-1222-f-bot: PC post carries the pause (ep), keep-alive-at-risk alert by noon, 5m check no longer lat…"
+   },
+   {
+    "t": 1797979831,
+    "s": "site data refreshed by the 17:50 ET publish (news week, brief, markets daily, business week/dash, VIX/VXN dai…"
+   },
+   {
+    "t": 1797979773,
+    "s": "Fix wave 12-22 f-motion: every intro, reel and entrance animation plays once per app open"
+   },
+   {
+    "t": 1797979620,
+    "s": "f-bot: the PC post says why the PC did not update (ck.up on / r / w / c / f)"
+   },
+   {
     "t": 1797979460,
     "s": "Land day-1222-f-truth: every page shows the real pause (paused until Tue Jan 5, keep-alive on), true 7-day co…"
    },
@@ -3858,6 +3886,10 @@
    {
     "t": 1797979313,
     "s": "Dashboard truth (fix wave 12-22, f-truth): every page reads the owner's entry pause"
+   },
+   {
+    "t": 1797978757,
+    "s": "Fix wave 12-22 f-bot: pause in the PC post, noon keep-alive alert, 5m late-check catch-up"
    },
    {
     "t": 1797978694,
@@ -3914,38 +3946,6 @@
    {
     "t": 1797960826,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797960780,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797960755,
-    "s": "Ledger 12-22 12:35 finder round: Rapid #2 confirmed, no renewal fees during the pause, 'ATLAS trading' label…"
-   },
-   {
-    "t": 1797956346,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797956300,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797956266,
-    "s": "STATE: Rapid #2 kept alive by the owner's hand trade; pause lift dropped; kapause lands tonight"
-   },
-   {
-    "t": 1797949966,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797949937,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797949929,
-    "s": "Ledger 12-22 finder round: stale feed blocks the Rapid #2 keep-alive; hubs missed last night"
    }
   ],
   "branches": [
