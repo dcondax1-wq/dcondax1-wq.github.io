@@ -3826,7 +3826,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797914280,
+   "t": 1797916260,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3847,6 +3847,38 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1797916194,
+    "s": "DATA_FLOW: Foundry leaderboard row (test_data_flow 12/12)"
+   },
+   {
+    "t": 1797916115,
+    "s": "Land night-1222-d-home (Money center calm type, Home wallet no glows, Business page 16.7k - 6k px, Ledger sof…"
+   },
+   {
+    "t": 1797915812,
+    "s": "Merge branch 'night-1222-d-home' of https://github.com/dcondax1-wq/Olympus into pc"
+   },
+   {
+    "t": 1797915789,
+    "s": "Design wave 12-22 d-home: calm Money center, Home wallet, Business, Ledger"
+   },
+   {
+    "t": 1797914583,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797914573,
+    "s": "Land night-1222-d-jarvis (JARVIS one ambient effect, HUD 13px; Agency tab shorter + quiet KPIs; Websites HQ l…"
+   },
+   {
+    "t": 1797914469,
+    "s": "Merge branch 'night-1222-d-jarvis' of https://github.com/dcondax1-wq/Olympus into pc"
+   },
+   {
+    "t": 1797914213,
+    "s": "Design wave 12-22 d-jarvis: calmer JARVIS HUD, shorter Agency tab, cleaner lead rows, planner arc fix"
+   },
    {
     "t": 1797913351,
     "s": "Land night-1222-d-trading (Every trade on Trading chrome, light mode, folds; Bots live readable in light; MFF…"
@@ -3914,40 +3946,24 @@
    {
     "t": 1797911124,
     "s": "foundry s-momentum: 5 rules / 15 variants, 0 STRONG / 0 WATCH (RESULT, results.json, rejected line)"
-   },
-   {
-    "t": 1797911042,
-    "s": "Nightly: run the wave-2 forward paper log (Turtle 1h + Williams day breakout)"
-   },
-   {
-    "t": 1797911006,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797910970,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797910962,
-    "s": "Foundry 2: land forward2 paper log (Turtle 1h session form + Williams day breakout, frozen from 12-22) and s-…"
-   },
-   {
-    "t": 1797910951,
-    "s": "Merge branch 'night-1222-s-dailyrev' of https://github.com/dcondax1-wq/Olympus into pc"
-   },
-   {
-    "t": 1797910950,
-    "s": "Merge branch 'night-1222-s-trend' of https://github.com/dcondax1-wq/Olympus into pc"
-   },
-   {
-    "t": 1797910934,
-    "s": "foundry s-dailyrev: judge the pre-registered MFFU form (lead note), still 0 STRONG / 0 WATCH"
-   },
-   {
-    "t": 1797910930,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    }
   ],
-  "branches": []
+  "branches": [
+   {
+    "name": "worktree-agent-a280f8518b471d0aa",
+    "t": 1794697955,
+    "s": "OLYMPUS backup: the code is on branch pc"
+   },
+   {
+    "name": "worktree-agent-ab0f2d86185974d78",
+    "t": 1794697955,
+    "s": "OLYMPUS backup: the code is on branch pc"
+   },
+   {
+    "name": "worktree-agent-aba68264ffde19812",
+    "t": 1794697955,
+    "s": "OLYMPUS backup: the code is on branch pc"
+   }
+  ]
  }
 }

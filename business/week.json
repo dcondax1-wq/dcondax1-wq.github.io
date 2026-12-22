@@ -1,16 +1,16 @@
 {
  "v": 1,
  "title": "ZEUS this week",
- "built": "2026-12-21 23:38 ET",
+ "built": "2026-12-22 00:10 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-12-21",
   "to": "2026-12-25",
   "label": "Dec 21 - Dec 25",
   "complete": false,
-  "sessions_done": 1
+  "sessions_done": 2
  },
- "pc": "PC last reported Dec 21 23:30 ET",
+ "pc": "PC last reported Dec 22 0:00 ET",
  "accounts": [
   {
    "key": "zlarior",
@@ -18,7 +18,7 @@
    "plan": "MFFU Builder 50K",
    "stage": "eval",
    "end": 51350.66,
-   "src": "PC live, Dec 21 23:30 ET",
+   "src": "PC live, Dec 22 0:00 ET",
    "room": 1271.56,
    "to_pass": 1649.34,
    "trades": 1,
@@ -47,7 +47,7 @@
    "plan": "MFFU Builder 25K (funded)",
    "stage": "funded",
    "end": 25429.18,
-   "src": "PC live, Dec 21 23:30 ET",
+   "src": "PC live, Dec 22 0:00 ET",
    "room": 546.22,
    "to_pass": null,
    "trades": 1,
@@ -75,7 +75,7 @@
    "plan": "MFFU Rapid EOD 25K",
    "stage": "eval",
    "end": 25238.2,
-   "src": "PC live, Dec 21 23:30 ET",
+   "src": "PC live, Dec 22 0:00 ET",
    "room": 852.0,
    "to_pass": 1261.8,
    "trades": 0,
@@ -101,7 +101,7 @@
    "plan": "MFFU Rapid EOD 25K",
    "stage": "eval",
    "end": 24888.86,
-   "src": "PC live, Dec 21 23:30 ET",
+   "src": "PC live, Dec 22 0:00 ET",
    "room": 869.0,
    "to_pass": 1611.14,
    "trades": 0,
@@ -127,7 +127,7 @@
    "plan": "MFFU Builder 25K",
    "stage": "eval",
    "end": 25238.8,
-   "src": "PC live, Dec 21 23:30 ET",
+   "src": "PC live, Dec 22 0:00 ET",
    "room": 357.0,
    "to_pass": 1261.2,
    "trades": 1,
@@ -168,7 +168,7 @@
     4.98
    ],
    "exp_src": "backtest_live.json (2026 Jul-Oct / Jan-Jun)",
-   "exp_usd_week": 123.0,
+   "exp_usd_week": 245.0,
    "plan_usd_month": 2656.0,
    "verdict": "behind",
    "why": "-$198 this week"
@@ -189,7 +189,7 @@
     2.75
    ],
    "exp_src": "edge_health.json (40-session medians, 2026)",
-   "exp_usd_week": 23.0,
+   "exp_usd_week": 46.0,
    "plan_usd_month": 500.0,
    "verdict": "behind",
    "why": "-$99 this week"
@@ -202,14 +202,14 @@
  "changes": {
   "n": 200,
   "items": [
-   "Land night-1222-d-trading (Every trade on Trading chrome, light mode, folds; Bots live readable in...",
-   "Land night-1222-d-data: calmer data hubs (calm.css), Data page one effect, 12px+ text; worker...",
-   "d-spiders: one calm effect on the Scout wall, what each spider thinks first, flat Spider Picks",
-   "Foundry page fix: leaderboard.json had bare Infinity (PF) - JSON.parse failed on the phone; write...",
+   "DATA_FLOW: Foundry leaderboard row (test_data_flow 12/12)",
+   "Land night-1222-d-home (Money center calm type, Home wallet no glows, Business page 16.7k - 6k px,...",
+   "Design wave 12-22 d-home: calm Money center, Home wallet, Business, Ledger",
    "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)",
-   "vault: rebuilt for this landing (tools/obsidian_brain.py)",
-   "STATE + ledger: night-1222 strategy wave result (0 STRONG, 2 to forward paper)",
-   "Design wave 12-22 (d-trading): Every trade gets the Trading chrome + light mode and folds its deep..."
+   "Land night-1222-d-jarvis (JARVIS one ambient effect, HUD 13px; Agency tab shorter + quiet KPIs;...",
+   "Design wave 12-22 d-jarvis: calmer JARVIS HUD, shorter Agency tab, cleaner lead rows, planner arc...",
+   "Land night-1222-d-trading (Every trade on Trading chrome, light mode, folds; Bots live readable in...",
+   "Land night-1222-d-data: calmer data hubs (calm.css), Data page one effect, 12px+ text; worker..."
   ]
  },
  "next": {
@@ -237,8 +237,8 @@
   "steps": []
  },
  "pace": {
-  "usd_month": -6420.0,
-  "line": "On pace for -$6,420 a month (estimate: this week's -$297 x 4.3; one week is noise, the plan says about $3,156). Eval $ is not cash until the account passes and pays out.",
+  "usd_month": -3210.0,
+  "line": "On pace for -$3,210 a month (estimate: this week's -$297 x 4.3; one week is noise, the plan says about $3,156). Eval $ is not cash until the account passes and pays out.",
   "basis": "this week"
  },
  "twins": {
@@ -374,6 +374,6 @@
  "sources": {
   "trades": "PC status post",
   "plan_updated": "2026-12-18",
-  "board_pc": "Dec 21 23:30 ET"
+  "board_pc": "Dec 22 0:00 ET"
  }
 }
