@@ -3826,7 +3826,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797919740,
+   "t": 1797979740,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3848,104 +3848,104 @@
   "available": true,
   "commits": [
    {
-    "t": 1797919700,
-    "s": "Land night-1222-d-reds: 18 pre-existing red suites green (real fixes: research pages kept in the frame, money…"
+    "t": 1797979460,
+    "s": "Land day-1222-f-truth: every page shows the real pause (paused until Tue Jan 5, keep-alive on), true 7-day co…"
    },
    {
-    "t": 1797919368,
-    "s": "Merge branch 'night-1222-d-reds' of https://github.com/dcondax1-wq/Olympus into pc"
+    "t": 1797979438,
+    "s": "f-truth: read f-bot's new ep {until: 'YYYY-MM-DD', ka, hm} and the 'Paused until ...' model_state"
    },
    {
-    "t": 1797919133,
-    "s": "night-1222-d-reds: version bumps (bump_versions --apply --base origin/pc), sw.js left to the lead"
+    "t": 1797979313,
+    "s": "Dashboard truth (fix wave 12-22, f-truth): every page reads the owner's entry pause"
    },
    {
-    "t": 1797918188,
-    "s": "night-1222-d-reds batch 4: jarvis suites green"
+    "t": 1797978694,
+    "s": "f-telegram: phone messages short, $ first, account names, pause-aware, no duplicates"
    },
    {
-    "t": 1797917723,
-    "s": "night-1222-d-reds batch 3: vault scroll timing, cleandash to the 11-23 payout rule"
+    "t": 1797977547,
+    "s": "Fix wave 12-22 brief: bot, Telegram, animations once, dashboard truth, iPhone QA"
    },
    {
-    "t": 1797917536,
-    "s": "night-1222-d-reds batch 2: obsidian accent pins, money truth answered rows, botlight = 34 KB, biz fixture"
+    "t": 1797976841,
+    "s": "Kalshi cloud paper: 2026-12-22 (23 live-leg bets +$1.71; all legs 39 bets -$10.70)"
    },
    {
-    "t": 1797917332,
-    "s": "night-1222-d-reds batch 1: stale pins + way home on research/, nq terminal/trainer"
-   },
-   {
-    "t": 1797916516,
+    "t": 1797976101,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    },
    {
-    "t": 1797916485,
+    "t": 1797976068,
     "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
    },
    {
-    "t": 1797916478,
-    "s": "STATE: design wave landed + live (v397), d-reds fix lane started"
+    "t": 1797976059,
+    "s": "STATE: owner exports data tonight 19:30-20:00 ET"
    },
    {
-    "t": 1797916194,
-    "s": "DATA_FLOW: Foundry leaderboard row (test_data_flow 12/12)"
-   },
-   {
-    "t": 1797916115,
-    "s": "Land night-1222-d-home (Money center calm type, Home wallet no glows, Business page 16.7k - 6k px, Ledger sof…"
-   },
-   {
-    "t": 1797915812,
-    "s": "Merge branch 'night-1222-d-home' of https://github.com/dcondax1-wq/Olympus into pc"
-   },
-   {
-    "t": 1797915789,
-    "s": "Design wave 12-22 d-home: calm Money center, Home wallet, Business, Ledger"
-   },
-   {
-    "t": 1797914583,
+    "t": 1797973828,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    },
    {
-    "t": 1797914573,
-    "s": "Land night-1222-d-jarvis (JARVIS one ambient effect, HUD 13px; Agency tab shorter + quiet KPIs; Websites HQ l…"
+    "t": 1797973797,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
    },
    {
-    "t": 1797914469,
-    "s": "Merge branch 'night-1222-d-jarvis' of https://github.com/dcondax1-wq/Olympus into pc"
+    "t": 1797973790,
+    "s": "STATE: kapause landed; waiting for the PC to run it before the keep-alive pause"
    },
    {
-    "t": 1797914213,
-    "s": "Design wave 12-22 d-jarvis: calmer JARVIS HUD, shorter Agency tab, cleaner lead rows, planner arc fix"
+    "t": 1797973426,
+    "s": "Land day-1222-kapause: pause with \"keepalive\": true blocks every strategy, lets only the 7-day keep-alive thr…"
    },
    {
-    "t": 1797913351,
-    "s": "Land night-1222-d-trading (Every trade on Trading chrome, light mode, folds; Bots live readable in light; MFF…"
+    "t": 1797972379,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    },
    {
-    "t": 1797913285,
-    "s": "Merge branch 'night-1222-d-spiders' of https://github.com/dcondax1-wq/Olympus into pc"
+    "t": 1797972341,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
    },
    {
-    "t": 1797913284,
-    "s": "Merge branch 'night-1222-d-trading' of https://github.com/dcondax1-wq/Olympus into pc"
+    "t": 1797972321,
+    "s": "Research: strongest-branch report (trend continuation) + 8 proof gates; STATE"
    },
    {
-    "t": 1797912093,
-    "s": "test_nqdeep: privacy check flags a balance key or number, not the word in a sentence (was a false red on pc)"
+    "t": 1797960826,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    },
    {
-    "t": 1797911583,
-    "s": "Land night-1222-d-data: calmer data hubs (calm.css), Data page one effect, 12px+ text; worker cache le-public…"
+    "t": 1797960780,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
    },
    {
-    "t": 1797911549,
-    "s": "d-spiders: one calm effect on the Scout wall, what each spider thinks first, flat Spider Picks"
+    "t": 1797960755,
+    "s": "Ledger 12-22 12:35 finder round: Rapid #2 confirmed, no renewal fees during the pause, 'ATLAS trading' label…"
    },
    {
-    "t": 1797911491,
-    "s": "Merge branch 'night-1222-d-data' of https://github.com/dcondax1-wq/Olympus into pc"
+    "t": 1797956346,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797956300,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797956266,
+    "s": "STATE: Rapid #2 kept alive by the owner's hand trade; pause lift dropped; kapause lands tonight"
+   },
+   {
+    "t": 1797949966,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797949937,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797949929,
+    "s": "Ledger 12-22 finder round: stale feed blocks the Rapid #2 keep-alive; hubs missed last night"
    }
   ],
   "branches": [

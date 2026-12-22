@@ -143,6 +143,7 @@ const SLIM = {
       h2: isObj(j.plan.by_market) && isObj(j.plan.by_market.H2) ? { accounts: arr(j.plan.by_market.H2.accounts).slice(0, 6).map((x) => ({ key: x.key, name: txt(x.name, 40), net_m: num(x.net_m), pass_date: x.pass_date || null, funded_med: x.funded_med || null })),
         fleet: arr(j.plan.by_market.H2.fleet).slice(0, 8).map((x) => ({ month: x.month, net_mean: num(x.net_mean) })) } : null } : null }),
   news: (j) => ({ built: j.built, events: arr(j.events).slice(0, 30) }),
+  playbook: (j) => ({ v: j.v, updated: j.updated, offers: j.offers, niches: j.niches, cards: j.cards, diagnose: j.diagnose }),   // 12-22: about / honest / sources are for the Expert page only (keeps the saved copies under 40 KB)
   events: (j) => ({ updated: j.updated, events: arr(j.events).filter((e) => isObj(e) && /^\d{4}-\d{2}-\d{2}$/.test(e.date || '')).slice(-120).map((e) => ({ date: e.date, time: txt(e.time, 8), title: txt(e.title, 80), impact: txt(e.impact, 6) })) }),
 };
 const mem = {};
@@ -513,7 +514,7 @@ export const TAX_PCT = 30, SPLIT = 0.8;
 A.payoutnow = async (deps, nowD) => {
   const L = await freshLive(deps);
   const raw = L && isObj(L.raw) ? L.raw : null;
-  const [feed, coach] = await Promise.all([deps.feed ? deps.feed : loadScript('../pc_feed.js?v=n14', 'PC_FEED'), deps.coach ? deps.coach : loadScript('../business/payoutcoach.js', 'PAYOUT_COACH')]);
+  const [feed, coach] = await Promise.all([deps.feed ? deps.feed : loadScript('../pc_feed.js?v=n15', 'PC_FEED'), deps.coach ? deps.coach : loadScript('../business/payoutcoach.js', 'PAYOUT_COACH')]);
   const funded = accountsOf(L).filter((a) => a.stage === 'funded');
   if (!funded.length) return { text: 'No funded account on the PC report right now, so no payout to ask for yet. Say "first payout" for the dates.', src: liveSrc(L, +nowD) };
   const lines = [];
