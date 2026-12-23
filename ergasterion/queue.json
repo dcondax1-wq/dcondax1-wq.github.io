@@ -3898,7 +3898,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798037520,
+   "t": 1798047480,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3919,6 +3919,42 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1798047390,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798047345,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798047319,
+    "s": "Ledger: 12-23 12:35 round"
+   },
+   {
+    "t": 1798047319,
+    "s": "worker bump for the to-do change"
+   },
+   {
+    "t": 1798047309,
+    "s": "Owner to-do: drop the done EXPORT_ALL click (PC GitHub sign-in found 12-22, upload runs by itself after 4:10…"
+   },
+   {
+    "t": 1798037681,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798037652,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798037645,
+    "s": "Ledger: 12-23 finder round (stale hubs found + fixed)"
+   },
+   {
+    "t": 1798037612,
+    "s": "Site data as published 09:55 ET"
+   },
    {
     "t": 1798037513,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
@@ -3981,42 +4017,6 @@
    },
    {
     "t": 1798027523,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1798027365,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1798027354,
-    "s": "s-fills landed: ATLAS strategy page rebuilt with 1,272 trades (16 same-bar doubles dropped at the source), te…"
-   },
-   {
-    "t": 1798027233,
-    "s": "Merge branch 'night-1223-s-fills' of https://github.com/dcondax1-wq/olympus into pc"
-   },
-   {
-    "t": 1798027196,
-    "s": "s-fills: RESULT (slippage measured, both approved cards hold at 1/3/6/8 ticks, ATLAS doubles removed at sourc…"
-   },
-   {
-    "t": 1798026880,
-    "s": "STATE: s-fills lane in progress"
-   },
-   {
-    "t": 1798026874,
-    "s": "Backlog W4: s-opendrive-fwd landed (fragile, paper only)"
-   },
-   {
-    "t": 1798026874,
-    "s": "Merge branch 'night-1223-s-opendrive-fwd' of https://github.com/dcondax1-wq/olympus into pc"
-   },
-   {
-    "t": 1798026866,
-    "s": "s-fills: task 4 limit at the signal price (no for ATLAS and IBX) + task 1 draft"
-   },
-   {
-    "t": 1798026845,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    }
   ],
