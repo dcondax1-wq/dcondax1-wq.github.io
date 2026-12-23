@@ -3898,7 +3898,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798027920,
+   "t": 1798037520,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3919,6 +3919,50 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1798037513,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798037483,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798037474,
+    "s": "JOBS hub-keeper: always message the lead when a hubs branch ships (12-21/12-22 sat unlanded)"
+   },
+   {
+    "t": 1798037038,
+    "s": "Hubs: land the unlanded nightly builds of 12-21 and 12-22 (hubs were 2.5-6 days stale on the phone); worker l…"
+   },
+   {
+    "t": 1798037026,
+    "s": "Merge branch 'hubs-nightly-20261222' of https://github.com/dcondax1-wq/olympus into pc"
+   },
+   {
+    "t": 1798036995,
+    "s": "Merge branch 'hubs-nightly-20261221' of https://github.com/dcondax1-wq/olympus into pc"
+   },
+   {
+    "t": 1798034414,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798034379,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798034369,
+    "s": "STATE: sizing changes built and reviewed, land after hours"
+   },
+   {
+    "t": 1798033416,
+    "s": "Discretion plan 2026-12-23 (paper): neutral, fade PDL 27,580 / round 28,000; 12-22 graded"
+   },
+   {
+    "t": 1798028032,
+    "s": "Site data as published 07:15 ET (business, markets daily)"
+   },
    {
     "t": 1798027925,
     "s": "Site: ATLAS strategy page with 1,272 trades, worker le-public-v402; site data refreshed by the 07:15 ET publi…"
@@ -3974,50 +4018,6 @@
    {
     "t": 1798026845,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1798026811,
-    "s": "s-opendrive-fwd: red team of the opening drive (OD-N template) - FRAGILE, forward paper tracker set up; Crabe…"
-   },
-   {
-    "t": 1798026796,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1798026788,
-    "s": "Backlog W4: s-atlas-sr landed (no card)"
-   },
-   {
-    "t": 1798026776,
-    "s": "Merge branch 'night-1223-s-atlas-sr' of https://github.com/dcondax1-wq/olympus into pc"
-   },
-   {
-    "t": 1798026748,
-    "s": "s-atlas-sr: S/R alone vs full ATLAS on the funded 25K - NO (RESULT.md)"
-   },
-   {
-    "t": 1798026694,
-    "s": "Merge branch 'night-1223-s-freq-fwd' of https://github.com/dcondax1-wq/olympus into pc"
-   },
-   {
-    "t": 1798026677,
-    "s": "s-fills: measure every live fill vs the backtest entry (task 1 data)"
-   },
-   {
-    "t": 1798026671,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1798026655,
-    "s": "s-atlas-sr: PREREG (before any run)"
-   },
-   {
-    "t": 1798026651,
-    "s": "s-freq-fwd: BOOK-B forward paper tracker (frozen hashes, parity OK, START 12-23, decide at 40 trades), nightl…"
-   },
-   {
-    "t": 1798026638,
-    "s": "merge night-1223-s-atlas-native (code base for s-atlas-sr)"
    }
   ],
   "branches": [
