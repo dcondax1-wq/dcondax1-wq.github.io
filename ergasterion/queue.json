@@ -3898,7 +3898,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798047480,
+   "t": 1798069080,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3919,6 +3919,54 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1798068974,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798068938,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798068920,
+    "s": "Planned PC-off days 12-23..12-27 (owner closed the PC for repairs); ledger 12-23 18:35 round"
+   },
+   {
+    "t": 1798063242,
+    "s": "Kalshi cloud paper: 2026-12-23 (26 live-leg bets +$10.50; all legs 44 bets -$1.61)"
+   },
+   {
+    "t": 1798061983,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798061956,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798061950,
+    "s": "Land owner-approved sizing (ATLAS funded 20% room, Rapid ATLAS x0.75, NT-cash eval sizing); STATE: PC closed…"
+   },
+   {
+    "t": 1798060890,
+    "s": "Merge commit '1a1778e87' into pc"
+   },
+   {
+    "t": 1798058083,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798058049,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798058025,
+    "s": "Ledger: 12-23 15:35 round (NinjaTrader closed before the keep-alive)"
+   },
+   {
+    "t": 1798047603,
+    "s": "Site data as published 12:40 ET"
+   },
    {
     "t": 1798047390,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
@@ -3970,54 +4018,6 @@
    {
     "t": 1798037038,
     "s": "Hubs: land the unlanded nightly builds of 12-21 and 12-22 (hubs were 2.5-6 days stale on the phone); worker l…"
-   },
-   {
-    "t": 1798037026,
-    "s": "Merge branch 'hubs-nightly-20261222' of https://github.com/dcondax1-wq/olympus into pc"
-   },
-   {
-    "t": 1798036995,
-    "s": "Merge branch 'hubs-nightly-20261221' of https://github.com/dcondax1-wq/olympus into pc"
-   },
-   {
-    "t": 1798034414,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1798034379,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1798034369,
-    "s": "STATE: sizing changes built and reviewed, land after hours"
-   },
-   {
-    "t": 1798033416,
-    "s": "Discretion plan 2026-12-23 (paper): neutral, fade PDL 27,580 / round 28,000; 12-22 graded"
-   },
-   {
-    "t": 1798028032,
-    "s": "Site data as published 07:15 ET (business, markets daily)"
-   },
-   {
-    "t": 1798027925,
-    "s": "Site: ATLAS strategy page with 1,272 trades, worker le-public-v402; site data refreshed by the 07:15 ET publi…"
-   },
-   {
-    "t": 1798027713,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1798027561,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1798027551,
-    "s": "STATE: wave 5 done (8 lanes landed)"
-   },
-   {
-    "t": 1798027523,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    }
   ],
   "branches": [
