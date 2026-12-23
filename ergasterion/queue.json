@@ -3826,7 +3826,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1797981480,
+   "t": 1797986700,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3847,6 +3847,50 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1797983381,
+    "s": "brain/learn.json rebuilt (was stale; test_brain_learned a.)"
+   },
+   {
+    "t": 1797983044,
+    "s": "sw.js cache v401 for the f-qa landing"
+   },
+   {
+    "t": 1797983030,
+    "s": "Land day-1222-f-qa: iPhone 390 crawl fixes (no sideways scroll, 44 px controls, light-mode Quant Terminal/Rep…"
+   },
+   {
+    "t": 1797982402,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797982371,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797982364,
+    "s": "LEDGER: 12-22 18:35 ET light finder round"
+   },
+   {
+    "t": 1797982255,
+    "s": "f-qa 12-22: every page from Home clean at iPhone 390, dark + light"
+   },
+   {
+    "t": 1797981619,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1797981589,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1797981582,
+    "s": "site data refreshed by the ~18:30 ET publish (brief, markets daily, business week/dash)"
+   },
+   {
+    "t": 1797981572,
+    "s": "STATE: fix wave 12-22 landed (telegram, truth, bot, motion); PC update still pending"
+   },
    {
     "t": 1797981062,
     "s": "test_dataroom: the reel plays once per app open (owner 12-22 'one time only'), again on a new app open"
@@ -3902,50 +3946,6 @@
    {
     "t": 1797976841,
     "s": "Kalshi cloud paper: 2026-12-22 (23 live-leg bets +$1.71; all legs 39 bets -$10.70)"
-   },
-   {
-    "t": 1797976101,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797976068,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797976059,
-    "s": "STATE: owner exports data tonight 19:30-20:00 ET"
-   },
-   {
-    "t": 1797973828,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797973797,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797973790,
-    "s": "STATE: kapause landed; waiting for the PC to run it before the keep-alive pause"
-   },
-   {
-    "t": 1797973426,
-    "s": "Land day-1222-kapause: pause with \"keepalive\": true blocks every strategy, lets only the 7-day keep-alive thr…"
-   },
-   {
-    "t": 1797972379,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1797972341,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1797972321,
-    "s": "Research: strongest-branch report (trend continuation) + 8 proof gates; STATE"
-   },
-   {
-    "t": 1797960826,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    }
   ],
   "branches": [

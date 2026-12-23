@@ -1,13 +1,13 @@
 {
  "v": 1,
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "number": 2,
- "built": "2026-12-22T23:18:34Z",
+ "built": "2026-12-23T00:45:28Z",
  "demo": false,
  "masthead": {
   "title": "The Olympus Herald",
   "motto": "Only what the files say",
-  "date_words": "Tuesday, 22 December 2026"
+  "date_words": "Wednesday, 23 December 2026"
  },
  "label": "Some stories rest on sample data and say so.",
  "lead": {
@@ -149,9 +149,9 @@
    "standfirst": "Who is building what today, straight from the lead's roster.",
    "body": [
     "The roster the lead keeps lists 10 build agents at work on OLYMPUS, each on a branch of its own.",
-    "On the bench today: Ergasterion: The agent factory: watch every worker and what it learned.",
-    "Next to it: Kalshi team C: Hunting for a real Kalshi edge in weather and index markets.",
-    "And a third: Theme finisher: One calm AGORA look in every app; a unique accent per app.",
+    "On the bench today: Jarvis home: A clean, beautiful Jarvis first screen with a golden-hour courtyard.",
+    "Next to it: Ergasterion: The agent factory: watch every worker and what it learned.",
+    "And a third: Kalshi team C: Hunting for a real Kalshi edge in weather and index markets.",
     "Between them they cover 9 areas: arena, cities, data, design, factory, jarvis, quality, research, trading.",
     "The roster was last updated at 2026-11-11T01:10:00Z."
    ],
@@ -161,6 +161,16 @@
      "src": "handoff/agents_now.json",
      "calc": "count of agents",
      "raw": 10
+    },
+    {
+     "t": "Jarvis home",
+     "src": "handoff/agents_now.json",
+     "quote": true
+    },
+    {
+     "t": "A clean, beautiful Jarvis first screen with a golden-hour courtyard",
+     "src": "handoff/agents_now.json",
+     "quote": true
     },
     {
      "t": "Ergasterion",
@@ -179,16 +189,6 @@
     },
     {
      "t": "Hunting for a real Kalshi edge in weather and index markets",
-     "src": "handoff/agents_now.json",
-     "quote": true
-    },
-    {
-     "t": "Theme finisher",
-     "src": "handoff/agents_now.json",
-     "quote": true
-    },
-    {
-     "t": "One calm AGORA look in every app; a unique accent per app",
      "src": "handoff/agents_now.json",
      "quote": true
     },
@@ -942,40 +942,40 @@
  },
  "quiz": [
   {
-   "id": "z4",
-   "topic": "size",
-   "q": "After three winners you feel hot. The size for the next trade",
-   "o": [
-    "Follows the stop, as always",
-    "Goes up, you are on a roll",
-    "Doubles to finish the week"
-   ],
-   "a": 0,
-   "why": "Size follows the stop and the account room, never your mood or the last result."
-  },
-  {
-   "id": "g2",
+   "id": "g3",
    "topic": "greed",
-   "q": "You lost today and want it back right now. You",
+   "q": "A trade is at 4R and still running. Greed says remove the target. You",
    "o": [
-    "Stop for the day",
-    "Take a revenge trade",
-    "Double the size"
+    "Leave the plan alone",
+    "Remove the target",
+    "Add more size"
    ],
    "a": 0,
-   "why": "One trade a day and a loss is a loss of 1R, not an insult. Revenge trades are how evals end."
+   "why": "The target is set before the entry. Changing it mid-trade is the greedy mistake."
   },
   {
-   "id": "f4",
-   "topic": "flat",
-   "q": "A trade has not moved in 15 minutes. The plan says",
+   "id": "s1",
+   "topic": "stop",
+   "q": "Where does the stop go?",
    "o": [
-    "Cut it (the 15-minute cut)",
-    "Wait all day",
-    "Widen the stop"
+    "1 tick beyond the sweep extreme, the protected high or low",
+    "A fixed 20 points from the entry",
+    "Wherever feels safe"
    ],
    "a": 0,
-   "why": "The 15-minute cut frees you from a trade that is not working."
+   "why": "The stop sits at the protected low or high, one tick beyond the sweep extreme. Never a random or fixed distance."
+  },
+  {
+   "id": "z3",
+   "topic": "size",
+   "q": "What do you decide first?",
+   "o": [
+    "The stop, then the size from it",
+    "The size, then fit a stop to it",
+    "The target, then skip the stop"
+   ],
+   "a": 0,
+   "why": "Stop first. The size is worked out from the stop distance and the dollars you may risk (1R)."
   }
  ],
  "interviews": [
@@ -1021,22 +1021,22 @@
    ]
   },
   {
-   "id": "builder:a545b014",
-   "name": "NQ bot",
-   "title": "Build agent, trading",
+   "id": "builder:ab25b5ae",
+   "name": "Jarvis brain",
+   "title": "Build agent, jarvis",
    "src": "handoff/agents_now.json",
    "qa": [
     {
      "q": "What are you building?",
-     "a": "The NQ page and the kit that updates the PC's bot folder."
+     "a": "Search everything, follow-up questions, briefings, tours."
     },
     {
      "q": "Where does your work live?",
-     "a": "On my own branch, worktree-agent-a545b014870ea708c. The lead merges it when it is ready."
+     "a": "On my own branch, worktree-agent-ab25b5ae6ac17c255. The lead merges it when it is ready."
     },
     {
      "q": "Which part of OLYMPUS is yours?",
-     "a": "The trading area."
+     "a": "The jarvis area."
     }
    ]
   }
