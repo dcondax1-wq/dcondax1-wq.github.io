@@ -1,8 +1,8 @@
 {
  "v": 1,
  "name": "Ergasterion lessons",
- "asof": "2026-12-22",
- "say": "This week we wrote down 7 lessons. The strongest (2 files agree): LIT run through it on ES loses -$1,056 per micro (-$13k at LIT size): no edge, as twice before. What changed our mind: The coverage map's -$7.0k at 05:00-06:00 / -$6.8k at 06:30 is mostly ATLAS EMA in 2021-24 (the pick found it: -$11.2k), and it does not hold in Jul-Oct 2026.",
+ "asof": "2026-12-23",
+ "say": "This week we wrote down 14 lessons. The strongest (2 files agree): LIT run through it on ES loses -$1,056 per micro (-$13k at LIT size): no edge, as twice before. What changed our mind: The coverage map's -$7.0k at 05:00-06:00 / -$6.8k at 06:30 is mostly ATLAS EMA in 2021-24 (the pick found it: -$11.2k), and it does not hold in Jul-Oct 2026.",
  "week": [
   {
    "text": "LIT run through it on ES loses -$1,056 per micro (-$13k at LIT size): no edge, as twice before.",
@@ -15,57 +15,66 @@
    ]
   },
   {
-   "text": "Tested and rejected: 2026-12-22 FOUNDRY wave 2 s-trend C7 (research/foundry/s-trend/, PREREG 84f1a39f + addendum A e6b20c47, 64 variants, 1h-bar sim, $250 risk, costs in; 2021-25 / 2026H1 / Jul1-Oct16 / fresh O…",
+   "text": "Tested and rejected: 2026-12-23 FOUNDRY wave 3 s-regime, pre-session regime switch over 17 foundry members (research/foundry/s-regime/, PREREG 17e7c779, 9 variants, $250 risk a trade, $1.90 + 1 tick; day class…",
+   "cat": "NQ strategy",
+   "d": "2026-12-23",
+   "strength": 1,
+   "sources": [
+    "docs/TESTED_AND_REJECTED.md"
+   ]
+  },
+  {
+   "text": "Tested and rejected: 2026-12-23 FOUNDRY s-raschke T1i Taylor buy / short-sell day, day-flat (Taylor 1950 Book Method as mechanised by Raschke) (research/foundry/s-raschke/, PREREG c256e589, 21 variants, $250 ri…",
    "cat": "process",
-   "d": "2026-12-22",
+   "d": "2026-12-23",
    "strength": 1,
    "sources": [
     "docs/TESTED_AND_REJECTED.md"
    ]
   },
   {
-   "text": "Tested and rejected: 2026-12-22 FOUNDRY W2 s-volbreak WVBD Williams volatility breakout, single CME session (18:00 open +/- 0.5 x prior session range) (research/foundry/s-volbreak/, PREREG2 e2c99411, 36 lane va…",
-   "cat": "NQ strategy",
-   "d": "2026-12-22",
-   "strength": 1,
-   "sources": [
-    "docs/TESTED_AND_REJECTED.md"
-   ]
-  },
-  {
-   "text": "Tested and rejected: 2026-12-22 FOUNDRY W2 s-volbreak WVB Williams volatility breakout, swing (first profitable open) (research/foundry/s-volbreak/, PREREG 5b53cf56, 18 variants, NQ 5m, $250 risk, costs in, mul…",
-   "cat": "NQ strategy",
-   "d": "2026-12-22",
-   "strength": 1,
-   "sources": [
-    "docs/TESTED_AND_REJECTED.md"
-   ]
-  },
-  {
-   "text": "Tested and rejected: 2026-12-22 FOUNDRY W2 s-volbreak NR7D Crabel NR7 breakout, next CME session only (research/foundry/s-volbreak/, PREREG2 e2c99411, 36 lane variants, NQ 5m, $250 risk, costs in, one CME sessi…",
-   "cat": "NQ strategy",
-   "d": "2026-12-22",
-   "strength": 1,
-   "sources": [
-    "docs/TESTED_AND_REJECTED.md"
-   ]
-  },
-  {
-   "text": "The best-known published order-flow setups (CVD divergence, absorption, stacked imbalances, exhaustion print, CVD confirmation, book OFI, book imbalance, DOM pulling, walls/icebergs, block following, failed IB break wit…",
+   "text": "Tested and rejected: 2026-12-23 FOUNDRY s-raschke F2 Raschke 3-10 First Cross, 60m (Raschke 3-10 oscillator (Raschke & Connors lineage; LBR Group)) (research/foundry/s-raschke/, PREREG c256e589, 21 variants, $2…",
    "cat": "process",
-   "d": "2026-12-21",
+   "d": "2026-12-23",
    "strength": 1,
    "sources": [
-    "research/writeups/foundry-orderflow-2026-12-21.md"
+    "docs/TESTED_AND_REJECTED.md"
    ]
   },
   {
-   "text": "All are long-only session holds that earn NQ's 2026 up-drift and fail 2021-25 or Jul-Oct; best placebo p 0.065.",
-   "cat": "NQ strategy",
-   "d": "2026-12-21",
+   "text": "Tested and rejected: 2026-12-23 FOUNDRY W4 s-vix VIX / VXN / term-structure rules (research/foundry/s-vix/, PREREG 0e7ab6bb, 15 variants, $250 a trade, $1.90 + 1 tick, flat 15:55; net $ 2021-25 / 2026H1 / Jul1-…",
+   "cat": "process",
+   "d": "2026-12-23",
    "strength": 1,
    "sources": [
-    "research/writeups/foundry-calendar-2026-12-21.md"
+    "docs/TESTED_AND_REJECTED.md"
+   ]
+  },
+  {
+   "text": "Tested and rejected: 2026-12-23 FOUNDRY W4 s-tod T7 New RTH extreme at lunch (12:00-13:25) continues to 15:55 (Handbook rule 2 (lunch rarely holds the extreme); research/foundry/s-tod/, PREREG ea545a6f, 21 vari…",
+   "cat": "process",
+   "d": "2026-12-23",
+   "strength": 1,
+   "sources": [
+    "docs/TESTED_AND_REJECTED.md"
+   ]
+  },
+  {
+   "text": "Tested and rejected: 2026-12-23 FOUNDRY W4 s-tod T6 T1 on Thursdays only (Handbook rule 9 (Thursday biggest day); research/foundry/s-tod/, PREREG ea545a6f, 21 variants, NQ 5m, $250 risk, costs in, flat 15:55 (T…",
+   "cat": "NQ strategy",
+   "d": "2026-12-23",
+   "strength": 1,
+   "sources": [
+    "docs/TESTED_AND_REJECTED.md"
+   ]
+  },
+  {
+   "text": "Tested and rejected: 2026-12-23 FOUNDRY W4 s-tod T5 15:50 close-imbalance window: day move = 1% - with it 15:50 - 16:00 (Cheng & Madhavan 2009 LETF rebalancing + 15:50 closing-imbalance publication; research/fo…",
+   "cat": "process",
+   "d": "2026-12-23",
+   "strength": 1,
+   "sources": [
+    "docs/TESTED_AND_REJECTED.md"
    ]
   }
  ],
@@ -142,13 +151,12 @@
    ]
   },
   {
-   "text": "(b) taking those at 1 micro with the exit limit at the room passes in 28 / 20 sessions vs 31 / 25, first payout 45 / 44 vs 48 / 50 sessions from buying, $2,317 / $1,038 vs $2,312 / $972 a month; costs 60-session fails 1…",
+   "text": "Tested and rejected: 2026-12-23 FOUNDRY wave 3 s-regime, pre-session regime switch over 17 foundry members (research/foundry/s-regime/, PREREG 17e7c779, 9 variants, $250 risk a trade, $1.90 + 1 tick; day class…",
    "cat": "NQ strategy",
-   "d": "2026-11-18",
-   "strength": 2,
+   "d": "2026-12-23",
+   "strength": 1,
    "sources": [
-    "research/writeups/rapid25-lit-lane-2026-11-18.md",
-    "research/writeups/builder25k-eval-sizing-2026-11-17.md"
+    "docs/TESTED_AND_REJECTED.md"
    ]
   }
  ],
@@ -197,10 +205,10 @@
   }
  ],
  "counts": {
-  "NQ strategy": 43,
+  "NQ strategy": 39,
   "Kalshi": 0,
   "money": 1,
-  "process": 16,
+  "process": 20,
   "app": 0
  },
  "note": "Every lesson is a sentence lifted from a file in the repo; strength = how many independent files agree. Research notes, never a trade signal."

@@ -1,7 +1,7 @@
 {
  "v": 1,
  "title": "ZEUS this week",
- "built": "2026-12-22 19:45 ET",
+ "built": "2026-12-22 23:37 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-12-21",
@@ -10,7 +10,7 @@
   "complete": false,
   "sessions_done": 2
  },
- "pc": "PC last reported Dec 22 19:45 ET",
+ "pc": "PC last reported Dec 22 23:24 ET",
  "accounts": [
   {
    "key": "zlarior",
@@ -18,7 +18,7 @@
    "plan": "MFFU Builder 50K",
    "stage": "eval",
    "end": 51238.28,
-   "src": "PC live, Dec 22 19:44 ET",
+   "src": "PC live, Dec 22 23:24 ET",
    "room": 1159.18,
    "to_pass": 1761.72,
    "trades": 2,
@@ -47,7 +47,7 @@
    "plan": "MFFU Builder 25K (funded)",
    "stage": "funded",
    "end": 25429.18,
-   "src": "PC live, Dec 22 19:44 ET",
+   "src": "PC live, Dec 22 23:24 ET",
    "room": 546.22,
    "to_pass": null,
    "trades": 0,
@@ -72,7 +72,7 @@
    "plan": "MFFU Rapid EOD 25K",
    "stage": "eval",
    "end": 25238.2,
-   "src": "PC live, Dec 22 19:44 ET",
+   "src": "PC live, Dec 22 23:24 ET",
    "room": 852.0,
    "to_pass": 1261.8,
    "trades": 0,
@@ -98,7 +98,7 @@
    "plan": "MFFU Rapid EOD 25K",
    "stage": "eval",
    "end": 24885.98,
-   "src": "PC live, Dec 22 19:44 ET",
+   "src": "PC live, Dec 22 23:24 ET",
    "room": 866.0,
    "to_pass": 1614.02,
    "trades": 0,
@@ -124,7 +124,7 @@
    "plan": "MFFU Builder 25K",
    "stage": "eval",
    "end": 25154.92,
-   "src": "PC live, Dec 22 19:44 ET",
+   "src": "PC live, Dec 22 23:24 ET",
    "room": 273.0,
    "to_pass": 1345.08,
    "trades": 2,
@@ -194,19 +194,19 @@
  ],
  "light": {
   "light": "RED",
-  "line": "Edge health: RED · last 40 sessions PF 0.02 vs 2026 H1 3.91 · data to Dec 21"
+  "line": "Edge health: RED · last 40 sessions PF 0.02 vs 2026 H1 3.91 · data to Dec 22"
  },
  "changes": {
   "n": 200,
   "items": [
-   "brain/learn.json rebuilt (was stale; test_brain_learned a.)",
-   "sw.js cache v401 for the f-qa landing",
    "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)",
    "vault: rebuilt for this landing (tools/obsidian_brain.py)",
-   "LEDGER: 12-22 18:35 ET light finder round",
-   "f-qa 12-22: every page from Home clean at iPhone 390, dark + light",
-   "site data refreshed by the ~18:30 ET publish (brief, markets daily, business week/dash)",
-   "sw.js cache v400 for the f-motion landing (once.js on every page)"
+   "Land s-combo-fwd (A broken, A- fragile) + nightly forward step",
+   "s-combo-fwd: red team of s-combo A / A- (A BROKEN, A- FRAGILE) + frozen forward paper log",
+   "Land s-live-cg1 (live bots vs the 4 CG-1 passes)",
+   "s-live-cg1: live LIT / ATLAS under CG-1 + MFFU next to the 4 passes",
+   "Land s-ibext-fwd (confirmed, fragile; forward paper nightly)",
+   "s-ibext-fwd: red team of the first CG-1 pass - numbers CONFIRMED, edge FRAGILE; forward paper log"
   ]
  },
  "next": {
@@ -239,9 +239,10 @@
   "basis": "this week"
  },
  "twins": {
-  "to": "2026-12-21",
+  "to": "2026-12-22",
   "days": [
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-22"
   ],
   "bots": [
    {
@@ -257,18 +258,29 @@
       "status": "matched",
       "live_r": -0.99,
       "live_usd": -98.9
+     },
+     {
+      "day": "2026-12-22",
+      "time": "04:10",
+      "side": "LONG",
+      "who": "-",
+      "twin_exit": null,
+      "twin_r": null,
+      "status": "extra",
+      "live_r": -0.78,
+      "live_usd": -85.9
      }
     ],
     "n": {
      "matched": 1,
      "missed": 0,
-     "extra": 0,
+     "extra": 1,
      "not live yet": 0
     },
     "twin_r": -1.02,
-    "live_r": -0.99,
-    "verdict": "same as the twin",
-    "line": "twin 1 trades -1.02R, live 1 trades -0.99R."
+    "live_r": -1.77,
+    "verdict": "differs from the twin",
+    "line": "twin 1 trades -1.02R, live 2 trades -1.77R; 1 extra (no twin)."
    },
    {
     "name": "ATLAS",
@@ -283,18 +295,40 @@
       "status": "missed",
       "live_r": null,
       "live_usd": null
+     },
+     {
+      "day": "2026-12-22",
+      "time": "04:10",
+      "side": "LONG",
+      "who": "MACD",
+      "twin_exit": "STOP",
+      "twin_r": -1.03,
+      "status": "missed",
+      "live_r": null,
+      "live_usd": null
+     },
+     {
+      "day": "2026-12-22",
+      "time": "10:15",
+      "side": "LONG",
+      "who": "S/R",
+      "twin_exit": "TARGET",
+      "twin_r": 1.98,
+      "status": "missed",
+      "live_r": null,
+      "live_usd": null
      }
     ],
     "n": {
      "matched": 0,
-     "missed": 1,
+     "missed": 3,
      "extra": 0,
      "not live yet": 0
     },
-    "twin_r": -1.02,
+    "twin_r": -0.07,
     "live_r": 0,
     "verdict": "differs from the twin",
-    "line": "twin 1 trades -1.02R, live 0 trades +0.00R; 1 missed."
+    "line": "twin 3 trades -0.07R, live 0 trades +0.00R; 3 missed."
    }
   ],
   "note": "R only (the twin's $ is at the research size). Days after the cloud's last bars are not compared."
@@ -372,12 +406,18 @@
    "question": "When trading is back on: run ATLAS on the two Rapid EOD 25K evals at 3/4 size ($187 risk a trade instead of $250)?",
    "usd_month": 250.0,
    "src": "Decide card"
+  },
+  {
+   "id": "atlas-funded-room-02",
+   "question": "When trading is back on: risk 20% of the room per trade on the ATLAS funded 25K instead of 40% (about half size)?",
+   "usd_month": 29.0,
+   "src": "Decide card"
   }
  ],
  "missing": [],
  "sources": {
   "trades": "PC status post",
   "plan_updated": "2026-12-18",
-  "board_pc": "Dec 22 19:45 ET"
+  "board_pc": "Dec 22 23:24 ET"
  }
 }
