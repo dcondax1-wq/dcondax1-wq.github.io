@@ -3906,7 +3906,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798113240,
+   "t": 1798123200,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3927,6 +3927,54 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1798123087,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798123055,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798123046,
+    "s": "Site: calm ZEUS page on planned PC-off days, Trading clock knows half days and holidays"
+   },
+   {
+    "t": 1798120005,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798119973,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798119964,
+    "s": "Merge remote-tracking branch 'origin/pc' into pc"
+   },
+   {
+    "t": 1798119930,
+    "s": "STATE: PC cleanup is not finished, it waits on an approval"
+   },
+   {
+    "t": 1798119841,
+    "s": "Discretion plan 2026-12-24: stand aside (half day, no overnight data)"
+   },
+   {
+    "t": 1798113469,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798113444,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798113440,
+    "s": "STATE: open owner questions handed over from the old chat"
+   },
+   {
+    "t": 1798113394,
+    "s": "Site data as published 07:20 ET"
+   },
    {
     "t": 1798113245,
     "s": "Board: calm on planned PC-off days, real balances while the bot is stopped"
@@ -3978,56 +4026,29 @@
    {
     "t": 1798079513,
     "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1798079507,
-    "s": "LEDGER: 12-23 21:31 ET light finder round"
-   },
-   {
-    "t": 1798079118,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1798079092,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1798079087,
-    "s": "STATE: simple plan, OLYMPUS launcher + export fallback landed, January odds"
-   },
-   {
-    "t": 1798079043,
-    "s": "Merge commit 'bc3ca7618' into pc"
-   },
-   {
-    "t": 1798079008,
-    "s": "OLYMPUS: one desktop icon, 5 big buttons + More (owner 12-23 \"everything needs to be more simple\")"
-   },
-   {
-    "t": 1798078597,
-    "s": "export_all: refused GCM sign-in - try the PC's token file next (SIMPLE_PLAN change 1)"
-   },
-   {
-    "t": 1798078221,
-    "s": "Merge branch 'pc' of https://github.com/dcondax1-wq/Olympus into pc"
-   },
-   {
-    "t": 1798078166,
-    "s": "docs: SIMPLE_PLAN (owner 12-23: 'everything needs to be more simple'): 70 bats sorted, one OLYMPUS icon + one…"
-   },
-   {
-    "t": 1798077420,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1798077380,
-    "s": "Nightly learning 2026-12-23"
-   },
-   {
-    "t": 1798077085,
-    "s": "data: PC bars to 2026-12-23 (append-only, tools/data_pull.py --commit-data)"
    }
   ],
-  "branches": []
+  "branches": [
+   {
+    "name": "worktree-agent-a280f8518b471d0aa",
+    "t": 1794697955,
+    "s": "OLYMPUS backup: the code is on branch pc"
+   },
+   {
+    "name": "worktree-agent-ab0f2d86185974d78",
+    "t": 1794697955,
+    "s": "OLYMPUS backup: the code is on branch pc"
+   },
+   {
+    "name": "worktree-agent-aba68264ffde19812",
+    "t": 1794697955,
+    "s": "OLYMPUS backup: the code is on branch pc"
+   },
+   {
+    "name": "worktree-agent-acd550450e3ed4302",
+    "t": 1794697955,
+    "s": "OLYMPUS backup: the code is on branch pc"
+   }
+  ]
  }
 }
