@@ -1,1 +1,1 @@
-{"demo":false,"events":[],"kind":"olympus-arena","sources":{"site":"data.json: perf.status (Surface heartbeat), accounts (trades, evals, payouts)"},"t":1798087013,"theme":"#0a0710","today":"2026-12-23","v":1}
+{"demo":false,"events":[{"day":"2026-12-24","id":"bot_down:2026-12-24","kind":"bot_down","note":"Heartbeat up 0% of the window","src":"site"}],"kind":"olympus-arena","sources":{"site":"data.json: perf.status (Surface heartbeat), accounts (trades, evals, payouts)"},"t":1798113105,"theme":"#0a0710","today":"2026-12-24","v":1}

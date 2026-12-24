@@ -3906,7 +3906,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798086960,
+   "t": 1798113060,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3927,6 +3927,22 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1798112960,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798112936,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798112932,
+    "s": "Board, Goals and Money plan show the real accounts while trading is off"
+   },
+   {
+    "t": 1798108271,
+    "s": "Kalshi cloud paper: 2026-12-24 (27 live-leg bets +$12.39; all legs 46 bets +$2.17)"
+   },
    {
     "t": 1798082141,
     "s": "Agency bot 2026-12-23"
@@ -4010,22 +4026,6 @@
    {
     "t": 1798076169,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1798076139,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1798076133,
-    "s": "Tested and rejected: January add-ons next to ATLAS (s-jan, no card) + no early start"
-   },
-   {
-    "t": 1798076083,
-    "s": "s-jan: no add-on next to ATLAS earns a card for a January payout (best +3 points)"
-   },
-   {
-    "t": 1798075883,
-    "s": "s-jan PREREG: January payout odds with an add-on next to ATLAS (committed before any run)"
    }
   ],
   "branches": []
