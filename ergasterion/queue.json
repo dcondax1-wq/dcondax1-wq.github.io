@@ -3906,7 +3906,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798123200,
+   "t": 1798134360,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3927,6 +3927,34 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1798134298,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798134253,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798134223,
+    "s": "Monday keep-alive: START_BOT.bat (his phrase), not BOTS_BACK.bat, everywhere he is told what to click"
+   },
+   {
+    "t": 1798123452,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798123421,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798123414,
+    "s": "STATE + ledger: pause renewal check before Jan 5, 12-24 morning finder round"
+   },
+   {
+    "t": 1798123333,
+    "s": "Site data as published 09:42 ET"
+   },
    {
     "t": 1798123087,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
@@ -3998,34 +4026,6 @@
    {
     "t": 1798082141,
     "s": "Agency bot 2026-12-23"
-   },
-   {
-    "t": 1798080863,
-    "s": "Site data as published 21:55 ET"
-   },
-   {
-    "t": 1798080685,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1798080657,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1798080650,
-    "s": "Land hubs-nightly-20261223: worker cache bump"
-   },
-   {
-    "t": 1798080559,
-    "s": "Hubs nightly 2026-12-23: rebuild 7 hubs, grade 12-22 (9/12)"
-   },
-   {
-    "t": 1798079540,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1798079513,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
    }
   ],
   "branches": [
