@@ -3906,7 +3906,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798134360,
+   "t": 1798145100,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3927,6 +3927,22 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1798145065,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798145032,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798145019,
+    "s": "JARVIS knows half days, holidays and planned PC-off days; next keep-alive after Monday on Goals; event list r…"
+   },
+   {
+    "t": 1798134575,
+    "s": "Site data as published 12:49 ET"
+   },
    {
     "t": 1798134298,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
@@ -4010,22 +4026,6 @@
    {
     "t": 1798112960,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1798112936,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1798112932,
-    "s": "Board, Goals and Money plan show the real accounts while trading is off"
-   },
-   {
-    "t": 1798108271,
-    "s": "Kalshi cloud paper: 2026-12-24 (27 live-leg bets +$12.39; all legs 46 bets +$2.17)"
-   },
-   {
-    "t": 1798082141,
-    "s": "Agency bot 2026-12-23"
    }
   ],
   "branches": [
