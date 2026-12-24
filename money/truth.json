@@ -1,8 +1,8 @@
 {
  "v": 1,
  "kind": "olympus-money-truth",
- "built": 1798080803,
- "asof": "2026-12-23T21:53:23-05:00",
+ "built": 1798087014,
+ "asof": "2026-12-23T23:36:54-05:00",
  "stale_after_h": 36,
  "rule": "Four buckets, never added together: paid (realized), spent (purchases), open (sim, not money), projections (ESTIMATES).",
  "realized": {
@@ -78,10 +78,10 @@
     "start": 25000.0,
     "balance": 26946.0,
     "profit": 1946.0,
-    "asof": "2026-12-23T21:04:37-05:00"
+    "asof": "2026-12-23T23:21:34-05:00"
    }
   ],
-  "asof": "2026-12-23T21:04:37-05:00",
+  "asof": "2026-12-23T23:21:34-05:00",
   "source": "the PC's status report (tools/board.py: heartbeat + signed ntfy post)",
   "note": "Balances on MFFU's sim and eval accounts. A payout turns part of it into real money; a lost account turns it into $0."
  },

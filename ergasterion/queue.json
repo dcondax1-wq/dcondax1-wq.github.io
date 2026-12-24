@@ -3906,7 +3906,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798080780,
+   "t": 1798086960,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3927,6 +3927,14 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1798082141,
+    "s": "Agency bot 2026-12-23"
+   },
+   {
+    "t": 1798080863,
+    "s": "Site data as published 21:55 ET"
+   },
    {
     "t": 1798080685,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
@@ -4018,37 +4026,8 @@
    {
     "t": 1798075883,
     "s": "s-jan PREREG: January payout odds with an add-on next to ATLAS (committed before any run)"
-   },
-   {
-    "t": 1798075682,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1798075656,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
    }
   ],
-  "branches": [
-   {
-    "name": "worktree-agent-a280f8518b471d0aa",
-    "t": 1794697955,
-    "s": "OLYMPUS backup: the code is on branch pc"
-   },
-   {
-    "name": "worktree-agent-ab0f2d86185974d78",
-    "t": 1794697955,
-    "s": "OLYMPUS backup: the code is on branch pc"
-   },
-   {
-    "name": "worktree-agent-aba68264ffde19812",
-    "t": 1794697955,
-    "s": "OLYMPUS backup: the code is on branch pc"
-   },
-   {
-    "name": "worktree-agent-acd550450e3ed4302",
-    "t": 1794697955,
-    "s": "OLYMPUS backup: the code is on branch pc"
-   }
-  ]
+  "branches": []
  }
 }
