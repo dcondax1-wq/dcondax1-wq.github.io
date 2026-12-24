@@ -2,8 +2,18 @@
  "v": 1,
  "name": "Ergasterion lessons",
  "asof": "2026-12-23",
- "say": "This week we wrote down 15 lessons. The strongest (2 files agree): LIT run through it on ES loses -$1,056 per micro (-$13k at LIT size): no edge, as twice before. What changed our mind: The coverage map's -$7.0k at 05:00-06:00 / -$6.8k at 06:30 is mostly ATLAS EMA in 2021-24 (the pick found it: -$11.2k), and it does not hold in Jul-Oct 2026.",
+ "say": "This week we wrote down 16 lessons. The strongest (2 files agree): Tested and rejected: 2026-12-23 s-jan add-ons next to ATLAS on the ATLAS funded 25K for a JANUARY first payout (research/foundry/s-jan/, PREREG 13759a93d, s-size engine, 2,000 paths, from today's bal… What changed our mind: The coverage map's -$7.0k at 05:00-06:00 / -$6.8k at 06:30 is mostly ATLAS EMA in 2021-24 (the pick found it: -$11.2k), and it does not hold in Jul-Oct 2026.",
  "week": [
+  {
+   "text": "Tested and rejected: 2026-12-23 s-jan add-ons next to ATLAS on the ATLAS funded 25K for a JANUARY first payout (research/foundry/s-jan/, PREREG 13759a93d, s-size engine, 2,000 paths, from today's balances, 18 s…",
+   "cat": "NQ strategy",
+   "d": "2026-12-23",
+   "strength": 2,
+   "sources": [
+    "docs/TESTED_AND_REJECTED.md",
+    "research/writeups/allstrats-2026-11-28.md"
+   ]
+  },
   {
    "text": "LIT run through it on ES loses -$1,056 per micro (-$13k at LIT size): no edge, as twice before.",
    "cat": "NQ strategy",
@@ -67,18 +77,20 @@
    "sources": [
     "docs/TESTED_AND_REJECTED.md"
    ]
-  },
-  {
-   "text": "Tested and rejected: 2026-12-23 FOUNDRY W4 s-tod T6 T1 on Thursdays only (Handbook rule 9 (Thursday biggest day); research/foundry/s-tod/, PREREG ea545a6f, 21 variants, NQ 5m, $250 risk, costs in, flat 15:55 (T…",
-   "cat": "NQ strategy",
-   "d": "2026-12-23",
-   "strength": 1,
-   "sources": [
-    "docs/TESTED_AND_REJECTED.md"
-   ]
   }
  ],
  "top": [
+  {
+   "text": "For you: the funded ATLAS 25K can pay in December (median Dec 29 in a Jan-Jun-like market); the 3 evals must pass first, so their first payout is late Jan to mid-Mar, and in a 2021-25-like market every mix loses.",
+   "cat": "NQ strategy",
+   "d": "2026-11-28",
+   "strength": 3,
+   "sources": [
+    "docs/TESTED_AND_REJECTED.md",
+    "research/writeups/allstrats-2026-11-28.md",
+    "research/writeups/eval-game.md"
+   ]
+  },
   {
    "text": "LIT GREEN (last 40 sessions PF 4.62 vs backtest 3.91) but no edge in 2021-25 (PF 1.01).",
    "cat": "NQ strategy",
@@ -91,6 +103,16 @@
    ]
   },
   {
+   "text": "Tested and rejected: 2026-12-23 s-jan add-ons next to ATLAS on the ATLAS funded 25K for a JANUARY first payout (research/foundry/s-jan/, PREREG 13759a93d, s-size engine, 2,000 paths, from today's balances, 18 s…",
+   "cat": "NQ strategy",
+   "d": "2026-12-23",
+   "strength": 2,
+   "sources": [
+    "docs/TESTED_AND_REJECTED.md",
+    "research/writeups/allstrats-2026-11-28.md"
+   ]
+  },
+  {
    "text": "LIT run through it on ES loses -$1,056 per micro (-$13k at LIT size): no edge, as twice before.",
    "cat": "NQ strategy",
    "d": "2026-12-20",
@@ -98,16 +120,6 @@
    "sources": [
     "research/writeups/day-1220-quant-markets.md",
     "research/writeups/newstrat-ict-smt-2026-11-20.md"
-   ]
-  },
-  {
-   "text": "For you: the funded ATLAS 25K can pay in December (median Dec 29 in a Jan-Jun-like market); the 3 evals must pass first, so their first payout is late Jan to mid-Mar, and in a 2021-25-like market every mix loses.",
-   "cat": "NQ strategy",
-   "d": "2026-11-28",
-   "strength": 2,
-   "sources": [
-    "research/writeups/allstrats-2026-11-28.md",
-    "research/writeups/eval-game.md"
    ]
   },
   {
@@ -142,15 +154,6 @@
   },
   {
    "text": "Tested and rejected: 2026-12-23 FOUNDRY wave 3 s-regime, pre-session regime switch over 17 foundry members (research/foundry/s-regime/, PREREG 17e7c779, 9 variants, $250 risk a trade, $1.90 + 1 tick; day class…",
-   "cat": "NQ strategy",
-   "d": "2026-12-23",
-   "strength": 1,
-   "sources": [
-    "docs/TESTED_AND_REJECTED.md"
-   ]
-  },
-  {
-   "text": "Tested and rejected: 2026-12-23 FOUNDRY W5 s-freq d-playbook leans as intraday rules, CG-1 FAILS (research/foundry/s-freq/, PREREG ad36725e, 24 variants, NQ 5m, $250 risk + 1 MNQ, $1.90 + 1 tick, flat 15:55, no…",
    "cat": "NQ strategy",
    "d": "2026-12-23",
    "strength": 1,

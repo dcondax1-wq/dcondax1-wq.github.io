@@ -347,6 +347,7 @@
   }
  ],
  "rejected_ref": [
+  "2026-12-23 s-jan add-ons next to ATLAS on the ATLAS funded 25K for a JANUARY first payout (research/foundry/s-jan/, PREREG 13759a93d, s-size engine, 2,000 paths, from today's balances, 18 s…",
   "2026-12-23 FOUNDRY W5 s-atlas-sr ATLAS S/R member ALONE on the ATLAS funded 25K vs full ATLAS (research/foundry/s-atlas-sr/, PREREG 1bf8ea83, picked after looking at s-atlas-native's 9 rows…",
   "2026-12-23 FOUNDRY W5 s-freq d-playbook leans as intraday rules, CG-1 FAILS (research/foundry/s-freq/, PREREG ad36725e, 24 variants, NQ 5m, $250 risk + 1 MNQ, $1.90 + 1 tick, flat 15:55, no…",
   "2026-12-23 FOUNDRY W5 s-atlas-native BOOK native A (each ATLAS member with its practitioners' exits: EMA half at the pre-pullback high + 3 ATR chandelier, MACD half at EMA26 + Elder channel…",
@@ -359,8 +360,7 @@
   "2026-12-23 FOUNDRY W4 s-tod T2 Afternoon drift with the day from the open (14:00 - 15:55) (Gao, Han, Li, Zhou 2018 intraday momentum, RTH move; research/foundry/s-tod/, PREREG ea545a6f, 21…",
   "2026-12-23 FOUNDRY W4 s-tod T3 Lunch-range break after 13:30 toward the late side (first principles + Handbook rule 2; research/foundry/s-tod/, PREREG ea545a6f, 21 variants, NQ 5m, $250 ris…",
   "2026-12-23 FOUNDRY W4 s-tod T4 First-30-min direction (RTH only) traded 14:00 - 15:55 (Gao et al. 2018, RTH-only first half hour; research/foundry/s-tod/, PREREG ea545a6f, 21 variants, NQ 5…",
-  "2026-12-23 FOUNDRY W4 s-tod T5 15:50 close-imbalance window: day move = 1% - with it 15:50 - 16:00 (Cheng & Madhavan 2009 LETF rebalancing + 15:50 closing-imbalance publication; research/fo…",
-  "2026-12-23 FOUNDRY W4 s-tod T6 T1 on Thursdays only (Handbook rule 9 (Thursday biggest day); research/foundry/s-tod/, PREREG ea545a6f, 21 variants, NQ 5m, $250 risk, costs in, flat 15:55 (T…"
+  "2026-12-23 FOUNDRY W4 s-tod T5 15:50 close-imbalance window: day move = 1% - with it 15:50 - 16:00 (Cheng & Madhavan 2009 LETF rebalancing + 15:50 closing-imbalance publication; research/fo…"
  ],
  "learnings": [
   {
@@ -849,6 +849,25 @@
  ],
  "lessons": [
   {
+   "text": "Tested and rejected: 2026-12-23 s-jan add-ons next to ATLAS on the ATLAS funded 25K for a JANUARY first payout (research/foundry/s-jan/, PREREG 13759a93d, s-size engine, 2,000 paths, from today's balances, 18 s…",
+   "cat": "NQ strategy",
+   "who": "atlas",
+   "d": "2026-12-23",
+   "kind": "rejected",
+   "strength": 2,
+   "merged": 1,
+   "sources": [
+    {
+     "src": "docs/TESTED_AND_REJECTED.md",
+     "d": "2026-12-23"
+    },
+    {
+     "src": "research/writeups/allstrats-2026-11-28.md",
+     "d": "2026-11-28"
+    }
+   ]
+  },
+  {
    "text": "Tested and rejected: 2026-12-23 FOUNDRY wave 3 s-regime, pre-session regime switch over 17 foundry members (research/foundry/s-regime/, PREREG 17e7c779, 9 variants, $250 risk a trade, $1.90 + 1 tick; day class…",
    "cat": "NQ strategy",
    "who": "dev",
@@ -939,21 +958,6 @@
    ]
   },
   {
-   "text": "Tested and rejected: 2026-12-23 FOUNDRY W4 s-tod T6 T1 on Thursdays only (Handbook rule 9 (Thursday biggest day); research/foundry/s-tod/, PREREG ea545a6f, 21 variants, NQ 5m, $250 risk, costs in, flat 15:55 (T…",
-   "cat": "NQ strategy",
-   "who": "dev",
-   "d": "2026-12-23",
-   "kind": "rejected",
-   "strength": 1,
-   "merged": 2,
-   "sources": [
-    {
-     "src": "docs/TESTED_AND_REJECTED.md",
-     "d": "2026-12-23"
-    }
-   ]
-  },
-  {
    "text": "Tested and rejected: 2026-12-23 FOUNDRY W4 s-tod T5 15:50 close-imbalance window: day move = 1% - with it 15:50 - 16:00 (Cheng & Madhavan 2009 LETF rebalancing + 15:50 closing-imbalance publication; research/fo…",
    "cat": "process",
    "who": "dev",
@@ -970,6 +974,21 @@
   },
   {
    "text": "Tested and rejected: 2026-12-23 FOUNDRY W4 s-tod T4 First-30-min direction (RTH only) traded 14:00 - 15:55 (Gao et al. 2018, RTH-only first half hour; research/foundry/s-tod/, PREREG ea545a6f, 21 variants, NQ 5…",
+   "cat": "NQ strategy",
+   "who": "dev",
+   "d": "2026-12-23",
+   "kind": "rejected",
+   "strength": 1,
+   "merged": 1,
+   "sources": [
+    {
+     "src": "docs/TESTED_AND_REJECTED.md",
+     "d": "2026-12-23"
+    }
+   ]
+  },
+  {
+   "text": "Tested and rejected: 2026-12-23 FOUNDRY W4 s-tod T3 Lunch-range break after 13:30 toward the late side (first principles + Handbook rule 2; research/foundry/s-tod/, PREREG ea545a6f, 21 variants, NQ 5m, $250 ris…",
    "cat": "NQ strategy",
    "who": "dev",
    "d": "2026-12-23",
@@ -1083,9 +1102,13 @@
    "who": "atlas",
    "d": "2026-11-28",
    "kind": "promising",
-   "strength": 2,
+   "strength": 3,
    "merged": 1,
    "sources": [
+    {
+     "src": "docs/TESTED_AND_REJECTED.md",
+     "d": "2026-12-23"
+    },
     {
      "src": "research/writeups/allstrats-2026-11-28.md",
      "d": "2026-11-28"
@@ -1745,21 +1768,6 @@
      "d": "2026-11-19"
     }
    ]
-  },
-  {
-   "text": "Design committed before any variant result (f80bacac) - 12 rule sets (conflict first-in / Zlarior-the-other-way closes ATLAS / any Zlarior entry closes ATLAS; ATLAS at 100 / 60 / 40% of its size; ATLAS out of / at 50% i…",
-   "cat": "NQ strategy",
-   "who": "atlas",
-   "d": "2026-11-19",
-   "kind": "done",
-   "strength": 1,
-   "merged": 1,
-   "sources": [
-    {
-     "src": "research/writeups/one-account-combo-final-2026-11-19.md",
-     "d": "2026-11-19"
-    }
-   ]
   }
  ],
  "changed": [
@@ -1862,6 +1870,22 @@
  ],
  "events": [
   {
+   "t": 1798077180,
+   "who": "dev",
+   "kind": "run",
+   "ok": true,
+   "text": "1 research run stored (baseline): 1 open.",
+   "src": "research/runs"
+  },
+  {
+   "t": 1798077180,
+   "who": "atlas",
+   "kind": "run",
+   "ok": true,
+   "text": "1 research run stored (other): 1 open.",
+   "src": "research/runs"
+  },
+  {
    "t": 1798027200,
    "who": "dev",
    "kind": "writeup",
@@ -1948,22 +1972,6 @@
    "ok": true,
    "text": "Write-up: Foundry W4 s-tod: time-of-day drift (2026-12-23)",
    "src": "research/writeups/foundry-s-tod-2026-12-23.md"
-  },
-  {
-   "t": 1797990720,
-   "who": "dev",
-   "kind": "run",
-   "ok": true,
-   "text": "1 research run stored (baseline): 1 open.",
-   "src": "research/runs"
-  },
-  {
-   "t": 1797990720,
-   "who": "atlas",
-   "kind": "run",
-   "ok": true,
-   "text": "1 research run stored (other): 1 open.",
-   "src": "research/runs"
   },
   {
    "t": 1797940800,
@@ -3898,7 +3906,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798069080,
+   "t": 1798080780,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3920,104 +3928,104 @@
   "available": true,
   "commits": [
    {
-    "t": 1798068974,
+    "t": 1798080685,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    },
    {
-    "t": 1798068938,
+    "t": 1798080657,
     "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
    },
    {
-    "t": 1798068920,
-    "s": "Planned PC-off days 12-23..12-27 (owner closed the PC for repairs); ledger 12-23 18:35 round"
+    "t": 1798080650,
+    "s": "Land hubs-nightly-20261223: worker cache bump"
    },
    {
-    "t": 1798063242,
-    "s": "Kalshi cloud paper: 2026-12-23 (26 live-leg bets +$10.50; all legs 44 bets -$1.61)"
+    "t": 1798080559,
+    "s": "Hubs nightly 2026-12-23: rebuild 7 hubs, grade 12-22 (9/12)"
    },
    {
-    "t": 1798061983,
+    "t": 1798079540,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    },
    {
-    "t": 1798061956,
+    "t": 1798079513,
     "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
    },
    {
-    "t": 1798061950,
-    "s": "Land owner-approved sizing (ATLAS funded 20% room, Rapid ATLAS x0.75, NT-cash eval sizing); STATE: PC closed…"
+    "t": 1798079507,
+    "s": "LEDGER: 12-23 21:31 ET light finder round"
    },
    {
-    "t": 1798060890,
-    "s": "Merge commit '1a1778e87' into pc"
-   },
-   {
-    "t": 1798058083,
+    "t": 1798079118,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    },
    {
-    "t": 1798058049,
+    "t": 1798079092,
     "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
    },
    {
-    "t": 1798058025,
-    "s": "Ledger: 12-23 15:35 round (NinjaTrader closed before the keep-alive)"
+    "t": 1798079087,
+    "s": "STATE: simple plan, OLYMPUS launcher + export fallback landed, January odds"
    },
    {
-    "t": 1798047603,
-    "s": "Site data as published 12:40 ET"
+    "t": 1798079043,
+    "s": "Merge commit 'bc3ca7618' into pc"
    },
    {
-    "t": 1798047390,
+    "t": 1798079008,
+    "s": "OLYMPUS: one desktop icon, 5 big buttons + More (owner 12-23 \"everything needs to be more simple\")"
+   },
+   {
+    "t": 1798078597,
+    "s": "export_all: refused GCM sign-in - try the PC's token file next (SIMPLE_PLAN change 1)"
+   },
+   {
+    "t": 1798078221,
+    "s": "Merge branch 'pc' of https://github.com/dcondax1-wq/Olympus into pc"
+   },
+   {
+    "t": 1798078166,
+    "s": "docs: SIMPLE_PLAN (owner 12-23: 'everything needs to be more simple'): 70 bats sorted, one OLYMPUS icon + one…"
+   },
+   {
+    "t": 1798077420,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    },
    {
-    "t": 1798047345,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+    "t": 1798077380,
+    "s": "Nightly learning 2026-12-23"
    },
    {
-    "t": 1798047319,
-    "s": "Ledger: 12-23 12:35 round"
+    "t": 1798077085,
+    "s": "data: PC bars to 2026-12-23 (append-only, tools/data_pull.py --commit-data)"
    },
    {
-    "t": 1798047319,
-    "s": "worker bump for the to-do change"
-   },
-   {
-    "t": 1798047309,
-    "s": "Owner to-do: drop the done EXPORT_ALL click (PC GitHub sign-in found 12-22, upload runs by itself after 4:10…"
-   },
-   {
-    "t": 1798037681,
+    "t": 1798076169,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    },
    {
-    "t": 1798037652,
+    "t": 1798076139,
     "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
    },
    {
-    "t": 1798037645,
-    "s": "Ledger: 12-23 finder round (stale hubs found + fixed)"
+    "t": 1798076133,
+    "s": "Tested and rejected: January add-ons next to ATLAS (s-jan, no card) + no early start"
    },
    {
-    "t": 1798037612,
-    "s": "Site data as published 09:55 ET"
+    "t": 1798076083,
+    "s": "s-jan: no add-on next to ATLAS earns a card for a January payout (best +3 points)"
    },
    {
-    "t": 1798037513,
+    "t": 1798075883,
+    "s": "s-jan PREREG: January payout odds with an add-on next to ATLAS (committed before any run)"
+   },
+   {
+    "t": 1798075682,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    },
    {
-    "t": 1798037483,
+    "t": 1798075656,
     "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1798037474,
-    "s": "JOBS hub-keeper: always message the lead when a hubs branch ships (12-21/12-22 sat unlanded)"
-   },
-   {
-    "t": 1798037038,
-    "s": "Hubs: land the unlanded nightly builds of 12-21 and 12-22 (hubs were 2.5-6 days stale on the phone); worker l…"
    }
   ],
   "branches": [
