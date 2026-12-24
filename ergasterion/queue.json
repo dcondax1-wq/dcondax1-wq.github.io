@@ -3906,7 +3906,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798113060,
+   "t": 1798113240,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3927,6 +3927,10 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1798113245,
+    "s": "Board: calm on planned PC-off days, real balances while the bot is stopped"
+   },
    {
     "t": 1798112960,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
@@ -4022,10 +4026,6 @@
    {
     "t": 1798077085,
     "s": "data: PC bars to 2026-12-23 (append-only, tools/data_pull.py --commit-data)"
-   },
-   {
-    "t": 1798076169,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    }
   ],
   "branches": []
