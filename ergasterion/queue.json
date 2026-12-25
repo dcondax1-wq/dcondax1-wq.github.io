@@ -3906,7 +3906,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798199940,
+   "t": 1798207500,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3927,6 +3927,22 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1798207449,
+    "s": "Intros live: the opening film in pink (HDR + standard), five new dashboard films, saved ahead on Home"
+   },
+   {
+    "t": 1798206295,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798206261,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798206229,
+    "s": "Daily read: scorecard refreshed (CME closed 12-25, two plans wait for bars)"
+   },
    {
     "t": 1798199936,
     "s": "STATE: Sunday check scheduled"
@@ -4010,24 +4026,29 @@
    {
     "t": 1798167065,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1798167035,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1798166996,
-    "s": "Hubs nightly 2026-12-24: rebuild 7 hubs (12-23 not gradable yet)"
-   },
-   {
-    "t": 1798166611,
-    "s": "Merge remote-tracking branch 'origin/pc' into night-1225-all"
-   },
-   {
-    "t": 1798166086,
-    "s": "Test: the market globe is measured where it now sits on the page"
    }
   ],
-  "branches": []
+  "branches": [
+   {
+    "name": "worktree-agent-a280f8518b471d0aa",
+    "t": 1794697955,
+    "s": "OLYMPUS backup: the code is on branch pc"
+   },
+   {
+    "name": "worktree-agent-ab0f2d86185974d78",
+    "t": 1794697955,
+    "s": "OLYMPUS backup: the code is on branch pc"
+   },
+   {
+    "name": "worktree-agent-aba68264ffde19812",
+    "t": 1794697955,
+    "s": "OLYMPUS backup: the code is on branch pc"
+   },
+   {
+    "name": "worktree-agent-acd550450e3ed4302",
+    "t": 1794697955,
+    "s": "OLYMPUS backup: the code is on branch pc"
+   }
+  ]
  }
 }
