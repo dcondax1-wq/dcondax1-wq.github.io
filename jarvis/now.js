@@ -77,7 +77,7 @@ const INTENTS = [
   ['buy', (q) => has(q, '\\b(should|can|do) (i|we) .*\\b(buy|get|add|need)\\b.*\\b(eval|evals|account|accounts|50 ?k|25 ?k|rapid)\\b')],
   ['odds', (q) => has(q, '\\b(odds|chances?|probability|likely|likelihood|how sure)\\b') && (accountsIn(q).length > 0 || has(q, '\\b(pass|passes|passing|payouts?|pays?|paid|january|jan|accounts?)\\b'))],
   ['pause', (q) => has(q, '\\b(paused?|on hold)\\b') || has(q, '\\b(is|are|when|why|will|does|do) .*\\b(trading|we trading|we trade|trades?)\\b.*\\b(off|on|back|resumes?|restarts?|starts?|again|stopped)\\b') && !has(q, '\\bwhy (arent|isnt|wont|didnt)\\b') || has(q, '\\bwhen (do|can|will|are) (we|i|the bots?|atlas|zlarior) .*\\b(trade|trading|back|start|resume)\\b') && !has(q, '\\b(next|last|have to|need to|must)\\b')],
-  ['keep', (q) => has(q, '\\b(keep ?-?alives?|7 ?-?days?|seven days?|inactiv\\w*)\\b') && !has(q, '\\b(what is|whats|explain) (the|a) (7|seven|inactiv)') || has(q, '\\b(lose|losing|close|closed|safe)\\b.*\\b(holidays?|christmas|new years?|break)\\b') || has(q, '\\b(has|have|need|needs) to trade\\b.*\\b(next|by|first)\\b')],
+  ['keep', (q) => has(q, '\\b(keep ?-?alives?|7 ?-?days?|seven days?|inactiv\\w*)\\b') && !has(q, '\\b(what is|whats|explain) (the|a) (7|seven|inactiv)') || has(q, '\\b(lose|losing|close|closed|safe)\\b.*\\b(holidays?|christmas|new years?|break)\\b') || has(q, '\\b(has|have|need|needs) (to|a) trade\\b.*\\b(next|by|first)\\b')],
   ['danger', (q) => has(q, '\\b(danger|risky|riskiest|weakest|tightest|lowest|least|smallest|worst|closest to (losing|the floor|blowing|dying)|about to (lose|blow)|in trouble|needs? care|careful)\\b') && has(q, '\\b(account|accounts|room|which|one|eval)\\b') || has(q, '\\b(is|are) (my|the)? ?.*\\b(safe|ok|okay|in danger|in trouble|at risk)\\b') && accountsIn(q).length > 0],
   ['next', (q) => has(q, '\\b(next|upcoming|important) (big |important |key )?(dates?|deadlines?|steps?|thing)\\b') || has(q, '\\bwhat (dates?|deadlines?)\\b') || has(q, '\\b(whats|what is) (the )?plan\\b|\\bplan for (january|jan|next week|the week|trading)\\b') || has(q, '\\bwhats next\\b')],
   ['day', (q) => (has(q, '\\b(what do i (do|need)|what should i do|what happens|whats happening|whats on|anything|do i need|what do we do)\\b')) && !!dayIn(q, '2026-01-01') && !has(q, '\\b(news|market)\\b')],
@@ -97,9 +97,11 @@ const INTENTS = [
 export function match(q0) { const q = N(q0); if (q.trim().length < 2 || has(q, OTHER)) return null; for (const [id, t] of INTENTS) { try { if (t(q)) return id; } catch (_) { /* next */ } } return null; }
 
 const ALWAYS = { hands: 1, buy: 1, cut: 1, claude: 1, odds: 1, danger: 1, pause: 1 };        // answered with the PC on too; the rest is the live report's then
+const LIVE_ONLY = { pc: 1, trades: 1, yest: 1, nq: 1, real: 1 };          // the PC posts but the bot is stopped (no balances): these still belong to the live report, the rest to the files
 const LINKS = { mffu: ['renaissance/mffu.html', 'MFFU center'], goals: ['business/goals.html', 'Goals'], bots: ['renaissance/bots.html', 'Bots HQ'], planner: ['renaissance/planner.html', 'Planner'],
   trading: ['renaissance/trading.html', 'Trading'], decide: ['business/plan.html#decide', 'Decisions'], money: ['renaissance/money.html', 'Money'], chart: ['nq/index.html#chartCard', 'NQ chart'] };
 const NAME = { zlarior: 'Zlarior 50K', atlas: 'ATLAS funded', fresh25: 'Zlarior 25K #2', rapid1: 'Rapid EOD 25K', rapid2: 'Rapid EOD 25K #2' };
+const CLOCK_NAME = { rapid2: 'Rapid EOD 25K #2', 'rapid eod 25k #2': 'Rapid EOD 25K #2' };
 const LIVE_ID = { zlarior: ['lit', 'mffu50k_eval'], atlas: ['atlas', 'acct_b'], fresh25: ['b25k_2', 'fresh25'], rapid1: ['rapid', 'rapid1'], rapid2: ['rapid2'] };
 const ODDS = { zlarior: ['z50_pass', 'pass'], atlas: ['pay1', 'first payout'], fresh25: ['z25_pass', 'pass'], rapid1: ['r25_pass', 'pass'] };
 const FIRST = { at: 1350, pays: 250 };                                    // MFFU's minimum first payout on a 25K (CLAUDE.md, owner 2026-11-23)
@@ -112,6 +114,9 @@ export function oddsOf(goals, key) {
 }
 /** a plan line without a click that is Claude's to give */
 const planLine = (w) => { const t = String(w.what || '').trim(); if (!HANDS(t) && !/\.bat\b/i.test(t)) return t; const i = t.indexOf(': '); return `${i > 0 ? t.slice(0, i).replace(/^[A-Z][a-z]+day, /, '') : 'Keep-alive day'}: have the PC on and ask Claude for the next click`; };
+const names = (l) => (l.length > 1 ? l.slice(0, -1).join(', ') + ' and ' + l[l.length - 1] : l[0] || '');
+/** one day of W.clock -> "2 accounts need a trade by Mon Dec 28." (the wave's words) */
+export const needs = (c) => `${c.names.length} account${c.names.length === 1 ? ' needs' : 's need'} a trade by ${c.day}.`;
 const dot = (s) => (/[.!?]$/.test(s) ? s : s + '.');
 const planWhy = (w) => sentences(w.why).filter((s) => !HANDS(s) && !/\.bat\b|unarmed/i.test(s)).join(' ');
 
@@ -131,20 +136,27 @@ export function createNow(opts) {
   const storage = () => { try { return o.storage || (typeof localStorage !== 'undefined' ? localStorage : null); } catch (_) { return null; } };
 
   async function world() {
-    const [b, g, d, off, news, m] = await Promise.all([get('board/board.json'), get('business/goals.json'), get('business/decisions.json'), get('pc_off.json'), get('nq/news_week.json'), Promise.resolve().then(live).catch(() => null)]);
+    const [b, g, d, off, news, wr, m] = await Promise.all([get('board/board.json'), get('business/goals.json'), get('business/decisions.json'), get('pc_off.json'), get('nq/news_week.json'), get('nq/week_review.json'), Promise.resolve().then(live).catch(() => null)]);
     const t = now(), today = etDay(t), M = obj(m), pc = obj(M.pc), W = { t, today, events: arr(obj(b).events).filter((e) => isObj(e) && num(e.t) != null).sort((x, y) => y.t - x.t), goals: obj(g), dec: d ? arr(obj(d).items) : null, off: arr(obj(off).days).map(String), news: news ? arr(obj(news).events).filter(isObj) : null, m: M };
     W.fresh = !!M.has && num(pc.age) != null && pc.age < 2 * 3600 && pc.state !== 'down';
     W.rows = arr(obj(b).accounts).filter((a) => isObj(a) && NAME[a.key] && num(a.balance) != null).map((a) => {
       const big = /50K/.test(a.plan), start = big ? 50000 : 25000, funded = a.stage === 'funded';
       const r = { key: a.key, name: NAME[a.key], funded, max: big ? 2000 : 1000, bal: funded && a.balance > 20000 ? a.balance - start : a.balance, room: num(a.room), floor: num(a.floor), go: num(a.to_pass), t: num(a.src_t), live: false };
       const L = W.fresh ? arr(M.accounts).find((x) => isObj(x) && LIVE_ID[a.key].includes(x.id)) : null;
-      if (L && num(L.balance) != null) Object.assign(r, { bal: L.balance, go: num(L.toGo) != null ? L.toGo : r.go, room: num(L.room), t: num(pc.heardT) || r.t, live: true });
+      if (L && num(L.balance) != null) Object.assign(r, { bal: L.balance, go: num(L.toGo) != null ? L.toGo : r.go, room: num(L.room), ...(L.src === 'PC last report' ? { t: num(L.srcT) || r.t } : { t: num(pc.heardT) || r.t, live: true }) });   // 12-25: a stopped bot's post carries no balances: those are the LAST report's, never 'live'
       if (r.funded) r.go = Math.max(0, FIRST.at - r.bal);
       return r;
     }).sort((x, y) => Object.keys(NAME).indexOf(x.key) - Object.keys(NAME).indexOf(y.key));
+    W.acct = W.fresh && W.rows.some((r) => r.live);                       // the balances themselves are the PC's own, now
     W.t0 = Math.max(0, ...W.rows.map((r) => r.t || 0)) || null;
     W.week = arr(W.goals.week).filter((x) => isObj(x) && /^\d{4}-\d\d-\d\d$/.test(x.date) && x.date >= today).sort((x, y) => x.date.localeCompare(y.date));
     W.isOff = W.off.includes(today);
+    /* 12-25: the 7-day clocks, by the day they run out ("5 accounts by Mon Dec 28" was every running clock; 2 are due that day). Source: the week
+       file's clock[].hard; without it, the plan's own "Last day <date>: <accounts>" words. [{ date, day, names }] soonest first */
+    const by = {}, wk = arr(obj(wr).weeks).find((x) => isObj(x) && arr(x.clock).length), late = (x) => String(x.last_fill || '') > today;
+    for (const c of wk ? wk.clock : []) if (isObj(c) && /^\d{4}-\d\d-\d\d$/.test(String(c.hard)) && c.hard >= today && !late(c)) (by[c.hard] = by[c.hard] || []).push(CLOCK_NAME[String(c.name).toLowerCase()] || String(c.name));
+    W.clock = Object.keys(by).sort().map((x) => ({ date: x, day: dayName(x), names: by[x] }));
+    if (!W.clock.length) W.clock = lastDays(W).map((x) => ({ day: x.day, date: (W.week.find((w) => dayName(w.date) === x.day) || {}).date || '', names: x.who.split(/, | and /).filter(Boolean) }));
     let back = today; while (W.off.includes(back)) back = addDays(back, 1); W.back = back;
     const lp = obj(obj(M.ops).armed).paused, hold = String(obj(W.goals.hold).until || ''), endLine = arr(W.goals.week).find((x) => /pause ends/i.test(String(obj(x).why)));
     W.pause = W.fresh ? (lp ? { live: true, label: String(lp) } : null) : (hold || endLine) ? { live: false, until: hold || endLine.date, label: dayName(hold || endLine.date), more: endLine ? sentences(endLine.why).filter((s) => !/pause ends/i.test(s) && !HANDS(s)).join(' ') : '' } : null;
@@ -152,11 +164,11 @@ export function createNow(opts) {
     return W;
   }
   const asOf = (W) => (W.t0 ? `${dayName(etDay(W.t0 * 1000))}, ${clock(W.t0 * 1000)} ET` : '');
-  const from = { acct: (W) => (W.fresh ? 'The PC, live' : `The PC's last report, ${asOf(W)}`), goals: (W) => `Goals page, ${dayName(String(W.goals.updated || '').slice(0, 10))}` };
+  const from = { acct: (W) => (W.acct ? 'The PC, live' : `The PC's last report, ${asOf(W)}`), goals: (W) => `Goals page, ${dayName(String(W.goals.updated || '').slice(0, 10))}` };
   const line = (r) => `${r.name}: ${usd(r.bal, r.funded)}, ${usd(r.go)} ${r.funded ? 'to the first payout' : 'to pass'}${r.room != null ? `, ${usd(r.room)} room` : ''}`;
   const reply = (id, text, src, links, say) => ({ text, say: say || text.replace(/\n+/g, ' '), from: src, intent: 'n_' + id, links: arr(links).map((k) => LINKS[k]).filter(Boolean).map((l) => ({ href: SITE + l[0], label: l[1] })) });
   const pauseShort = (W) => (W.paused ? `Trading is paused until ${W.pause.label}.` : '');
-  const offShort = (W) => { const last = addDays(W.back, -1); return last === W.today ? 'The PC and the bots are off today by your choice.' : `The PC and the bots are off by your choice through ${dayName(last)}.`; };
+  const offShort = (W) => { const last = addDays(W.back, -1), who = W.fresh ? 'The bots' : 'The PC and the bots'; return last === W.today ? `${who} are off today by your choice.` : `${who} are off by your choice through ${dayName(last)}.`; };
   const lastDays = (W) => { const out = []; W.week.forEach((w) => { const rx = /Last day ([A-Z][a-z]{2} [A-Z][a-z]{2} \d{1,2}): ([^.]+)\./g; let m; while ((m = rx.exec(String(w.why)))) out.push({ day: m[1], who: m[2].trim() }); }); return out; };
   const openDec = (W) => arr(W.dec).filter((x) => isObj(x) && x.status === 'open');
   const oddsLine = (W, k) => { const x = oddsOf(W.goals, k); return x ? `${NAME[k]}, ${x.word} by ${x.by}: ${x.good} in 100 in a market like 2026, ${x.bad} in 100 in one like 2021-25${x.lostGood != null ? `. ${k === 'atlas' ? 'Lost first' : 'Lost or too low to trade first'}: ${x.lostGood} and ${x.lostBad} in 100` : ''}.` : ''; };
@@ -173,12 +185,13 @@ export function createNow(opts) {
     pause: (W) => { if (!W.pause) return null; if (W.pause.live) return reply('pause', `Yes, trading is paused until ${W.pause.label}.\nNo new trades on any account; only the 1-contract keep-alive runs.`, from.acct(W), ['bots', 'trading']);
       if (!W.paused) return reply('pause', `The pause was set to end ${W.pause.label}.\nI have no newer word from the PC, so I cannot say what is on now. ${CLICK}`, from.goals(W), ['bots']);
       return reply('pause', `Trading is paused until ${W.pause.label}.\nNo new trades on any account; only the 1-contract keep-alive runs, so MFFU keeps the accounts open.${W.pause.more ? ' ' + W.pause.more : ''}`, from.goals(W), ['goals', 'bots']); },
-    keep: (W, q) => { const w = W.week.find((x) => /keep-alive|7 days/i.test(`${x.what} ${x.why}`)); if (!w) return null; const d = lastDays(W), next = W.week.find((x) => x.date > w.date && /keep-alive/i.test(x.why));
+    keep: (W, q) => { const w = W.week.find((x) => /keep-alive|7 days/i.test(`${x.what} ${x.why}`)); if (!w) return null; const d = W.clock.length ? W.clock.map((x) => ({ day: x.day, who: names(x.names) })) : lastDays(W), next = W.week.find((x) => x.date > w.date && /keep-alive/i.test(x.why));
       const wh = /\bat (\d{1,2}:\d\d [AP]M ET)/.exec(next ? next.why : '');
-      return reply('keep', `${dayName(w.date)}: ${planLine(w).replace(/^[a-z]/, (c) => c.toUpperCase())}.\n${d.length ? 'Last day before MFFU can close an account:\n' + d.map((x) => `${x.day}: ${x.who}`).join('\n') : 'MFFU can close an account after 7 days without a trade.'}${next ? `\nThe one after: ${dayName(next.date)}${wh ? ', ' + wh[1] : ''}, by the bot itself if the PC is on.` : ''}`, from.goals(W), ['goals', 'mffu']); },
+      const c = W.clock[0], cut = (/\bbefore (\d{1,2}:\d\d [AP]M ET)/.exec(w.what) || [])[1];
+      return reply('keep', `${c && c.date === w.date ? `${needs(c)}\nNeeds the bot on${cut ? ` before ${cut}` : ''}. ${CLICK}` : `${dayName(w.date)}: ${planLine(w).replace(/^[a-z]/, (x) => x.toUpperCase())}.`}\n${d.length ? 'Last day before MFFU can close an account:\n' + d.map((x) => `${x.day}: ${x.who}`).join('\n') : 'MFFU can close an account after 7 days without a trade.'}${next ? `\nThe one after: ${dayName(next.date)}${wh ? ', ' + wh[1] : ''}, by the bot itself if the PC is on.` : ''}`, from.goals(W), ['goals', 'mffu']); },
     danger: (W, q) => { const ks = accountsIn(q), rs = W.rows.filter((r) => r.room != null && (!ks.length || ks.includes(r.key))).sort((x, y) => x.room / x.max - y.room / y.max); if (!rs.length) return null; const r = rs[0];
       const head = rs.length > 1 ? `${r.name} is the tightest: ${usd(r.room)} of its ${usd(r.max)} room left.` : `${r.name} has ${usd(r.room)} of its ${usd(r.max)} room left${r.room / r.max < 0.35 ? ': tight' : r.room / r.max < 0.6 ? ': about half' : ''}.`;
-      return reply('danger', `${head}${rs.length > 1 ? '\nThen ' + rs.slice(1).map((x) => `${x.name} ${usd(x.room)} of ${usd(x.max)}`).join(', ') + '.' : ''}${W.paused ? `\n${pauseShort(W)} No strategy can lose more before then.` : ''}`, from.acct(W), ['mffu']); },
+      return reply('danger', `${head}${rs.length > 1 ? '\nThen ' + rs.slice(1).map((x) => `${x.name} ${usd(x.room)} of ${usd(x.max)}`).join(', ') + '.' : ''}${W.paused ? `\n${pauseShort(W)} Only the keep-alive trades (1 micro) run until then.` : ''}`, from.acct(W), ['mffu']); },
     next: (W) => { const ls = W.week.filter((w) => w.date > W.today || !w.auto); if (!ls.length) return null; const ev = arr(W.news).filter((e) => e.date >= W.today).slice(0, 1).map((e) => ({ date: e.date, t: `${e.title}, ${hm12(e.time)} ET` }));
       const all = ls.map((w) => ({ date: w.date, t: planLine(w) })).concat(ev).sort((x, y) => x.date.localeCompare(y.date));
       return reply('next', all.slice(0, 5).map((x) => `${dayName(x.date)}: ${x.t}`).join('\n'), from.goals(W), ['goals', 'planner']); },
@@ -216,19 +229,19 @@ export function createNow(opts) {
   };
   async function ask(q) {
     const id = match(q); if (!id) return null;
-    const W = await world(); if (W.fresh && !ALWAYS[id]) return null;
+    const W = await world(); if (W.fresh && !ALWAYS[id] && (W.acct || LIVE_ONLY[id])) return null;
     const r = await A[id](W, q); if (r) { r.text = safe(r.text); r.say = safe(r.say); } return r;
   }
   /** what he most likely wants now, while the PC is off or trading is paused ([] = the live chips) */
-  async function chips() { const W = await world(); return W.fresh || !(W.isOff || W.paused) ? [] : ['What should I do today?', 'How are my accounts?', 'When does trading come back?', 'What are the payout odds?']; }
-  async function brief() { const W = await world(); if (W.fresh || !(W.isOff || W.paused)) return null; const a = A.today(W), r = W.rows.slice().filter((x) => x.room != null).sort((x, y) => x.room / x.max - y.room / y.max)[0], p = W.rows.find((x) => x.key === 'atlas'); if (!a) return null;
+  async function chips() { const W = await world(); return W.acct || !(W.isOff || W.paused) ? [] : ['What should I do today?', 'How are my accounts?', 'When does trading come back?', 'What are the payout odds?']; }
+  async function brief() { const W = await world(); if (W.acct || !(W.isOff || W.paused)) return null; const a = A.today(W), r = W.rows.slice().filter((x) => x.room != null).sort((x, y) => x.room / x.max - y.room / y.max)[0], p = W.rows.find((x) => x.key === 'atlas'); if (!a) return null;
     const e = arr(W.news).find((x) => x.date >= W.today), t = [a.text, p ? `ATLAS: ${usd(p.go)} to its first payout.` : '', r ? `Tightest account: ${r.name}, ${usd(r.room)} room.` : '', e ? `Next big news: ${e.title}, ${dayName(e.date)}, ${hm12(e.time)} ET.` : ''].filter(Boolean).join('\n');
     return Object.assign(a, { text: safe(t), say: safe(t.replace(/\n+/g, ' ')), intent: 'n_brief', from: a.from + (W.t0 ? ` · the PC's last report, ${asOf(W)}` : '') }); }
   /** the same truth as rows, for the Night report and the Glance page (they draw it; the words are these) */
   async function night() {
     const W = await world(), x = openDec(W)[0], ev = arr(W.news).filter((e) => e.date >= W.today).slice(0, 1).map((e) => ({ date: e.date, t: `${e.title}, ${hm12(e.time)} ET`, why: 'Big US news. Prices can jump.' }));
     const dates = W.week.filter((w) => w.date > W.today).map((w) => ({ date: w.date, t: planLine(w), why: planWhy(w) })).concat(ev).sort((a, b) => a.date.localeCompare(b.date)).slice(0, 5);
-    return { today: dayName(W.today), fresh: W.fresh, off: W.isOff, paused: W.paused, asOf: asOf(W), goalsOf: W.goals.updated ? from.goals(W) : '', offText: W.isOff ? offShort(W) : '', pauseText: pauseShort(W),
+    return { today: dayName(W.today), fresh: W.acct, off: W.isOff, paused: W.paused, asOf: asOf(W), goalsOf: W.goals.updated ? from.goals(W) : '', offText: W.isOff ? offShort(W) : '', pauseText: pauseShort(W),
       rows: W.rows.map((r) => ({ name: r.name, funded: r.funded, bal: usd(r.bal, r.funded), balance: r.bal, go: r.go, goText: `${usd(r.go)} ${r.funded ? 'to the first payout' : 'to pass'}`, room: r.room, roomText: r.room != null ? usd(r.room) : '', max: r.max, frac: r.room != null ? Math.max(0, Math.min(1, r.room / r.max)) : null, t: r.t })),
       dates: dates.map((d) => ({ day: dayName(d.date), t: safe(d.t).replace(/^[a-z]/, (c) => c.toUpperCase()), why: safe(d.why) })),
       dec: x ? { q: safe(x.question), why: safe(x.recommend_why || x.why || ''), n: openDec(W).length } : null, decKnown: !!W.dec,
