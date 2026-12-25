@@ -223,7 +223,9 @@
   // day-guard2: keys = vk + vks + this phone's trusted ones; a rotation post / 3 h with no trusted post -> pc_key_trust.js (lazy)
   const okVk = (k) => VK_RX.test(String(k || ''));
   const feedKeys = (f) => { let l = []; try { l = JSON.parse(localStorage.getItem('olympus.pc_vks') || '[]'); } catch (e) { /* none */ } return [...new Set([f && f.vk, ...((f && f.vks) || []), ...(f && f.vk && Array.isArray(l) ? l : [])].filter(okVk))]; };
-  const ME = typeof document !== 'undefined' && document.currentScript ? document.currentScript.src : '';
+  const ME = typeof document !== 'undefined' && document.currentScript ? document.currentScript.src : (() => {
+    try { const e = performance.getEntriesByType('resource').filter((x) => /\/pc_feed\.js(\?|$)/.test(x.name) && new URL(x.name).origin === location.origin); return e.length ? e[e.length - 1].name : ''; } catch (_) { return ''; }
+  })();   // import('…/pc_feed.js') has no currentScript: the browser's own list of loaded files says where this one is
   let CAND = null;
   const keyCandidate = () => CAND;
   async function keepSigned(text, vk) {
@@ -267,11 +269,11 @@
     const base = String(feed.ntfy || 'https://ntfy.sh').replace(/\/+$/, '');
     if (!/^https:\/\//.test(base)) return [];
     const t = encodeURIComponent(feed.topic);
-    // day-archive 2026-11-20: then 3 h, then 12 h (a quiet PC's 'latest' is often only an ext part: its last real post, with its age)
+    // then 3 h, then 12 h (a quiet PC's 'latest' is often only an ext part)
     return [`${base}/${t}/json?poll=1&since=70m`, `${base}/${t}/json?poll=1&since=latest`, `${base}/${t}/json?poll=1&since=3h`, `${base}/${t}/json?poll=1&since=12h`];
   }
 
-  // ONE answer per page (night-feedsA 2026-11-18): 3-4 modules ask at load; they share one in-flight answer for SHARE_MS (own copies; a miss is never kept).
+  // ONE answer per page: modules share one in-flight answer for SHARE_MS (own copies; a miss is never kept).
   const SHARE_MS = 20000, SHARED = typeof window !== 'undefined' && typeof document !== 'undefined' ? new Map() : null;
   function shared(key, make) {
     if (!SHARED) return make();
@@ -285,21 +287,41 @@
   const absUrl = (u) => { try { return new URL(u, document.baseURI).href; } catch (e) { return String(u); } };
 
   // each caller in its own task (no long task of all re-draws)
+  // a STOPPED bot posts its PAPER twin's money: swap in the last REAL report (hqcore.js realPost), else blank
+  const paperPost = (j) => isObj(j) && isObj(j.pc) && (j.pc.running === false || String(j.pc.adapter || '').toLowerCase() === 'paper');
+  async function realMoney(j, feedUrl, f) {
+    if (!paperPost(j) || j.last_report_t !== undefined) return j;
+    let out = null;
+    try {
+      const u = String(feedUrl || 'status_feed.json').replace(/status_feed\.json.*$/, 'board/board.json');
+      const board = await shared('board ' + (SHARED ? absUrl(u) : u), async () => { const q = await f(u, { cache: 'no-cache' }); return q && q.ok ? await q.json() : null; });
+      const Q = typeof module !== 'undefined' && module.exports ? require('./renaissance/hqcore.js') : window.HQ_CORE || await shared('hqcore', () => new Promise((ok) => {
+        const e = document.createElement('script'); e.src = new URL('renaissance/hqcore.js', ME || document.baseURI).href; e.onload = e.onerror = () => ok(window.HQ_CORE); document.head.appendChild(e); }));
+      const now = Date.now() / 1000;
+      if (Q && Object.keys(Q.lastReport(board, now)).length) out = Q.realPost(j, board, null, now);
+    } catch (e) { /* blank below */ }
+    if (!out) {
+      out = copy(j); out.last_report_t = null; out.accounts = [];
+      for (const k of ['lit', 'atlas']) if (isObj(out.board) && isObj(out.board[k])) for (const m of 'balance profit room room_frac floor to_target today_pnl week_pnl dll_used'.split(' ')) if (m in out.board[k]) out.board[k][m] = null;
+    }
+    delete out.pr;   // worked out from the same paper money
+    return out;
+  }
   const later = (v) => (SHARED && typeof setTimeout === 'function' ? new Promise((r) => setTimeout(() => r(v), 0)) : v);
   async function fetchLatest(opts) {
     const o = opts || {}, f = o.fetch || (typeof fetch !== 'undefined' ? fetch : null);
     if (!f) return null;
-    let feed = o.feed || null;
+    let feed = o.feed || null, from = o.feedUrl || 'status_feed.json';
     for (const u of feed ? [] : (o.feedUrl ? [o.feedUrl] : ['status_feed.json', '../status_feed.json'])) {
       try {
         const j = await shared('feed ' + (SHARED ? absUrl(u) : u), async () => { const r = await f(u, { cache: 'no-cache' }); return r && r.ok ? await r.json() : null; });
-        if (j) { feed = j; break; }
+        if (j) { feed = j; from = u; break; }
       } catch (e) { /* next */ }
     }
     for (const u of feedUrls(feed)) {
       try {
         const j = await shared('poll ' + u, async () => { const r = await f(u, { cache: 'no-store' }); if (!r || !r.ok) return null; const t = await r.text(); const ks = feedKeys(feed); return parseLatest(ks.length ? await keepSigned(t, ks) : t); });
-        if (j) return later(SHARED ? copy(j) : j);
+        if (j) return later(await realMoney(SHARED ? copy(j) : j, from, f));
       } catch (e) { /* next */ }
     }
     return later(null);
@@ -692,11 +714,11 @@
     if (age < FRESH_S && isObj(lite.pc_verdict)) nl.pc_verdict = lite.pc_verdict;
     if (isObj(lite.reporter)) nl.reporter = lite.reporter;
     if (isObj(lite.ar)) nl.ar = { ...lite.ar };
-    if (isObj(lite.ep)) nl.ep = { ...lite.ep };   // day-1222-f-truth: the entry pause (merge / entryPause)   // olyfx 2026-12-07: per account [on, armed]: the ONE armed field every screen counts
+    if (isObj(lite.ep)) nl.ep = { ...lite.ep };   // day-1222-f-truth: the entry pause (merge / entryPause)   // ar: per account [on, armed]
     return { ...home, live: nl, board: boardOver(home.board, lite, now) };
   }
 
-  const API = { etFast, openUsd, liveRoom, FRESH_S, EXT_KIND, EXT_MAX_S, parseLatest, merge, keepAliveDays, entryPause, pauseOf, pauseWords, feedUrls, fetchLatest, mergeBoard, boardOver, weekOf, cmeDay, toLive, overlayHome,
+  const API = { etFast, openUsd, liveRoom, FRESH_S, EXT_KIND, EXT_MAX_S, parseLatest, merge, keepAliveDays, entryPause, pauseOf, pauseWords, feedUrls, fetchLatest, paperPost, realMoney, mergeBoard, boardOver, weekOf, cmeDay, toLive, overlayHome,
     atTradesOf, daysOfTrades, accountsOver, eval50, payoutLines, homeOver, verifyText, keepSigned, canVerify, splitSig, feedKeys, keyCandidate, SKEW_S, MFFU, mffuView };
   root.PC_FEED = API;
   if (typeof module !== 'undefined' && module.exports) module.exports = API;
