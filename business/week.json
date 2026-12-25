@@ -1,7 +1,7 @@
 {
  "v": 1,
  "title": "ZEUS this week",
- "built": "2026-12-24 22:13 ET",
+ "built": "2026-12-24 23:44 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-12-21",
@@ -10,7 +10,7 @@
   "complete": false,
   "sessions_done": 4
  },
- "pc": "PC last reported Dec 24 22:02 ET",
+ "pc": "PC last reported Dec 24 23:36 ET",
  "accounts": [
   {
    "key": "zlarior",
@@ -18,7 +18,7 @@
    "plan": "MFFU Builder 50K",
    "stage": "eval",
    "end": null,
-   "src": "PC board, Dec 24 21:17 ET",
+   "src": "PC board, Dec 24 23:20 ET",
    "room": null,
    "to_pass": null,
    "trades": 0,
@@ -42,7 +42,7 @@
    "plan": "MFFU Builder 25K (funded)",
    "stage": "PASSED",
    "end": 26946.0,
-   "src": "PC board, Dec 24 21:17 ET",
+   "src": "PC board, Dec 24 23:20 ET",
    "room": null,
    "to_pass": 0.0,
    "trades": 0,
@@ -67,7 +67,7 @@
    "plan": "MFFU Rapid EOD 25K",
    "stage": "eval",
    "end": null,
-   "src": "PC board, Dec 24 21:17 ET",
+   "src": "PC board, Dec 24 23:20 ET",
    "room": null,
    "to_pass": null,
    "trades": 0,
@@ -91,7 +91,7 @@
    "plan": "MFFU Rapid EOD 25K",
    "stage": "eval",
    "end": null,
-   "src": "PC board, Dec 24 21:17 ET",
+   "src": "PC board, Dec 24 23:20 ET",
    "room": null,
    "to_pass": null,
    "trades": 0,
@@ -115,7 +115,7 @@
    "plan": "MFFU Builder 25K",
    "stage": "eval",
    "end": null,
-   "src": "PC board, Dec 24 21:17 ET",
+   "src": "PC board, Dec 24 23:20 ET",
    "room": 457.0,
    "to_pass": null,
    "trades": 2,
@@ -187,16 +187,16 @@
   "line": "Edge health: RED · last 40 sessions PF 0.02 vs 2026 H1 3.91 · data to Dec 23"
  },
  "changes": {
-  "n": 200,
+  "n": 192,
   "items": [
-   "pc_feed: back under the size budget",
+   "Forecast card: a funded ATLAS says funded, the odds say what they assume",
+   "Forecast: a stopped bot's paper money never seeds the nightly odds, the last real report does",
    "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)",
    "vault: rebuilt for this landing (tools/obsidian_brain.py)",
-   "Team wave 12-25 landed: a stopped bot's paper money never reaches a page, Home counts every...",
-   "Hubs nightly 12-24 landed: phone cache tag v413",
-   "Hubs nightly 2026-12-24: rebuild 7 hubs (12-23 not gradable yet)",
-   "Test: the market globe is measured where it now sits on the page",
-   "Button robot: final list, 0 dead buttons on the merge"
+   "Agency bot 2026-12-24",
+   "Site data as published 22:20 ET; pc_feed under its size budget",
+   "pc_feed: back under the size budget",
+   "Team wave 12-25 landed: a stopped bot's paper money never reaches a page, Home counts every..."
   ]
  },
  "next": {
@@ -405,6 +405,6 @@
  "sources": {
   "trades": "PC status post",
   "plan_updated": "2026-12-18",
-  "board_pc": "Dec 24 22:02 ET"
+  "board_pc": "Dec 24 23:36 ET"
  }
 }

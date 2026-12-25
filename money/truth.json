@@ -1,8 +1,8 @@
 {
  "v": 1,
  "kind": "olympus-money-truth",
- "built": 1798168418,
- "asof": "2026-12-24T22:13:38-05:00",
+ "built": 1798173858,
+ "asof": "2026-12-24T23:44:18-05:00",
  "stale_after_h": 36,
  "rule": "Four buckets, never added together: paid (realized), spent (purchases), open (sim, not money), projections (ESTIMATES).",
  "realized": {
