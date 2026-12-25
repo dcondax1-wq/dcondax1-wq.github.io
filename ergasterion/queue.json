@@ -3906,7 +3906,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798150980,
+   "t": 1798156920,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3927,6 +3927,30 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1798155351,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798155313,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798155305,
+    "s": "Goals page: January odds from the bot's own size functions, with the chance to lose the account"
+   },
+   {
+    "t": 1798151176,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798151126,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798151118,
+    "s": "Site data as published 17:25 ET; clock times in tonight's notes corrected"
+   },
    {
     "t": 1798150950,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
@@ -4002,30 +4026,6 @@
    {
     "t": 1798123055,
     "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1798123046,
-    "s": "Site: calm ZEUS page on planned PC-off days, Trading clock knows half days and holidays"
-   },
-   {
-    "t": 1798120005,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1798119973,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1798119964,
-    "s": "Merge remote-tracking branch 'origin/pc' into pc"
-   },
-   {
-    "t": 1798119930,
-    "s": "STATE: PC cleanup is not finished, it waits on an approval"
-   },
-   {
-    "t": 1798119841,
-    "s": "Discretion plan 2026-12-24: stand aside (half day, no overnight data)"
    }
   ],
   "branches": [
