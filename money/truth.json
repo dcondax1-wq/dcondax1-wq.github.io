@@ -1,8 +1,8 @@
 {
  "v": 1,
  "kind": "olympus-money-truth",
- "built": 1798173858,
- "asof": "2026-12-24T23:44:18-05:00",
+ "built": 1798199966,
+ "asof": "2026-12-25T06:59:26-05:00",
  "stale_after_h": 36,
  "rule": "Four buckets, never added together: paid (realized), spent (purchases), open (sim, not money), projections (ESTIMATES).",
  "realized": {
@@ -12,7 +12,7 @@
   "n": 0,
   "items": [],
   "source": "research/business/payouts.csv",
-  "asof": "2026-12-16"
+  "asof": "2026-12-24"
  },
  "spent": {
   "label": "Spent on evals: purchases you made",
@@ -62,7 +62,7 @@
   "questions": [],
   "source": "research/business/expenses.csv",
   "draft_source": "research/business/expenses_draft.csv",
-  "asof": "2026-12-21",
+  "asof": "2026-12-24",
   "note": "Only confirmed purchases are in the total. Drafts wait for your yes (research/business/expenses_draft.csv)."
  },
  "open": {
