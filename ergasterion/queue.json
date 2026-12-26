@@ -3914,7 +3914,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798248240,
+   "t": 1798249980,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3935,6 +3935,50 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1798249944,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798249917,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798249761,
+    "s": "Version tags for the supercomputer landing"
+   },
+   {
+    "t": 1798249702,
+    "s": "Merge: JARVIS reads and writes his Obsidian (vault-link.js); one link for the page and the brain; private ans…"
+   },
+   {
+    "t": 1798249657,
+    "s": "Supercomputer: no small JARVIS button on his own page; Brief me stays first"
+   },
+   {
+    "t": 1798249594,
+    "s": "JARVIS reads and writes his Obsidian: the vault folder on the computer, the private GitHub copy on the phone"
+   },
+   {
+    "t": 1798249181,
+    "s": "Supercomputer: phone can connect to the vault, solid sheets; STATE"
+   },
+   {
+    "t": 1798249067,
+    "s": "Merge commit '377ec4797' into pc"
+   },
+   {
+    "t": 1798249066,
+    "s": "Site data as published 20:25 ET"
+   },
+   {
+    "t": 1798249066,
+    "s": "JARVIS supercomputer: a full-screen machine hall you talk to (renaissance/super.html), answers printed out, a…"
+   },
+   {
+    "t": 1798248998,
+    "s": "Obsidian: Claude's side of the private vault + the new parts of Olympus in ZEUS Brain"
+   },
    {
     "t": 1798248244,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
@@ -3990,50 +4034,6 @@
    {
     "t": 1798245499,
     "s": "JARVIS meaning finder: a shared figure no longer hides a better line; proof and state written"
-   },
-   {
-    "t": 1798244937,
-    "s": "Site data as published 19:28 ET"
-   },
-   {
-    "t": 1798244855,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1798244824,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1798244818,
-    "s": "Merge commit '35a5ffffa7ee4ed8152879e6834a5216d9278184' into pc"
-   },
-   {
-    "t": 1798244818,
-    "s": "Site data as published 19:23 ET"
-   },
-   {
-    "t": 1798244812,
-    "s": "Three projects: Kalshi final, honest labels for the lead list, tests that really run, state"
-   },
-   {
-    "t": 1798244593,
-    "s": "Kalshi research final (1f4306ef8): 146 variants counted, tables and rules restated"
-   },
-   {
-    "t": 1798244549,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1798244542,
-    "s": "Data test: the shell check uses a hub with date buttons"
-   },
-   {
-    "t": 1798244512,
-    "s": "Trading hubs: every fold is a full 44 px tap"
-   },
-   {
-    "t": 1798244477,
-    "s": "JARVIS: with a key a general status card no longer answers in place of the AI; his shifts stay on the phone"
    }
   ],
   "branches": [
