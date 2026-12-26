@@ -3914,7 +3914,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798244580,
+   "t": 1798244880,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3936,6 +3936,30 @@
   "available": true,
   "commits": [
    {
+    "t": 1798244855,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798244824,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798244818,
+    "s": "Merge commit '35a5ffffa7ee4ed8152879e6834a5216d9278184' into pc"
+   },
+   {
+    "t": 1798244818,
+    "s": "Site data as published 19:23 ET"
+   },
+   {
+    "t": 1798244812,
+    "s": "Three projects: Kalshi final, honest labels for the lead list, tests that really run, state"
+   },
+   {
+    "t": 1798244593,
+    "s": "Kalshi research final (1f4306ef8): 146 variants counted, tables and rules restated"
+   },
+   {
     "t": 1798244549,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    },
@@ -3956,6 +3980,10 @@
     "s": "JARVIS button off the giant, words for Kalshi Lab, void looks not counted"
    },
    {
+    "t": 1798244147,
+    "s": "Merge night-1225-k-engine; research numbers final, clock timing checked"
+   },
+   {
     "t": 1798244133,
     "s": "a-engine 6509d9672 (files taken over by hand into deepfield/)"
    },
@@ -3966,6 +3994,10 @@
    {
     "t": 1798244089,
     "s": "d-core: the giant opens the market room, honest states, business figures load on demand"
+   },
+   {
+    "t": 1798244085,
+    "s": "Kalshi Lab research: final numbers with every market kind"
    },
    {
     "t": 1798244043,
@@ -4002,38 +4034,6 @@
    {
     "t": 1798243908,
     "s": "Deep Field shell final, Kalshi test file resolved"
-   },
-   {
-    "t": 1798243899,
-    "s": "a-shell final 674b15e (files taken over by hand into deepfield/)"
-   },
-   {
-    "t": 1798243899,
-    "s": "Land k-engine final (64ab43e8)"
-   },
-   {
-    "t": 1798243897,
-    "s": "AtlasLab engine: 20 coin-flip worlds, the best rule is no better than luck"
-   },
-   {
-    "t": 1798243774,
-    "s": "JARVIS reads Deep Field, Kalshi Lab and the Observatory; 'On watch' instead of 'Proven'"
-   },
-   {
-    "t": 1798243738,
-    "s": "kalshilab: more ladder checks, rate-limit and stale-price guards, single-strategy runs, real scan data"
-   },
-   {
-    "t": 1798243734,
-    "s": "Data hubs: rebuilt data files"
-   },
-   {
-    "t": 1798243683,
-    "s": "d-core: the giant leads Knowledge, Deep Field in the registry"
-   },
-   {
-    "t": 1798243658,
-    "s": "Wire Deep Field, Kalshi Lab and the Observatory: rooms, plain list, JARVIS, frames, tests, publish builds"
    }
   ],
   "branches": [
