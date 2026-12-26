@@ -3898,7 +3898,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798260000,
+   "t": 1798286160,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3919,6 +3919,54 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1798286135,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798286111,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798286105,
+    "s": "Weekly review: every real fill from the trade log, by the strategy that fired it; the funded account the way…"
+   },
+   {
+    "t": 1798285987,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798285959,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798285951,
+    "s": "Phone cache bump for the help page and account balances; week and brief rebuilt; data map up to date"
+   },
+   {
+    "t": 1798285663,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798285637,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798285620,
+    "s": "Learning journal stops dropping lessons every night; My Accounts balances follow the PC's last report; help p…"
+   },
+   {
+    "t": 1798260306,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798260276,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798260270,
+    "s": "STATE: JARVIS money answers live; publish limit is 10 a day everywhere"
+   },
    {
     "t": 1798257787,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
@@ -3970,54 +4018,6 @@
    {
     "t": 1798252514,
     "s": "Ledger: six ATLAS signals after 12-04, not five"
-   },
-   {
-    "t": 1798252502,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1798252450,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1798252445,
-    "s": "Trades: ATLAS's Dec 22 signal on the Zlarior accounts counts as ATLAS, not LIT; finder round 21:31 ET"
-   },
-   {
-    "t": 1798250799,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1798250773,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1798250763,
-    "s": "JARVIS bank 7: 30 new money questions, checked against the files, written before the code changes"
-   },
-   {
-    "t": 1798250762,
-    "s": "Nightly learning 2026-12-25"
-   },
-   {
-    "t": 1798250555,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1798250523,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1798250518,
-    "s": "Merge branch 'night-1225-jarvis-proof' of https://github.com/dcondax1-wq/olympus into pc"
-   },
-   {
-    "t": 1798250518,
-    "s": "Site data as published 20:59 ET"
-   },
-   {
-    "t": 1798250517,
-    "s": "Vault test: any version of the file"
    }
   ],
   "branches": []
