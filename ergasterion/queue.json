@@ -1870,15 +1870,7 @@
  ],
  "events": [
   {
-   "t": 1798200000,
-   "who": "atlas",
-   "kind": "writeup",
-   "ok": true,
-   "text": "Write-up (rejected): ATLAS levels (2026-12-25) - leaving out one S/R level + side (24 cells); the first half hour's high shorts he…",
-   "src": "research/writeups/atlas-levels-2026-12-25.md"
-  },
-  {
-   "t": 1798163760,
+   "t": 1798250460,
    "who": "dev",
    "kind": "run",
    "ok": true,
@@ -1886,12 +1878,20 @@
    "src": "research/runs"
   },
   {
-   "t": 1798163760,
+   "t": 1798250460,
    "who": "atlas",
    "kind": "run",
    "ok": true,
    "text": "1 research run stored (other): 1 open.",
    "src": "research/runs"
+  },
+  {
+   "t": 1798200000,
+   "who": "atlas",
+   "kind": "writeup",
+   "ok": true,
+   "text": "Write-up (rejected): ATLAS levels (2026-12-25) - leaving out one S/R level + side (24 cells); the first half hour's high shorts he…",
+   "src": "research/writeups/atlas-levels-2026-12-25.md"
   },
   {
    "t": 1798027200,
@@ -3532,22 +3532,6 @@
    "ok": true,
    "text": "Write-up (rejected): Kalshi edge, team C (weather, economics, daily index, other daily series): NO EDGE FOUND",
    "src": "research/writeups/kalshi_edge_C.md"
-  },
-  {
-   "t": 1794312000,
-   "who": "kalshi",
-   "kind": "writeup",
-   "ok": true,
-   "text": "Write-up (rejected): Kalshi edge, team B (structure and behaviour): NO EDGE FOUND",
-   "src": "research/writeups/kalshi_edge_B.md"
-  },
-  {
-   "t": 1794312000,
-   "who": "kalshi",
-   "kind": "writeup",
-   "ok": true,
-   "text": "Write-up (rejected): Kalshi edge, team A (calibration / base rate): NO EDGE FOUND",
-   "src": "research/writeups/kalshi_edge_A.md"
   }
  ],
  "pipeline": {
@@ -3914,7 +3898,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798250340,
+   "t": 1798260000,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3936,127 +3920,106 @@
   "available": true,
   "commits": [
    {
-    "t": 1798250298,
-    "s": "Supercomputer: all five accounts on the live page, plain words for connecting Obsidian"
-   },
-   {
-    "t": 1798249944,
+    "t": 1798257787,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    },
    {
-    "t": 1798249917,
+    "t": 1798257755,
     "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
    },
    {
-    "t": 1798249761,
-    "s": "Version tags for the supercomputer landing"
+    "t": 1798257748,
+    "s": "STATE: one report page for Dec 25"
    },
    {
-    "t": 1798249702,
-    "s": "Merge: JARVIS reads and writes his Obsidian (vault-link.js); one link for the page and the brain; private ans…"
+    "t": 1798255158,
+    "s": "Merge branch 'pc' of https://github.com/dcondax1-wq/olympus into pc"
    },
    {
-    "t": 1798249657,
-    "s": "Supercomputer: no small JARVIS button on his own page; Brief me stays first"
-   },
-   {
-    "t": 1798249594,
-    "s": "JARVIS reads and writes his Obsidian: the vault folder on the computer, the private GitHub copy on the phone"
-   },
-   {
-    "t": 1798249181,
-    "s": "Supercomputer: phone can connect to the vault, solid sheets; STATE"
-   },
-   {
-    "t": 1798249067,
-    "s": "Merge commit '377ec4797' into pc"
-   },
-   {
-    "t": 1798249066,
-    "s": "Site data as published 20:25 ET"
-   },
-   {
-    "t": 1798249066,
-    "s": "JARVIS supercomputer: a full-screen machine hall you talk to (renaissance/super.html), answers printed out, a…"
-   },
-   {
-    "t": 1798248998,
-    "s": "Obsidian: Claude's side of the private vault + the new parts of Olympus in ZEUS Brain"
-   },
-   {
-    "t": 1798248244,
+    "t": 1798255139,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    },
    {
-    "t": 1798248217,
+    "t": 1798255114,
     "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
    },
    {
-    "t": 1798248210,
-    "s": "JARVIS search index rebuilt for the new brain"
+    "t": 1798255109,
+    "s": "JARVIS money answers: evals never pay, LIT's real total, Black Friday, no trade counted twice; tags, ledger,…"
    },
    {
-    "t": 1798247798,
-    "s": "STATE + proof: JARVIS' new brain"
+    "t": 1798254933,
+    "s": "Agency bot 2026-12-25"
    },
    {
-    "t": 1798247689,
-    "s": "JARVIS: money answers ready first, follow-ups too"
+    "t": 1798254525,
+    "s": "Merge commit 'fd0a0663e' into pc"
    },
    {
-    "t": 1798246912,
-    "s": "JARVIS proof: what changed after exam 5"
+    "t": 1798254497,
+    "s": "JARVIS money: a solver for sums, rules, dates and results, and a strict judge"
    },
    {
-    "t": 1798246902,
-    "s": "Merge commit 'refs/tmp/jproof' into HEAD"
+    "t": 1798252571,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    },
    {
-    "t": 1798246901,
-    "s": "JARVIS: exact answers for what-if sums, payout levels, rankings and accounts that do not exist"
+    "t": 1798252521,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
    },
    {
-    "t": 1798246615,
-    "s": "JARVIS: a month's money is its total, never its best day; three stale bank answers corrected"
+    "t": 1798252514,
+    "s": "Ledger: six ATLAS signals after 12-04, not five"
    },
    {
-    "t": 1798246605,
-    "s": "JARVIS exam 5 results: new build 80 of 150, live build 58, by hand; the sealed questions are now in the repo"
+    "t": 1798252502,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    },
    {
-    "t": 1798246141,
-    "s": "JARVIS next: version tags, one copy of now.js"
+    "t": 1798252450,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
    },
    {
-    "t": 1798246085,
-    "s": "JARVIS: the book of facts + the meaning finder (1f479bdf5), merged with the pages of tonight"
+    "t": 1798252445,
+    "s": "Trades: ATLAS's Dec 22 signal on the Zlarior accounts counts as ATLAS, not LIT; finder round 21:31 ET"
    },
    {
-    "t": 1798246006,
-    "s": "STATE: time of the meaning finder entry"
+    "t": 1798250799,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798250773,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798250763,
+    "s": "JARVIS bank 7: 30 new money questions, checked against the files, written before the code changes"
+   },
+   {
+    "t": 1798250762,
+    "s": "Nightly learning 2026-12-25"
+   },
+   {
+    "t": 1798250555,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798250523,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798250518,
+    "s": "Merge branch 'night-1225-jarvis-proof' of https://github.com/dcondax1-wq/olympus into pc"
+   },
+   {
+    "t": 1798250518,
+    "s": "Site data as published 20:59 ET"
+   },
+   {
+    "t": 1798250517,
+    "s": "Vault test: any version of the file"
    }
   ],
-  "branches": [
-   {
-    "name": "worktree-agent-a280f8518b471d0aa",
-    "t": 1794697955,
-    "s": "OLYMPUS backup: the code is on branch pc"
-   },
-   {
-    "name": "worktree-agent-ab0f2d86185974d78",
-    "t": 1794697955,
-    "s": "OLYMPUS backup: the code is on branch pc"
-   },
-   {
-    "name": "worktree-agent-aba68264ffde19812",
-    "t": 1794697955,
-    "s": "OLYMPUS backup: the code is on branch pc"
-   },
-   {
-    "name": "worktree-agent-acd550450e3ed4302",
-    "t": 1794697955,
-    "s": "OLYMPUS backup: the code is on branch pc"
-   }
-  ]
+  "branches": []
  }
 }

@@ -2,7 +2,7 @@
  "v": 1,
  "kind": "olympus-polis",
  "date": "2026-12-26",
- "built": "2026-12-26T01:59:00Z",
+ "built": "2026-12-26T04:40:13Z",
  "demo": false,
  "paper": true,
  "label": "Written from the published files. Nothing is invented. Paper only.",
@@ -291,47 +291,19 @@
     "name": "MFFU 50K Eval",
     "stage": "eval",
     "bot": "Zlarior",
-    "balance": 50000.0,
-    "profit": 0.0,
-    "target": 3000.0,
+    "balance": null,
+    "profit": null,
+    "target": null,
     "progress": 0.0,
     "growth": 0.12,
     "rings": 0,
     "olives": 0,
     "thirsty": false,
-    "room": 2000.0,
-    "mll": 2000.0,
+    "room": null,
+    "mll": null,
     "payouts": null,
-    "line": "Eval 0% of the way to the target.",
-    "facts": [
-     {
-      "t": "$50,000",
-      "src": "data.json",
-      "at": "accounts/mffu50k_eval/eval/balance"
-     },
-     {
-      "t": "$0",
-      "src": "data.json",
-      "at": "accounts/mffu50k_eval/eval/profit"
-     },
-     {
-      "t": "$3,000",
-      "src": "data.json",
-      "at": "accounts/mffu50k_eval/eval/target_balance - start_balance",
-      "how": "target minus start"
-     },
-     {
-      "t": "Drawdown left $2,000 of $2,000 max loss",
-      "src": "data.json",
-      "at": "accounts/mffu50k_eval/eval/room, mll"
-     },
-     {
-      "t": "0%",
-      "src": "data.json",
-      "at": "accounts/mffu50k_eval/eval/progress",
-      "how": "profit / target, 0 to 100"
-     }
-    ]
+    "line": "Eval: growing.",
+    "facts": []
    },
    {
     "id": "cloud_paper",

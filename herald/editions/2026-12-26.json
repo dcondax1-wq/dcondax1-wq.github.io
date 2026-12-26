@@ -2,7 +2,7 @@
  "v": 1,
  "date": "2026-12-26",
  "number": 2,
- "built": "2026-12-26T01:59:00Z",
+ "built": "2026-12-26T04:40:13Z",
  "demo": false,
  "masthead": {
   "title": "The Olympus Herald",
@@ -16,8 +16,7 @@
   "headline": "The day so far: $0 across the accounts",
   "standfirst": "Each account's day and how much drawdown is left, from the live summary.",
   "body": [
-   "Across the 2 accounts that reported, the day stands at $0.",
-   "MFFU 50K Eval is $0 on the day, with drawdown left $2,000 of $2,000 max loss.",
+   "Across the 1 accounts that reported, the day stands at $0.",
    "Paper (cloud) is $0 on the day, with drawdown left $1,900 of $2,000 max loss.",
    "The file gives the day in dollars; where it also gives R, the R is printed next to its dollars.",
    "These are the figures the phone's home page reads; the bots trade on paper or on an eval the owner arms himself."
@@ -27,24 +26,6 @@
     "t": "MFFU 50K Eval",
     "src": "home.json",
     "quote": true
-   },
-   {
-    "t": "$0",
-    "src": "home.json",
-    "at": "accounts/0/pnl/today",
-    "raw": 0.0
-   },
-   {
-    "t": "$2,000",
-    "src": "home.json",
-    "at": "accounts/0/eval/room",
-    "raw": 2000.0
-   },
-   {
-    "t": "$2,000",
-    "src": "home.json",
-    "at": "accounts/0/eval/mll",
-    "raw": 2000.0
    },
    {
     "t": "Paper (cloud)",
@@ -76,10 +57,10 @@
     "raw": 0.0
    },
    {
-    "t": "2",
+    "t": "1",
     "src": "home.json",
     "calc": "count of accounts with a P&L today",
-    "raw": 2
+    "raw": 1
    }
   ],
   "sources": [
