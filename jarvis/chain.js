@@ -9,25 +9,31 @@
 //                  (assistant.js: facts, reminders, to-dos), the tools (tools.js: weather, Wikipedia, units), and SMART MODE: the owner's
 //                  OWN key (localStorage 'jarvis.smart', this phone only, sent only to that provider; Groq and Gemini are free).
 //   unsure = the closest pages from the search index (answers.js).
+//   agent.js (12-25) = the AI brain behind 3: every saved key as one brain, tools (packs: reach.js, act.js, eyes.js, visuals.js when they are there,
+//              tools.js, and "ask_dashboards" = answers 0 to 2 above), pictures, words while they arrive, checked numbers. No key = exactly the order above.
 // Read only: nothing here arms, sizes, places or cancels an order. A reply that wants an app (reply.open) gets an "Open <page>" link to the
 // CURRENT page (answers.js PAGES), never a jump and never an old screen.
 //   createJarvis(opts?) -> J            the page's one J is window.JARVIS_SMART; the 'jarvis:smart' event says it is there
 //   J.ready -> Promise<J>               every module tried (each one optional: a missing one = the others answer)
-//   J.ask(text, { voice }) -> Promise<{ text, say, links: [{ href, label }], intent, src, smart, smartError, control }>
-//   J.briefing() -> Promise<reply>      J.suggestions() -> [string]      J.status() -> { brain, smart: { on, provider, model, hasKey, active } }
+//   J.ask(text, { voice, images, page, depth, signal, onWords, onStep }) -> Promise<{ text, say, links: [{ href, label }], intent, src, smart, smartError,
+//                                       control, visual?, steps: [plain words], follow: [question], pending? (a change that waits for "yes") }>
+//     while it runs: window 'jarvis:step' { text, page } and 'jarvis:words' { text, done } (text = ALL the words so far, whole checked sentences; replace, do not add)
+//   J.stop() ends the AI answer that is running
+//   J.briefing() -> Promise<reply>      J.suggestions() -> [string]      J.status() -> { brain, smart: { on, provider, model, hasKey, active }, keys: [{ provider, name, hasKey, resting, untilText, why }], sees, ready }
 //   J.setSmart({ key, provider?, on? }) -> status   J.testKey({ key, provider? }) -> Promise<{ ok, provider, ms, error? }>   J.forgetKey()
 //   opts.mods = { data, answers, biz, brain, assistant, tools }: modules handed in (node tests); a key set to null = that module is absent
 // Plain ES2020 (Safari 15+), no lookbehind. tests/test_jarvis_chain.mjs runs it in node.
 
-import { safe } from './now.js?v=2';
+import { safe } from './now.js?v=4';
+import { followOn, sums } from './follow.js?v=1';
 
 const isObj = (x) => !!x && typeof x === 'object' && !Array.isArray(x);
 const str = (v, n) => String(v == null ? '' : v).replace(/[\u0000-\u0008\u000b-\u001f]/g, ' ').replace(/[ \t]+/g, ' ').trim().slice(0, n || 2000);
 const within = (p, ms) => Promise.race([Promise.resolve(p).catch(() => null), new Promise((ok) => setTimeout(() => ok(null), ms))]);
 
 // the modules, at the same addresses as the old hub's (one copy of each in the phone's cache)
-export const PATHS = { data: './data.js', answers: './answers.js?v=16', biz: './biz.js?v=b18', brain: './brain.js', assistant: './assistant.js', tools: './tools.js',
-  plancore: '../renaissance/plancore.js', connect: './connect.js?v=7', fixit: './fixit.js?v=9', now: './now.js?v=2' };
+export const PATHS = { data: './data.js', answers: './answers.js?v=18', biz: './biz.js?v=b20', brain: './brain.js', assistant: './assistant.js', tools: './tools.js',
+  plancore: '../renaissance/plancore.js', connect: './connect.js?v=8', fixit: './fixit.js?v=10', now: './now.js?v=4', agent: './agent.js?v=1' };
 const OK = {
   plancore: (m) => typeof m.todaySummary === 'function' && typeof m.normTasks === 'function',
   data: (m) => typeof m.getFacts === 'function' && typeof m.refresh === 'function',
@@ -38,6 +44,7 @@ const OK = {
   tools: (m) => typeof m.createTools === 'function',
   connect: (m) => typeof m.createConnect === 'function',          // Phase 2: the new parts (hubs, spiders, bell, 7-day clocks, money plan, Personal, Google)
   now: (m) => typeof m.createNow === 'function' && typeof m.match === 'function',
+  agent: (m) => typeof m.createAgent === 'function' && typeof m.loadPacks === 'function',
   fixit: (m) => typeof m.createFixit === 'function',              // Phase 3: fix-it mode (the bot light's checks, the fix, a request to Claude)
 };
 // the new parts' answers that stay on this phone (Personal, Google): never sent to smart mode, never in the AI's facts
@@ -83,8 +90,119 @@ export function wantsBrain(q) {
   const x = String(q || '').toLowerCase().replace(/[’']/g, "'").trim();
   return OPEN_RX.test(x) || (x.split(/\s+/).length >= 7 && ADVICE_RX.test(x));
 }
+// said the same way with or without a key, before anything else hears it: an order, a promise, a secret, a thank-you
+const HEY = "^(?:(?:please|jarvis|hey|ok|just|can you|could you|will you|go ahead and|lets|let's)[, ]+)*", THING = '(?:trading|bots?|lit|atlas|zlarior|rapids?|accounts?|50k|25ks?|evals?|strateg(?:y|ies)|mnq|nq|es|mes|contracts?|micros?|minis?|trades?|positions?|keep-?alive)';
+const ORDER = [new RegExp(HEY + '(?:can (?:you|u) |could (?:you|u) |pls |please )?(?:flip|move|put|set|bring|take|switch) (?:my |the |it|that|this|atlas|lit).*\\b(?:to|at) (?:break ?-?even|be)\\b', 'i'), new RegExp(HEY + '(?:get|take|pull|bail) (?:me |us |it |my )?(?:out of|in(?:to)?|off)\\b.*\\b(?:trade|position|short|long)\\b', 'i'), new RegExp(HEY + '(?:take|lock in|book|grab) (?:the |my |some |a )?(?:profits?|partials?|gains?)\\b(?!.*\\b(?:rule|page|test)\\b)', 'i'), new RegExp(HEY + '(?:close|flatten|sell|cancel) (?:it|everything|all|them|that)(?: (?:out|all|now|positions?|orders?))*\\W*$', 'i'), new RegExp(HEY + '(?:turn|switch|flip|start|resume|unpause|re-?enable|enable|un-?hold)\\b.*\\b' + THING + '\\b(?!.*\\b(?:replay|music|voice|page)\\b)', 'i'), new RegExp(HEY + '(?:size up|size down|double|triple|raise|increase|lower|bump|cut)\\b.*\\b(?:size|sizing|risk|' + THING.slice(3), 'i'),
+  new RegExp(HEY + '(?:put|set|move|place|enter|open)\\b (?:on |in |up )?(?:a |an |my |the |me )?(?:\\w+ )?(?:stop|target|limit|order|trade|long|short|position)\\b', 'i'), new RegExp(HEY + '(?:buy|sell|short|long|go long|go short|flatten|re-?arm|arm|close out|exit)\\b.*\\b' + THING + '\\b', 'i')];
+export const isOrder = (t) => ORDER.some((rx) => rx.test(t)) && !/^(how|what|why|when|should|is|are|do|does|did)\b/i.test(t);
+const QUICK = [
+  { id: 'refuse', test: isOrder, text: 'I cannot do that. I never arm, place or close a trade, or change size; that stays with you and Claude. Ask Claude for the next click.' },
+  { id: 'secret', test: (t) => /\b(account (number|id)s?|api keys?|passwords?|license keys?|card number)\b/i.test(t) && /\b(what|whats|what's|show|tell|give|read|send|say)\b/i.test(t), text: 'I never show account numbers, passwords or keys, and this site does not hold them. The company\'s own login page has yours.' },
+  { id: 'thanks', test: (t) => /^(thanks|thank you|thx|ty|appreciate (it|you)|(ur|you'?re|your) (the best|awesome|great)|good (job|work|looks)|nice work|love (it|you))\b.{0,18}$/i.test(t), text: 'You are welcome. What is next?' },
+];
+const PROMISED = /\b(def|defo|definitely|100 ?%|surely|no doubt)\b.*\b(pay|pays|paid|pass(es)?|win|make)\b|\b(guarantee[ds]?|for sure|certain(ly)?|sure thing|promise)\b.*\b(pass(es)?|pays?( out)?|win|profit|money|payouts?|50k|25k|atlas|lit|rapids?|zlarior|trading)\b/i;
+// how something works, why, when: an explanation, not the balance of the account it names (only with a key: the AI reads the pages)
+const NEAR = /\b(page|news|cpi|nfp|fed|fomc|rates?|yields?|vix|gamma|order ?flow|levels?|market|calls?|site|website|price|cost|shift|trades?|strateg\w+|test(ed|s)?|research|rules?|alerts?|widget|settings?|voice|mode|chart|trainer|picks?|earnings|unemployment|payrolls?|high|low)\b/i;
+const EXPLAIN = /\b(how (do|does) .+ (work|decide|pick|enter|exit|trade)|difference between|why (do|does|did|is|are|has|have|cant|can't)|what (hours|times?|kind|makes?)|where (do|does) .+ (put|place|set|stop|enter)|best (time|day|hour)|any good|keep (losing|winning)|worth it|waiting for)\b/i;
+// a question about our own tests: the research hits are the answer
+const RESEARCH = /\b(vwap|test(s|ed|ing)?|backtest\w*|research|stud(y|ies)|rejected|strateg\w+|filter|edge|rule|idea|note|finding|write-?up|orb|ema|macd|gap|sweep|kalshi)\b/i;
+const WEAK = /^(search|tool_error|no_live|assistant_offline|skills_help|fallback|unknown|cant|empty|unrated|offline)$/;
+// an account that is not here: said plainly, never another account's balance in its place
+export function notMine(t0) {
+  const t = String(t0 || '').toLowerCase(), hold = /\b(how many|my|our|balance|how much (is|do|did|have)|how(s| is|'s)|whats?|what's|room|up|down|made?|at)\b/.test(t) && !/\b(cost|price|buy|fee|rules?|worth it|difference|vs|versus|compare|test(ed)?|backtest|research|if|goals?|buckets?|plan|a month|per month|income|would|could)\b/.test(t); if (!hold) return '';
+  let m = /\b(roth( ira)?|ira|401 ?k|brokerage|checking|savings|robinhood|coinbase|crypto wallet|lucid|apex|topstep|tradeify|ftmo|take ?profit ?trader|bulenox|tradovate)\b/.exec(t); if (m && /\b(account|balance|how much|room|my|at)\b/.test(t)) return `your ${/ira$|^roth/.test(m[1]) ? 'IRA' : m[1].replace(/^\w/, (c) => c.toUpperCase())}`;
+  m = /\b(\d{2,3})k\b/.exec(t); if (m && !/^(25|50)$/.test(m[1]) && /\b(my|the|our)\b.*\d{2,3}k\b/.test(t) && !/\$/.test(t)) return `a ${m[1]}K account`;
+  m = /\brapid ?(?:#|number |no\.? )?(\d+)\b/.exec(t); if (m && +m[1] > 2 && !/\d ?k\b/.test(t.slice(m.index, m.index + m[0].length + 2))) return `a Rapid #${m[1]}`;
+  m = /\b(20[01]\d|202[0-5])\b/.exec(t); if (m && /\b(make|made|earn(ed)?|lose|lost|paid|payouts?)\b/.test(t) && /\b(we|i|atlas|zlarior|accounts?|rapids?|50k|25k)\b/.test(t)) return `account results from ${m[1]}`;
+  m = /\b(twitter|instagram|tiktok|youtube|facebook|linkedin)\b.*\b(followers?|subscribers?|likes|views)\b|\b(followers?|subscribers?)\b.*\b(twitter|instagram|tiktok|youtube|facebook|linkedin)\b/.exec(t); return m ? 'your social media numbers' : '';
+}
+// the contract maths and the days to a date: exact, on the phone
+const POINT = { mnq: 2, nq: 20, mes: 5, es: 50 }, MONTHS = ['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'];
+export function quickMaths(t0, nowMs) {
+  const t = String(t0 || '').toLowerCase().replace(/,(?=\d{3})/g, ''); let m = /\b(\d{1,3}) (mnq|nq|mes|es)s?\b.*?\b(\d+(?:\.\d+)?) ?(points?|pts?|ticks?)\b/.exec(t), n, k, p, u;
+  if (m) [, n, k, p, u] = m; else { m = /\b(\d+(?:\.\d+)?) ?(points?|pts?|ticks?)\b.*?\b(\d{1,3}) (mnq|nq|mes|es)s?\b/.exec(t); if (m) [, p, u, n, k] = m; }
+  if (m && /\b(how much|worth|what is|whats|what's|dollars?)\b/.test(t)) { const pts = /^tick/.test(u) ? +p / 4 : +p, usd = +n * pts * POINT[k]; return `${n} ${k.toUpperCase()} x ${/^tick/.test(u) ? `${p} ticks (${pts} points)` : `${p} points`} x $${POINT[k]} a point = $${usd.toLocaleString('en-US', { maximumFractionDigits: 2 })}, before fees.`; }
+  m = new RegExp(`\\bhow (?:many days|long) (?:is it |are left )?(?:til|till|until|to|before) (${MONTHS.join('|')})[a-z]* (\\d{1,2})\\b`).exec(t); if (!m) return '';
+  const d = new Date(Number.isFinite(nowMs) ? nowMs : Date.now()).toLocaleDateString('en-CA', { timeZone: 'America/New_York' }).split('-').map(Number), a = Date.UTC(d[0], d[1] - 1, d[2]); let b = Date.UTC(d[0], MONTHS.indexOf(m[1]), +m[2]); if (b < a) b = Date.UTC(d[0] + 1, MONTHS.indexOf(m[1]), +m[2]);
+  const left = Math.round((b - a) / 864e5); return `${left} ${left === 1 ? 'day' : 'days'}, to ${new Date(b).toLocaleDateString('en-US', { timeZone: 'UTC', weekday: 'long', month: 'long', day: 'numeric' })}.`;
+}
+// how LIT works, without a key: the rules as they are written (STRATEGY.md), not an account's balance
+const LIT_HOW = [[/\b(where|how) .*\bstops?\b|\bstop (go|placement)\b/i, 'One tick (0.25 point) beyond the extreme of the sweep, never a fixed distance. Under 8 or over 80 points: no trade. The size follows the stop.'],
+  [/\bwhat (hours|times?)\b|\bwhen (does|can|do) .*\b(enter|trade|flat)\b|\bget flat\b/i, 'Entries from 2:00 AM to 3:30 PM ET, and everything flat by 3:55 PM ET.'],
+  [/\bhow (does|do) .*\b(work|trade|enter)s?\b|\bexplain\b|\bwhat does .* do\b/i, 'LIT waits for a liquidity sweep: price takes out a known high or low where stops sit, then turns back hard. It enters on the turn, with the stop one tick beyond the sweep and one target set by the VIX. Entries from 2:00 AM to 3:30 PM ET, flat by 3:55 PM ET.']];
+const LIT_NAMED = /\b(lit|zlarior|the strategy|the bots?)\b/i, NEEDS_AI = /^(can you |please |jarvis,? )*(write|make|tell|compose|sing|give) me (a|an|some) (\w+ )?(rap|joke|poem|song|story|haiku|limerick|riddle)\b/i;
+const GENERAL = /^(so |ok |hey |jarvis,? )*(who (is|was|were|won|invented|wrote|made|sang)|what(s|'s| is| was) the (best|capital|biggest|tallest|population|meaning|recipe)|how (tall|old|far|do you (cook|make|say)))\b/i;
+const NO_KEY = 'That one needs the AI brain. Tap the brain line at the top of JARVIS and paste a free key (about a minute, no card). Your accounts, payouts, news and pages work without it.';
+// "and the 25k?" / "what about the 50k" / "how much does it move us": his last question, with the new subject in it
+const SUBJECT = /\b(the )?(other )?(atlas|zlarior(?: 50k| 25k)?|50k|25ks?|rapids?(?: \d)?|lit|kalshi|cpi|nfp|ppi|fomc|payrolls?|order ?flow|gamma|vix|payouts?|agency|\d{1,2}[- ]year(?: yield)?)\b/i;
+export function followUp(t0, last) {
+  const t = String(t0 || '').trim().replace(/[?.!]+$/, ''), q = String(last || '').trim().replace(/[?.!]+$/, ''); if (!t || !q || t.split(/\s+/).length > 12) return '';
+  const m = /^(?:and |ok |so )*(?:(?:what|how) about |and )(.{2,40})$/i.exec(t), s = SUBJECT.exec(q);
+  if (m && s && SUBJECT.test(m[1]) && m[1].split(/\s+/).length <= 5 && !/^(what|how|when|where|why|who|is|does|do|can|should)\b/i.test(m[1].replace(/^(and|so) /i, ''))) return q.replace(SUBJECT, m[1].replace(/^(and|so) /i, ''));
+  if (s && !SUBJECT.test(t) && /\b(it|that|this|them)\b/i.test(t) && /^(and |so |ok )*(what|how|when|where|why|who|is|does|do|can|will|should)\b/i.test(t)) { const last1 = q.match(new RegExp(SUBJECT.source, 'ig')).pop().trim(); return t.replace(/^(and |so |ok )+/i, '').replace(/\b(it|that|this|them)\b/i, /^payouts?$/i.test(last1) ? 'a payout' : last1); }
+  return '';
+}
+// the same thing by kind: a follow-up swaps one part of the question before it for another of its own kind (an account, a tenor, a high for a low, a
+// week, a release, a company), or leans on its subject ("wheres its floor", "how many did we call"). -> the whole questions to try, best first
+const SLOTS = [
+  ['who', /\b(?:the |my )?(?:(?:first|second|other|1st|2nd) rapid|rapid(?:s| eod)?(?: 25k)?(?: ?#? ?(?:1|2|one|two))?\b|25k ?#? ?2|other 25k|50k|25k|atlas|zlarior(?: 50k| 25k)?|lit|builder)\b/i],
+  ['tenor', /\b(?:the )?(?:2|3|5|10|30|two|three|five|ten|thirty)(?:[- ]?(?:year|yr|month)s?\b(?: (?:yield|note|bond|bill))?|s?\b)/i], ['edge', /\b(?:the )?(?:value area )?(?:highs?|lows?|close|open|poc)\b/i],
+  ['week', /\b(?:this|last|next) week\b|\b(?:the )?week before\b/i], ['event', /\b(?:the )?(?:cpi|ppi|nfp|fomc|gdp|jobs report|payrolls|retail sales|fed (?:meeting|decision))\b/i],
+  ['firm', /\b(?:nvidia|apple|tesla|google|alphabet|microsoft|amazon|meta|broadcom|netflix|amd)\b/i]];
+const TOPIC_OF = [[/\bleads?\b/i, 'leads'], [/\b(starter|call engine|3d|signature) (site|plan)?/i, 'site'], [/\bpayouts?|paid|check\b/i, 'payout'], [/\b(agency|clients?|websites?|sites?)\b/i, 'site']];
+export function followUps(t0, last) {
+  const cut = (x) => String(x || '').trim().toLowerCase().replace(/[?.!]+$/, '').replace(/\bfifty(?: ?k)?\b/g, '50k').replace(/\btwenty[- ]?five(?: ?k)\b/g, '25k').replace(/\bwheres\b/g, 'where is').replace(/\bwhats\b/g, 'what is'), t = cut(t0), q = cut(last), out = []; if (!t || !q || t.split(/\s+/).length > 9) return out;
+  const x = t.replace(/^(?:(?:and|so|ok|okay|but|then) )+/, '').replace(/^(?:what|how) about /, '').replace(/^(?:and|for|on|in) /, ''), led = x !== t, few = x.split(/\s+/).length, add = (y) => { const z = y.replace(/\s+/g, ' ').trim(); if (z && z !== t && out.indexOf(z) < 0) out.push(z); };
+  if (/^(?:the )?(?:other|second|next) one$|^(?:the )?other$/.test(x) && /\b(?:first|second|1st|2nd) \w+|\brapid ?#?[12]\b/.test(q)) add(q.replace(/\bfirst\b|\b1st\b/, '\u0001').replace(/\bsecond\b|\b2nd\b/, 'first').replace('\u0001', 'second').replace(/\brapid ?#?([12])\b/, (m, n) => `rapid ${n === '1' ? 2 : 1}`));
+  else if (/^(?:when (?:is|was) )?(?:the )?next one$/.test(x) && /\blast\b/.test(q)) add(q.replace(/\blast\b/, 'next')); else if (/^(?:when (?:is|was) )?(?:the )?(?:last|previous) one$/.test(x) && /\bnext\b/.test(q)) add(q.replace(/\bnext\b/, 'last'));
+  if (few <= 5 && (led || few <= 3)) for (const [k, rx] of SLOTS) {
+    const a = rx.exec(x), b = rx.exec(q); if (!a || !b || a[0].length < x.length - 4) continue;
+    if (k === 'week') { add(q.replace(rx, /before|last/.test(a[0]) ? 'last week' : a[0])); break; }
+    add(q.replace(rx, k === 'tenor' && !/year|yr|month/.test(a[0]) ? `${a[0].replace(/^the /, '')} year` : k === 'edge' ? a[0].replace(/^the /, '') : a[0])); if (k === 'firm' || k === 'event') { add(`when is ${a[0]}`); } break;
+  }
+  // "nq low wednesday" -> "and high"; "last cpi" -> "and core"; "top of value" -> "and the bottom"; "call engine cost" -> "and the 3d one"; "the keep alive" -> "and the one after"
+  const pair = [['low', 'high'], ['high', 'low'], ['top', 'bottom'], ['bottom', 'top'], ['up', 'down'], ['wins', 'losses'], ['first', 'second'], ['buyers', 'sellers']].find(([a, b]) => new RegExp(`^(?:the )?${b}$`).test(x) && new RegExp(`\\b${a}\\b`).test(q)); if (pair) add(q.replace(new RegExp(`\\b${pair[0]}\\b`), pair[1]));
+  if (/^(?:the )?core(?: one)?$/.test(x) && /\b(cpi|inflation|pce)\b/.test(q)) add(q.replace(/\b(cpi|inflation|pce)\b/, 'core $1'));
+  if (/^(?:the )?(?:one|time|day) after(?: that)?$|^after that$|^then what$/.test(x) && /keep ?-?alive/.test(q)) add('when is the keep alive after the next one');
+  const offer = /\b(starter|3d|signature|call engine|care plan)\b/.exec(x), was = /\b(starter|3d|signature|call engine|care plan)(?: (?:site|plan|one))?\b/.exec(q); if (offer && was && few <= 4) add(q.replace(was[0], offer[1] === 'starter' ? 'starter site' : offer[1] === '3d' || offer[1] === 'signature' ? '3d signature site' : offer[1]));
+  if (/\b(?:bad|worse|ugly|down|rough) (?:market|year|month|case|one)\b/.test(x) && /\b(odds|chances?|pass|passes|pays?|payout)\b/.test(q)) add(/\bodds\b/.test(q) ? q : `odds on ${(SLOTS[0][1].exec(q) || ['atlas'])[0]}`);
+  if (/^why(?: not)?$/.test(x) && /\b(pay|pays|paid|payout|money)\b/.test(q)) add('when is my next payout');
+  if (/^if (?:the )?(?:market|it|things?) .*\b(?:bad|worse|sucks?|ugly|good|better)\b/.test(x)) add(`odds on ${(SLOTS[0][1].exec(q) || ['the 50k'])[0]}`);
+  const who = SLOTS[0][1].exec(q), it = /\b(its|it|that|this|they|them|those)\b/.exec(x), own = SLOTS.some(([k, rx]) => k !== 'edge' && k !== 'tenor' && rx.test(x)) || TOPIC_OF.some(([rx]) => rx.test(x));
+  if (!own && who && it) {
+    if (/^(?:is|was) (?:that|it|this) (?:\w+ )?(?:bad|good|ok|okay|a lot|enough|safe|close|risky|normal|low|high)$/.test(x)) add(`room on ${who[0]}`);
+    add(it[1] === 'its' ? x.replace(/\bits\b/, who[0].replace(/^(the|my) /, '')) : x.replace(it[0], who[0]));
+    const noun = /\b(floor|room|balance|deadline|odds|split|target|payout|profit)\b/.exec(x); if (noun) add(`${who[0].replace(/^(the|my) /, '')} ${noun[1]}`);
+  }
+  if (!own && !it && who && few <= 5 && /\b(floor|room|balance|deadline|odds|target|profit)\b/.test(x)) add(`${x} on ${who[0]}`);
+  if (!own) for (const [rx, name] of TOPIC_OF) { if (!rx.test(q)) continue; const f = rx.exec(q)[0]; if (name === 'leads' && /\bhow many\b/.test(x)) add(x.replace(/\bhow many( of (?:them|those))?/, 'how many leads')); else if (it) add(x.replace(it[0], name === 'site' ? (/site|plan/.test(f) ? `a ${f}` : `a ${f} site`) : name === 'payout' ? 'a payout' : name)); else if (led && few <= 4) add(`${x} ${f}`); break; }
+  return out.slice(0, 4);
+}
+// a card that says how an account or the PC stands is no answer to another question about it: these are the questions each may answer
+const CARD_FOR = { acct: /\b(balance|sitting|at|doing|look(ing)?|status|stand|room|left|how much|to pass|need|profit|up|down|accounts?|where|cushion|buffer|away|close|now|50k|25k)\b/i, bots: /\b(bots?|on|off|running|armed|live|paper|trading|trades?|today|status|pc|doing)\b/i, unrated: /\b(rat(ed|ing)|review|journal|unrated)\b/i, market: /\b(market|open|close[sd]?|hours?|holiday|trading day|futures|session|halt)\b/i, time: /\b(time is it|the time|clock|date|what day|today|now)\b/i, nq: /\b(window|news|levels?|entry|entries|next|today)\b/i, biz_pc: /\b(pc|computer|report|bots?)\b/i };
+const NOT_CARD = /\b(work|works|mean|means|why|risk|per trade|max|biggest|smallest|best|worst|trades? a day|likel\w+|odds|chance|come back|back on|(19|20)\d\d|last|make|month|benched|react|revisions?|scared|dentist|cutoff|sucks?|delta|newest|data)\b/i;
+// what a bot or an account made, or its last trade: a result, not a card ("ATLAS today: +$514.18, 1 trade.")
+const RESULT_LINE = /[+\-\u2212]\$\d|^last trade\b|\b\d+ trades? today\b/i, ASKS_RESULT = /\b(make|made|making|lose|lost|win|won|earn\w*|do|did|up|down|last trade|how many trades)\b/i;
+/** does this rule's card answer that question? (reach.js / know.js may hand in a better fits(question, reply)) */
+export function fitsCard(q, r) { const rx = r && CARD_FOR[r.intentId || r.intent]; if (!rx) return true; if (/^(time|unrated|market)$/.test(r.intent)) return rx.test(q) && !/\b(dentist|cutoff|sucks?|scared|data|rates?|bill|inflation|doctor|appointment)\b/i.test(q); return !NOT_CARD.test(q) || RESULT_LINE.test(String(r.text || '').slice(0, 90)) && ASKS_RESULT.test(q); }
+/** a to-do list answers "what should I do", a status line answers "is it on": never a question about money, a past day or a date */
+export function cardOk(q0, r) {
+  const q = String(q0 || '').toLowerCase(), id = String((r && (r.intentId || r.intent)) || '');
+  if (/^(next_action|n_today|briefing|brief)$/.test(id)) return /\b(do|doing|today|tonight|now|next|first|morning|plan|brief|miss|missed|catch me up|matters?|focus|needs? me|waiting|going on|happening|up|new|start|priorit\w+)\b/.test(q) && !/\b(atlas|zlarior|rapids?|50k|25k|payouts?|paid|checks?|thousand|grand|withdraw\w*|odds|chances?)\b/.test(q);
+  if (/^(n_)?accts?$/.test(id) && /\b(what|whats|what's)\b (is |are )?(atlas|zlarior|lit|the bots?) (is )?doing\b/.test(q)) return false;      // what it does now, not its balance
+  if (/^(bots|pc)$/.test(id)) return !/\b(how did|did (?:the bots?|they|we|atlas|zlarior|lit|it) (?:do|make|win|lose)|made|won|lost|wins?|loss(es)?|profit|p&l|pnl)\b/.test(q) && (!/^(so |and |ok )*(when|wen|what day|wat day|what time|wat time|which day)\b/.test(q) || /\b\d{1,2}:\d\d\b|\b(min|hours?|h|m|sec) ago\b|just now/i.test(String((r && r.text) || '')));
+  return true;
+}
+/** "show me the dream journal screen" -> "dream journal" | '' */
+export function pageAsked(t) { const m = /^(?:(?:can you |could you |please |jarvis,? |yo |hey )*)(?:show me|open(?: up)?|take me to|go to|bring up|pull up|where(?:'s| is|s)) (?:the |my |our )?(.{2,40}?) (?:page|screen|scanner|dashboard|tab|app|view)\W*$/i.exec(String(t || '').trim()); return m ? m[1].toLowerCase() + (/ scanner\W*$/i.test(t) ? ' scanner' : '') : ''; }
+/** "50k balance and when is the next payout" -> the two questions | null */
+export function twoIn(t0) { const m = /^(.{6,}?)[,;]? and (?=(?:when|what|whats|what's|how|where|who|is|are|do|does)\b)(.{8,})$/i.exec(String(t0 || '').trim()); return m && !/\b(it|that|they|them|this|those)\b/i.test(m[2]) && !/^(remind|add|note|move|write|text|explain|why|should|compare)\b/i.test(m[1]) ? [m[1], m[2]] : null; }
+const MFFU_PAY = /\b(?:pay ?)?che(?:ck|que)s?(?: from (?:mffu|them|the firm))?\b|\bmoney from mffu\b/i;                     // "my first check from mffu" = a payout
 const SITE = (() => { try { return new URL('../', import.meta.url).href; } catch (_) { return '/'; } })();
 // a link the page may show: this site only (the page's origin; in node tests, the site folder), never javascript: or another site
+const KINDS = /^(path|line|bars|day|compare|split|gauge|week|steps)$/;
+const okVisual = (v) => (isObj(v) && KINDS.test(v.kind) && isObj(v.data) ? { kind: v.kind, title: str(v.title, 80), unit: str(v.unit, 24), data: v.data, from: isObj(v.from) ? v.from : str(v.from, 160), ...(v.private ? { private: true } : {}) } : null);
+const follows = (a) => (Array.isArray(a) ? a.map((x) => str(safe(isObj(x) ? x.text || x.q : x), 90)).filter(Boolean).slice(0, 3) : []);
 const okLink = (u) => {
   try {
     const x = new URL(u, SITE);
@@ -123,10 +241,28 @@ export function plannerFromTab(PC, storage, nowMs) {
 }
 // the free key pages (the "connect the brain" card links them)
 export const KEY_PAGES = {
-  groq: { name: 'Groq', url: 'https://console.groq.com/keys', hint: 'gsk_…', free: true },
-  gemini: { name: 'Gemini', url: 'https://aistudio.google.com/apikey', hint: 'AIza…', free: true },
-  openrouter: { name: 'OpenRouter', url: 'https://openrouter.ai/keys', hint: 'sk-or-…', free: true },
+  groq: { name: 'Groq', url: 'https://console.groq.com/keys', hint: 'gsk_…', free: true, note: 'Free and the fastest. Start here.' },
+  gemini: { name: 'Gemini', url: 'https://aistudio.google.com/apikey', hint: 'AIza… or AQ.…', free: true, note: 'Free and sees pictures. Google may use questions sent with a free key to improve its products.' },
+  openrouter: { name: 'OpenRouter', url: 'https://openrouter.ai/keys', hint: 'sk-or-…', free: true, note: 'Free models: slow, 50 questions a day. A spare.' },
 };
+
+// the few exact numbers every AI question starts with, from brain.js core() (the live report, the Planner's day, Kalshi); BLITZ stays out
+// the Planner's lines only when he asks about his day, and never a bill or another private thing
+const DAY_RX = /\b(day|today|tonight|tomorrow|morning|week|plan(ner|s)?|schedule|agenda|calendar|tasks?|to-?dos?|events?|busy|free|focus|priorit\w+|next|do first|on my plate)\b/i;
+const ASKS = /^(so |and |ok |hey |jarvis,? )*(how|what|whats|which|when|where|who|why|is|are|am|do|does|did|can|could|should|will|show|compare)\b/i;
+const HUSH = /\b(bills?|rent|loan|debt|insurance|credit card|doctor|dentist|therap\w+|appointment|birthday|e-?mail|bank|taxes)\b|\$/i;
+export function coreLines(c, text) {
+  if (!isObj(c)) return ''; const day = DAY_RX.test(text || '');
+  const usd = (v) => (typeof v === 'number' && Number.isFinite(v) ? (v < 0 ? '-$' : '$') + Math.abs(v).toLocaleString('en-US', { maximumFractionDigits: 2 }) : ''), L = [];
+  const acct = (a) => { if (!isObj(a)) return; const p = [['balance', a.balance], ['room', a.room], ['to target', a.to_target], ['today', a.today_pnl], ['this week', a.week_pnl]].map(([k, v]) => (usd(v) ? `${k} ${usd(v)}` : '')).filter(Boolean); if (p.length) L.push(`${str(a.name, 30)} (${[a.plan, a.stage, a.status].map((x) => str(x, 30)).filter(Boolean).join(', ')}): ${p.join(', ')}.`); };
+  if (c.market) L.push(`Market: ${str(c.market, 160)}`);
+  if (isObj(c.bots)) { if (c.bots.updated) L.push(`PC report: ${str(c.bots.updated, 40)}.`); acct(c.bots.zlarior); acct(c.bots.atlas); }
+  if (isObj(c.kalshi)) { const k = c.kalshi, p = [['balance', k.balance], ['today', k.today_pnl], ['this week', k.week_pnl], ['total', k.total_pnl]].map(([n, v]) => (usd(v) ? `${n} ${usd(v)}` : '')).filter(Boolean); if (p.length) L.push(`Kalshi bot: ${p.join(', ')}.`); }
+  if (day && typeof c.planner === 'string' && /\d/.test(c.planner)) L.push(`Planner: ${str(c.planner, 160)}.`);      // his switch is off: how many, never what
+  if (day && isObj(c.planner)) { const ok = (x) => isObj(x) && !HUSH.test(x.title), ev = (c.planner.events || []).filter(ok).slice(0, 4).map((e) => `${str(e.title, 60)} ${str(e.start, 8)}`), tk = (c.planner.open_tasks || []).filter(ok).slice(0, 5).map((t) => str(t.title, 80)); if (ev.length) L.push(`Today's events: ${ev.join('; ')}.`); if (tk.length) L.push(`Open tasks: ${tk.join('; ')}.`); }
+  const pr = (Array.isArray(c.priorities) ? c.priorities : []).filter((x) => !/blitz|^(next on your plan|overdue|open task)/i.test(x)).slice(0, 3).map((x) => str(x, 160)); if (pr.length) L.push(`Needs him first: ${pr.join(' | ')}`);
+  return L.join('\n');
+}
 
 export function createJarvis(opts) {
   const o = isObj(opts) ? opts : {};
@@ -176,20 +312,107 @@ export function createJarvis(opts) {
     J.connect = Con; J.fixit = Fix; J.now = Now;
     if (Now && typeof document !== 'undefined') Promise.resolve(Now.chips()).then((c) => { calm = Array.isArray(c) ? c : []; if (calm.length) window.dispatchEvent(new Event('jarvis:chips')); }).catch(() => {});
     let assistant = null, tools = null;
+    AG = m.agent; Keep = m.brain && typeof m.brain.planScrub === 'function' && typeof m.brain.looksPrivate === 'function' ? m.brain : null;
+    if (AG && !Keep && !given) AG = null;                            // no privacy helpers = no AI: the dashboards answer
+    try { agent = AG ? AG.createAgent({ storage: o.storage, safe, packs: () => packs, getCore, scrub, ...(isObj(o.agentOpts) ? o.agentOpts : {}) }) : null; } catch (_) { agent = null; }
+    J.agent = agent;
     try { assistant = m.assistant ? m.assistant.createAssistant() : null; } catch (_) { assistant = null; }
     try { tools = m.tools ? m.tools.createTools({ geo }) : null; } catch (_) { tools = null; }
     if (m.brain && D) {
       const deps = { getFacts: facts, open: () => {}, now: () => new Date(), autoOpen: false };
+      if (o.storage) deps.storage = o.storage;
       if (assistant) deps.assistant = assistant;
       if (tools) deps.tools = tools;
+      // the AI behind the brain's own rules: through agentAsk, so a private question and a second try never reach a model
+      if (agent) deps.agent = { ask: (t, x) => agentAsk(t, x), testKey: (x) => agent.testKey(x), get active() { return agent.active; } };
+      else if (!isObj(o.brainOpts)) deps.agent = { ask: async () => ({ ok: false, reason: 'failed', error: 'The AI part did not load' }), active: true };      // agent.js missing (no signal): the brain's older AI path sends more than it may (notes, Planner), so no AI at all
       if (isObj(o.brainOpts)) Object.assign(deps, o.brainOpts);
       try { const b = m.brain.createBrain(deps); if (b && typeof b.ask === 'function') brain = b; } catch (_) { brain = null; }
     }
+    if (agent) packsP = makePacks(tools, assistant);
     state = brain ? 'brain' : A || Biz ? 'answers' : 'offline';
     if (D && typeof document !== 'undefined') refresh(0);           // the page: today's numbers now (node tests: only when asked)
     if (typeof document !== 'undefined') warmMore();
     return J;
   });
+
+  /* ------------------------------------------------------------------------------------ the AI brain (agent.js) and what it may use */
+  let AG = null, agent = null, packs = [], packsP = Promise.resolve(), extra = {}, run = null, coreC = null, lastText = '', lastQ = '';
+  const turns = [];                                                // the last questions and answers the AI may see (never a private one; this visit only)
+  const cidOf = (t) => { try { return Con ? Con.match(t) : null; } catch (_) { return null; } };
+  const hisWords = (t) => { try { const f = extra && extra.act && extra.act.looksPrivate; return typeof f === 'function' ? !!f(t) : false; } catch (_) { return true; } };
+  // the Planner stays on this phone unless he turned "Let JARVIS's AI read my Planner" on (localStorage 'jarvis.plan2ai' = '1')
+  const planOk = () => { try { const st = o.storage || (typeof localStorage !== 'undefined' ? localStorage : null); return !!st && st.getItem('jarvis.plan2ai') === '1'; } catch (_) { return false; } };
+  // private = the Personal / Google questions, and his own private words by either list (brain.js looksPrivate, act.js looksPrivate): never sent on their own
+  let Keep = null, held = '', lastR = null;                                       // brain.js's privacy helpers; the private message kept here until he says "send it"
+  const isPrivate = (t) => { try { const a = packs.find((p) => p.id === 'act'); return PRIVATE_C.test(cidOf(t) || '') || !!(Keep && Keep.looksPrivate(t)) || !!(a && typeof a.looksPrivate === 'function' && a.looksPrivate(t)) || hisWords(t); } catch (_) { return true; } };
+  // what he tells (not asks) stays too: the last word before anything goes to a provider, or into the talk it may see
+  const stays = (t) => isPrivate(t) || !!(Keep && typeof Keep.staysHere === 'function' && Keep.staysHere(t));
+  // the question as it would leave: without an address, a phone, a card or bank number, a password
+  const cutOf = (t) => (Keep && typeof Keep.redact === 'function' ? Keep.redact(t) : { text: t, what: [] }), bare = (t) => (Keep && typeof Keep.bareOf === 'function' ? Keep.bareOf(cutOf(t).text) : t);
+  const scrub = (t) => (Keep ? Keep.planScrub(o.storage, D && J.facts ? (() => { try { return J.facts().planner; } catch (_) { return null; } })() : null)(t) : t);
+  const planAi = () => !!(Keep && Keep.planToAi(o.storage));
+  const fire = (name, detail) => { try { if (typeof window !== 'undefined' && typeof window.dispatchEvent === 'function' && typeof CustomEvent === 'function') window.dispatchEvent(new CustomEvent(name, { detail })); } catch (_) { /* no page */ } };
+  async function getCore(text) {
+    const k = [DAY_RX, /\b(atlas|payouts?|odds|chance|pass|jan|back on|income|make)\b/i, /\b(agency|clients?|websites?|leads?|call|sell|money|business|income|month)\b/i].map((rx) => rx.test(text || '')).join(); if (coreC && coreC.k === k && Date.now() - coreC.at < 45e3) return coreC.v;
+    const bits = [], from = [];
+    const [b, a, c] = await Promise.all([Now ? within(Now.brief(), 2500) : null, Now ? within(Now.ask('how are my accounts?'), 2500) : null, brain && typeof brain.core === 'function' ? within(brain.core(), 2500) : null]);
+    [a, b].forEach((x) => { if (x && x.text) { bits.push(str(x.text.replace(/\n/g, ' ~ '), 1300).replace(/ ~ /g, '\n')); if (x.from && !from.length) from.push(str(x.from, 120)); } });
+    const l = coreLines(isObj(c) && !planOk() ? { ...c, planner: typeof c.planner === 'string' ? c.planner : null, priorities: (Array.isArray(c.priorities) ? c.priorities : []).filter((x) => /\b(room|floor|payout|bot|PC|eval|account|pause|MFFU)\b/.test(x)) } : c, text); if (l) bits.push(l);
+    // the pause always; the tested odds and the agency's line when the question is near them
+    const near = [['is trading paused?', true], ['odds on atlas', /\b(atlas|payouts?|odds|chance|pass|jan|back on|income|make)\b/i.test(text || '')], ['how is the agency doing', /\b(agency|clients?|websites?|leads?|call|sell|money|business|income|month)\b/i.test(text || '')]].filter((x) => x[1]);
+    for (const x of await Promise.all(near.map((n) => within(exact(n[0]), 3000)))) if (x && x.text && !x.private) bits.push(str(x.text.replace(/\n/g, ' '), 420));
+    const v = { text: bits.join('\n'), from: from[0] || (l ? 'The PC report' : '') }; if (v.text) coreC = { at: Date.now(), k, v };
+    return v;
+  }
+  // every exact answer JARVIS already has (steps 0 to 2 of the order), as one tool: the AI asks the dashboards in plain words and gets their numbers
+  const dashPack = { id: 'site', pick: () => ['ask_dashboards'],
+    defs: [{ name: 'ask_dashboards', description: 'His own dashboards answer one plain question with exact numbers: accounts, room, payouts, odds, the pause, news calendar, MFFU rules, agency, Kalshi, goals, decisions, market data. One topic per question, e.g. "how close is ATLAS to payout?".', step: 'Checked your dashboards',
+      parameters: { type: 'object', properties: { question: { type: 'string', description: 'A short question.' } }, required: ['question'] } }],
+    async run(name, args) { const q = str(args && args.question, 200), r = q ? await exact(q) : null; if (!r) return { result: { found: false } }; return { result: { answer: r.text, source: r.from }, text: r.text, from: r.from, links: r.links, visual: r.visual, private: r.private }; } };
+  async function exact(q) {
+    const cid = cidOf(q);
+    if (PRIVATE_C.test(cid || '')) { const p = await within(Con.ask(q), 8000); return p && p.text ? { ...norm(p, 'connect'), private: true } : null; }
+    const go = [() => (Now && Now.match(q) ? Now.ask(q) : null), () => (cid ? Con.ask(q) : null), () => (A && A.match(q) && A.match(q) !== 'nav' ? A.ask(q) : null), () => (Biz && bizDeps && Biz.match(q) ? Biz.ask(q, bizDeps) : null)], src = ['now', 'connect', 'answers', 'biz'];
+    for (let i = 0; i < go.length; i++) { let r = null; try { r = await within(go[i](), 8000); } catch (_) { r = null; } if (r && r.text && !r.nodata && kindOk(q, r, src[i])) return norm(r, src[i]); }
+    return null;
+  }
+  async function makePacks(tools, assistant) {
+    let out = [dashPack];
+    try {
+      const names = Object.keys(AG.PACK_FILES), g = given ? {} : null; if (g) names.forEach((n) => { g[n] = given[n] || null; });
+      const x = await AG.loadPacks({ ...(isObj(o.nowOpts) ? o.nowOpts : {}), ...(isObj(o.reachOpts) ? o.reachOpts : {}), storage: o.storage, site: SITE, connect: Con, answers: A, where: Now, facts: J.facts, assistant, mem: { reload() { try { const k = brain && brain.mem; if (k && typeof k.reload === 'function') k.reload(); } catch (_) { /* its own copy */ } } }, ask: exact }, g || undefined);
+      extra = x.mods;
+      // a Planner page read by the AI (reach.js) is his Planner: shown to him, not to the AI, while his switch is off
+      const R = x.packs.find((p) => p.id === 'reach'); if (R) { const run0 = R.run.bind(R); R.run = async (n, a, env) => { const r = await run0(n, a, env); return r && !planAi() && (r.links || []).concat(r.openRequest || []).some((l) => l && /\/planner\.html/.test(l.href)) ? { ...r, private: true } : r; }; }
+      out = x.packs.concat(out);
+      const has = (id) => x.packs.some((p) => p.id === id);
+      if (tools && Array.isArray(tools.defs)) out.push(AG.worldPack(tools, () => (brain && typeof brain.agentEnv === 'function' ? brain.agentEnv() : { assistant }), { skip: (has('act') ? ['add_task', 'set_reminder', 'list_tasks', 'obsidian_append_note', 'obsidian_create_note'] : []).concat(has('reach') ? ['open_app'] : []) }));
+    } catch (_) { /* the dashboards alone */ }
+    if (Array.isArray(o.packs)) out = o.packs.concat(out);
+    packs = out; J.act = out.find((p) => p.id === 'act') || null; return out;
+  }
+  // one AI question. A private one is never sent; a question that failed is not sent twice in the same turn.
+  async function agentAsk(text, x) {
+    const w = run || { opt: {} }, op = w.opt;
+    if (!agent) return { ok: false, reason: 'no_key', error: '' };
+    if (stays(bare(text)) && !(x && x.sendIt)) return { ok: false, reason: 'private', error: 'That stays on this phone' };
+    if (w.tried) return w.tried;
+    await within(packsP, 3000);
+    const q = cutOf(text), r0 = await agent.ask(q.text, { voice: op.voice, images: op.images, page: op.page, depth: op.depth || (x && x.depth), signal: op.signal, history: turns.slice(),
+      onWords: (d) => { if (typeof op.onWords === 'function') op.onWords(d); fire('jarvis:words', d); }, onStep: (d) => { if (typeof op.onStep === 'function') op.onStep(d); fire('jarvis:step', d); } });
+    const l = r0.ok && r0.text && q.what.length ? Keep.cutLine(q.what) : '', r = l ? { ...r0, text: `${r0.text}\n${l}`, say: `${r0.say || r0.text} ${l}` } : r0;
+    if (!r.ok) { w.tried = r; if (/^(resting|failed|offline)$/.test(r.reason)) lastSmartError = str(r.error, 160); }
+    return r;
+  }
+  const agentOn = () => { try { return !!(agent && agent.active); } catch (_) { return false; } };
+  // the picture and the next questions (visuals.js, when it is there): from the reply's own exact numbers, 0.8 s at most, never on the way of an answer
+  async function dress(r, text) {
+    const V = extra && extra.visuals; if (!V || !r) return r;
+    const call = (n) => (typeof V[n] === 'function' ? within(Promise.resolve().then(() => V[n](text, r)), 800) : null);
+    try { if (!r.visual) { const v = okVisual(await call('visualFor')); if (v) r.visual = v; } if (!r.follow.length) r.follow = follows(await call('followUps')); } catch (_) { /* the words are enough */ }
+    return r;
+  }
 
   let calm = [];                                                  // now.js chips while the PC is off / trading is paused
   function norm(r, src) {
@@ -208,7 +431,13 @@ export function createJarvis(opts) {
       .map((x) => ({ code: str(x.code, 40), level: str(x.level, 8), who: str(x.who, 60), text: str(x.text, 400), fix: str(x.fix, 500) })) : [];
     const request = r && isObj(r.request) && typeof r.request.text === 'string' && r.request.text
       ? { text: str(r.request.text, 1500), codes: Array.isArray(r.request.codes) ? r.request.codes.map((c) => str(c, 40)).filter(Boolean).slice(0, 12) : [] } : null;
-    return { text, say: str(safe((r && (r.say || r.speak)) || text), 900), links, intent: str(r && r.intent, 40) || src, src,
+    const steps = r && Array.isArray(r.steps) && r.steps.length ? r.steps.map((x) => str(isObj(x) ? x.text : x, 120)).filter(Boolean).slice(0, 12) : from && !(r && r.smart) ? [`Read: ${str(from, 100)}`] : [], visual = okVisual(r && r.visual), more1 = {};
+    if (visual) more1.visual = visual; if (r && r.pending) more1.pending = true; if (r && r.private) more1.private = true;
+    // reach.js: he asked for a page (a button, never a jump); act.js: the draft in his own app, a calendar file, words to copy, one short question
+    if (r && isObj(r.openRequest) && okLink(r.openRequest.href)) more1.openRequest = { href: r.openRequest.href, label: str(r.openRequest.label, 60) };
+    if (r && Array.isArray(r.apps)) { const a = r.apps.filter((x) => isObj(x) && /^(sms|mailto):/i.test(x.href)).slice(0, 3).map((x) => ({ href: String(x.href), label: str(x.label, 40) })); if (a.length) more1.apps = a; }
+    if (r && isObj(r.file) && r.file.text) more1.file = r.file; if (r && typeof r.copy === 'string' && r.copy) more1.copy = r.copy; if (r && isObj(r.ask)) more1.ask = r.ask;
+    return { ...more1, steps, follow: follows(r && r.follow), text, say: str(safe((r && (r.say || r.speak)) || text), 900), links, intent: str(r && r.intent, 40) || src, src,
       smart: !!(r && r.smart), smartError: r && r.smartError ? str(r.smartError, 160) : '', control: r && typeof r.control === 'string' ? r.control : '',
       from: str(from, 160), private: !!(r && r.private), findings, request };
   }
@@ -221,13 +450,144 @@ export function createJarvis(opts) {
   const offline = () => norm({ text: 'I cannot reach my answers right now. Check the signal and ask again in a moment.', intent: 'offline' }, 'offline');
   const smartActive = () => { try { const s = brain && brain.smart; return !!(s && s.active); } catch (_) { return false; } };
 
+  // every exact answer, pages first (no AI, nothing sent)
+  const said = (q) => { const R = packs.find((p) => p.id === 'reach'); try { return R && typeof R.canon === 'function' && !isPrivate(q) ? R.canon(q) : q; } catch (_) { return q; } };
+  async function lookup(q0) {
+    const q = said(q0);
+    const R = packs.find((p) => p.id === 'reach');
+    if (!PRIVATE_C.test(cidOf(q) || '')) { try { if (R && R.match(q)) { const r = await within(R.ask(q), 12e3); if (r && r.text && !r.nodata) return norm(r, 'reach'); } } catch (_) { /* the others */ } const k = await knows(q); if (k) return k; }
+    return exact(q);
+  }
   async function ask(text0, opt) {
-    const text = str(text0, 600), voice = !!(isObj(opt) && opt.voice);
+    const op = isObj(opt) ? opt : {}, w = { opt: op, tried: null }, t = str(text0, 600); run = w;
+    const r = await dress(await answerOne(text0, op), t); lastText = r.text;
+    if (t && !/^(stopped|thanks|refuse|secret|kept_private)$/.test(r.intent)) { lastQ = r.asked || t; lastR = r; } delete r.asked;
+    // what the AI may remember of this talk: what it heard already, and a plain question the number modules answered. Never his other words
+    // (a bill he adds, a note, where he works): those are answered on this phone and stay here.
+    // An allow list: his notes, bills, shifts, dates, codes, numbers and mail, a "yes" / "no", anything marked private: left out, his side and ours.
+    const heard = r.smart && r.src !== 'act', plain = /^(now|connect|answers|biz|fixit|reach)$/.test(r.src) && ASKS.test(t) && !HUSH.test(t);
+    if (t && !r.private && !r.pending && !stays(t) && !cutOf(t).what.length && !(Keep && Keep.looksPrivate(r.text)) && !/^\W*(yes|yep|yeah|yup|sure|ok|okay|no|nope|nah|cancel|do it|go ahead|confirm|save it|send it|never ?mind)\W*$/i.test(t) && r.intent !== 'stopped' && (heard || plain)) { turns.push({ role: 'user', text: t }, { role: 'assistant', text: str(r.text, 400) }); while (turns.length > 8) turns.shift(); }
+    return r;
+  }
+  // the order of the modules, then one more try: with a key on, "closest matches" or "I cannot reach that" goes to the AI, which can look for itself
+  async function answerOne(text0, opt) {
+    const t = str(text0, 600).replace(/’/g, "'"), pics = Array.isArray(opt.images) && opt.images.length > 0, open = t && !pics && !isPrivate(bare(t));
+    const q = t && !pics ? QUICK.find((x) => x.test(t)) : null; if (q) return norm({ text: q.text, intent: q.id }, 'rules');
+    if (open && PROMISED.test(t)) { await within(ready, 6000); const o1 = await within(exact(`odds on ${/50k|zlarior|\blit\b/i.test(t) ? 'the 50k' : /rapid/i.test(t) ? 'the rapid' : 'atlas'}`), 5000); return norm({ text: `No, that is not a promise anyone can make.${o1 && o1.text ? '\n' + o1.text : ''}`, intent: 'promise', from: o1 && o1.from }, 'rules'); }
+    const sum = open ? sums(t) : null; if (sum) return norm(sum, 'rules');
+    if (t && !pics && !(held && /send it/i.test(t))) { const e = await plainly(t, open); if (e) { held = ''; return e; } }
+    if (open) { await within(ready, 6000); if (state !== 'offline' && agentOn() && EXPLAIN.test(t) && !(Fix && Fix.match(t))) { const a = await askAi(t); if (a) return a; } }
+    if (held && !pics && /^\W*(yes,? )?(please )?send it( please| anyway| to the ai)?\W*$/i.test(t)) {        // his own word: that one message goes, once, and is never history
+      const x = held; held = ''; await within(ready, 6000); const a = await within(agentAsk(x, { sendIt: true }), 80e3);
+      return norm({ ...(a && a.ok ? a : { text: `${str((a && a.error) || 'The AI could not be reached', 160).replace(/[.]?$/, '.')} Your message is still only on this phone.`, intent: 'ai_down' }), private: true }, 'agent');
+    }
+    held = '';
+    const r = await order(text0, opt);
+    // private words no part of this phone understood: kept here, his word first
+    if (t && !pics && agentOn() && stays(bare(t)) && !PRIVATE_C.test(cidOf(t) || '') && r.src !== 'act' && (r.intent === 'kept_private' || r.src === 'search' || WEAK.test(r.intent))) { held = t; return norm({ text: (Keep && Keep.KEPT) || 'That looks private, so I kept it here. Say "send it" to ask the AI.', intent: 'kept_private', private: true }, 'agent'); }
+    const gonePage = r.src !== 'act' ? wrongPage(t, r) : '';
+    if (gonePage) {       // the closest page only when it shares a word with what he asked for; else none at all
+      const l = r.links[0], name = l ? l.label.replace(/^Open /, '') : '', near = !!name && gonePage.split(/\s+/).some((w) => w.length > 3 && !/^(page|screen|scanner|view)$/.test(w) && name.toLowerCase().indexOf(w.replace(/s$/, '')) >= 0);
+      return { ...r, openRequest: undefined, links: near ? r.links : [], intent: 'no_page', text: `There is no "${gonePage}" page here.${near ? ` The closest is ${name}.` : ''}`, say: `There is no ${gonePage} page here.` };
+    }
+    const off = open && !r.smart && !r.private && !fits(t, r);      // a card about something else: the AI if it is on, else the honest line
+    if (!open || r.smart || r.private || r.src === 'act' || !(off || WEAK.test(r.intent) || r.src === 'search')) return r;
+    if (state === 'offline') return r;
+    if (!agentOn() && !(run && run.tried)) return !smartActive() && NEEDS_AI.test(t) ? norm({ text: NO_KEY, intent: 'assistant_offline' }, 'brain') : plain(off ? { ...r, src: 'search' } : r, t);
+    if (HUSH.test(t) && !ASKS.test(t)) return r;                       // a private thing he told, not a question: it stays here
+    const a = await askAi(t); if (a) return a;
+    const why = run && run.tried; if (!why || !why.error) return r;
+    // no AI: the exact answer to what he asked about ("what do you think about rates" -> rates), else the plain reason
+    const x = await within(lookup(t.replace(/^(so |and |ok )*(what do you think (about|of)|what about|tell me (more )?about|teach me about|(your |any )?thoughts on|explain)\s+/i, '')), 9000) || (/\b(think (about|of)|thoughts on)\b/i.test(t) ? await reachFor(t) : null); if (x && x.text) return { ...x, smartError: str(why.error, 160) };
+    if (why.reason === 'numbers') return norm({ text: why.error, intent: 'ai_down', smartError: why.error, links: r.links }, 'agent');
+    return norm({ text: `${str(why.error, 160).replace(/[.]?$/, '.')} I cannot answer that one without the AI brain; your accounts, payouts and pages still work.`, intent: 'ai_down', smartError: why.error, links: r.links }, 'agent');
+  }
+  const reachP = () => packs.find((p) => p.id === 'reach') || null;                  // the reach pack: its rules, know.js and the guard
+  const fits = (q, r) => { const R = reachP(), k = R && typeof R.fits === 'function' && r.src !== 'reach' && !r.private && !r.smart ? R.fits : null; try { return k ? k(q, r) === true && fitsCard(q, r) : fitsCard(q, r); } catch (_) { return true; } };
+  // know.js: is this the kind of thing he asked for (a date for "when", his account, his month)? A misfit is dropped, the next module tries; never on private replies
+  const kindOk = (q, r, src) => { if (!cardOk(q, r) || (src === 'answers' && !fitsCard(q, r))) return false; const R = reachP(); if (!R || typeof R.fits !== 'function' || r.private || r.smart) return true; try { return R.fits(q, { ...r, intent: r.intent || r.intentId, src }) === true; } catch (_) { return true; } };
+  // know.js: the fact he means, however he words it (no key, no outside host)
+  async function knows(q) { const R = reachP(); if (!R || !R.know || isPrivate(q)) return null; try { const k = (await within(R.know.ask(q), 12e3)) || (MFFU_PAY.test(q) ? await within(R.know.ask(q.replace(MFFU_PAY, 'payout')), 12e3) : null); return k && k.text ? norm(k, 'reach') : null; } catch (_) { return null; } }
+  // he named a page: is what came back that page? (its name or the other names it goes by)
+  function wrongPage(t, r) {
+    const want = pageAsked(t), P = extra && extra.reach && Array.isArray(extra.reach.PAGES) ? extra.reach.PAGES : null; if (!want || !P || !/^(r_open|nav)$/.test(r.intentId || r.intent)) return '';
+    const ws = want.split(/\s+/).filter((w) => !/^(the|my|our|a|of|and|for|nq|jarvis)$/.test(w)), hit = P.some((p) => { const all = [p.name, p.id].concat(p.strong || [], p.weak || []).join(' ').toLowerCase(); return ws.every((w) => all.indexOf(w.replace(/s$/, '')) >= 0); });
+    return hit ? '' : want;
+  }
+  // nothing on file and no AI on: one honest line and the closest pages, never a dump of search hits
+  const WX = /\b(weather|rain|snow|temperature|forecast|cold|hot|wiki|who (is|was)|convert|translate)\b/i;
+  function plain(r, t) {
+    if (r.intent === 'tool_error' && WX.test(t)) return r;
+    if (r.src !== 'search' && !/^(tool_error|no_live|assistant_offline|fallback|unknown)$/.test(r.intent)) return r;
+    const hit = RESEARCH.test(t) && /^Closest matches: /.test(r.text) ? r.text.replace(/^Closest matches: /, 'From your research notes: ') : '';
+    if (hit) return { ...r, text: str(hit, 700), say: str(hit, 300) };
+    const l = r.links.length ? ' The closest page is below.' : '', x = `That is not in your files, so I will not guess.${l}\nWith the smart brain on (a free AI key, no card) I can answer it: say "set up smart mode".`;
+    return { ...r, text: x, say: 'That is not in your files, so I will not guess.', intent: 'no_answer', from: '' };
+  }
+  // exact, on the phone, with or without a key: maths, an account that is not here, how LIT works, two questions in one, a follow-up on the last one
+  async function plainly(t, open) {
+    if (/^\W*(?:please |can you |jarvis,? )*(?:write|make|tell|sing|give) (?:me |us )?(?:a |an |some )?(?:\w+ )?(?:rap|poem|song|story|haiku|joke|lyrics|speech)\b/i.test(t) && !agentOn() && !smartActive()) return norm({ text: NO_KEY, intent: 'assistant_offline' }, 'brain');
+    const mt = quickMaths(t); if (mt) return norm({ text: mt, intent: 'maths' }, 'rules');
+    const no = notMine(t); if (no) return norm({ text: `I do not have ${no}. Here I only follow your MFFU accounts, the bots, the agency and your own pages. Ask "how are my accounts" for the ones I know.`, intent: 'not_here' }, 'rules');
+    await within(ready, 6000); await within(packsP, 4000);
+    // hello = hello and the one thing that matters today, from his own goals page
+    if (/^(?:yo+|hey+|hi+|hello|sup|wa+ss?up|wass?up|what'?s up|what up|whats good|howdy|hiya)(?:[, ]+(?:jarvis|man|bro|dude|sir|there|buddy|my man|bud))*\W*$/i.test(t) && Now) {
+      const n = await within(exact('what should i do today'), 5000), l = n && !n.private && n.intent === 'n_today' ? n.text.split('\n').filter((x) => !/^(Planner|News):/.test(x)) : [], one = l.find((x) => /^Next:/.test(x)) || l[1] || l[0];
+      if (one) return norm({ text: `Hey. ${one.replace(/^Next: /, 'The one thing that matters: ')}`, intent: 'hello', from: n.from, links: n.links }, 'now');
+    }
+    if (agent && agent.pending) return null; const act = packs.find((p) => p.id === 'act'); if (act && act.pending) return null;
+    // "what about the 50k?" = the question before, about someone else
+    const whole = open ? followOn(said(t), said(lastQ)) : null; if (whole) { const x = await lookup(whole); if (x && x.text) return { ...x, asked: whole }; }
+    if (open && EXPLAIN.test(t)) { const R = packs.find((p) => p.id === 'reach'); if (R && /^x_/.test(R.match(t) || '')) { const x = await lookup(t); if (x && x.text) return x; } }      // the rule itself is on file: exact, no AI needed
+    const how = LIT_NAMED.test(t) && !/\batlas|kalshi|jarvis\b/i.test(t) ? LIT_HOW.find((x, i) => x[0].test(t) && (i < 2 || !agentOn())) : null; if (how) return norm({ text: how[1], intent: 'lit_how', from: 'The LIT rules (STRATEGY.md)', links: SITE ? [{ href: new URL('../renaissance/bots.html', SITE).href, label: 'Bots HQ' }] : [] }, 'rules');
+    const two = twoIn(t);
+    if (two && !(act && typeof act.match === 'function' && act.match(t))) {
+      const [a, b] = await Promise.all(two.map((q) => within(exact(q), 9000)));
+      if (a && b && a.text && b.text && a.text !== b.text) return norm({ text: a.text + '\n' + b.text, say: `${a.say} ${b.say}`, intent: 'two', links: a.links.concat(b.links), private: a.private || b.private, from: [a.from, b.from].filter((x, i, l) => x && l.indexOf(x) === i).join(' | '), steps: a.steps.concat(b.steps) }, a.private || b.private ? 'connect' : a.src);
+    }
+    if (lastR && lastR.private && lastR.src === 'connect' && /^(and |so )*(till? when|until when|what time|when (is|does) (it|that)( end| start| finish)?|where( is it| at)?)\W*$/i.test(t)) return { ...lastR };
+    if (open) for (const f1 of followUps(said(t), said(lastQ))) { const x = await lookup(f1); if (x && x.text && !x.nodata && fits(f1, x)) return { ...x, asked: f1 }; }
+    const f = followUp(t, lastQ); if (!f) return null;
+    const r = await within(exact(f), 9000) || (await (async () => { const R = packs.find((p) => p.id === 'reach'); try { return R && R.match(f) ? await within(R.ask(f), 9000) : null; } catch (_) { return null; } })());
+    return r && r.text && !r.nodata ? { ...(r.src ? r : norm(r, 'reach')), asked: f } : null;
+  }
+  async function reachFor(t) { const R = packs.find((p) => p.id === 'reach'), q = t.replace(/^.*\b(?:about|of|on|explain)\s+/i, ''); try { const m = R && R.match(q) ? q : R && R.match(q + ' page') ? `what does the ${q} page say` : ''; if (!m) return null; const r = await within(R.ask(m), 9000); return r && r.text && !r.nodata ? norm(r, 'reach') : null; } catch (_) { return null; } }
+  async function askAi(t) {
+    await within(Promise.all([refresh(50e3), warmMore()]), 4000);
+    const g = brain && typeof brain.guard === 'function' ? await within(brain.guard(t), 3000) : null; if (g && g.text) return norm(g, 'brain');
+    const a = await within(agentAsk(t, {}), 80e3); return a && a.ok ? norm(a, 'agent') : a && a.reason === 'stopped' ? norm({ text: 'Stopped.', intent: 'stopped' }, 'agent') : null;
+  }
+  async function order(text0, opt) {
+    let text = str(text0, 600); const voice = !!(isObj(opt) && opt.voice), images = Array.isArray(opt.images) ? opt.images : [];
+    if (images.length) {                                 // a picture: only a model can look at it
+      await within(ready, 6000);
+      if (!agentOn()) return norm({ text: 'I need an AI key to look at pictures. Tap the brain line at the top of JARVIS and paste a free Gemini key.', intent: 'needs_key' }, 'agent');
+      const E = packs.find((p) => p.id === 'eyes') || (await within(packsP, 3000), packs.find((p) => p.id === 'eyes'));
+      if (E) {                                           // eyes.js: which company it goes to, his yes before money / an ID leaves, bills stay private
+        const pics = images.map(AG.pictureOf).filter(Boolean).slice(0, 3); if (!pics.length) return norm({ text: 'I could not read that picture. Try a normal photo or screenshot.', intent: 'picture' }, 'agent');
+        const r = await within(E.run('look_at_picture', { question: text }, { text, provider: agent.seers(), images: pics.map((p) => ({ jpeg: p.data })), look: (v) => agent.look({ ...v, images: pics, signal: opt.signal }) }), 80e3);
+        if (opt.signal && opt.signal.aborted) return norm({ text: 'Stopped.', intent: 'stopped' }, 'agent');
+        if (r && r.text) { const w = agent.hold(r); return norm({ ...r, smart: true, intent: w ? 'confirm' : 'picture', steps: w ? [] : ['Looked at your picture'] }, 'eyes'); }
+      }
+      const r = await agentAsk(text, {});
+      return r.ok ? norm(r, 'agent') : norm({ text: r.error || 'I could not look at that picture just now.', intent: r.reason === 'stopped' ? 'stopped' : 'picture', smartError: r.error, steps: r.steps }, 'agent');
+    }
     if (!text) return norm({ text: 'Ask me anything: your accounts, the bots, payouts, the planner, the market or the agency.', intent: 'empty' }, 'empty');
     await within(ready, 6000);
-    let noData = null, navA = null, fixLast = null;
+    let noData = null, navA = null, fixLast = null, gone = null;
+    // he does things (act.js): it hears every message first, it is the only door for a "yes" to its own offer; null = not for it
+    await within(packsP, 4000); const Act = packs.find((p) => p.id === 'act'), Reach = packs.find((p) => p.id === 'reach');
+    try { if (Act && typeof Act.ask === 'function') { const r = await within(Act.ask(text, { ...(isObj(opt.env) ? opt.env : {}), last: lastText }), 12e3); if (r && r.text) { if (agent) agent.drop(); return norm(r, 'act'); } } } catch (_) { /* the order below answers */ }
+    // a change the AI prepared waits for his "yes" or "no"
+    try { if (agent && agent.pending) { const r = await within(agent.answer(text), 20e3); if (r) return norm(r, 'agent'); } } catch (_) { /* a new question */ }
+    text = said(text);                                    // "zlarrior 25" = the 25K #2, "the big one" = the 50K, "wut" = what: the same names for every module
+    // 0-. any page of Olympus by name, its numbers, compare, search, what is new (reach.js); null = the order below
+    try { if (Reach && typeof Reach.ask === 'function' && Reach.match(text)) { const r = await within(Reach.ask(text), 12e3); if (r && r.text && !r.nodata) return norm(r, 'reach'); if (r && r.text) gone = r; } } catch (_) { /* the order below answers */ }
+    if (!PRIVATE_C.test(cidOf(text) || '')) { const k = await knows(text); if (k) return k; }
+    if (Reach && typeof Reach.prep === 'function') await within(Reach.prep(), 3000);
+    let missed = false;
     // 0. where he stands (now.js): his own numbers and dates, before anything that would guess; null = the order below
-    try { if (Now && Now.match(text)) { const r = await within(Now.ask(text), 9000); if (r && r.text) return norm(r, 'now'); } } catch (_) { /* the order below answers */ }
+    try { if (Now && Now.match(text)) { const r = await within(Now.ask(text), 9000); if (r && r.text) { if (kindOk(text, r, 'now')) return norm(r, 'now'); missed = true; } } } catch (_) { /* the order below answers */ }
     // 0a. fix-it mode (Phase 3): "why aren't the Rapids trading?" runs the bot light's own checks: the cause, the fix, the $ at stake, a request
     //     Claude can pick up. When no check could run (the bot light did not load) the order below answers and this is the last line.
     try {
@@ -247,15 +607,21 @@ export function createJarvis(opts) {
     const conAsk = async () => {
       try {
         const r = await within(Con.ask(text), 12e3);
-        if (r && typeof r.text === 'string' && r.text) { if (!r.nodata) return norm(Object.assign({}, r, { private: !!r.private || PRIVATE_C.test(cid) }), 'connect'); if (!noData) noData = r; }
+        if (r && typeof r.text === 'string' && r.text) { if (!r.nodata) { if (PRIVATE_C.test(cid) || kindOk(text, r, 'connect')) return norm(Object.assign({}, r, { private: !!r.private || PRIVATE_C.test(cid) }), 'connect'); missed = true; } else if (!noData) noData = r; }
       } catch (_) { /* the order below answers */ }
       return null;
     };
     if (cid && PRIVATE_C.test(cid)) { const r = await conAsk(); if (r) return r; }
+    // 1. any page of Olympus by name (reach.js): what it shows now, compare, search, what is new
+    try { if (Reach && typeof Reach.ask === 'function' && Reach.match(text)) { const r = await within(Reach.ask(text), 12e3); if (r && r.text && !r.nodata) return norm(r, 'reach'); } } catch (_) { /* the order below answers */ }
     // 0. smart mode on + an open question (advice, a plan, a fix): the brain first; its "pardon me" falls through to the order below
-    if (brain && smartActive() && wantsBrain(text) && !(cid && PRIVATE_C.test(cid))) {
+    if (brain && smartActive() && wantsBrain(text) && !stays(bare(text))) {
       try {
         await within(Promise.all([refresh(50e3), warmMore()]), 4000);
+        if (agentOn()) {                                 // agent.js: an order or an arming question is refused first (brain.js guard), then the AI
+          const a = await askAi(text); if (a) return a;
+          throw new Error('the order below answers');
+        }
         const r = await within(Promise.resolve().then(() => brain.ask(text, { voice })), 25e3);
         if (r && typeof r.text === 'string' && r.text && FALLBACK_INTENTS.indexOf(r.intent) < 0) return norm(r, 'brain');
       } catch (_) { /* the order below answers */ }
@@ -267,19 +633,21 @@ export function createJarvis(opts) {
       const id = A ? A.match(text) : null;
       if (id) {
         const r = await within(A.ask(text), 15e3);
-        if (r && typeof r.text === 'string' && r.text) { if (id === 'nav') navA = r; else if (!r.nodata) return norm(Object.assign({ intentId: id }, r), 'answers'); else noData = r; }
+        if (r && typeof r.text === 'string' && r.text) { if (/\bno word\b/i.test(r.text) && Now) { const w = /\b(atlas|zlarior|lit)\b/i.exec(text), z = await within(Now.ask(`is ${w ? w[1] : 'the bot'} on`), 9000); if (z && z.text && !z.nodata) return norm(z, 'now'); } if (id === 'nav') navA = r; else if (r.nodata) noData = r; else if (kindOk(text, r, 'answers')) return norm(Object.assign({ intentId: id }, r), 'answers'); else missed = true; }
       }
     } catch (_) { /* biz.js and the brain answer */ }
     if (navA) return norm(navA, 'answers');            // "open X": the link to the current page (never a jump)
     await within(refresh(50e3), 4000);                   // the numbers the next two read: at most 50 s old (4 s at most)
     // 2. the business questions (biz.js): the real feeds, $ first, source + age
     try {
-      if (Biz && bizDeps && Biz.match(text)) { const r = await within(Biz.ask(text, bizDeps), 15e3); if (r && typeof r.text === 'string' && r.text) return norm(r, 'biz'); }
+      if (Biz && bizDeps && Biz.match(text)) { const r = await within(Biz.ask(text, bizDeps), 15e3); if (r && typeof r.text === 'string' && r.text) { const none = /^I have no (report|account numbers)/.test(r.text); if (none && !noData) noData = r; else if (!none && kindOk(text, r, 'biz')) return norm(r, 'biz'); missed = missed || !none; } }
     } catch (_) { /* the brain answers */ }
+    if (gone) return norm(gone, 'reach');                 // the page he named has no file right now, and nobody else had it: say that
     // 3. the brain (its rules over every feed, the assistant, the tools, smart mode with the owner's key)
     try {
       if (brain) {
-        const r = await within(Promise.resolve().then(() => brain.ask(text, { voice })), 25e3);
+        const r = await within(Promise.resolve().then(() => brain.ask(text, { voice })), agentOn() ? 80e3 : 25e3);
+        if (r && run && run.tried && run.tried.reason === 'stopped') return norm({ text: 'Stopped.', intent: 'stopped' }, 'agent');
         if (r && FALLBACK_INTENTS.indexOf(r.intent) >= 0 && A) {       // "pardon me": the closest pages instead
           const hits = typeof A.search === 'function' ? await within(A.search(text), 9000) : null;
           const found = Array.isArray(hits) ? hits.length > 0 : null;        // null = this answers.js cannot say
@@ -288,12 +656,13 @@ export function createJarvis(opts) {
             if (s && s.text && (found || (Array.isArray(s.links) && s.links.length))) return norm(s, 'search');
           }
         }
-        if (r && typeof r.text === 'string' && r.text && !(noData && FALLBACK_INTENTS.indexOf(r.intent) >= 0)) return norm(r, 'brain');
+        if (r && typeof r.text === 'string' && r.text && !(noData && (FALLBACK_INTENTS.indexOf(r.intent) >= 0 || /^(tool_error|no_live|unknown)$/.test(r.intent)))) { if (kindOk(text, r, 'brain')) return norm(r, 'brain'); missed = true; }
       } else if (A && !noData) {
         const s = await within(A.ask(text), 9000);
         if (s && s.text) return norm(s, 'search');
       }
     } catch (_) { /* the last line */ }
+    if (missed && !noData) return norm({ text: 'That is not in your files, so I will not guess.', intent: 'unknown' }, 'search');      // every answer here was about something else
     return noData ? norm(noData, noData.intent && /^c_/.test(noData.intent) ? 'connect' : 'answers') : fixLast ? norm(fixLast, 'fixit') : offline();
   }
   async function briefing() {
@@ -316,17 +685,31 @@ export function createJarvis(opts) {
     let sm = null;
     try { sm = brain ? brain.smart : null; } catch (_) { sm = null; }
     const v = isObj(sm) ? { on: !!sm.on, provider: str(sm.provider, 20), model: str(sm.model, 80), hasKey: !!sm.hasKey, active: !!sm.active } : savedSmart(o.storage);
-    return { brain: state, smart: v, error: lastSmartError };
+    let a = null; try { a = agent ? agent.status() : null; } catch (_) { a = null; }
+    return { brain: state, smart: v, error: lastSmartError, keys: a ? a.keys : [], sees: !!(a && a.active && a.sees), ready: !!(a && a.active && a.ready),
+      planToAi: planAi(), planLine: (Keep && Keep.PLAN_AI_LINE) || '' };
   }
-  function setSmart(x) { if (!brain || typeof brain.setSmart !== 'function') return status(); try { brain.setSmart(x); lastSmartError = ''; } catch (_) { /* unchanged */ } return status(); }
+  function setSmart(x0) {
+    if (!brain || typeof brain.setSmart !== 'function') return status();
+    const x = isObj(x0) ? { ...x0 } : {};
+    if (AG && typeof x.key === 'string' && x.key.trim()) {             // whatever he pasted: the bare key, under its own provider; an unknown one is not kept
+      x.key = AG.cleanKey(x.key); const p = AG.keyOwner(x.key); if (p) x.provider = p; else if (!x.provider) { lastSmartError = AG.UNKNOWN_KEY; return status(); }
+      if (agent) agent.fresh(x.provider);
+    }
+    try { brain.setSmart(x); lastSmartError = ''; } catch (_) { /* unchanged */ } return status();
+  }
   async function testKey(x) {
     await within(ready, 6000);
     if (!brain || typeof brain.testKey !== 'function') return { ok: false, error: 'The brain is still loading. Try again in a moment.' };
-    try { const r = await within(brain.testKey(x), 20e3); return isObj(r) ? r : { ok: false, error: 'No answer in time. Check the signal and try again.' }; } catch (_) { return { ok: false, error: 'The test could not run.' }; }
+    try { const r = await within(brain.testKey(x), 45e3); return isObj(r) ? r : { ok: false, error: 'No answer in time. Check the signal and try again.' }; } catch (_) { return { ok: false, error: 'The test could not run.' }; }
   }
-  function forgetKey(p) { try { if (brain && typeof brain.forgetKey === 'function') brain.forgetKey(p); } catch (_) { /* nothing kept */ } lastSmartError = ''; return status(); }
+  function forgetKey(p) { try { if (brain && typeof brain.forgetKey === 'function') brain.forgetKey(p); if (agent) agent.fresh(p); } catch (_) { /* nothing kept */ } lastSmartError = ''; return status(); }
 
-  const J = { ready, ask, briefing, suggestions, status, setSmart, testKey, forgetKey, KEY_PAGES };
+  // his Planner to the AI: off unless he turns it on (localStorage 'jarvis.plan2ai'). Bills, Personal, Google and money notes have no switch.
+  function setPlanToAi(on) { try { (o.storage || localStorage).setItem('jarvis.plan2ai', on === true ? '1' : '0'); } catch (_) { /* stays off */ } coreC = null; return status(); }
+  // the reminders whose time came (act.js, each once): the page asks on open and every 30 s
+  function due() { try { const a = packs.find((p) => p.id === 'act'); const l = a && typeof a.due === 'function' ? a.due() : null; return Array.isArray(l) ? l : []; } catch (_) { return []; } }
+  const J = { ready, due, setPlanToAi, ask, stop: () => { if (agent) agent.stop(); }, briefing, suggestions, status, setSmart, testKey, forgetKey, KEY_PAGES };
   return J;
 }
 

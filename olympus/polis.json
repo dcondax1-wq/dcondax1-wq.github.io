@@ -1,15 +1,15 @@
 {
  "v": 1,
  "kind": "olympus-polis",
- "date": "2026-12-25",
- "built": "2026-12-25T17:34:04Z",
+ "date": "2026-12-26",
+ "built": "2026-12-26T00:00:20Z",
  "demo": false,
  "paper": true,
  "label": "Written from the published files. Nothing is invented. Paper only.",
  "herald": [
   {
    "kind": "money",
-   "day": "2026-12-25",
+   "day": "2026-12-26",
    "cry": "The 5 money machines reckon about $1,493.81 a month. An estimate, not a promise.",
    "plain": "Money machines (paper): an estimate of about $1,493.81 a month. Not a promise.",
    "usd": 1493.81,
@@ -123,8 +123,8 @@
     "date": "2027-01-08",
     "date_words": "Fri 8 Jan",
     "time": "08:30",
-    "days_left": 14,
-    "when": "in 14 days",
+    "days_left": 13,
+    "when": "in 13 days",
     "verify": true,
     "week_of": null
    },
@@ -140,8 +140,8 @@
     "date": "2027-01-13",
     "date_words": "Wed 13 Jan",
     "time": "08:30",
-    "days_left": 19,
-    "when": "in 19 days",
+    "days_left": 18,
+    "when": "in 18 days",
     "verify": true,
     "week_of": null
    },
@@ -157,8 +157,8 @@
     "date": "2027-01-27",
     "date_words": "Wed 27 Jan",
     "time": "14:00",
-    "days_left": 33,
-    "when": "in 33 days",
+    "days_left": 32,
+    "when": "in 32 days",
     "verify": true,
     "week_of": null
    },
@@ -174,8 +174,8 @@
     "date": "2027-02-05",
     "date_words": "Fri 5 Feb",
     "time": "08:30",
-    "days_left": 42,
-    "when": "in 42 days",
+    "days_left": 41,
+    "when": "in 41 days",
     "verify": true,
     "week_of": null
    },
@@ -191,8 +191,8 @@
     "date": "2027-02-11",
     "date_words": "Thu 11 Feb",
     "time": "08:30",
-    "days_left": 48,
-    "when": "in 48 days",
+    "days_left": 47,
+    "when": "in 47 days",
     "verify": true,
     "week_of": null
    },
@@ -208,8 +208,8 @@
     "date": "2027-03-05",
     "date_words": "Fri 5 Mar",
     "time": "08:30",
-    "days_left": 70,
-    "when": "in 70 days",
+    "days_left": 69,
+    "when": "in 69 days",
     "verify": true,
     "week_of": null
    },
@@ -225,8 +225,8 @@
     "date": "2027-03-10",
     "date_words": "Wed 10 Mar",
     "time": "08:30",
-    "days_left": 75,
-    "when": "in 75 days",
+    "days_left": 74,
+    "when": "in 74 days",
     "verify": true,
     "week_of": null
    },
@@ -242,8 +242,8 @@
     "date": "2027-03-10",
     "date_words": "Wed 10 Mar",
     "time": "16:00",
-    "days_left": 75,
-    "when": "in 75 days",
+    "days_left": 74,
+    "when": "in 74 days",
     "verify": false,
     "week_of": "2027-03-08"
    },
@@ -259,8 +259,8 @@
     "date": "2027-03-17",
     "date_words": "Wed 17 Mar",
     "time": "14:00",
-    "days_left": 82,
-    "when": "in 82 days",
+    "days_left": 81,
+    "when": "in 81 days",
     "verify": true,
     "week_of": null
    }
@@ -291,19 +291,47 @@
     "name": "MFFU 50K Eval",
     "stage": "eval",
     "bot": "Zlarior",
-    "balance": null,
-    "profit": null,
-    "target": null,
+    "balance": 50000.0,
+    "profit": 0.0,
+    "target": 3000.0,
     "progress": 0.0,
     "growth": 0.12,
     "rings": 0,
     "olives": 0,
     "thirsty": false,
-    "room": null,
-    "mll": null,
+    "room": 2000.0,
+    "mll": 2000.0,
     "payouts": null,
-    "line": "Eval: growing.",
-    "facts": []
+    "line": "Eval 0% of the way to the target.",
+    "facts": [
+     {
+      "t": "$50,000",
+      "src": "data.json",
+      "at": "accounts/mffu50k_eval/eval/balance"
+     },
+     {
+      "t": "$0",
+      "src": "data.json",
+      "at": "accounts/mffu50k_eval/eval/profit"
+     },
+     {
+      "t": "$3,000",
+      "src": "data.json",
+      "at": "accounts/mffu50k_eval/eval/target_balance - start_balance",
+      "how": "target minus start"
+     },
+     {
+      "t": "Drawdown left $2,000 of $2,000 max loss",
+      "src": "data.json",
+      "at": "accounts/mffu50k_eval/eval/room, mll"
+     },
+     {
+      "t": "0%",
+      "src": "data.json",
+      "at": "accounts/mffu50k_eval/eval/progress",
+      "how": "profit / target, 0 to 100"
+     }
+    ]
    },
    {
     "id": "cloud_paper",

@@ -74,7 +74,7 @@ const ago = (s) => (s == null ? 'unknown' : s < 90 ? 'just now' : s < 3600 ? `${
 const etHm = (t) => { try { return new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', hour: 'numeric', minute: '2-digit' }).format(new Date(t * 1000)) + ' ET'; } catch (e) { return ''; } };
 /** the plain-words copy for the voice: no $ signs or symbols read out wrong */
 export function sayOf(t) {
-  return String(t || '').replace(/\$(\d[\d,]*)(\.\d\d)?/g, (m, a, c) => `${a}${c && c !== '.00' ? c : ''} dollars`).replace(/(^|\s)-(\d[\d,.]* dollars)/g, '$1minus $2')
+  return String(t || '').replace(/\$(\d+(?:,\d{3})*)(\.\d\d)?/g, (m, a, c) => `${a}${c && c !== '.00' ? c : ''} dollars`).replace(/(^|\s)-(\d[\d,.]* dollars)/g, '$1minus $2')
     .replace(/\+(\d[\d,.]* dollars)/g, 'plus $1').replace(/%/g, ' percent').replace(/·/g, ',').replace(/\s+/g, ' ').trim();
 }
 
@@ -94,7 +94,7 @@ async function getJSON(path, ms) {
   return p;
 }
 let renP = null;
-const ren = () => { if (!renP) renP = (typeof window !== 'undefined' && window.REN && window.REN.model ? Promise.resolve(window.REN) : import('../renaissance/ren-live.js?v=d16').catch(() => null)); return renP; };
+const ren = () => { if (!renP) renP = (typeof window !== 'undefined' && window.REN && window.REN.model ? Promise.resolve(window.REN) : import('../renaissance/ren-live.js?v=d17').catch(() => null)); return renP; };
 /** the dashboards' live model + the raw PC post: the copy the page already holds (<= 2 min old), else a fresh load */
 async function live() {
   const R = await ren(); if (!R || !R.last) return null;
@@ -280,7 +280,7 @@ A.agency = async (q) => {
   const priceOf = (p) => `${p.name} ${usd(num(p.price) != null ? p.price : p.setup)} setup + ${usd(p.monthly)}/mo care plan`;
   const town = towns.find((t) => n.includes(' ' + String(t.town || '').toLowerCase() + ' '));
   if (town && has(n, '\\bleads?\\b')) return done(`${town.town}, ${town.state}: ${town.leads} leads (${town.hot} hot) out of ${town.businesses} businesses on the map.`, link('leads'));
-  if (has(n, '\\b(price|prices|pricing|offers?|packages?|charge)\\b') && !has(n, '\\bdeposit\\b')) return done(`Your price list: ${pk.map(priceOf).join('; ')}. Month to month, cancel any time.`, link('offers'));
+  if (has(n, '\\b(price|prices|pricing|offers?|packages?|charge)\\b') && !has(n, '\\bdeposit\\b')) return done(`Your price list: ${pk.map(priceOf).join('; ')}. The care plan runs 12 months from launch day, then month to month with 30 days notice.`, link('offers'));
   if (has(n, '\\bstarter\\b') && !has(n, '\\b(long|days|take)\\b')) { const p = pkg(/starter/i); return done(p ? `${priceOf(p)}. ${txt(p.pitch, 160)}` : 'No Starter price published.', link('offers')); }
   if (has(n, '\\b(3d|signature)\\b')) { const p = pkg(/3d|signature/i); return done(p ? `${priceOf(p)}. ${txt(p.pitch, 160)}` : 'No 3D price published.', link('offers')); }
   if (has(n, '\\bcall engine\\b')) { const p = pkg(/call ?engine/i); return done(p ? `${priceOf(p)}. ${txt(p.pitch, 160)}` : 'No Call engine price published.', link('offers')); }
@@ -290,8 +290,7 @@ A.agency = async (q) => {
   if (has(n, '\\b(goal|5 ?k|5,?000|clients a month|clients do i need|how long until|how long till|how long before)\\b')) return done(`The goal is ${usd(goal)} a month. ${row3 ? `${row3.new_per_month} new clients a month gets there in about ${row3.months_to_goal} months` : ''} (about 5 calls a day).`, link('agency'));
   if (has(n, '\\b(how long|days|take)\\b')) { const p = pkg(/starter/i); return done(p && num(p.days) ? `A Starter site takes about ${p.days} days (${p.hours} hours of work).` : 'No build time published.', link('offers')); }
   if (has(n, '\\b(who should i call|call first|best lead|top lead)\\b')) {
-    const top = sample.slice().sort((a, b) => (num(b.score) || 0) - (num(a.score) || 0))[0];
-    return done(`${txt(G.S.next, 220) || 'Call the hot leads first.'}${top ? ` Top of the sample list: ${txt(top.name, 60)} (${txt(top.trade_label, 30)}, score ${top.score}): ${txt(top.why, 120)}` : ''}`, link('leads'), [link('caller')]);
+    return done(`${txt(G.S.next, 220) || 'Call the hot leads first.'} The hot ones are on top of the lead list.`, link('leads'), [link('caller')]);
   }
   if (has(n, '\\b(hot)\\b')) return done(hot ? `${hot} hot leads, in ${towns.filter((t) => t.hot).map((t) => t.town).slice(0, 8).join(', ')}. ${leadsLine}` : leadsLine, link('leads'));
   if (has(n, '\\b(towns?|cities|where)\\b')) return done(`${leadsLine} Towns: ${towns.slice().sort((a, b) => b.leads - a.leads).slice(0, 8).map((t) => `${t.town} ${t.leads}`).join(', ')}.`, link('leads'));
@@ -356,7 +355,7 @@ A.rules = async (q) => {
   if (has(n, '\\bbuffer\\b')) return done(`The buffer on a ${size} funded account is ${usd(r.buffer)}: it must stay in the account. ${b50 ? '' : 'ATLAS: the first payout needs $1,350 profit ($250 above it).'}`, L);
   if (has(n, '\\bconsistency\\b')) return done('Consistency on funded payouts: your best day must be at most 50% of the cycle\'s profit (not a breach: trade more days). No consistency rule in the Builder eval.', L);
   if (has(n, '\\b(contracts?|minis?|micros?|size)\\b')) return done(`The ${size} allows at most ${r.minis} minis / ${r.micros} micros.`, L);
-  if (has(n, '\\bnews\\b')) return done('Trading the news is allowed on the Builder plan (the bots still stand aside around high-impact releases).', L);
+  if (has(n, '\\bnews\\b')) return done('Yes: news trading is allowed on the Builder plans (Zlarior, ATLAS). The bots trade through big releases with their normal stop.', L);
   if (has(n, '\\b(flat|close|closed)\\b')) return done(`Everything is auto-closed at ${RULES.flatBy}.`, L);
   if (has(n, '\\bhedg\\w*\\b')) return done('No: hedging is banned. Never long and short the same market (NQ and MNQ count as one) at once, across all your accounts.', L);
   if (has(n, '\\bcopy trad\\w*\\b')) return done('Copy trading is allowed, between your own accounts only.', L);
@@ -564,7 +563,7 @@ A.nq = async (q) => {
   const fmt = (v) => v.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
   const news = arr(obj(W && W.raw && W.raw.news).events).filter((e) => isObj(e) && e.date), today = etDay(Date.now());
   if (has(n, '\\b(news|high impact|fed|release)\\b')) {
-    if (has(n, '\\btoday\\b')) { const ev = news.filter((e) => e.date === today); return done(ev.length ? `News today: ${ev.map((e) => `${txt(e.title, 60)} at ${hm12(e.time)} ET`).join('; ')}. The bots stand aside around it.` : 'No high-impact news today.', link('planner')); }
+    if (has(n, '\\btoday\\b')) { const ev = news.filter((e) => e.date === today); return done(ev.length ? `News today: ${ev.map((e) => `${txt(e.title, 60)} at ${hm12(e.time)} ET`).join('; ')}. The bots trade through it with their normal stop.` : 'No high-impact news today.', link('planner')); }
     const nowHm = new Intl.DateTimeFormat('en-GB', { timeZone: 'America/New_York', hour: '2-digit', minute: '2-digit' }).format(new Date());
     const nx = news.filter((e) => e.date > today || (e.date === today && String(e.time) >= nowHm)).sort((a, b) => (a.date + a.time).localeCompare(b.date + b.time))[0];
     return done(nx ? `Next high-impact news: ${txt(nx.title, 60)}, ${md(nx.date)} at ${hm12(nx.time)} ET.` : 'No high-impact news on the calendar.', link('planner'));

@@ -1,17 +1,27 @@
 {
  "v": 1,
  "name": "Ergasterion lessons",
- "asof": "2026-12-23",
- "say": "This week we wrote down 16 lessons. The strongest (2 files agree): Tested and rejected: 2026-12-23 s-jan add-ons next to ATLAS on the ATLAS funded 25K for a JANUARY first payout (research/foundry/s-jan/, PREREG 13759a93d, s-size engine, 2,000 paths, from today's bal… What changed our mind: The coverage map's -$7.0k at 05:00-06:00 / -$6.8k at 06:30 is mostly ATLAS EMA in 2021-24 (the pick found it: -$11.2k), and it does not hold in Jul-Oct 2026.",
+ "asof": "2026-12-25",
+ "say": "This week we wrote down 17 lessons. The strongest (2 files agree): Tested and rejected: 2026-12-25 ATLAS S/R member without one level + side (research/foundry/atlas-levels/, PREREG 97ac76b3e, 24 cells = 12 levels x buy / short, 25 tries, whole live ATLAS re-run: LIT… What changed our mind: The coverage map's -$7.0k at 05:00-06:00 / -$6.8k at 06:30 is mostly ATLAS EMA in 2021-24 (the pick found it: -$11.2k), and it does not hold in Jul-Oct 2026.",
  "week": [
   {
-   "text": "Tested and rejected: 2026-12-23 s-jan add-ons next to ATLAS on the ATLAS funded 25K for a JANUARY first payout (research/foundry/s-jan/, PREREG 13759a93d, s-size engine, 2,000 paths, from today's balances, 18 s…",
+   "text": "Tested and rejected: 2026-12-25 ATLAS S/R member without one level + side (research/foundry/atlas-levels/, PREREG 97ac76b3e, 24 cells = 12 levels x buy / short, 25 tries, whole live ATLAS re-run: LIT no-opposit…",
    "cat": "NQ strategy",
-   "d": "2026-12-23",
+   "d": "2026-12-25",
    "strength": 2,
    "sources": [
-    "docs/TESTED_AND_REJECTED.md",
-    "research/writeups/allstrats-2026-11-28.md"
+    "research/writeups/atlas-levels-2026-12-25.md",
+    "docs/TESTED_AND_REJECTED.md"
+   ]
+  },
+  {
+   "text": "Does ATLAS get better if its S/R member ignores one level on one side? 24 level + side cells, one pick rule fixed first (drop only what loses in Oct 2021 - Dec 2023 with 20+ trades), whole live ATLAS re-run (LIT no-oppo…",
+   "cat": "NQ strategy",
+   "d": "2026-12-25",
+   "strength": 2,
+   "sources": [
+    "research/writeups/atlas-levels-2026-12-25.md",
+    "docs/TESTED_AND_REJECTED.md"
    ]
   },
   {
@@ -25,54 +35,45 @@
    ]
   },
   {
-   "text": "Tested and rejected: 2026-12-23 FOUNDRY wave 3 s-regime, pre-session regime switch over 17 foundry members (research/foundry/s-regime/, PREREG 17e7c779, 9 variants, $250 risk a trade, $1.90 + 1 tick; day class…",
-   "cat": "NQ strategy",
-   "d": "2026-12-23",
+   "text": "Tested and rejected: 2026-12-25 FLOW BASE m-learn machine learning on order flow (research/flowbase/m-learn/, 3 model types, 1 to 60 minutes, BTC and ETH futures 2020-26, rules first): flow adds -0.001 to +0.00…",
+   "cat": "process",
+   "d": "2026-12-25",
    "strength": 1,
    "sources": [
     "docs/TESTED_AND_REJECTED.md"
    ]
   },
   {
-   "text": "Tested and rejected: 2026-12-23 FOUNDRY W5 s-freq d-playbook leans as intraday rules, CG-1 FAILS (research/foundry/s-freq/, PREREG ad36725e, 24 variants, NQ 5m, $250 risk + 1 MNQ, $1.90 + 1 tick, flat 15:55, no…",
+   "text": "Tested and rejected: 2026-12-25 FLOW BASE m-futures raw order flow signals in China futures (research/flowbase/m-futures/, 39 contracts, Jan-Aug 2025, method only, NOT an NQ result): 0 of 78 signal tests make m…",
    "cat": "NQ strategy",
-   "d": "2026-12-23",
+   "d": "2026-12-25",
    "strength": 1,
    "sources": [
     "docs/TESTED_AND_REJECTED.md"
    ]
   },
   {
-   "text": "Tested and rejected: 2026-12-23 FOUNDRY W5 s-atlas-sr ATLAS S/R member ALONE on the ATLAS funded 25K vs full ATLAS (research/foundry/s-atlas-sr/, PREREG 1bf8ea83, picked after looking at s-atlas-native's 9 rows…",
+   "text": "Tested and rejected: 2026-12-25 FLOW BASE k-options closing and calendar rules on NQ, 1 MNQ, costs in (research/flowbase/k-options/, 36 tests): fade the closing half hour at 18:00 PF 1.01, +$680 in five years w…",
    "cat": "NQ strategy",
-   "d": "2026-12-23",
+   "d": "2026-12-25",
    "strength": 1,
    "sources": [
     "docs/TESTED_AND_REJECTED.md"
    ]
   },
   {
-   "text": "Tested and rejected: 2026-12-23 FOUNDRY W5 s-atlas-native member arms (research/foundry/s-atlas-native/, PREREG d3853299, same live-route entries, only exits differ, $250 a trade, costs in; net 2021-25 / 2026H1…",
-   "cat": "NQ strategy",
-   "d": "2026-12-23",
+   "text": "Tested and rejected: 2026-12-25 FLOW BASE d-nqflow buy a strong 5-minute bar at a high, sell one at a low (research/flowbase/d-nqflow/, price bars 2021-26, n 8,526): goes on 50.8%, needs about 52%, -$2.11 a mic…",
+   "cat": "process",
+   "d": "2026-12-25",
    "strength": 1,
    "sources": [
     "docs/TESTED_AND_REJECTED.md"
    ]
   },
   {
-   "text": "Tested and rejected: 2026-12-23 FOUNDRY W5 s-atlas-native BOOK native B (EMA Raschke EMA21-close trail, MACD histogram-zero exit, S/R all at the other side of the range) (research/foundry/s-atlas-native/, PRERE…",
+   "text": "Tested and rejected: 2026-12-25 FLOW BASE d-nqbook order book and tape signals at 1 second and slower (research/flowbase/d-nqbook/, ONE real NQ day, 2026-08-24, 48 registered tests): best-price and ten-level im…",
    "cat": "NQ strategy",
-   "d": "2026-12-23",
-   "strength": 1,
-   "sources": [
-    "docs/TESTED_AND_REJECTED.md"
-   ]
-  },
-  {
-   "text": "Tested and rejected: 2026-12-23 FOUNDRY W5 s-atlas-native BOOK native A (each ATLAS member with its practitioners' exits: EMA half at the pre-pullback high + 3 ATR chandelier, MACD half at EMA26 + Elder channel…",
-   "cat": "NQ strategy",
-   "d": "2026-12-23",
+   "d": "2026-12-25",
    "strength": 1,
    "sources": [
     "docs/TESTED_AND_REJECTED.md"
@@ -80,17 +81,6 @@
   }
  ],
  "top": [
-  {
-   "text": "For you: the funded ATLAS 25K can pay in December (median Dec 29 in a Jan-Jun-like market); the 3 evals must pass first, so their first payout is late Jan to mid-Mar, and in a 2021-25-like market every mix loses.",
-   "cat": "NQ strategy",
-   "d": "2026-11-28",
-   "strength": 3,
-   "sources": [
-    "docs/TESTED_AND_REJECTED.md",
-    "research/writeups/allstrats-2026-11-28.md",
-    "research/writeups/eval-game.md"
-   ]
-  },
   {
    "text": "LIT GREEN (last 40 sessions PF 4.62 vs backtest 3.91) but no edge in 2021-25 (PF 1.01).",
    "cat": "NQ strategy",
@@ -103,13 +93,23 @@
    ]
   },
   {
-   "text": "Tested and rejected: 2026-12-23 s-jan add-ons next to ATLAS on the ATLAS funded 25K for a JANUARY first payout (research/foundry/s-jan/, PREREG 13759a93d, s-size engine, 2,000 paths, from today's balances, 18 s…",
+   "text": "Tested and rejected: 2026-12-25 ATLAS S/R member without one level + side (research/foundry/atlas-levels/, PREREG 97ac76b3e, 24 cells = 12 levels x buy / short, 25 tries, whole live ATLAS re-run: LIT no-opposit…",
    "cat": "NQ strategy",
-   "d": "2026-12-23",
+   "d": "2026-12-25",
    "strength": 2,
    "sources": [
-    "docs/TESTED_AND_REJECTED.md",
-    "research/writeups/allstrats-2026-11-28.md"
+    "research/writeups/atlas-levels-2026-12-25.md",
+    "docs/TESTED_AND_REJECTED.md"
+   ]
+  },
+  {
+   "text": "Does ATLAS get better if its S/R member ignores one level on one side? 24 level + side cells, one pick rule fixed first (drop only what loses in Oct 2021 - Dec 2023 with 20+ trades), whole live ATLAS re-run (LIT no-oppo…",
+   "cat": "NQ strategy",
+   "d": "2026-12-25",
+   "strength": 2,
+   "sources": [
+    "research/writeups/atlas-levels-2026-12-25.md",
+    "docs/TESTED_AND_REJECTED.md"
    ]
   },
   {
@@ -120,6 +120,16 @@
    "sources": [
     "research/writeups/day-1220-quant-markets.md",
     "research/writeups/newstrat-ict-smt-2026-11-20.md"
+   ]
+  },
+  {
+   "text": "For you: the funded ATLAS 25K can pay in December (median Dec 29 in a Jan-Jun-like market); the 3 evals must pass first, so their first payout is late Jan to mid-Mar, and in a 2021-25-like market every mix loses.",
+   "cat": "NQ strategy",
+   "d": "2026-11-28",
+   "strength": 2,
+   "sources": [
+    "research/writeups/allstrats-2026-11-28.md",
+    "research/writeups/eval-game.md"
    ]
   },
   {
@@ -150,15 +160,6 @@
    "sources": [
     "research/writeups/lit-more-money-2026-11-19.md",
     "research/writeups/atlas-more-money-2026-11-19.md"
-   ]
-  },
-  {
-   "text": "Tested and rejected: 2026-12-23 FOUNDRY wave 3 s-regime, pre-session regime switch over 17 foundry members (research/foundry/s-regime/, PREREG 17e7c779, 9 variants, $250 risk a trade, $1.90 + 1 tick; day class…",
-   "cat": "NQ strategy",
-   "d": "2026-12-23",
-   "strength": 1,
-   "sources": [
-    "docs/TESTED_AND_REJECTED.md"
    ]
   }
  ],
@@ -207,10 +208,10 @@
   }
  ],
  "counts": {
-  "NQ strategy": 43,
+  "NQ strategy": 41,
   "Kalshi": 0,
   "money": 1,
-  "process": 16,
+  "process": 18,
   "app": 0
  },
  "note": "Every lesson is a sentence lifted from a file in the repo; strength = how many independent files agree. Research notes, never a trade signal."
