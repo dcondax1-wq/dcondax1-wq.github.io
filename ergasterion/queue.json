@@ -3914,7 +3914,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798244880,
+   "t": 1798248240,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3935,6 +3935,66 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1798248244,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798248217,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798248210,
+    "s": "JARVIS search index rebuilt for the new brain"
+   },
+   {
+    "t": 1798247798,
+    "s": "STATE + proof: JARVIS' new brain"
+   },
+   {
+    "t": 1798247689,
+    "s": "JARVIS: money answers ready first, follow-ups too"
+   },
+   {
+    "t": 1798246912,
+    "s": "JARVIS proof: what changed after exam 5"
+   },
+   {
+    "t": 1798246902,
+    "s": "Merge commit 'refs/tmp/jproof' into HEAD"
+   },
+   {
+    "t": 1798246901,
+    "s": "JARVIS: exact answers for what-if sums, payout levels, rankings and accounts that do not exist"
+   },
+   {
+    "t": 1798246615,
+    "s": "JARVIS: a month's money is its total, never its best day; three stale bank answers corrected"
+   },
+   {
+    "t": 1798246605,
+    "s": "JARVIS exam 5 results: new build 80 of 150, live build 58, by hand; the sealed questions are now in the repo"
+   },
+   {
+    "t": 1798246141,
+    "s": "JARVIS next: version tags, one copy of now.js"
+   },
+   {
+    "t": 1798246085,
+    "s": "JARVIS: the book of facts + the meaning finder (1f479bdf5), merged with the pages of tonight"
+   },
+   {
+    "t": 1798246006,
+    "s": "STATE: time of the meaning finder entry"
+   },
+   {
+    "t": 1798245499,
+    "s": "JARVIS meaning finder: a shared figure no longer hides a better line; proof and state written"
+   },
+   {
+    "t": 1798244937,
+    "s": "Site data as published 19:28 ET"
+   },
    {
     "t": 1798244855,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
@@ -3972,68 +4032,8 @@
     "s": "Trading hubs: every fold is a full 44 px tap"
    },
    {
-    "t": 1798244408,
-    "s": "Lists: the two new app folders, five builders"
-   },
-   {
-    "t": 1798244200,
-    "s": "JARVIS button off the giant, words for Kalshi Lab, void looks not counted"
-   },
-   {
-    "t": 1798244147,
-    "s": "Merge night-1225-k-engine; research numbers final, clock timing checked"
-   },
-   {
-    "t": 1798244133,
-    "s": "a-engine 6509d9672 (files taken over by hand into deepfield/)"
-   },
-   {
-    "t": 1798244132,
-    "s": "Land d-core final (23786fe88)"
-   },
-   {
-    "t": 1798244089,
-    "s": "d-core: the giant opens the market room, honest states, business figures load on demand"
-   },
-   {
-    "t": 1798244085,
-    "s": "Kalshi Lab research: final numbers with every market kind"
-   },
-   {
-    "t": 1798244043,
-    "s": "Merge remote-tracking branch 'w/pc' into night-1225-d-core"
-   },
-   {
-    "t": 1798244008,
-    "s": "Data hubs rebuilt"
-   },
-   {
-    "t": 1798244005,
-    "s": "Deep Field engine: one sealed look a family line enforced in code, 8 extra looks marked void, new name in all…"
-   },
-   {
-    "t": 1798243994,
-    "s": "Land d-core final (a756905bb): the giant's row, private figures, registry truths"
-   },
-   {
-    "t": 1798243987,
-    "s": "d-core: note on the tap-speed check"
-   },
-   {
-    "t": 1798243955,
-    "s": "Deep Field engine final: one sealed look a line, 6 on watch, 0 proven"
-   },
-   {
-    "t": 1798243954,
-    "s": "a-engine final 3d239d7f7 (files taken over by hand into deepfield/)"
-   },
-   {
-    "t": 1798243953,
-    "s": "Version tags for the three projects"
-   },
-   {
-    "t": 1798243908,
-    "s": "Deep Field shell final, Kalshi test file resolved"
+    "t": 1798244477,
+    "s": "JARVIS: with a key a general status card no longer answers in place of the AI; his shifts stay on the phone"
    }
   ],
   "branches": [

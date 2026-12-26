@@ -604,7 +604,7 @@ export function createReachPack(opts) {
         : { text: `Two eval costs on file: ${a.map((x) => `${usdc(x.price)} for the ${words1(x.name, 50)}`).join(', ')}, ${usdc(cost)} in all. You have typed nothing into the Ledger on this phone yet.`.replace('Two eval costs', plural(a.length, 'eval cost')), facts: { eval_costs: a.map((x) => ({ what: x.name, usd: x.price, day: x.paid })), total_usd: Math.round(cost * 100) / 100, your_prices_usd: Object.fromEntries(Object.values(P).map((x) => [x.name, x.price_owner])) }, ...from('Your real MFFU prices', obj(obj(j).source).built) };
     },
     async taxes() {
-      const B = await mod('./biz.js?v=b20'), pct = B ? B.TAX_PCT : 30, keep = B ? B.SPLIT : 0.8, nx = B ? B.nextTaxDate(day()) : null, mine = 1000 * keep, pot = Math.round(mine * pct / 100);
+      const B = await mod('./biz.js?v=b21'), pct = B ? B.TAX_PCT : 30, keep = B ? B.SPLIT : 0.8, nx = B ? B.nextTaxDate(day()) : null, mine = 1000 * keep, pot = Math.round(mine * pct / 100);
       return { text: `Set ${pct}% of every payout aside. A $1,000 payout is ${usd(mine)} to you, ${usd(pot)} to the tax pot, ${usd(mine - pot)} yours.${nx ? ` Next estimated-tax date: ${dn(nx)}.` : ''} Education, not tax advice.`, facts: { set_aside_pct: pct, example: { payout_usd: 1000, to_you_usd: mine, tax_pot_usd: pot, yours_usd: mine - pot }, next_estimated_tax_date: nx }, from: "The Taxes page's rule and the IRS dates", ms: null, visual: { kind: 'split', title: 'A $1,000 payout', unit: '$', data: { parts: [['MFFU', 1000 - mine], ['Tax pot', pot], ['Yours', mine - pot]] }, from: "The Taxes page's rule" } };
     },
     async agency() {
@@ -883,8 +883,9 @@ export function createReachPack(opts) {
   };
   /* is trading on? (the guard drops a payout date while it is not): read once a minute, before the check */
   let tradingOn = false; const prep = async () => { try { const W = await world(); tradingOn = !!W && !W.paused && !W.isOff; } catch (_) { tradingOn = false; } };
-  const know = createKnow({ get, world, weeks, Q, usd, usd2, n0, dn, plural, first, needs, oddsOf, day, addDays, acctSrc, from, RAPID25, since: (ms) => ago((now() - ms) / 1000),
-    reply: (id, r) => { const p = r.page && BY.get(r.page), h = AG_PAGE(id); return rep(id, r.text, { from: words1(r.from || '', 200), private: !!r.private, links: h ? [link(h[0], h[1])] : p ? [link(p.href, 'Open ' + p.name)] : arr(r.links).slice(0, 3), steps: p ? [`Read ${p.name}`] : [] }); } });
-  return { id: 'reach', defs: DEFS, pick, run, match, ask, read, search: (q) => search(q), whatsNew, PAGES, know, canon, prep, fits: (q, r) => why(q, { ...r, tradingOn }) === true, why };
+  /* these readers go to book.js too (chain.js: reachPack.C) */
+  const BOOK_C = { get, getText, world, weeks, Q, usd, usd2, n0, dn, plural, first, needs, oddsOf, day, addDays, acctSrc, from, RAPID25, since: (ms) => ago((now() - ms) / 1000),
+    reply: (id, r) => { const p = r.page && BY.get(r.page), h = AG_PAGE(id); return rep(id, r.text, { from: words1(r.from || '', 200), private: !!r.private, links: h ? [link(h[0], h[1])] : p ? [link(p.href, 'Open ' + p.name)] : arr(r.links).slice(0, 3), steps: p ? [`Read ${p.name}`] : [] }); } }, know = createKnow(BOOK_C); BOOK_C.know = know;
+  return { C: BOOK_C, id: 'reach', defs: DEFS, pick, run, match, ask, read, search: (q) => search(q), whatsNew, PAGES, know, canon, prep, fits: (q, r) => why(q, { ...r, tradingOn }) === true, why };
 }
 export default createReachPack;
