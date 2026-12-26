@@ -3914,7 +3914,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798249980,
+   "t": 1798250340,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3935,6 +3935,10 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1798250298,
+    "s": "Supercomputer: all five accounts on the live page, plain words for connecting Obsidian"
+   },
    {
     "t": 1798249944,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
@@ -4030,10 +4034,6 @@
    {
     "t": 1798246006,
     "s": "STATE: time of the meaning finder entry"
-   },
-   {
-    "t": 1798245499,
-    "s": "JARVIS meaning finder: a shared figure no longer hides a better line; proof and state written"
    }
   ],
   "branches": [
