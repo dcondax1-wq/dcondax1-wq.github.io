@@ -3914,7 +3914,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798243200,
+   "t": 1798244580,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3936,104 +3936,104 @@
   "available": true,
   "commits": [
    {
-    "t": 1798243137,
-    "s": "JARVIS: reads the giant, real money answered from the live money file, version tags"
-   },
-   {
-    "t": 1798242590,
-    "s": "JARVIS is the command room (owner's yes, 12-25)"
-   },
-   {
-    "t": 1798242569,
-    "s": "Plan: the research hub is called Deep Field"
-   },
-   {
-    "t": 1798242405,
+    "t": 1798244549,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    },
    {
-    "t": 1798242377,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+    "t": 1798244542,
+    "s": "Data test: the shell check uses a hub with date buttons"
    },
    {
-    "t": 1798242370,
-    "s": "Ledger: light round, two files that disagree"
+    "t": 1798244512,
+    "s": "Trading hubs: every fold is a full 44 px tap"
    },
    {
-    "t": 1798242332,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+    "t": 1798244408,
+    "s": "Lists: the two new app folders, five builders"
    },
    {
-    "t": 1798242307,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+    "t": 1798244200,
+    "s": "JARVIS button off the giant, words for Kalshi Lab, void looks not counted"
    },
    {
-    "t": 1798242302,
-    "s": "Version tags after the giant"
+    "t": 1798244133,
+    "s": "a-engine 6509d9672 (files taken over by hand into deepfield/)"
    },
    {
-    "t": 1798242288,
-    "s": "The giant: order flow as a person of light, on the Data page; final order flow study (587 findings)"
+    "t": 1798244132,
+    "s": "Land d-core final (23786fe88)"
    },
    {
-    "t": 1798241870,
-    "s": "Three projects: the owner's briefs and the shared plan"
+    "t": 1798244089,
+    "s": "d-core: the giant opens the market room, honest states, business figures load on demand"
    },
    {
-    "t": 1798241639,
-    "s": "JARVIS: new facts, orders get a plain no, one tag per file everywhere"
+    "t": 1798244043,
+    "s": "Merge remote-tracking branch 'w/pc' into night-1225-d-core"
    },
    {
-    "t": 1798241416,
-    "s": "Flow base: d-close with all 12 days, no verdict changed"
+    "t": 1798244008,
+    "s": "Data hubs rebuilt"
    },
    {
-    "t": 1798241415,
-    "s": "Flow base: merge lane d-close"
+    "t": 1798244005,
+    "s": "Deep Field engine: one sealed look a family line enforced in code, 8 extra looks marked void, new name in all…"
    },
    {
-    "t": 1798241390,
-    "s": "d-close: final with all 12 days"
+    "t": 1798243994,
+    "s": "Land d-core final (a756905bb): the giant's row, private figures, registry truths"
    },
    {
-    "t": 1798240909,
-    "s": "JARVIS: exam 4's wrong numbers fixed (chance to lose, best day, deposits, Kalshi balance, 3-month VIX, gaps),…"
+    "t": 1798243987,
+    "s": "d-core: note on the tap-speed check"
    },
    {
-    "t": 1798240893,
-    "s": "Flow base: filter does not spell the name"
+    "t": 1798243955,
+    "s": "Deep Field engine final: one sealed look a line, 6 on watch, 0 proven"
    },
    {
-    "t": 1798240858,
-    "s": "Flow base: final build, skeptic's last round applied"
+    "t": 1798243954,
+    "s": "a-engine final 3d239d7f7 (files taken over by hand into deepfield/)"
    },
    {
-    "t": 1798240857,
-    "s": "Flow base: merge lane z-skeptic"
+    "t": 1798243953,
+    "s": "Version tags for the three projects"
    },
    {
-    "t": 1798240802,
-    "s": "z-skeptic: d-close final checked, final report"
+    "t": 1798243908,
+    "s": "Deep Field shell final, Kalshi test file resolved"
    },
    {
-    "t": 1798240753,
-    "s": "Flow base: d-close final merged, all 16 lanes in"
+    "t": 1798243899,
+    "s": "a-shell final 674b15e (files taken over by hand into deepfield/)"
    },
    {
-    "t": 1798240739,
-    "s": "Flow base: merge lane d-close"
+    "t": 1798243899,
+    "s": "Land k-engine final (64ab43e8)"
    },
    {
-    "t": 1798240721,
-    "s": "d-close: final result, 11 full days, 43 tests, 27 claims"
+    "t": 1798243897,
+    "s": "AtlasLab engine: 20 coin-flip worlds, the best rule is no better than luck"
    },
    {
-    "t": 1798240617,
-    "s": "JARVIS: exam 4 in, and the brief for the book and the meaning finder"
+    "t": 1798243774,
+    "s": "JARVIS reads Deep Field, Kalshi Lab and the Observatory; 'On watch' instead of 'Proven'"
    },
    {
-    "t": 1798240494,
-    "s": "Flow base: skeptic round 8 applied (d-itch: not shown, not disproved)"
+    "t": 1798243738,
+    "s": "kalshilab: more ladder checks, rate-limit and stale-price guards, single-strategy runs, real scan data"
+   },
+   {
+    "t": 1798243734,
+    "s": "Data hubs: rebuilt data files"
+   },
+   {
+    "t": 1798243683,
+    "s": "d-core: the giant leads Knowledge, Deep Field in the registry"
+   },
+   {
+    "t": 1798243658,
+    "s": "Wire Deep Field, Kalshi Lab and the Observatory: rooms, plain list, JARVIS, frames, tests, publish builds"
    }
   ],
   "branches": [
