@@ -3898,7 +3898,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798286160,
+   "t": 1798306980,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3919,6 +3919,34 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1798306913,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798306886,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798306875,
+    "s": "JARVIS answers when the bot has to be on (the keep-alive deadline) in every wording; finder round 12-26 12:31…"
+   },
+   {
+    "t": 1798295909,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798295874,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798295865,
+    "s": "Monday's checklist says when the PC keeps dying without a clean shutdown; finder round 12-26 09:31 ET"
+   },
+   {
+    "t": 1798286308,
+    "s": "Site data as published 12-26 morning"
+   },
    {
     "t": 1798286135,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
@@ -3990,36 +4018,29 @@
    {
     "t": 1798255114,
     "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1798255109,
-    "s": "JARVIS money answers: evals never pay, LIT's real total, Black Friday, no trade counted twice; tags, ledger,…"
-   },
-   {
-    "t": 1798254933,
-    "s": "Agency bot 2026-12-25"
-   },
-   {
-    "t": 1798254525,
-    "s": "Merge commit 'fd0a0663e' into pc"
-   },
-   {
-    "t": 1798254497,
-    "s": "JARVIS money: a solver for sums, rules, dates and results, and a strict judge"
-   },
-   {
-    "t": 1798252571,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1798252521,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1798252514,
-    "s": "Ledger: six ATLAS signals after 12-04, not five"
    }
   ],
-  "branches": []
+  "branches": [
+   {
+    "name": "worktree-agent-a280f8518b471d0aa",
+    "t": 1794697955,
+    "s": "OLYMPUS backup: the code is on branch pc"
+   },
+   {
+    "name": "worktree-agent-ab0f2d86185974d78",
+    "t": 1794697955,
+    "s": "OLYMPUS backup: the code is on branch pc"
+   },
+   {
+    "name": "worktree-agent-aba68264ffde19812",
+    "t": 1794697955,
+    "s": "OLYMPUS backup: the code is on branch pc"
+   },
+   {
+    "name": "worktree-agent-acd550450e3ed4302",
+    "t": 1794697955,
+    "s": "OLYMPUS backup: the code is on branch pc"
+   }
+  ]
  }
 }
