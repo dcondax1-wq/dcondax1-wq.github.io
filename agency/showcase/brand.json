@@ -11,7 +11,7 @@
  "sms": "+1-555-0100",
  "site_url": "https://example.com/",
  "hours": "Mo-Fr 09:00-18:00",
- "accent": "#7c5cff",
+ "accent": "#d12e1a",
  "offers": [
   {
    "id": "starter",
@@ -36,7 +36,7 @@
    "points": [
     "Your site + your Google Business profile, kept fresh",
     "Review requests after every job",
-    "Every review answered within a day",
+    "Every review answered within 2 days",
     "A monthly report: calls, reviews, ranking"
    ]
   },

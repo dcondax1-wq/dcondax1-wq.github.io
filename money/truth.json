@@ -1,8 +1,8 @@
 {
  "v": 1,
  "kind": "olympus-money-truth",
- "built": 1798306999,
- "asof": "2026-12-26T12:43:19-05:00",
+ "built": 1798330014,
+ "asof": "2026-12-26T19:06:54-05:00",
  "stale_after_h": 36,
  "rule": "Four buckets, never added together: paid (realized), spent (purchases), open (sim, not money), projections (ESTIMATES).",
  "realized": {
@@ -123,40 +123,28 @@
  },
  "projections": [
   {
-   "id": "atlas_6m_a",
-   "label": "ESTIMATE: ATLAS paid to you in the next 6 months, first payout at $1,350 (today's rule)",
-   "usd": 2441,
+   "id": "atlas_6m",
+   "label": "ESTIMATE: ATLAS's funded account pays you in the 6 months after trading restarts",
+   "usd": 1126.0,
    "range": {
-    "bad_market": 268,
-    "good_market": 2583
+    "bad_market": 132.0,
+    "good_market": 2217.0
    },
-   "basis": "Monte Carlo, 1000 paths of real 2026 Jul-Oct days (bad market = 2021-25, good = 2026 Jan-Jun), after MFFU's 80% split, before taxes. Not a promise.",
-   "source": "research/handoff/2026-12-07/payout1/payout1.json",
-   "asof": "2026-12-07"
+   "basis": "2000 runs of ATLAS's past trades from the 2026-12-23 balances, starting 2027-01-05 (bad market = 2021-25, good = 2026 Jan-Jun, the middle = 2026 Jul-Dec), after MFFU's cut, before taxes. Not a promise.",
+   "source": "tools/web_public/business/atlas_only.json",
+   "asof": "2026-12-25"
   },
   {
-   "id": "atlas_6m_b",
-   "label": "ESTIMATE: ATLAS paid to you in the next 6 months, first payout at $1,600",
-   "usd": 2528,
+   "id": "fleet_month",
+   "label": "ESTIMATE: All 5 accounts together, $ a month, ATLAS alone",
+   "usd": 927.0,
    "range": {
-    "bad_market": 281,
-    "good_market": 2731
+    "bad_market": 48.0,
+    "good_market": 2636.0
    },
-   "basis": "Monte Carlo, 1000 paths of real 2026 Jul-Oct days (bad market = 2021-25, good = 2026 Jan-Jun), after MFFU's 80% split, before taxes. Not a promise.",
-   "source": "research/handoff/2026-12-07/payout1/payout1.json",
-   "asof": "2026-12-07"
-  },
-  {
-   "id": "atlas_month",
-   "label": "ESTIMATE: ATLAS $ a month once it pays (Jul-Oct-like market)",
-   "usd": 382.0,
-   "range": {
-    "bad_market": -2.0,
-    "good_market": 568.0
-   },
-   "basis": "money plan Monte Carlo (tools/money/payout_plan.py), after fees and MFFU's cut. Not a promise.",
-   "source": "research/lab/payout_plan.json",
-   "asof": "2026-11-16"
+   "basis": "2000 runs of ATLAS's past trades from the 2026-12-23 balances, starting 2027-01-05 (bad market = 2021-25, good = 2026 Jan-Jun, the middle = 2026 Jul-Dec), after MFFU's cut, before taxes. Not a promise.",
+   "source": "tools/web_public/business/atlas_only.json",
+   "asof": "2026-12-25"
   }
  ],
  "net": {

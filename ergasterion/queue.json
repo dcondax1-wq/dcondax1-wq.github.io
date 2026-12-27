@@ -1,6 +1,6 @@
 {
  "v": 2,
- "asof": "2026-12-25",
+ "asof": "2026-12-26",
  "note": "Built from handoff/QUEUE.md, research/writeups, research/runs, the Archive index, the Mind's proposals and git (when present) by tools/ergasterion_build.py. Plain text only; nothing here is a trade.",
  "queue": {
   "total": 67,
@@ -190,8 +190,22 @@
   ]
  },
  "writeups": {
-  "count": 344,
+  "count": 346,
   "latest": [
+   {
+    "date": "2026-12-26",
+    "title": "NQ range forecast (2026-12-26) - tomorrow's high-to-low is guessed 12% better than the 20-day average the eve…",
+    "status": "rejected",
+    "summary": "Average miss 119 points against 135 for the 20-day mean over 1,004 unseen days (02:00 update 110, 09:29 update 98); the site's existing model also misses by 119. 11 pre-registered uses for ATLAS (goal distance, size, st…",
+    "file": "research/writeups/range-forecast-2026-12-26.md"
+   },
+   {
+    "date": "2026-12-26",
+    "title": "ATLAS sit-out days (2026-12-26) - 62 kinds of day known before 09:30; none beats trading every day in 2021-25…",
+    "status": "rejected",
+    "summary": "Which days should ATLAS sit out, known before 09:30? 62 day facts (overnight range, gap, VIX / VXN / term structure, dealer gamma, weekday, month cycle, expiry, prior-day type), each stamped with the time it is known, o…",
+    "file": "research/writeups/atlas-days-2026-12-26.md"
+   },
    {
     "date": "2026-12-25",
     "title": "ATLAS levels (2026-12-25) - leaving out one S/R level + side (24 cells); the first half hour's high shorts he…",
@@ -261,24 +275,22 @@
     "status": "",
     "summary": "",
     "file": "research/writeups/foundry-s-leadlag-2026-12-23.md"
-   },
-   {
-    "date": "2026-12-23",
-    "title": "Foundry wave 3: scheduled-event timing (s-events), 2026-12-23",
-    "status": "",
-    "summary": "",
-    "file": "research/writeups/foundry-s-events-2026-12-23.md"
-   },
-   {
-    "date": "2026-12-23",
-    "title": "s-vix (foundry wave 4): VIX / VXN rules for NQ, 2026-12-23",
-    "status": "",
-    "summary": "",
-    "file": "research/writeups/2026-12-23-s-vix.md"
    }
   ]
  },
  "rejected": [
+  {
+   "date": "2026-12-26",
+   "title": "NQ range forecast (2026-12-26) - tomorrow's high-to-low is guessed 12% better than the 20-day average the eve…",
+   "file": "research/writeups/range-forecast-2026-12-26.md",
+   "summary": "Average miss 119 points against 135 for the 20-day mean over 1,004 unseen days (02:00 update 110, 09:29 update 98); the site's existing model also misses by 119. 11 pre-registered uses for ATLAS (goal distance, size, st…"
+  },
+  {
+   "date": "2026-12-26",
+   "title": "ATLAS sit-out days (2026-12-26) - 62 kinds of day known before 09:30; none beats trading every day in 2021-25…",
+   "file": "research/writeups/atlas-days-2026-12-26.md",
+   "summary": "Which days should ATLAS sit out, known before 09:30? 62 day facts (overnight range, gap, VIX / VXN / term structure, dealer gamma, weekday, month cycle, expiry, prior-day type), each stamped with the time it is known, o…"
+  },
   {
    "date": "2026-12-25",
    "title": "ATLAS levels (2026-12-25) - leaving out one S/R level + side (24 cells); the first half hour's high shorts he…",
@@ -332,37 +344,39 @@
    "title": "Regime guard round 3 - 0 of 22",
    "file": "research/writeups/regime-guard-2026-11-22.md",
    "summary": "No pre-trade market signal separates the losing 2021-25 years from 2026; every guard costs 2026 money."
-  },
-  {
-   "date": "2026-11-22",
-   "title": "Rapid 25K slot - best legal use of the slot where Zlarior's LIT lane sits out 58-64% of signals; today's LIT…",
-   "file": "research/writeups/rapid25-slot-2026-11-22.md",
-   "summary": "Three of the four candidates were already tested and were not re-invented - (a) ATLAS only and (b) 1 micro banking at the day's room (rapid25-lit-lane-2026-11-18; real fills rapid25_launch R4 +$24 / +$101 a month but ev…"
-  },
-  {
-   "date": "2026-11-22",
-   "title": "Edge hunt lane D - meta-labeled size and re-entry on LIT's existing signals",
-   "file": "research/writeups/edge-d-meta-2026-11-22.md",
-   "summary": "One size rule clears the money gate but is leverage, not skill; every re-entry version loses in 2021-25 or in 2026 H1."
   }
  ],
  "rejected_ref": [
-  "2026-12-25 FLOW BASE d-close the 15:50 closing imbalance and the last ten minutes (research/flowbase/d-close/, rules first, 43 tests): six price-only rules on NQ 5m 2021-26 all fail. Going…",
-  "2026-12-25 FLOW BASE d-itch the 15 biggest Nasdaq stocks as a lead for NQ (research/flowbase/d-itch/, Nasdaq's free full days, 2 days to learn and 9 to test, 74 tests, rules first): stock b…",
-  "2026-12-25 ATLAS S/R member without one level + side (research/foundry/atlas-levels/, PREREG 97ac76b3e, 24 cells = 12 levels x buy / short, 25 tries, whole live ATLAS re-run: LIT no-opposit…",
-  "2026-12-25 FLOW BASE m-learn machine learning on order flow (research/flowbase/m-learn/, 3 model types, 1 to 60 minutes, BTC and ETH futures 2020-26, rules first): flow adds -0.001 to +0.00…",
-  "2026-12-25 FLOW BASE m-crypto the 23 frozen order flow rules on 83 months of BTC and ETH futures trades (research/flowbase/m-crypto/, method only, never an NQ result, code of the rules unmo…",
-  "2026-12-25 FLOW BASE a-reader a quick Claude read of anonymous 5-minute order flow, blind (research/flowbase/a-reader/, rules first, 300 NQ + 300 crypto cases, 4 versions x 20 readers, 7 te…",
-  "2026-12-25 FLOW BASE b-stops FADE or FOLLOW every swept level (prior day, overnight, Asia, London, prior week, equal highs / lows) (research/flowbase/b-stops/, 123 two-period tests, 17,409…",
-  "2026-12-25 FLOW BASE b-stops LIT best against worst trades by sweep traits (same folder; 12 traits known before entry, 511 trades 2021-25 + 130 in 2026): 0 hold in both periods. Weak idea,…",
-  "2026-12-25 FLOW BASE d-nqbook order book and tape signals at 1 second and slower (research/flowbase/d-nqbook/, ONE real NQ day, 2026-08-24, 48 registered tests): best-price and ten-level im…",
-  "2026-12-25 FLOW BASE d-leadlag ES leads NQ (research/flowbase/d-leadlag/): MNQ after an ES jump, one real day, 24 delay and hold cells: all lose on average (-$2.30 to -$7.99 a micro); the 6…",
-  "2026-12-25 FLOW BASE k-options closing and calendar rules on NQ, 1 MNQ, costs in (research/flowbase/k-options/, 36 tests): fade the closing half hour at 18:00 PF 1.01, +$680 in five years w…",
-  "2026-12-25 FLOW BASE d-nqflow buy a strong 5-minute bar at a high, sell one at a low (research/flowbase/d-nqflow/, price bars 2021-26, n 8,526): goes on 50.8%, needs about 52%, -$2.11 a mic…",
-  "2026-12-25 FLOW BASE d-fills limit order first, then market, to save the spread (research/flowbase/d-fills/, real order-by-order book, one MNQ day): saves on average, but in the direction o…",
-  "2026-12-25 FLOW BASE m-futures raw order flow signals in China futures (research/flowbase/m-futures/, 39 contracts, Jan-Aug 2025, method only, NOT an NQ result): 0 of 78 signal tests make m…"
+  "2026-12-26 s-truth, is ATLAS's edge real: UNPROVEN (no rule changed). $250 a trade, 8 in / 1 out, true price level: 2021-25 -$95 a month, 2026 Jul-Dec +$1,517; random-effects month +$147 (5…",
+  "2026-12-26 WAVE s-decay pausing ATLAS on an alarm (research/wave26/s-decay/, PREREG d07f4438, 8 alarms, 5 accounts with the real size functions, 2,400 runs): alarm then pause against ignori…",
+  "2026-12-26 WAVE 1226 s-exit, ATLAS exits (research/wave26/s-exit/, PREREG 4e876c7a + addenda A-C, 56 tries, live-route entries, $250 a trade, costs in; book net vs today 2021-25 / Jan-Jun /…",
+  "2026-12-26 WAVE26 s-entry ATLAS entries (research/wave26/s-entry/, PREREG 3430ffe0, 23 variants on the 1,439 fixed live-route signals, same stop price, $250 a trade, costs in): 1m confirmat…",
+  "2026-12-26 WAVE 1226 s-days which days ATLAS should sit out, known before 09:30 (research/wave26/s-days/, PREREG d4de1c35, 62 day cells with the clock each fact is known at, 958 tries with…",
+  "2026-12-26 WAVE 26 s-search machine search on NQ 5m (research/wave26/s-search/, PREREG 5ace6e25, 287,928 rules = 31 states alone / paired / with 12 day types x follow-fade x side x 6 window…",
+  "2026-12-26 s-bars, ATLAS + AMD / Turtle 1h / ACD A / ACD C / IB extension on Renko, range, volume, tick-proxy, Heikin-Ashi and 10 / 15 min bars (research/wave26/s-bars/, PREREG 5d5e9d48, 15…",
+  "2026-12-26 WAVE s-es ATLAS and LIT rules unchanged on ES, again, plus why (research/wave26/s-es/, PREREG 35115bad2, 51 variants, $250 a trade, $1.90 + 1 tick, 5m; 2025 Apr-Dec / 2026H1 / Ju…",
+  "2026-12-26 WAVE 12-26 s-lit, ONE pre-known condition for LIT that keeps 80% of the profit and drops the bad weeks (research/wave26/s-lit/, PREREG ed6a75c8, 37 conditions: VXN, range growth,…",
+  "2026-12-26 s-book WALK-FORWARD BOOK of small edges (research/wave26/s-book/, PREREG c22ad414 + second registration fb6e518a, 28 books): 133 published rules, best 8 by record re-picked month…",
+  "2026-12-26 s-prop (research/wave26/s-prop/, 660 rule rows + ~90 follow-ups, bot's real sizes, 50,000 paths): flat $ or room-share sizes, giving up evals early, waiting for the max payout, t…",
+  "2026-12-26 red team (research/wave26/s-redteam/REPORT.md): IB break 12:00-14:00 is not a separate edge: without the trades it shares with the gap break it makes +$609 in 2021-25 and -$795 i…",
+  "2026-12-26 WAVE26 s-swing holding for days against simply holding, own money (research/wave26/s-swing/, PREREG a3709da1, 54 variants, Nasdaq Composite 1972-2026 + NQ 2021-26, costs in): 0 o…",
+  "2026-12-26 ATLAS re-learning its settings every quarter (12-month look-back, 17 quarters, 3 members): REJECTED. $ a month at 8 in / 1 out: 2022-10..2025-12 +$177, 2026 Jan-Jun -$148, Jul-De…"
  ],
  "learnings": [
+  {
+   "d": "2026-12-26",
+   "who": "atlas",
+   "text": "Average miss 119 points against 135 for the 20-day mean over 1,004 unseen days (02:00 update 110, 09:29 update 98); the site's existing model also misses by 119. 11 pre-registered uses for ATLAS (goal distance, size, st…",
+   "src": "research/writeups/range-forecast-2026-12-26.md",
+   "kind": "rejected"
+  },
+  {
+   "d": "2026-12-26",
+   "who": "atlas",
+   "text": "Which days should ATLAS sit out, known before 09:30? 62 day facts (overnight range, gap, VIX / VXN / term structure, dealer gamma, weekday, month cycle, expiry, prior-day type), each stamped with the time it is known, o…",
+   "src": "research/writeups/atlas-days-2026-12-26.md",
+   "kind": "rejected"
+  },
   {
    "d": "2026-12-25",
    "who": "atlas",
@@ -408,7 +422,7 @@
   {
    "d": "2026-11-28",
    "who": "dev",
-   "text": "ATLAS 25K funded needs $1,350 profit for its first payout and has $401, so $949 to go: about Dec 28 at $50 a session, the full $1,000 ask about Jan 19.",
+   "text": "ATLAS 25K funded needs $1,350 profit for its first payout and had $401 on Nov 28, so $949 to go then: about Dec 28 at $50 a session, the full $1,000 ask about Jan 19.",
    "src": "research/writeups/payout-ready-2026-11-28.md",
    "kind": "finding"
   },
@@ -831,39 +845,235 @@
    "text": "Every SMT set loses money in all three periods (PF 0.57-0.99, gross PF before costs 0.59-1.05): SMT used as the trigger has no edge, on NQ or on ES.",
    "src": "research/writeups/newstrat-ict-smt-2026-11-20.md",
    "kind": "rejected"
-  },
-  {
-   "d": "2026-11-20",
-   "who": "chrysos",
-   "text": "Ranked by $ a month per hour of the owner's time, at his real MFFU prices: answer 4 open Decide cards (about +$1,650 a month in a Jul-Oct 2026-like market, about +$34 in a 2021-25-like one); the 5th funded slot must be…",
-   "src": "research/writeups/money-ideas-2026-11-20.md",
-   "kind": "finding"
-  },
-  {
-   "d": "2026-11-20",
-   "who": "lit",
-   "text": "Room 0.3 cuts the 50K blow to 11% / 10% and passes slightly more often (78% / 74%) but 5-7 sessions later and $49 / $77 a month less; room 0.2 less again.",
-   "src": "research/writeups/lit-eval-rescue-2026-11-20.md",
-   "kind": "rejected"
   }
  ],
  "lessons": [
   {
-   "text": "Tested and rejected: 2026-12-25 ATLAS S/R member without one level + side (research/foundry/atlas-levels/, PREREG 97ac76b3e, 24 cells = 12 levels x buy / short, 25 tries, whole live ATLAS re-run: LIT no-opposit…",
-   "cat": "NQ strategy",
-   "who": "atlas",
-   "d": "2026-12-25",
+   "text": "Tested and rejected: 2026-12-26 s-prop (research/wave26/s-prop/, 660 rule rows + ~90 follow-ups, bot's real sizes, 50,000 paths): flat $ or room-share sizes, giving up evals early, waiting for the max payout, t…",
+   "cat": "process",
+   "who": "dev",
+   "d": "2026-12-26",
    "kind": "rejected",
    "strength": 2,
    "merged": 1,
    "sources": [
     {
-     "src": "research/writeups/atlas-levels-2026-12-25.md",
-     "d": "2026-12-25"
+     "src": "docs/TESTED_AND_REJECTED.md",
+     "d": "2026-12-26"
     },
     {
+     "src": "research/writeups/2026-11-03-eval-dp.md",
+     "d": "2026-11-03"
+    }
+   ]
+  },
+  {
+   "text": "Average miss 119 points against 135 for the 20-day mean over 1,004 unseen days (02:00 update 110, 09:29 update 98); the site's existing model also misses by 119. 11 pre-registered uses for ATLAS (goal distance, size, st…",
+   "cat": "NQ strategy",
+   "who": "atlas",
+   "d": "2026-12-26",
+   "kind": "rejected",
+   "strength": 1,
+   "merged": 1,
+   "sources": [
+    {
+     "src": "research/writeups/range-forecast-2026-12-26.md",
+     "d": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "text": "Tested and rejected: 2026-12-26 s-truth, is ATLAS's edge real: UNPROVEN (no rule changed). $250 a trade, 8 in / 1 out, true price level: 2021-25 -$95 a month, 2026 Jul-Dec +$1,517; random-effects month +$147 (5…",
+   "cat": "NQ strategy",
+   "who": "atlas",
+   "d": "2026-12-26",
+   "kind": "rejected",
+   "strength": 1,
+   "merged": 1,
+   "sources": [
+    {
      "src": "docs/TESTED_AND_REJECTED.md",
-     "d": "2026-12-25"
+     "d": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "text": "Tested and rejected: 2026-12-26 s-book WALK-FORWARD BOOK of small edges (research/wave26/s-book/, PREREG c22ad414 + second registration fb6e518a, 28 books): 133 published rules, best 8 by record re-picked month…",
+   "cat": "process",
+   "who": "dev",
+   "d": "2026-12-26",
+   "kind": "rejected",
+   "strength": 1,
+   "merged": 1,
+   "sources": [
+    {
+     "src": "docs/TESTED_AND_REJECTED.md",
+     "d": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "text": "Tested and rejected: 2026-12-26 s-bars, ATLAS + AMD / Turtle 1h / ACD A / ACD C / IB extension on Renko, range, volume, tick-proxy, Heikin-Ashi and 10 / 15 min bars (research/wave26/s-bars/, PREREG 5d5e9d48, 15…",
+   "cat": "NQ strategy",
+   "who": "atlas",
+   "d": "2026-12-26",
+   "kind": "rejected",
+   "strength": 1,
+   "merged": 1,
+   "sources": [
+    {
+     "src": "docs/TESTED_AND_REJECTED.md",
+     "d": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "text": "Tested and rejected: 2026-12-26 red team (research/wave26/s-redteam/REPORT.md): IB break 12:00-14:00 is not a separate edge: without the trades it shares with the gap break it makes +$609 in 2021-25 and -$795 i…",
+   "cat": "process",
+   "who": "dev",
+   "d": "2026-12-26",
+   "kind": "rejected",
+   "strength": 1,
+   "merged": 1,
+   "sources": [
+    {
+     "src": "docs/TESTED_AND_REJECTED.md",
+     "d": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "text": "Tested and rejected: 2026-12-26 WAVE26 s-swing holding for days against simply holding, own money (research/wave26/s-swing/, PREREG a3709da1, 54 variants, Nasdaq Composite 1972-2026 + NQ 2021-26, costs in): 0 o…",
+   "cat": "NQ strategy",
+   "who": "dev",
+   "d": "2026-12-26",
+   "kind": "rejected",
+   "strength": 1,
+   "merged": 1,
+   "sources": [
+    {
+     "src": "docs/TESTED_AND_REJECTED.md",
+     "d": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "text": "Tested and rejected: 2026-12-26 WAVE26 s-entry ATLAS entries (research/wave26/s-entry/, PREREG 3430ffe0, 23 variants on the 1,439 fixed live-route signals, same stop price, $250 a trade, costs in): 1m confirmat…",
+   "cat": "NQ strategy",
+   "who": "atlas",
+   "d": "2026-12-26",
+   "kind": "rejected",
+   "strength": 1,
+   "merged": 1,
+   "sources": [
+    {
+     "src": "docs/TESTED_AND_REJECTED.md",
+     "d": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "text": "Tested and rejected: 2026-12-26 WAVE s-es ATLAS and LIT rules unchanged on ES, again, plus why (research/wave26/s-es/, PREREG 35115bad2, 51 variants, $250 a trade, $1.90 + 1 tick, 5m; 2025 Apr-Dec / 2026H1 / Ju…",
+   "cat": "NQ strategy",
+   "who": "atlas",
+   "d": "2026-12-26",
+   "kind": "rejected",
+   "strength": 1,
+   "merged": 1,
+   "sources": [
+    {
+     "src": "docs/TESTED_AND_REJECTED.md",
+     "d": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "text": "Tested and rejected: 2026-12-26 WAVE s-decay pausing ATLAS on an alarm (research/wave26/s-decay/, PREREG d07f4438, 8 alarms, 5 accounts with the real size functions, 2,400 runs): alarm then pause against ignori…",
+   "cat": "NQ strategy",
+   "who": "atlas",
+   "d": "2026-12-26",
+   "kind": "rejected",
+   "strength": 1,
+   "merged": 1,
+   "sources": [
+    {
+     "src": "docs/TESTED_AND_REJECTED.md",
+     "d": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "text": "Tested and rejected: 2026-12-26 WAVE 26 s-search machine search on NQ 5m (research/wave26/s-search/, PREREG 5ace6e25, 287,928 rules = 31 states alone / paired / with 12 day types x follow-fade x side x 6 window…",
+   "cat": "NQ strategy",
+   "who": "dev",
+   "d": "2026-12-26",
+   "kind": "rejected",
+   "strength": 1,
+   "merged": 1,
+   "sources": [
+    {
+     "src": "docs/TESTED_AND_REJECTED.md",
+     "d": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "text": "Tested and rejected: 2026-12-26 WAVE 1226 s-exit, ATLAS exits (research/wave26/s-exit/, PREREG 4e876c7a + addenda A-C, 56 tries, live-route entries, $250 a trade, costs in; book net vs today 2021-25 / Jan-Jun /…",
+   "cat": "NQ strategy",
+   "who": "atlas",
+   "d": "2026-12-26",
+   "kind": "rejected",
+   "strength": 1,
+   "merged": 1,
+   "sources": [
+    {
+     "src": "docs/TESTED_AND_REJECTED.md",
+     "d": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "text": "Tested and rejected: 2026-12-26 WAVE 1226 s-days which days ATLAS should sit out, known before 09:30 (research/wave26/s-days/, PREREG d4de1c35, 62 day cells with the clock each fact is known at, 958 tries with…",
+   "cat": "NQ strategy",
+   "who": "atlas",
+   "d": "2026-12-26",
+   "kind": "rejected",
+   "strength": 1,
+   "merged": 1,
+   "sources": [
+    {
+     "src": "docs/TESTED_AND_REJECTED.md",
+     "d": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "text": "Tested and rejected: 2026-12-26 WAVE 12-26 s-lit, ONE pre-known condition for LIT that keeps 80% of the profit and drops the bad weeks (research/wave26/s-lit/, PREREG ed6a75c8, 37 conditions: VXN, range growth,…",
+   "cat": "NQ strategy",
+   "who": "dev",
+   "d": "2026-12-26",
+   "kind": "rejected",
+   "strength": 1,
+   "merged": 1,
+   "sources": [
+    {
+     "src": "docs/TESTED_AND_REJECTED.md",
+     "d": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "text": "Tested and rejected: 2026-12-26 ATLAS re-learning its settings every quarter (12-month look-back, 17 quarters, 3 members): REJECTED. $ a month at 8 in / 1 out: 2022-10..2025-12 +$177, 2026 Jan-Jun -$148, Jul-De…",
+   "cat": "NQ strategy",
+   "who": "atlas",
+   "d": "2026-12-26",
+   "kind": "rejected",
+   "strength": 1,
+   "merged": 1,
+   "sources": [
+    {
+     "src": "docs/TESTED_AND_REJECTED.md",
+     "d": "2026-12-26"
     }
    ]
   },
@@ -873,195 +1083,11 @@
    "who": "atlas",
    "d": "2026-12-25",
    "kind": "rejected",
-   "strength": 2,
+   "strength": 1,
    "merged": 1,
    "sources": [
     {
      "src": "research/writeups/atlas-levels-2026-12-25.md",
-     "d": "2026-12-25"
-    },
-    {
-     "src": "docs/TESTED_AND_REJECTED.md",
-     "d": "2026-12-25"
-    }
-   ]
-  },
-  {
-   "text": "Tested and rejected: 2026-12-25 FLOW BASE m-learn machine learning on order flow (research/flowbase/m-learn/, 3 model types, 1 to 60 minutes, BTC and ETH futures 2020-26, rules first): flow adds -0.001 to +0.00…",
-   "cat": "process",
-   "who": "dev",
-   "d": "2026-12-25",
-   "kind": "rejected",
-   "strength": 1,
-   "merged": 2,
-   "sources": [
-    {
-     "src": "docs/TESTED_AND_REJECTED.md",
-     "d": "2026-12-25"
-    }
-   ]
-  },
-  {
-   "text": "Tested and rejected: 2026-12-25 FLOW BASE m-futures raw order flow signals in China futures (research/flowbase/m-futures/, 39 contracts, Jan-Aug 2025, method only, NOT an NQ result): 0 of 78 signal tests make m…",
-   "cat": "NQ strategy",
-   "who": "dev",
-   "d": "2026-12-25",
-   "kind": "rejected",
-   "strength": 1,
-   "merged": 1,
-   "sources": [
-    {
-     "src": "docs/TESTED_AND_REJECTED.md",
-     "d": "2026-12-25"
-    }
-   ]
-  },
-  {
-   "text": "Tested and rejected: 2026-12-25 FLOW BASE k-options closing and calendar rules on NQ, 1 MNQ, costs in (research/flowbase/k-options/, 36 tests): fade the closing half hour at 18:00 PF 1.01, +$680 in five years w…",
-   "cat": "NQ strategy",
-   "who": "dev",
-   "d": "2026-12-25",
-   "kind": "rejected",
-   "strength": 1,
-   "merged": 1,
-   "sources": [
-    {
-     "src": "docs/TESTED_AND_REJECTED.md",
-     "d": "2026-12-25"
-    }
-   ]
-  },
-  {
-   "text": "Tested and rejected: 2026-12-25 FLOW BASE d-nqflow buy a strong 5-minute bar at a high, sell one at a low (research/flowbase/d-nqflow/, price bars 2021-26, n 8,526): goes on 50.8%, needs about 52%, -$2.11 a mic…",
-   "cat": "process",
-   "who": "dev",
-   "d": "2026-12-25",
-   "kind": "rejected",
-   "strength": 1,
-   "merged": 1,
-   "sources": [
-    {
-     "src": "docs/TESTED_AND_REJECTED.md",
-     "d": "2026-12-25"
-    }
-   ]
-  },
-  {
-   "text": "Tested and rejected: 2026-12-25 FLOW BASE d-nqbook order book and tape signals at 1 second and slower (research/flowbase/d-nqbook/, ONE real NQ day, 2026-08-24, 48 registered tests): best-price and ten-level im…",
-   "cat": "NQ strategy",
-   "who": "dev",
-   "d": "2026-12-25",
-   "kind": "rejected",
-   "strength": 1,
-   "merged": 1,
-   "sources": [
-    {
-     "src": "docs/TESTED_AND_REJECTED.md",
-     "d": "2026-12-25"
-    }
-   ]
-  },
-  {
-   "text": "Tested and rejected: 2026-12-25 FLOW BASE d-leadlag ES leads NQ (research/flowbase/d-leadlag/): MNQ after an ES jump, one real day, 24 delay and hold cells: all lose on average (-$2.30 to -$7.99 a micro); the 6…",
-   "cat": "NQ strategy",
-   "who": "dev",
-   "d": "2026-12-25",
-   "kind": "rejected",
-   "strength": 1,
-   "merged": 1,
-   "sources": [
-    {
-     "src": "docs/TESTED_AND_REJECTED.md",
-     "d": "2026-12-25"
-    }
-   ]
-  },
-  {
-   "text": "Tested and rejected: 2026-12-25 FLOW BASE d-itch the 15 biggest Nasdaq stocks as a lead for NQ (research/flowbase/d-itch/, Nasdaq's free full days, 2 days to learn and 9 to test, 74 tests, rules first): stock b…",
-   "cat": "NQ strategy",
-   "who": "dev",
-   "d": "2026-12-25",
-   "kind": "rejected",
-   "strength": 1,
-   "merged": 1,
-   "sources": [
-    {
-     "src": "docs/TESTED_AND_REJECTED.md",
-     "d": "2026-12-25"
-    }
-   ]
-  },
-  {
-   "text": "Tested and rejected: 2026-12-25 FLOW BASE d-fills limit order first, then market, to save the spread (research/flowbase/d-fills/, real order-by-order book, one MNQ day): saves on average, but in the direction o…",
-   "cat": "process",
-   "who": "dev",
-   "d": "2026-12-25",
-   "kind": "rejected",
-   "strength": 1,
-   "merged": 1,
-   "sources": [
-    {
-     "src": "docs/TESTED_AND_REJECTED.md",
-     "d": "2026-12-25"
-    }
-   ]
-  },
-  {
-   "text": "Tested and rejected: 2026-12-25 FLOW BASE d-close the 15:50 closing imbalance and the last ten minutes (research/flowbase/d-close/, rules first, 43 tests): six price-only rules on NQ 5m 2021-26 all fail. Going…",
-   "cat": "NQ strategy",
-   "who": "dev",
-   "d": "2026-12-25",
-   "kind": "rejected",
-   "strength": 1,
-   "merged": 1,
-   "sources": [
-    {
-     "src": "docs/TESTED_AND_REJECTED.md",
-     "d": "2026-12-25"
-    }
-   ]
-  },
-  {
-   "text": "Tested and rejected: 2026-12-25 FLOW BASE b-stops LIT best against worst trades by sweep traits (same folder; 12 traits known before entry, 511 trades 2021-25 + 130 in 2026): 0 hold in both periods. Weak idea,…",
-   "cat": "NQ strategy",
-   "who": "dev",
-   "d": "2026-12-25",
-   "kind": "rejected",
-   "strength": 1,
-   "merged": 1,
-   "sources": [
-    {
-     "src": "docs/TESTED_AND_REJECTED.md",
-     "d": "2026-12-25"
-    }
-   ]
-  },
-  {
-   "text": "Tested and rejected: 2026-12-25 FLOW BASE b-stops FADE or FOLLOW every swept level (prior day, overnight, Asia, London, prior week, equal highs / lows) (research/flowbase/b-stops/, 123 two-period tests, 17,409…",
-   "cat": "process",
-   "who": "dev",
-   "d": "2026-12-25",
-   "kind": "rejected",
-   "strength": 1,
-   "merged": 1,
-   "sources": [
-    {
-     "src": "docs/TESTED_AND_REJECTED.md",
-     "d": "2026-12-25"
-    }
-   ]
-  },
-  {
-   "text": "Tested and rejected: 2026-12-25 FLOW BASE a-reader a quick Claude read of anonymous 5-minute order flow, blind (research/flowbase/a-reader/, rules first, 300 NQ + 300 crypto cases, 4 versions x 20 readers, 7 te…",
-   "cat": "NQ strategy",
-   "who": "dev",
-   "d": "2026-12-25",
-   "kind": "rejected",
-   "strength": 1,
-   "merged": 1,
-   "sources": [
-    {
-     "src": "docs/TESTED_AND_REJECTED.md",
      "d": "2026-12-25"
     }
    ]
@@ -1734,43 +1760,17 @@
      "d": "2026-11-20"
     }
    ]
-  },
-  {
-   "text": "Owner - \"improve all of our strategies, there's things we can do to make more\".",
-   "cat": "money",
-   "who": "chrysos",
-   "d": "2026-11-19",
-   "kind": "rejected",
-   "strength": 2,
-   "merged": 2,
-   "sources": [
-    {
-     "src": "research/writeups/lit-more-money-2026-11-19.md",
-     "d": "2026-11-19"
-    },
-    {
-     "src": "research/writeups/atlas-more-money-2026-11-19.md",
-     "d": "2026-11-19"
-    }
-   ]
-  },
-  {
-   "text": "After reading the rejected list (ORBs, gap fades, every VWAP / band / RSI / turtle-soup fade, level sweep-reclaims in all 9 windows, the lunch squeeze / value-area / 80% rule / London fade, the famous published edges, d…",
-   "cat": "NQ strategy",
-   "who": "dev",
-   "d": "2026-11-19",
-   "kind": "rejected",
-   "strength": 1,
-   "merged": 1,
-   "sources": [
-    {
-     "src": "research/writeups/third-strategy-2026-11-18.md",
-     "d": "2026-11-19"
-    }
-   ]
   }
  ],
  "changed": [
+  {
+   "text": "The pairs / size / drawdown, cycle and ES follow-ups were each committed before they ran, but after earlier results: second-look work. 958 tries in all (62 cells, 186 member cells, 694 pairs, 9 cycle cells, 7 monthly pickers), plus the 62 cells read once more on ES.",
+   "was": "",
+   "d": "2026-12-26",
+   "who": "atlas",
+   "cat": "NQ strategy",
+   "src": "research/writeups/atlas-days-2026-12-26.md"
+  },
   {
    "text": "The coverage map's -$7.0k at 05:00-06:00 / -$6.8k at 06:30 is mostly ATLAS EMA in 2021-24 (the pick found it: -$11.2k), and it does not hold in Jul-Oct 2026.",
    "was": "",
@@ -1858,17 +1858,25 @@
    "who": "dev",
    "cat": "NQ strategy",
    "src": "research/writeups/hq-bias.md"
-  },
-  {
-   "text": "The earlier LIT add-on study (lit-retail-entries.md) found the 15m S/D retest positive in both halves on 5-18 trades; as its own strategy with more trades that does not hold up.",
-   "was": "",
-   "d": "2026-10-22",
-   "who": "dev",
-   "cat": "NQ strategy",
-   "src": "research/writeups/second-md.md"
   }
  ],
  "events": [
+  {
+   "t": 1798286400,
+   "who": "atlas",
+   "kind": "writeup",
+   "ok": true,
+   "text": "Write-up (rejected): NQ range forecast (2026-12-26) - tomorrow's high-to-low is guessed 12% better than the 20-day average the eve…",
+   "src": "research/writeups/range-forecast-2026-12-26.md"
+  },
+  {
+   "t": 1798286400,
+   "who": "atlas",
+   "kind": "writeup",
+   "ok": true,
+   "text": "Write-up (rejected): ATLAS sit-out days (2026-12-26) - 62 kinds of day known before 09:30; none beats trading every day in 2021-25…",
+   "src": "research/writeups/atlas-days-2026-12-26.md"
+  },
   {
    "t": 1798250460,
    "who": "dev",
@@ -3790,49 +3798,49 @@
   {
    "name": "CBOE_vol_1d.csv",
    "last": "2026-09-17",
-   "days": 99,
+   "days": 100,
    "file": "data/CBOE_vol_1d.csv"
   },
   {
    "name": "ES_15m.csv",
    "last": "2026-10-16",
-   "days": 70,
+   "days": 71,
    "file": "data/ES_15m.csv"
   },
   {
    "name": "ES_1d.csv",
    "last": "2026-10-16",
-   "days": 70,
+   "days": 71,
    "file": "data/ES_1d.csv"
   },
   {
    "name": "ES_1h.csv",
    "last": "2026-10-16",
-   "days": 70,
+   "days": 71,
    "file": "data/ES_1h.csv"
   },
   {
    "name": "ES_5m.csv",
    "last": "2026-10-16",
-   "days": 70,
+   "days": 71,
    "file": "data/ES_5m.csv"
   },
   {
    "name": "GEX_1d.csv",
    "last": "2026-10-16",
-   "days": 70,
+   "days": 71,
    "file": "data/GEX_1d.csv"
   },
   {
    "name": "NQ_1d.csv",
    "last": "2026-10-16",
-   "days": 70,
+   "days": 71,
    "file": "data/NQ_1d.csv"
   },
   {
    "name": "tv_mnq_5m_2026-10-16.csv",
    "last": "2026-10-16",
-   "days": 70,
+   "days": 71,
    "file": "data/tv_mnq_5m_2026-10-16.csv"
   }
  ],
@@ -3898,7 +3906,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798306980,
+   "t": 1798329960,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3920,104 +3928,104 @@
   "available": true,
   "commits": [
    {
-    "t": 1798306913,
+    "t": 1798329987,
+    "s": "Top 100: the phone comes from the call list on the live site (the town lists stay private)"
+   },
+   {
+    "t": 1798329724,
+    "s": "Wave 12-26: home screens, 46 new hubs, Agency, JARVIS, Planner, Kalshi lab, Meme Coin Lab, quality"
+   },
+   {
+    "t": 1798328235,
+    "s": "Cards and night jobs after the 12-26 strategy tests: the 30% skip on ATLAS's funded account is now \"no\" (it f…"
+   },
+   {
+    "t": 1798327895,
+    "s": "Merge commit '9403d8b0c' into pc"
+   },
+   {
+    "t": 1798327682,
+    "s": "Monday keep-alive: the most urgent account goes first, a missed one is told; \"no trades at all\" survives a po…"
+   },
+   {
+    "t": 1798326617,
+    "s": "Wave 12-26 strategy: 27 teams, 710,000 machine rules, nothing earned a change; honest ATLAS and LIT numbers,…"
+   },
+   {
+    "t": 1798326354,
+    "s": "Rule pages: 22-minute confirmation, 40% room cap, any trade count, trading off, one home, docs index"
+   },
+   {
+    "t": 1798325653,
+    "s": "Wave 12-26: fourth round, fresh eyes on every group before it lands"
+   },
+   {
+    "t": 1798324961,
+    "s": "Wave 12-26: third round, the leads that could mean dollars, and 12 more hubs"
+   },
+   {
+    "t": 1798323368,
+    "s": "Wave 12-26: a second round of strategy questions"
+   },
+   {
+    "t": 1798323306,
+    "s": "Merge helper: conflicts that are only version tags settle themselves"
+   },
+   {
+    "t": 1798323232,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    },
    {
-    "t": 1798306886,
+    "t": 1798323205,
     "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
    },
    {
-    "t": 1798306875,
-    "s": "JARVIS answers when the bot has to be on (the keep-alive deadline) in every wording; finder round 12-26 12:31…"
+    "t": 1798323200,
+    "s": "STATE: the giant wave of 12-26 is running"
    },
    {
-    "t": 1798295909,
+    "t": 1798322979,
+    "s": "Wave 12-26: 30 sessions at once, so the other lanes run inside them"
+   },
+   {
+    "t": 1798322583,
+    "s": "Wave 12-26: the brief for about 110 helpers"
+   },
+   {
+    "t": 1798321812,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    },
    {
-    "t": 1798295874,
+    "t": 1798321778,
     "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
    },
    {
-    "t": 1798295865,
-    "s": "Monday's checklist says when the PC keeps dying without a clean shutdown; finder round 12-26 09:31 ET"
+    "t": 1798321772,
+    "s": "State: five chart mixes given, waiting for the pick"
    },
    {
-    "t": 1798286308,
-    "s": "Site data as published 12-26 morning"
-   },
-   {
-    "t": 1798286135,
+    "t": 1798317505,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    },
    {
-    "t": 1798286111,
+    "t": 1798317474,
     "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
    },
    {
-    "t": 1798286105,
-    "s": "Weekly review: every real fill from the trade log, by the strategy that fired it; the funded account the way…"
+    "t": 1798317470,
+    "s": "Note: publish the tax answer in the 21:30 ET round (no nightly run on Saturday)"
    },
    {
-    "t": 1798285987,
+    "t": 1798317388,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    },
    {
-    "t": 1798285959,
+    "t": 1798317360,
     "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
    },
    {
-    "t": 1798285951,
-    "s": "Phone cache bump for the help page and account balances; week and brief rebuilt; data map up to date"
-   },
-   {
-    "t": 1798285663,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1798285637,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1798285620,
-    "s": "Learning journal stops dropping lessons every night; My Accounts balances follow the PC's last report; help p…"
-   },
-   {
-    "t": 1798260306,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1798260276,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1798260270,
-    "s": "STATE: JARVIS money answers live; publish limit is 10 a day everywhere"
-   },
-   {
-    "t": 1798257787,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1798257755,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1798257748,
-    "s": "STATE: one report page for Dec 25"
-   },
-   {
-    "t": 1798255158,
-    "s": "Merge branch 'pc' of https://github.com/dcondax1-wq/olympus into pc"
-   },
-   {
-    "t": 1798255139,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1798255114,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+    "t": 1798317349,
+    "s": "JARVIS sends tax questions to the tax rule, not the bills; finder round 12-26 15:31 ET"
    }
   ],
   "branches": [
