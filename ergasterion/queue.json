@@ -3906,7 +3906,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798351080,
+   "t": 1798355280,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3927,6 +3927,34 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1798355124,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798355080,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798355073,
+    "s": "Live chart version 2 with ten tools: right distances while a day plays, a trade won inside its first candle s…"
+   },
+   {
+    "t": 1798351607,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798351570,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798351563,
+    "s": "State: intro rule and All hubs live, names and samples wait for his picks"
+   },
+   {
+    "t": 1798351230,
+    "s": "Site data as published 00:58 ET"
+   },
    {
     "t": 1798351030,
     "s": "One intro per app open, and every data hub on one page (Today / All hubs)"
@@ -3998,34 +4026,6 @@
    {
     "t": 1798342410,
     "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1798342406,
-    "s": "Chart look: the owner picked The analyst, all five charts now built in it"
-   },
-   {
-    "t": 1798341872,
-    "s": "Merge branch 'pc' of https://github.com/dcondax1-wq/Olympus into pc"
-   },
-   {
-    "t": 1798341858,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1798341813,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1798341807,
-    "s": "Chart looks: private page with three live looks, pick asked"
-   },
-   {
-    "t": 1798341311,
-    "s": "Agency bot 2026-12-26"
-   },
-   {
-    "t": 1798338944,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    }
   ],
   "branches": [
