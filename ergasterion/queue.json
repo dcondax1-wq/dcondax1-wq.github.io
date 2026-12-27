@@ -3906,7 +3906,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798346940,
+   "t": 1798351080,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3927,6 +3927,30 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1798351030,
+    "s": "One intro per app open, and every data hub on one page (Today / All hubs)"
+   },
+   {
+    "t": 1798349724,
+    "s": "Live chart day file: the usual day range by quarter hour, for the Clock tool"
+   },
+   {
+    "t": 1798348973,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798348924,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798348917,
+    "s": "State: intro 1 picked, agency names round two, live chart is live"
+   },
+   {
+    "t": 1798347332,
+    "s": "Site data as published 23:52 ET"
+   },
    {
     "t": 1798346841,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
@@ -4002,30 +4026,6 @@
    {
     "t": 1798338944,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1798338899,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1798338893,
-    "s": "Finder round 12-26 21:31 ET: ledger line"
-   },
-   {
-    "t": 1798338863,
-    "s": "Kalshi lab: 3-minute paper round 12-26 21:33 ET (1 new signal, 0 fills, ledger whole)"
-   },
-   {
-    "t": 1798336784,
-    "s": "Site data as published 20:58 ET"
-   },
-   {
-    "t": 1798336648,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1798336613,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
    }
   ],
   "branches": [
