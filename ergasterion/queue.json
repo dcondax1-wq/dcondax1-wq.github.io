@@ -3906,7 +3906,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798329960,
+   "t": 1798331400,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3927,6 +3927,26 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1798331389,
+    "s": "Dec 2 on the funded account: the true -$1 and what the bot's book said, together again; the week page's step…"
+   },
+   {
+    "t": 1798331101,
+    "s": "Every home screen fills a tablet and a computer; the last test fixes; start the bot by 2:45 PM"
+   },
+   {
+    "t": 1798330484,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798330429,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798330225,
+    "s": "Site data as published 19:08 ET"
+   },
    {
     "t": 1798329987,
     "s": "Top 100: the phone comes from the call list on the live site (the town lists stay private)"
@@ -4006,26 +4026,6 @@
    {
     "t": 1798317505,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1798317474,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1798317470,
-    "s": "Note: publish the tax answer in the 21:30 ET round (no nightly run on Saturday)"
-   },
-   {
-    "t": 1798317388,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1798317360,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1798317349,
-    "s": "JARVIS sends tax questions to the tax rule, not the bills; finder round 12-26 15:31 ET"
    }
   ],
   "branches": [
