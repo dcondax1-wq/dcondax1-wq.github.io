@@ -3906,7 +3906,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798332780,
+   "t": 1798336680,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3927,6 +3927,34 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1798336648,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798336613,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798336608,
+    "s": "JARVIS button: half off the edge where only words are left on a phone; chart look rules in STATE"
+   },
+   {
+    "t": 1798334741,
+    "s": "Feel test: Bots HQ sits in a closed fold on Trading, open it by finger before the tap"
+   },
+   {
+    "t": 1798334681,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798334618,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798334612,
+    "s": "Five charts and the work report written down; site data as published 19:53 ET"
+   },
    {
     "t": 1798332754,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
@@ -3998,34 +4026,6 @@
    {
     "t": 1798326617,
     "s": "Wave 12-26 strategy: 27 teams, 710,000 machine rules, nothing earned a change; honest ATLAS and LIT numbers,…"
-   },
-   {
-    "t": 1798326354,
-    "s": "Rule pages: 22-minute confirmation, 40% room cap, any trade count, trading off, one home, docs index"
-   },
-   {
-    "t": 1798325653,
-    "s": "Wave 12-26: fourth round, fresh eyes on every group before it lands"
-   },
-   {
-    "t": 1798324961,
-    "s": "Wave 12-26: third round, the leads that could mean dollars, and 12 more hubs"
-   },
-   {
-    "t": 1798323368,
-    "s": "Wave 12-26: a second round of strategy questions"
-   },
-   {
-    "t": 1798323306,
-    "s": "Merge helper: conflicts that are only version tags settle themselves"
-   },
-   {
-    "t": 1798323232,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1798323205,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
    }
   ],
   "branches": [
