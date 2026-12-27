@@ -3906,7 +3906,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798372560,
+   "t": 1798385820,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3928,6 +3928,30 @@
   "available": true,
   "commits": [
    {
+    "t": 1798385265,
+    "s": "New opening film and new Home go live (owner: \"Put the new intro and new Home live\"): version tags"
+   },
+   {
+    "t": 1798385238,
+    "s": "Merge branch 'night-1227-intro-live' of https://github.com/dcondax1-wq/Olympus into pc"
+   },
+   {
+    "t": 1798384615,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798384581,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798384562,
+    "s": "Nav test knows the Terminal page's own black; STATE + ledger for the 9:30 round"
+   },
+   {
+    "t": 1798383539,
+    "s": "Eval economics tells the truth: buy no eval now, real $ back per $1 of fees (site, accounts card, JARVIS); Ka…"
+   },
+   {
     "t": 1798372239,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    },
@@ -3940,6 +3964,10 @@
     "s": "Money plan: plan on $0 in January stands first, no market called fair; nav test matches the 8 areas; STATE"
    },
    {
+    "t": 1798363982,
+    "s": "Sixteen million: the wide film for Mac, PC and iPad (HEVC 10 bit, H.264 and the image stand-in)"
+   },
+   {
     "t": 1798363670,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    },
@@ -3950,6 +3978,22 @@
    {
     "t": 1798363594,
     "s": "STATE: new intro, five shop sites and the website machine wait for the owner's OK"
+   },
+   {
+    "t": 1798363239,
+    "s": "Home on the film's exact pixels on every screen; film test for the 10.2 s film"
+   },
+   {
+    "t": 1798361564,
+    "s": "Home Summit: how the film and its wind loop are made, and the credit for the heights"
+   },
+   {
+    "t": 1798357665,
+    "s": "Home on Mac and PC: the wide summit with its wind loop"
+   },
+   {
+    "t": 1798356877,
+    "s": "New opening film 'Sixteen million' on Home: tall and wide player, Home's summit is the film's last picture on…"
    },
    {
     "t": 1798356156,
@@ -3982,52 +4026,29 @@
    {
     "t": 1798355080,
     "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1798355073,
-    "s": "Live chart version 2 with ten tools: right distances while a day plays, a trade won inside its first candle s…"
-   },
-   {
-    "t": 1798351607,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1798351570,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1798351563,
-    "s": "State: intro rule and All hubs live, names and samples wait for his picks"
-   },
-   {
-    "t": 1798351230,
-    "s": "Site data as published 00:58 ET"
-   },
-   {
-    "t": 1798351030,
-    "s": "One intro per app open, and every data hub on one page (Today / All hubs)"
-   },
-   {
-    "t": 1798349724,
-    "s": "Live chart day file: the usual day range by quarter hour, for the Clock tool"
-   },
-   {
-    "t": 1798348973,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1798348924,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1798348917,
-    "s": "State: intro 1 picked, agency names round two, live chart is live"
-   },
-   {
-    "t": 1798347332,
-    "s": "Site data as published 23:52 ET"
    }
   ],
-  "branches": []
+  "branches": [
+   {
+    "name": "worktree-agent-a280f8518b471d0aa",
+    "t": 1794697955,
+    "s": "OLYMPUS backup: the code is on branch pc"
+   },
+   {
+    "name": "worktree-agent-ab0f2d86185974d78",
+    "t": 1794697955,
+    "s": "OLYMPUS backup: the code is on branch pc"
+   },
+   {
+    "name": "worktree-agent-aba68264ffde19812",
+    "t": 1794697955,
+    "s": "OLYMPUS backup: the code is on branch pc"
+   },
+   {
+    "name": "worktree-agent-acd550450e3ed4302",
+    "t": 1794697955,
+    "s": "OLYMPUS backup: the code is on branch pc"
+   }
+  ]
  }
 }
