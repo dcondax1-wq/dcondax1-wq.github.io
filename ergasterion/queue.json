@@ -3906,7 +3906,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798355280,
+   "t": 1798372560,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3927,6 +3927,54 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1798372239,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798372206,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798372197,
+    "s": "Money plan: plan on $0 in January stands first, no market called fair; nav test matches the 8 areas; STATE"
+   },
+   {
+    "t": 1798363670,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798363601,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798363594,
+    "s": "STATE: new intro, five shop sites and the website machine wait for the owner's OK"
+   },
+   {
+    "t": 1798356156,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798356125,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798356118,
+    "s": "State: finished phone intro film waits for the owner's OK, five proven shops"
+   },
+   {
+    "t": 1798355449,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798355418,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798355412,
+    "s": "Site data as published 02:12 ET"
+   },
    {
     "t": 1798355124,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
@@ -3978,77 +4026,8 @@
    {
     "t": 1798347332,
     "s": "Site data as published 23:52 ET"
-   },
-   {
-    "t": 1798346841,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1798346830,
-    "s": "The live chart is on the dashboard: Home's Chart button and Trading open it, levels refresh before every publ…"
-   },
-   {
-    "t": 1798345990,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1798345912,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1798345905,
-    "s": "Agency wave tonight: the order for eight lanes, first names"
-   },
-   {
-    "t": 1798345731,
-    "s": "State: live desk goes on tonight, ten tools, Mac crew ideas"
-   },
-   {
-    "t": 1798345133,
-    "s": "State: intro drafts tonight, first live desk page, usage findings and plugin list"
-   },
-   {
-    "t": 1798344373,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1798344315,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1798344306,
-    "s": "State: one chart (the live desk), five new intro ideas, plugin and usage research"
-   },
-   {
-    "t": 1798342448,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1798342410,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
    }
   ],
-  "branches": [
-   {
-    "name": "worktree-agent-a280f8518b471d0aa",
-    "t": 1794697955,
-    "s": "OLYMPUS backup: the code is on branch pc"
-   },
-   {
-    "name": "worktree-agent-ab0f2d86185974d78",
-    "t": 1794697955,
-    "s": "OLYMPUS backup: the code is on branch pc"
-   },
-   {
-    "name": "worktree-agent-aba68264ffde19812",
-    "t": 1794697955,
-    "s": "OLYMPUS backup: the code is on branch pc"
-   },
-   {
-    "name": "worktree-agent-acd550450e3ed4302",
-    "t": 1794697955,
-    "s": "OLYMPUS backup: the code is on branch pc"
-   }
-  ]
+  "branches": []
  }
 }
