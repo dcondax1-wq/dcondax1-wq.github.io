@@ -3906,7 +3906,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798332000,
+   "t": 1798332780,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3927,6 +3927,22 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1798332754,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798332719,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798332714,
+    "s": "Wave 12-26 written down: what is live, held and settled; the Do Not Call check rebuilds JARVIS's call list; t…"
+   },
+   {
+    "t": 1798332143,
+    "s": "Site data as published 19:42 ET"
+   },
    {
     "t": 1798332020,
     "s": "The last hand-ins of the wave: the bottom bar on thirteen new tool pages, Every page in folded groups, a tidi…"
@@ -4010,22 +4026,6 @@
    {
     "t": 1798323205,
     "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1798323200,
-    "s": "STATE: the giant wave of 12-26 is running"
-   },
-   {
-    "t": 1798322979,
-    "s": "Wave 12-26: 30 sessions at once, so the other lanes run inside them"
-   },
-   {
-    "t": 1798322583,
-    "s": "Wave 12-26: the brief for about 110 helpers"
-   },
-   {
-    "t": 1798321812,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    }
   ],
   "branches": [
