@@ -3906,7 +3906,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798336680,
+   "t": 1798346940,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3928,104 +3928,104 @@
   "available": true,
   "commits": [
    {
+    "t": 1798346841,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798346830,
+    "s": "The live chart is on the dashboard: Home's Chart button and Trading open it, levels refresh before every publ…"
+   },
+   {
+    "t": 1798345990,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798345912,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798345905,
+    "s": "Agency wave tonight: the order for eight lanes, first names"
+   },
+   {
+    "t": 1798345731,
+    "s": "State: live desk goes on tonight, ten tools, Mac crew ideas"
+   },
+   {
+    "t": 1798345133,
+    "s": "State: intro drafts tonight, first live desk page, usage findings and plugin list"
+   },
+   {
+    "t": 1798344373,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798344315,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798344306,
+    "s": "State: one chart (the live desk), five new intro ideas, plugin and usage research"
+   },
+   {
+    "t": 1798342448,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798342410,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798342406,
+    "s": "Chart look: the owner picked The analyst, all five charts now built in it"
+   },
+   {
+    "t": 1798341872,
+    "s": "Merge branch 'pc' of https://github.com/dcondax1-wq/Olympus into pc"
+   },
+   {
+    "t": 1798341858,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798341813,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798341807,
+    "s": "Chart looks: private page with three live looks, pick asked"
+   },
+   {
+    "t": 1798341311,
+    "s": "Agency bot 2026-12-26"
+   },
+   {
+    "t": 1798338944,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798338899,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798338893,
+    "s": "Finder round 12-26 21:31 ET: ledger line"
+   },
+   {
+    "t": 1798338863,
+    "s": "Kalshi lab: 3-minute paper round 12-26 21:33 ET (1 new signal, 0 fills, ledger whole)"
+   },
+   {
+    "t": 1798336784,
+    "s": "Site data as published 20:58 ET"
+   },
+   {
     "t": 1798336648,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    },
    {
     "t": 1798336613,
     "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1798336608,
-    "s": "JARVIS button: half off the edge where only words are left on a phone; chart look rules in STATE"
-   },
-   {
-    "t": 1798334741,
-    "s": "Feel test: Bots HQ sits in a closed fold on Trading, open it by finger before the tap"
-   },
-   {
-    "t": 1798334681,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1798334618,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1798334612,
-    "s": "Five charts and the work report written down; site data as published 19:53 ET"
-   },
-   {
-    "t": 1798332754,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1798332719,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1798332714,
-    "s": "Wave 12-26 written down: what is live, held and settled; the Do Not Call check rebuilds JARVIS's call list; t…"
-   },
-   {
-    "t": 1798332143,
-    "s": "Site data as published 19:42 ET"
-   },
-   {
-    "t": 1798332020,
-    "s": "The last hand-ins of the wave: the bottom bar on thirteen new tool pages, Every page in folded groups, a tidi…"
-   },
-   {
-    "t": 1798331666,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1798331655,
-    "s": "Site data as published 19:31 ET"
-   },
-   {
-    "t": 1798331389,
-    "s": "Dec 2 on the funded account: the true -$1 and what the bot's book said, together again; the week page's step…"
-   },
-   {
-    "t": 1798331101,
-    "s": "Every home screen fills a tablet and a computer; the last test fixes; start the bot by 2:45 PM"
-   },
-   {
-    "t": 1798330484,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1798330429,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1798330225,
-    "s": "Site data as published 19:08 ET"
-   },
-   {
-    "t": 1798329987,
-    "s": "Top 100: the phone comes from the call list on the live site (the town lists stay private)"
-   },
-   {
-    "t": 1798329724,
-    "s": "Wave 12-26: home screens, 46 new hubs, Agency, JARVIS, Planner, Kalshi lab, Meme Coin Lab, quality"
-   },
-   {
-    "t": 1798328235,
-    "s": "Cards and night jobs after the 12-26 strategy tests: the 30% skip on ATLAS's funded account is now \"no\" (it f…"
-   },
-   {
-    "t": 1798327895,
-    "s": "Merge commit '9403d8b0c' into pc"
-   },
-   {
-    "t": 1798327682,
-    "s": "Monday keep-alive: the most urgent account goes first, a missed one is told; \"no trades at all\" survives a po…"
-   },
-   {
-    "t": 1798326617,
-    "s": "Wave 12-26 strategy: 27 teams, 710,000 machine rules, nothing earned a change; honest ATLAS and LIT numbers,…"
    }
   ],
   "branches": [
