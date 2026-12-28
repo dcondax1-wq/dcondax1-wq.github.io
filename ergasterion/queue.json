@@ -3902,7 +3902,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798479600,
+   "t": 1798490280,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3923,6 +3923,62 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1798490247,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798490219,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798490213,
+    "s": "Hand trades move the 7-day clocks at the one source; JARVIS says the strategies are off; last PC report kept"
+   },
+   {
+    "t": 1798489916,
+    "s": "Bitcoin result: say where each rule's cost comes from"
+   },
+   {
+    "t": 1798489899,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798489873,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798489867,
+    "s": "Bitcoin 15-minute big exam read once: both rules fail, closed"
+   },
+   {
+    "t": 1798489359,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798489330,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798489322,
+    "s": "STATE: design work parked, focus on money"
+   },
+   {
+    "t": 1798483399,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798483373,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798483367,
+    "s": "STATE: twenty Home ideas on a private page"
+   },
+   {
+    "t": 1798479715,
+    "s": "site data from the 12:41 ET publish"
+   },
    {
     "t": 1798479561,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
@@ -3966,62 +4022,6 @@
    {
     "t": 1798477099,
     "s": "Favourites in 15-minute currencies and yields: failed on 14,367 bets, closed"
-   },
-   {
-    "t": 1798476747,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1798476720,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1798476715,
-    "s": "Favourites in 15-minute currencies and yields: scoring written before the prices are in"
-   },
-   {
-    "t": 1798476665,
-    "s": "Kalshi map: 1 of 32 groups passed (heavy favourites in 15-minute currencies and yields); its own test written…"
-   },
-   {
-    "t": 1798475764,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1798475731,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1798475724,
-    "s": "Kalshi quoting closed (48 of 48 lose); Bitcoin big exam: scoring frozen before its data is read"
-   },
-   {
-    "t": 1798475396,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1798475359,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1798475352,
-    "s": "STATE: five accounts traded by hand, quoting test lost, Bitcoin exam running"
-   },
-   {
-    "t": 1798475285,
-    "s": "Bitcoin 15-minute: the big exam written down (26,500 unseen Kalshi windows); five hand trades noted on the bo…"
-   },
-   {
-    "t": 1798475083,
-    "s": "Bitcoin 15-minute: Kalshi beats the model at every minute; two follow-ups written down before they run"
-   },
-   {
-    "t": 1798474614,
-    "s": "Bitcoin 15-minute expert: rules first (train before 2026, exam on Kalshi's real quotes)"
-   },
-   {
-    "t": 1798473730,
-    "s": "Clock times in two notes corrected to the commit clock (no rule changed)"
    }
   ],
   "branches": [
