@@ -1,8 +1,8 @@
 {
  "v": 1,
  "name": "Ergasterion lessons",
- "asof": "2026-12-26",
- "say": "This week we wrote down 19 lessons. The strongest (2 files agree): Tested and rejected: 2026-12-26 s-prop (research/wave26/s-prop/, 660 rule rows + ~90 follow-ups, bot's real sizes, 50,000 paths): flat $ or room-share sizes, giving up evals early, waiting for the ma… What changed our mind: The pairs / size / drawdown, cycle and ES follow-ups were each committed before they ran, but after earlier results: second-look work. 958 tries in all (62 cells, 186 member cells, 694 pairs, 9 cycle cells, 7 monthly pi…",
+ "asof": "2026-12-27",
+ "say": "This week we wrote down 18 lessons. The strongest (2 files agree): Tested and rejected: 2026-12-26 s-prop (research/wave26/s-prop/, 660 rule rows + ~90 follow-ups, bot's real sizes, 50,000 paths): flat $ or room-share sizes, giving up evals early, waiting for the ma… What changed our mind: The pairs / size / drawdown, cycle and ES follow-ups were each committed before they ran, but after earlier results: second-look work. 958 tries in all (62 cells, 186 member cells, 694 pairs, 9 cycle cells, 7 monthly pi…",
  "week": [
   {
    "text": "Tested and rejected: 2026-12-26 s-prop (research/wave26/s-prop/, 660 rule rows + ~90 follow-ups, bot's real sizes, 50,000 paths): flat $ or room-share sizes, giving up evals early, waiting for the max payout, t…",
@@ -12,16 +12,6 @@
    "sources": [
     "docs/TESTED_AND_REJECTED.md",
     "research/writeups/2026-11-03-eval-dp.md"
-   ]
-  },
-  {
-   "text": "LIT run through it on ES loses -$1,056 per micro (-$13k at LIT size): no edge, as twice before.",
-   "cat": "NQ strategy",
-   "d": "2026-12-20",
-   "strength": 2,
-   "sources": [
-    "research/writeups/day-1220-quant-markets.md",
-    "research/writeups/newstrat-ict-smt-2026-11-20.md"
    ]
   },
   {
@@ -71,6 +61,15 @@
   },
   {
    "text": "Tested and rejected: 2026-12-26 WAVE26 s-entry ATLAS entries (research/wave26/s-entry/, PREREG 3430ffe0, 23 variants on the 1,439 fixed live-route signals, same stop price, $250 a trade, costs in): 1m confirmat…",
+   "cat": "NQ strategy",
+   "d": "2026-12-26",
+   "strength": 1,
+   "sources": [
+    "docs/TESTED_AND_REJECTED.md"
+   ]
+  },
+  {
+   "text": "Tested and rejected: 2026-12-26 WAVE s-es ATLAS and LIT rules unchanged on ES, again, plus why (research/wave26/s-es/, PREREG 35115bad2, 51 variants, $250 a trade, $1.90 + 1 tick, 5m; 2025 Apr-Dec / 2026H1 / Ju…",
    "cat": "NQ strategy",
    "d": "2026-12-26",
    "strength": 1,
