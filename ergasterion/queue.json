@@ -3906,7 +3906,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798416180,
+   "t": 1798426920,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3927,6 +3927,46 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1798426902,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798426876,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798426731,
+    "s": "Land hubs-nightly-20261227: 7 data hubs rebuilt; phone cache tag moved"
+   },
+   {
+    "t": 1798426561,
+    "s": "Hubs nightly 2026-12-27: rebuild 7 hubs (12-23 still not gradable)"
+   },
+   {
+    "t": 1798425531,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798425503,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798425492,
+    "s": "Finder round 12-27 21:30 ET: ledger line, Kalshi paper run"
+   },
+   {
+    "t": 1798416469,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798416436,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798416429,
+    "s": "Opening film with the name is live; site data from the publish"
+   },
    {
     "t": 1798415339,
     "s": "Version tags for the weekly Kalshi and pillars numbers"
@@ -3986,46 +4026,6 @@
    {
     "t": 1798404501,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1798404432,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1798404420,
-    "s": "STATE: opening film with the name OLYMPUS, preview waiting for the owner"
-   },
-   {
-    "t": 1798392982,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1798392944,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1798392931,
-    "s": "Finder round 12:30 ET Sunday: PC back on and up to date, Kalshi paper run, ledger"
-   },
-   {
-    "t": 1798386127,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1798386084,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1798386075,
-    "s": "Site data as published (le-public-v441); STATE: new intro and new Home are live"
-   },
-   {
-    "t": 1798385265,
-    "s": "New opening film and new Home go live (owner: \"Put the new intro and new Home live\"): version tags"
-   },
-   {
-    "t": 1798385238,
-    "s": "Merge branch 'night-1227-intro-live' of https://github.com/dcondax1-wq/Olympus into pc"
    }
   ],
   "branches": [
