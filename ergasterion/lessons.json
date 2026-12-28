@@ -2,18 +2,8 @@
  "v": 1,
  "name": "Ergasterion lessons",
  "asof": "2026-12-27",
- "say": "This week we wrote down 18 lessons. The strongest (2 files agree): Tested and rejected: 2026-12-26 s-prop (research/wave26/s-prop/, 660 rule rows + ~90 follow-ups, bot's real sizes, 50,000 paths): flat $ or room-share sizes, giving up evals early, waiting for the ma… What changed our mind: The pairs / size / drawdown, cycle and ES follow-ups were each committed before they ran, but after earlier results: second-look work. 958 tries in all (62 cells, 186 member cells, 694 pairs, 9 cycle cells, 7 monthly pi…",
+ "say": "This week we wrote down 14 lessons. The strongest (1 file agree): Tested and rejected: 2026-12-26 s-truth, is ATLAS's edge real: UNPROVEN (no rule changed). $250 a trade, 8 in / 1 out, true price level: 2021-25 -$95 a month, 2026 Jul-Dec +$1,517; random-effects mon… What changed our mind: The pairs / size / drawdown, cycle and ES follow-ups were each committed before they ran, but after earlier results: second-look work. 958 tries in all (62 cells, 186 member cells, 694 pairs, 9 cycle cells, 7 monthly pi…",
  "week": [
-  {
-   "text": "Tested and rejected: 2026-12-26 s-prop (research/wave26/s-prop/, 660 rule rows + ~90 follow-ups, bot's real sizes, 50,000 paths): flat $ or room-share sizes, giving up evals early, waiting for the max payout, t…",
-   "cat": "process",
-   "d": "2026-12-26",
-   "strength": 2,
-   "sources": [
-    "docs/TESTED_AND_REJECTED.md",
-    "research/writeups/2026-11-03-eval-dp.md"
-   ]
-  },
   {
    "text": "Tested and rejected: 2026-12-26 s-truth, is ATLAS's edge real: UNPROVEN (no rule changed). $250 a trade, 8 in / 1 out, true price level: 2021-25 -$95 a month, 2026 Jul-Dec +$1,517; random-effects month +$147 (5…",
    "cat": "NQ strategy",
@@ -42,24 +32,6 @@
    ]
   },
   {
-   "text": "Tested and rejected: 2026-12-26 red team (research/wave26/s-redteam/REPORT.md): IB break 12:00-14:00 is not a separate edge: without the trades it shares with the gap break it makes +$609 in 2021-25 and -$795 i…",
-   "cat": "process",
-   "d": "2026-12-26",
-   "strength": 1,
-   "sources": [
-    "docs/TESTED_AND_REJECTED.md"
-   ]
-  },
-  {
-   "text": "Tested and rejected: 2026-12-26 WAVE26 s-swing holding for days against simply holding, own money (research/wave26/s-swing/, PREREG a3709da1, 54 variants, Nasdaq Composite 1972-2026 + NQ 2021-26, costs in): 0 o…",
-   "cat": "NQ strategy",
-   "d": "2026-12-26",
-   "strength": 1,
-   "sources": [
-    "docs/TESTED_AND_REJECTED.md"
-   ]
-  },
-  {
    "text": "Tested and rejected: 2026-12-26 WAVE26 s-entry ATLAS entries (research/wave26/s-entry/, PREREG 3430ffe0, 23 variants on the 1,439 fixed live-route signals, same stop price, $250 a trade, costs in): 1m confirmat…",
    "cat": "NQ strategy",
    "d": "2026-12-26",
@@ -70,6 +42,33 @@
   },
   {
    "text": "Tested and rejected: 2026-12-26 WAVE s-es ATLAS and LIT rules unchanged on ES, again, plus why (research/wave26/s-es/, PREREG 35115bad2, 51 variants, $250 a trade, $1.90 + 1 tick, 5m; 2025 Apr-Dec / 2026H1 / Ju…",
+   "cat": "NQ strategy",
+   "d": "2026-12-26",
+   "strength": 1,
+   "sources": [
+    "docs/TESTED_AND_REJECTED.md"
+   ]
+  },
+  {
+   "text": "Tested and rejected: 2026-12-26 WAVE s-decay pausing ATLAS on an alarm (research/wave26/s-decay/, PREREG d07f4438, 8 alarms, 5 accounts with the real size functions, 2,400 runs): alarm then pause against ignori…",
+   "cat": "NQ strategy",
+   "d": "2026-12-26",
+   "strength": 1,
+   "sources": [
+    "docs/TESTED_AND_REJECTED.md"
+   ]
+  },
+  {
+   "text": "Tested and rejected: 2026-12-26 WAVE 26 s-search machine search on NQ 5m (research/wave26/s-search/, PREREG 5ace6e25, 287,928 rules = 31 states alone / paired / with 12 day types x follow-fade x side x 6 window…",
+   "cat": "NQ strategy",
+   "d": "2026-12-26",
+   "strength": 1,
+   "sources": [
+    "docs/TESTED_AND_REJECTED.md"
+   ]
+  },
+  {
+   "text": "Tested and rejected: 2026-12-26 WAVE 1226 s-exit, ATLAS exits (research/wave26/s-exit/, PREREG 4e876c7a + addenda A-C, 56 tries, live-route entries, $250 a trade, costs in; book net vs today 2021-25 / Jan-Jun /…",
    "cat": "NQ strategy",
    "d": "2026-12-26",
    "strength": 1,
@@ -88,16 +87,6 @@
     "research/writeups/four-pillars-2026-11-23.md",
     "research/writeups/edge-health-2026-11-17.md",
     "research/writeups/atlas-chatgpt-breakouts.md"
-   ]
-  },
-  {
-   "text": "Tested and rejected: 2026-12-26 s-prop (research/wave26/s-prop/, 660 rule rows + ~90 follow-ups, bot's real sizes, 50,000 paths): flat $ or room-share sizes, giving up evals early, waiting for the max payout, t…",
-   "cat": "process",
-   "d": "2026-12-26",
-   "strength": 2,
-   "sources": [
-    "docs/TESTED_AND_REJECTED.md",
-    "research/writeups/2026-11-03-eval-dp.md"
    ]
   },
   {
@@ -141,18 +130,27 @@
    ]
   },
   {
-   "text": "Tested and rejected: 2026-12-26 s-truth, is ATLAS's edge real: UNPROVEN (no rule changed). $250 a trade, 8 in / 1 out, true price level: 2021-25 -$95 a month, 2026 Jul-Dec +$1,517; random-effects month +$147 (5…",
-   "cat": "NQ strategy",
-   "d": "2026-12-26",
+   "text": "Tested and rejected: 2026-12-28 Who earns by waiting on Kalshi (research/kalshi28-makermap/, 368,000 sampled public trades Nov 18 - Dec 26, 1,871 series, 32 groups by kind and price, rules first): about 0 every…",
+   "cat": "Kalshi",
+   "d": "2026-12-28",
    "strength": 1,
    "sources": [
     "docs/TESTED_AND_REJECTED.md"
    ]
   },
   {
-   "text": "Tested and rejected: 2026-12-26 s-book WALK-FORWARD BOOK of small edges (research/wave26/s-book/, PREREG c22ad414 + second registration fb6e518a, 28 books): 133 published rules, best 8 by record re-picked month…",
+   "text": "Tested and rejected: 2026-12-28 Selling S&P options by the month or week (research/options27/RESULT.md, Cboe's own indices, no trading costs in them, 2007-2026): put selling 7.1% a year with a 37% drop, weekly…",
    "cat": "process",
-   "d": "2026-12-26",
+   "d": "2026-12-28",
+   "strength": 1,
+   "sources": [
+    "docs/TESTED_AND_REJECTED.md"
+   ]
+  },
+  {
+   "text": "Tested and rejected: 2026-12-28 Quoting both sides of Kalshi's 15-minute coin markets with our own fair price (research/kalshi28-quoter/RESULT.md, 302 real BTC / ETH / SOL / XRP markets Nov 20 - Dec 27, every p…",
+   "cat": "Kalshi",
+   "d": "2026-12-28",
    "strength": 1,
    "sources": [
     "docs/TESTED_AND_REJECTED.md"
@@ -204,10 +202,10 @@
   }
  ],
  "counts": {
-  "NQ strategy": 43,
-  "Kalshi": 0,
+  "NQ strategy": 41,
+  "Kalshi": 3,
   "money": 0,
-  "process": 17,
+  "process": 16,
   "app": 0
  },
  "note": "Every lesson is a sentence lifted from a file in the repo; strength = how many independent files agree. Research notes, never a trade signal."
