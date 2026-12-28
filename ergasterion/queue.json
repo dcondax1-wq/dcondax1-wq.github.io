@@ -3902,7 +3902,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798490280,
+   "t": 1798494900,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3923,6 +3923,42 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1798494904,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798494854,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798494848,
+    "s": "Site and JARVIS: trading is off until Feb 1 or his word, no more 'back on Jan 5'; JARVIS knows the new chart…"
+   },
+   {
+    "t": 1798492921,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798492893,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798492886,
+    "s": "Pause renewed to Feb 1 (keep-alive on), owner 12-27: only the keep-alives; sender for the PC's own pause"
+   },
+   {
+    "t": 1798490404,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798490376,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798490371,
+    "s": "Finder round 15:30: ledger, state, reward paper test, site data"
+   },
    {
     "t": 1798490247,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
@@ -3986,42 +4022,6 @@
    {
     "t": 1798479532,
     "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1798479525,
-    "s": "Home: a day traded by hand no longer asks for a trade; midday paper rounds"
-   },
-   {
-    "t": 1798479250,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1798479217,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1798479105,
-    "s": "AI desk batch 1: nine paper bets, reviewer kept all; Home ideas and prompter noted"
-   },
-   {
-    "t": 1798478743,
-    "s": "AI desk batch 1: both blind forecasts locked before any price was read"
-   },
-   {
-    "t": 1798478165,
-    "s": "AI desk: rules and 30 questions fixed before any forecast (paper)"
-   },
-   {
-    "t": 1798477134,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1798477106,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1798477099,
-    "s": "Favourites in 15-minute currencies and yields: failed on 14,367 bets, closed"
    }
   ],
   "branches": [
