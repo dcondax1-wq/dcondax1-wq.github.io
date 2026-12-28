@@ -3902,7 +3902,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798494900,
+   "t": 1798501140,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3923,6 +3923,42 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1798501131,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798501105,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798501099,
+    "s": "Home and Trading: the PC's last report counts when it ages; the to-do asks for the PC back on; answered Obsid…"
+   },
+   {
+    "t": 1798495405,
+    "s": "Merge branch 'pc' of https://github.com/dcondax1-wq/Olympus into pc"
+   },
+   {
+    "t": 1798495380,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798495347,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798495339,
+    "s": "Kalshi paper clock 2026-12-28 PM: 2 bets settled"
+   },
+   {
+    "t": 1798495241,
+    "s": "Kalshi cloud paper: 2026-12-28 (29 live-leg bets +$14.51; all legs 49 bets +$2.06)"
+   },
+   {
+    "t": 1798495079,
+    "s": "Site data after the 12-28 16:56 ET publish"
+   },
    {
     "t": 1798494904,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
@@ -3986,42 +4022,6 @@
    {
     "t": 1798489867,
     "s": "Bitcoin 15-minute big exam read once: both rules fail, closed"
-   },
-   {
-    "t": 1798489359,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1798489330,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1798489322,
-    "s": "STATE: design work parked, focus on money"
-   },
-   {
-    "t": 1798483399,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1798483373,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1798483367,
-    "s": "STATE: twenty Home ideas on a private page"
-   },
-   {
-    "t": 1798479715,
-    "s": "site data from the 12:41 ET publish"
-   },
-   {
-    "t": 1798479561,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1798479532,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
    }
   ],
   "branches": [
