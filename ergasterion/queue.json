@@ -3830,7 +3830,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798513740,
+   "t": 1798514100,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3851,6 +3851,18 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1798514065,
+    "s": "Phone app version for the right payday forecast (le-public-v453)"
+   },
+   {
+    "t": 1798514037,
+    "s": "Payday forecast: a publish never puts an older plan over a newer one (Dec 18 had replaced Dec 28)"
+   },
+   {
+    "t": 1798513946,
+    "s": "Site data from the 22:12 ET publish"
+   },
    {
     "t": 1798513680,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
@@ -3938,18 +3950,6 @@
    {
     "t": 1798508032,
     "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1798508026,
-    "s": "STATE: the agency is one tested branch, waiting for his OK"
-   },
-   {
-    "t": 1798507830,
-    "s": "Your notes on a Mac: one-line installer for Obsidian with automatic sync, and a test of it on a real Mac"
-   },
-   {
-    "t": 1798507320,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    }
   ],
   "branches": [
