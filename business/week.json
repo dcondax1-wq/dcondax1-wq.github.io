@@ -1,7 +1,7 @@
 {
  "v": 1,
  "title": "Your trading week",
- "built": "2026-12-28 22:15 ET",
+ "built": "2026-12-28 23:37 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-12-28",
@@ -191,16 +191,16 @@
   "line": "Edge health: RED · last 40 sessions PF 0.02 vs 2026 H1 3.91 · data to Dec 23"
  },
  "changes": {
-  "n": 29,
+  "n": 133,
   "items": [
-   "Phone app version for the right payday forecast (le-public-v453)",
-   "Payday forecast: a publish never puts an older plan over a newer one",
-   "Site data from the 22:12 ET publish",
    "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)",
+   "Night team 2: money-soon list, small accounts study and the gold / oil test",
+   "Nightly job: paper desk first, idea mill weekly",
+   "Half-day exits, live-vs-twin wording: patch from the night1228 audit",
+   "Paper desk: every frozen paper rule in one command and one table; paper promotion at one look (250...",
    "vault: rebuilt for this landing (tools/obsidian_brain.py)",
-   "Phone app version for tonight's data (le-public-v452)",
-   "Ledger: what we never tried in trading (other markets, longer holds, one rule left alone)",
-   "Hub keeper 2026-12-28: hubs rebuilt (bars end 12-23, no new grade)"
+   "Ledger: slow trend dropped, gold and oil test ready, small accounts say buy nothing",
+   "Agency bot 2026-12-28"
   ]
  },
  "next": {

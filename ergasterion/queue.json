@@ -3830,7 +3830,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798514100,
+   "t": 1798519080,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3851,6 +3851,78 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1798517989,
+    "s": "Merge remote-tracking branch 'origin/pc' into pc"
+   },
+   {
+    "t": 1798517976,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798517944,
+    "s": "Night team 2: money-soon list, small accounts study and the gold / oil test (research and docs only)"
+   },
+   {
+    "t": 1798517912,
+    "s": "Nightly job: paper desk first, idea mill weekly"
+   },
+   {
+    "t": 1798517906,
+    "s": "Half-day exits, live-vs-twin wording: patch from the night1228 audit"
+   },
+   {
+    "t": 1798517905,
+    "s": "Merge remote-tracking branch 'origin/night-1228-paperdesk' into pc"
+   },
+   {
+    "t": 1798517865,
+    "s": "Paper desk: every frozen paper rule in one command and one table; paper promotion at one look (250 trades), i…"
+   },
+   {
+    "t": 1798517117,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798517092,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798517087,
+    "s": "Ledger: slow trend dropped, gold and oil test ready, small accounts say buy nothing"
+   },
+   {
+    "t": 1798515448,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798515420,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798515414,
+    "s": "STATE: night team 2 (order, data hubs, money soon, small accounts, other markets)"
+   },
+   {
+    "t": 1798514452,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798514418,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798514410,
+    "s": "Agency bot 2026-12-28"
+   },
+   {
+    "t": 1798514276,
+    "s": "STATE: two night teams running (trading research, agency page)"
+   },
+   {
+    "t": 1798514171,
+    "s": "Site data from the 22:35 ET publish"
+   },
    {
     "t": 1798514065,
     "s": "Phone app version for the right payday forecast (le-public-v453)"
@@ -3878,106 +3950,8 @@
    {
     "t": 1798513517,
     "s": "Land the nightly hub data of Mon 12-28"
-   },
-   {
-    "t": 1798513489,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1798513462,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1798513456,
-    "s": "Ledger: what we never tried in trading (other markets, longer holds, one rule left alone)"
-   },
-   {
-    "t": 1798513424,
-    "s": "Hub keeper 2026-12-28: hubs rebuilt (bars end 12-23, no new grade)"
-   },
-   {
-    "t": 1798512349,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1798512306,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1798512294,
-    "s": "Nightly learning 2026-12-28"
-   },
-   {
-    "t": 1798511936,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1798511910,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1798511905,
-    "s": "Finder round 21:30 ET: paper results, ledger line, STATE"
-   },
-   {
-    "t": 1798511823,
-    "s": "Kalshi reward money, paper, day 2 at 21:35 ET"
-   },
-   {
-    "t": 1798511595,
-    "s": "Notes style: the last gold box is blue too"
-   },
-   {
-    "t": 1798510944,
-    "s": "Mac notes installer: worked on a real Mac; the guide and the test say so"
-   },
-   {
-    "t": 1798508616,
-    "s": "Land the Mac notes installer (docs/mac/obsidian.sh)"
-   },
-   {
-    "t": 1798508589,
-    "s": "Mac notes: clear last step when Obsidian does not know the folder yet; the guide says what is tested"
-   },
-   {
-    "t": 1798508440,
-    "s": "Mac notes: the steps in docs/OBSIDIAN.md; test on two Mac versions"
-   },
-   {
-    "t": 1798508057,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1798508032,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
    }
   ],
-  "branches": [
-   {
-    "name": "worktree-agent-a280f8518b471d0aa",
-    "t": 1794697955,
-    "s": "OLYMPUS backup: the code is on branch pc"
-   },
-   {
-    "name": "worktree-agent-a9401dcfc210931a8",
-    "t": 1794697955,
-    "s": "OLYMPUS backup: the code is on branch pc"
-   },
-   {
-    "name": "worktree-agent-ab0f2d86185974d78",
-    "t": 1794697955,
-    "s": "OLYMPUS backup: the code is on branch pc"
-   },
-   {
-    "name": "worktree-agent-aba68264ffde19812",
-    "t": 1794697955,
-    "s": "OLYMPUS backup: the code is on branch pc"
-   },
-   {
-    "name": "worktree-agent-acd550450e3ed4302",
-    "t": 1794697955,
-    "s": "OLYMPUS backup: the code is on branch pc"
-   }
-  ]
+  "branches": []
  }
 }
