@@ -3834,7 +3834,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798580820,
+   "t": 1798581180,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3855,6 +3855,10 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1798581170,
+    "s": "Site builder: the video page goes live too, with a check"
+   },
    {
     "t": 1798580800,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
@@ -3950,10 +3954,6 @@
    {
     "t": 1798564015,
     "s": "State: agency by email route found, first two ready for the owner"
-   },
-   {
-    "t": 1798563534,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    }
   ],
   "branches": [
