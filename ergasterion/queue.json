@@ -3838,7 +3838,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798520820,
+   "t": 1798522020,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3860,6 +3860,42 @@
   "available": true,
   "commits": [
    {
+    "t": 1798522029,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798522004,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798521999,
+    "s": "STATE: the second small landing of the night"
+   },
+   {
+    "t": 1798521980,
+    "s": "Home: a silent PC is said once, not twice"
+   },
+   {
+    "t": 1798521427,
+    "s": "Hubs on iPad and Mac: the still picture leaves before the live one shows"
+   },
+   {
+    "t": 1798521189,
+    "s": "Night team 2: Overnight as five springs, JARVIS beside More on phones, earnings and day DNA calmer; tags up"
+   },
+   {
+    "t": 1798521156,
+    "s": "Night team 2: nine weakest hubs redesigned (looks-a)"
+   },
+   {
+    "t": 1798521144,
+    "s": "Night team 2: the data hubs' new frame and polish (looks-b)"
+   },
+   {
+    "t": 1798521054,
+    "s": "Site data after the hubs publish (v454)"
+   },
+   {
     "t": 1798520790,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    },
@@ -3878,6 +3914,10 @@
    {
     "t": 1798520674,
     "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798520671,
+    "s": "Release days: the desk stands one step further back on a phone, corners free"
    },
    {
     "t": 1798520664,
@@ -3900,6 +3940,14 @@
     "s": "Night team 2: short map lines, the hint check, STATE"
    },
    {
+    "t": 1798520230,
+    "s": "Earnings radar on a phone: the next companies in one label over the dial, a line to their date, every other n…"
+   },
+   {
+    "t": 1798520180,
+    "s": "Overnight: five steel springs pulled out from yesterday's close, lit by how often NQ came back, instead of a…"
+   },
+   {
     "t": 1798520142,
     "s": "Night team 2: small poster copies and version tags after the Growth rings merge"
    },
@@ -3908,56 +3956,8 @@
     "s": "Release days: one mixing desk, a fader for each of the 164 releases, instead of a burst of threads"
    },
    {
-    "t": 1798519821,
-    "s": "Growth rings: one cut tree trunk, a side for each trade and a ring for each year, instead of twenty small logs"
-   },
-   {
-    "t": 1798519803,
-    "s": "rooms.js: the missing comma before the two new money hubs"
-   },
-   {
-    "t": 1798519656,
-    "s": "Night team 2: four new hubs (Money soon, Small accounts, Bitcoin clock, The pull), wired; versions up; STATE.…"
-   },
-   {
-    "t": 1798519635,
-    "s": "Data hubs: still pictures cut from the live page so the fade does not jump; price magnets: the Now disc shows…"
-   },
-   {
-    "t": 1798519531,
-    "s": "Night team 2: Data page in nine topics, Home waiting list, outdated texts gone (order)"
-   },
-   {
-    "t": 1798519522,
-    "s": "Night team 2: nine weakest hubs redesigned (looks-a)"
-   },
-   {
-    "t": 1798519521,
-    "s": "Night team 2: the data hubs' new frame and polish (looks-b)"
-   },
-   {
-    "t": 1798519353,
-    "s": "Merge commit 'b0b30ad2' into night-1228-n2-looks-a"
-   },
-   {
-    "t": 1798518985,
-    "s": "Data hubs: the nine rebuilt pictures framed for the new calm frame, four labels at most, brighter islands, al…"
-   },
-   {
-    "t": 1798518520,
-    "s": "Data hubs: order river and stress read bigger and brighter on the phone; before/after sheets"
-   },
-   {
-    "t": 1798518394,
-    "s": "Merge commit '92ec8913' into night-1228-n2-looks-a"
-   },
-   {
-    "t": 1798518018,
-    "s": "Scout hub: text you can read, two pages a phone screen, tables show the columns that fit"
-   },
-   {
-    "t": 1798517989,
-    "s": "Merge remote-tracking branch 'origin/pc' into pc"
+    "t": 1798519999,
+    "s": "Data hubs: JARVIS in the bottom line instead of over the picture, crowded labels drop to four, one row of con…"
    }
   ],
   "branches": [
