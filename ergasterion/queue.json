@@ -3838,7 +3838,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798528620,
+   "t": 1798529400,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3859,6 +3859,26 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1798528924,
+    "s": "Versions for the call sheet landing"
+   },
+   {
+    "t": 1798528921,
+    "s": "Merge remote-tracking branch 'origin/night-1228-ag-page' into pc"
+   },
+   {
+    "t": 1798528870,
+    "s": "STATE: right time"
+   },
+   {
+    "t": 1798528851,
+    "s": "STATE: the Agency page is live; site data after the publish"
+   },
+   {
+    "t": 1798528532,
+    "s": "Agency tab: paste or pick the call sheet on the iPhone, today.txt from the bot, rough area instead of an exac…"
+   },
    {
     "t": 1798528237,
     "s": "Agency: no wind speeds in the reason to call, plain area name instead of home"
@@ -3938,26 +3958,6 @@
    {
     "t": 1798522029,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1798522004,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1798521999,
-    "s": "STATE: the second small landing of the night"
-   },
-   {
-    "t": 1798521980,
-    "s": "Home: a silent PC is said once, not twice"
-   },
-   {
-    "t": 1798521823,
-    "s": "Versions for the Agency landing"
-   },
-   {
-    "t": 1798521816,
-    "s": "Agency: shop drafts held back at publish, lead file on roofers without names"
    }
   ],
   "branches": []
