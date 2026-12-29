@@ -3838,7 +3838,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798541880,
+   "t": 1798549260,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3859,6 +3859,38 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1798549159,
+    "s": "Money soon: plainer first sentence, no mention of shifts"
+   },
+   {
+    "t": 1798548930,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798548898,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798548890,
+    "s": "Money soon: remote work only (testing websites from home first), in-person rows off"
+   },
+   {
+    "t": 1798545231,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798545203,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798545197,
+    "s": "Live chart: on the JARVIS test's no-button list; STATE for Tue 12-29 morning"
+   },
+   {
+    "t": 1798542032,
+    "s": "Site data after the 05:58 publish"
+   },
    {
     "t": 1798541820,
     "s": "Money soon hub: correct the paid-shifts row ($700 guess, no shift seen yet)"
@@ -3926,38 +3958,6 @@
    {
     "t": 1798526494,
     "s": "Agency tab, round two: shop names no longer cut, sky without streaks on small phones, tidy sideways"
-   },
-   {
-    "t": 1798526054,
-    "s": "Agency tab, round two: every picture final, stills made from the same film"
-   },
-   {
-    "t": 1798524853,
-    "s": "Agency tab, round two: final phone pictures, navy evening, recipe of the film saved"
-   },
-   {
-    "t": 1798524356,
-    "s": "Agency tab, round two: the house is film now, rendered by us and painted onto the live 3D roof (draft picture…"
-   },
-   {
-    "t": 1798522873,
-    "s": "Merge pc (71d25ae81 and later) into night-1228-ag-page"
-   },
-   {
-    "t": 1798522866,
-    "s": "Agency tab, round two: works sideways, the house comes back after the phone took the drawing away"
-   },
-   {
-    "t": 1798522803,
-    "s": "Site data after the Agency publish (v456)"
-   },
-   {
-    "t": 1798522683,
-    "s": "Agency tab, round two: call sheet in two taps, a still for phones that cannot draw, tests"
-   },
-   {
-    "t": 1798522371,
-    "s": "Versions and knowledge graph for the Agency landing"
    }
   ],
   "branches": [
