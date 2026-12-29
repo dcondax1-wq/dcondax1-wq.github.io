@@ -104,18 +104,17 @@
    ]
   },
   {
-   "text": "Ten genuinely untested Zlarior ideas (time stop, NY-open exit / breakeven, news exit / breakeven, stall exit, breakeven on a close, NR7 size-up, London build-up size-up, 18:00 gap against size-down), one pre-declared ve…",
+   "text": "Tested and rejected: 2026-12-29 Why LIT wins and loses (research/litwhy29/, PREREG first, live LIT, 0 versions tried, 1 MNQ, real fills): step 1 (+1R before the stop) is a coin flip outside Jan-Jun 2026; step 2…",
    "cat": "NQ strategy",
-   "d": "2026-11-18",
-   "strength": 2,
+   "d": "2026-12-29",
+   "strength": 1,
    "sources": [
-    "research/writeups/zeus-lab-lit-ideas-2026-11-18.md",
-    "research/writeups/second-sr.md"
+    "docs/TESTED_AND_REJECTED.md"
    ]
   },
   {
-   "text": "Tested and rejected: 2026-12-29 the idea mill's gate passes 0% of planted edges up to PF 1.50 and 0 of 10 published rules; its 2,600 runs after the first full pass were repeats. A mill \"0 passed\" is not evidenc…",
-   "cat": "process",
+   "text": "Tested and rejected: 2026-12-29 The old Kalshi bot's rules on Nov 11 - Dec 28 (research/kalshi29-oldbot/, PREREG first): Bitcoin hourly 97-98c 1,031 bets -$25.19, 90-94c 969 bets -$100.66, 15-minute favourites…",
+   "cat": "Kalshi",
    "d": "2026-12-29",
    "strength": 1,
    "sources": [
@@ -168,10 +167,10 @@
   }
  ],
  "counts": {
-  "NQ strategy": 39,
-  "Kalshi": 0,
+  "NQ strategy": 41,
+  "Kalshi": 1,
   "money": 1,
-  "process": 20,
+  "process": 17,
   "app": 0
  },
  "note": "Every lesson is a sentence lifted from a file in the repo; strength = how many independent files agree. Research notes, never a trade signal."
