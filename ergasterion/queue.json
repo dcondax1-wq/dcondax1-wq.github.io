@@ -3838,7 +3838,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798588140,
+   "t": 1798588320,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3859,6 +3859,10 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1798588293,
+    "s": "JARVIS reactor: the gamma chart shows in the shorter Data screen"
+   },
    {
     "t": 1798588055,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
@@ -3954,10 +3958,6 @@
    {
     "t": 1798583106,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1798583073,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
    }
   ],
   "branches": [
