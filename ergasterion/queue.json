@@ -347,6 +347,11 @@
   }
  ],
  "rejected_ref": [
+  "2026-12-29 Risk by setup and condition for Books B and C (research/oldyears29/LIVE.md, one version, weights from 2016-21; profit per $ of worst drop, flat - graded): Book B 6.85 - 7.19 on 2…",
+  "2026-12-29 Flat bigger size for Book B on a Builder 50K (research/oldyears29/SIZE.md): 6 / 10 micros -$87 / -$194 a month on days like 2025-26, passes 25% / 22%. Size has to shrink in wild…",
+  "PASSED (not rejected), 2026-12-29: Book B (big gap + first-hour break + noise area) and Book C (without noise) on June 2016 - Oct 15 2021, one reading, sealed plan, owner's yes \"Use it for…",
+  "2026-12-29 The other 11 locked rules and the strategy library on the same old years (research/oldyears29/, 115 rules can run, 15 frozen candidates + all together, one reading): 0 of 16 libr…",
+  "2026-12-29 LIT as taught, the same 6 versions again on repaired 2016-21 prices (the outside file's contract changes were off by two sessions): verdicts unchanged, -$565 to +$12 a month.",
   "2026-12-29 LIT as taught with other risk rules (research/lit/taught/PREREG_RISK.md, 24 lines, same trades, 2016 - Oct 2026): 1 micro, 1% or 0.5% of the balance, more on better setups, stop…",
   "2026-12-29 LIT the way it is taught, 1-minute chart and 3-minute break, June 2016 - Oct 20 2026 (research/lit/taught/, PREREG 075d92b53a first, 6 versions, one reading, free outside file ap…",
   "2026-12-29 LIT as it runs, on real 1-minute prices Oct 2021 - Dec 2025 (research/litwhy29/PREREG_OUTSIDE.md, one reading, free outside file the owner approved, matches our own 2026 minutes…",
@@ -355,12 +360,7 @@
   "2026-12-29 The old Kalshi bot's rules on Nov 11 - Dec 28 (research/kalshi29-oldbot/, PREREG first): Bitcoin hourly 97-98c 1,031 bets -$25.19, 90-94c 969 bets -$100.66, 15-minute favourites…",
   "2026-12-29 LIT unchanged in ONE account beside the break-out books (research/litcombo29/, PREREG first, 8 lines, 1 MNQ each, 4 ticks in / 2 out, $1.90; $ a month 2021-25 / 26H1 / 26H2): noi…",
   "2026-12-29 LIT-LITE, CORE-LIT and other LIT stop limits (audit lane, research/night1228/audit/, PREREG first, ~97 runs, 1 MNQ, 4 ticks in / 2 out, $1.90): LITE (plain sweep of day / week /…",
-  "2026-12-28 NIGHT1228 momentum (research/night1228/momentum/, PREREG c0a993b4 + 3 addenda, 1 MNQ, $1.90 + 4 / 2 ticks, 18:00-15:55 session form; $/month 2021-25 / 2026): hourly Turtle 20/10…",
-  "2026-12-28 s-trend C8s (hourly Turtle, WATCH since 12-22): the stop inside the entry bar was never checked and fills were 1 tick. At real fills +$13 to +$140 a month in 2021-25. Off WATCH.",
-  "LEADS, not proven, paper log only (forward.py): long NQ Sunday 18:00 to Monday 15:55 (+231 / +1,134); hourly 20/10 breakouts entered 09:30-15:55 only (+150 / +405, middle neighbour about +1…",
-  "2026-12-28 night1228 orb, published opening-range breakouts at real fills (research/night1228/orb/, PREREG e2996441, 72 versions, 1 MNQ, 4 / 2 ticks + $1.90; net 2021-25 / 26H1 / 26H2): Cra…",
-  "Same lane: Zarattini-Barbon-Aziz 2024 ATR-stop ORB 5 / 15 / 30 / 60 minutes, with and without relative volume: 2021-25 undecidable on 5-minute bars (5 minutes: -11,883 to +9,321, estimate -…",
-  "2026-12-28 NIGHT meanrev, textbook mean reversion at 1 MNQ and real fills (research/night1228/meanrev/, PREREG 004bc7d6 + addendum 1, 119 versions; net $ 2021-25 / 2026 H1 / H2): ten publis…"
+  "2026-12-28 NIGHT1228 momentum (research/night1228/momentum/, PREREG c0a993b4 + 3 addenda, 1 MNQ, $1.90 + 4 / 2 ticks, 18:00-15:55 session form; $/month 2021-25 / 2026): hourly Turtle 20/10…"
  ],
  "learnings": [
   {
@@ -849,6 +849,40 @@
  ],
  "lessons": [
   {
+   "text": "Tested and rejected: 2026-12-29 The other 11 locked rules and the strategy library on the same old years (research/oldyears29/, 115 rules can run, 15 frozen candidates + all together, one reading): 0 of 16 libr…",
+   "cat": "process",
+   "who": "dev",
+   "d": "2026-12-29",
+   "kind": "rejected",
+   "strength": 2,
+   "merged": 1,
+   "sources": [
+    {
+     "src": "docs/TESTED_AND_REJECTED.md",
+     "d": "2026-12-29"
+    },
+    {
+     "src": "research/writeups/ict-lab-2026-11-25.md",
+     "d": "2026-11-25"
+    }
+   ]
+  },
+  {
+   "text": "Tested and rejected: PASSED (not rejected), 2026-12-29: Book B (big gap + first-hour break + noise area) and Book C (without noise) on June 2016 - Oct 15 2021, one reading, sealed plan, owner's yes \"Use it for…",
+   "cat": "process",
+   "who": "dev",
+   "d": "2026-12-29",
+   "kind": "rejected",
+   "strength": 1,
+   "merged": 1,
+   "sources": [
+    {
+     "src": "docs/TESTED_AND_REJECTED.md",
+     "d": "2026-12-29"
+    }
+   ]
+  },
+  {
    "text": "Tested and rejected: 2026-12-29 Why LIT wins and loses (research/litwhy29/, PREREG first, live LIT, 0 versions tried, 1 MNQ, real fills): step 1 (+1R before the stop) is a coin flip outside Jan-Jun 2026; step 2…",
    "cat": "NQ strategy",
    "who": "dev",
@@ -867,6 +901,21 @@
    "text": "Tested and rejected: 2026-12-29 The old Kalshi bot's rules on Nov 11 - Dec 28 (research/kalshi29-oldbot/, PREREG first): Bitcoin hourly 97-98c 1,031 bets -$25.19, 90-94c 969 bets -$100.66, 15-minute favourites…",
    "cat": "Kalshi",
    "who": "kalshi",
+   "d": "2026-12-29",
+   "kind": "rejected",
+   "strength": 1,
+   "merged": 1,
+   "sources": [
+    {
+     "src": "docs/TESTED_AND_REJECTED.md",
+     "d": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "text": "Tested and rejected: 2026-12-29 Risk by setup and condition for Books B and C (research/oldyears29/LIVE.md, one version, weights from 2016-21; profit per $ of worst drop, flat - graded): Book B 6.85 - 7.19 on 2…",
+   "cat": "process",
+   "who": "dev",
    "d": "2026-12-29",
    "kind": "rejected",
    "strength": 1,
@@ -924,6 +973,21 @@
    ]
   },
   {
+   "text": "Tested and rejected: 2026-12-29 LIT as taught, the same 6 versions again on repaired 2016-21 prices (the outside file's contract changes were off by two sessions): verdicts unchanged, -$565 to +$12 a month.",
+   "cat": "NQ strategy",
+   "who": "dev",
+   "d": "2026-12-29",
+   "kind": "rejected",
+   "strength": 1,
+   "merged": 1,
+   "sources": [
+    {
+     "src": "docs/TESTED_AND_REJECTED.md",
+     "d": "2026-12-29"
+    }
+   ]
+  },
+  {
    "text": "Tested and rejected: 2026-12-29 LIT as taught with other risk rules (research/lit/taught/PREREG_RISK.md, 24 lines, same trades, 2016 - Oct 2026): 1 micro, 1% or 0.5% of the balance, more on better setups, stop…",
    "cat": "NQ strategy",
    "who": "dev",
@@ -954,6 +1018,21 @@
    ]
   },
   {
+   "text": "Tested and rejected: 2026-12-29 Flat bigger size for Book B on a Builder 50K (research/oldyears29/SIZE.md): 6 / 10 micros -$87 / -$194 a month on days like 2025-26, passes 25% / 22%. Size has to shrink in wild…",
+   "cat": "NQ strategy",
+   "who": "dev",
+   "d": "2026-12-29",
+   "kind": "rejected",
+   "strength": 1,
+   "merged": 1,
+   "sources": [
+    {
+     "src": "docs/TESTED_AND_REJECTED.md",
+     "d": "2026-12-29"
+    }
+   ]
+  },
+  {
    "text": "Tested and rejected: 2026-12-29 Bigger size / more MFFU accounts for the same trades (research/fleet29/, PREREG first, 4 plans, 25 size pairs picked on 2021-25 at half edge, 4,000 one-year paths): the strongest…",
    "cat": "process",
    "who": "dev",
@@ -969,53 +1048,8 @@
    ]
   },
   {
-   "text": "Tested and rejected: 2026-12-28 s-trend C8s (hourly Turtle, WATCH since 12-22): the stop inside the entry bar was never checked and fills were 1 tick. At real fills +$13 to +$140 a month in 2021-25. Off WATCH.",
-   "cat": "NQ strategy",
-   "who": "dev",
-   "d": "2026-12-28",
-   "kind": "rejected",
-   "strength": 1,
-   "merged": 1,
-   "sources": [
-    {
-     "src": "docs/TESTED_AND_REJECTED.md",
-     "d": "2026-12-28"
-    }
-   ]
-  },
-  {
-   "text": "Tested and rejected: 2026-12-28 night1228 orb, published opening-range breakouts at real fills (research/night1228/orb/, PREREG e2996441, 72 versions, 1 MNQ, 4 / 2 ticks + $1.90; net 2021-25 / 26H1 / 26H2): Cra…",
-   "cat": "process",
-   "who": "dev",
-   "d": "2026-12-28",
-   "kind": "rejected",
-   "strength": 1,
-   "merged": 1,
-   "sources": [
-    {
-     "src": "docs/TESTED_AND_REJECTED.md",
-     "d": "2026-12-28"
-    }
-   ]
-  },
-  {
    "text": "Tested and rejected: 2026-12-28 NIGHT1228 momentum (research/night1228/momentum/, PREREG c0a993b4 + 3 addenda, 1 MNQ, $1.90 + 4 / 2 ticks, 18:00-15:55 session form; $/month 2021-25 / 2026): hourly Turtle 20/10…",
    "cat": "NQ strategy",
-   "who": "dev",
-   "d": "2026-12-28",
-   "kind": "rejected",
-   "strength": 1,
-   "merged": 1,
-   "sources": [
-    {
-     "src": "docs/TESTED_AND_REJECTED.md",
-     "d": "2026-12-28"
-    }
-   ]
-  },
-  {
-   "text": "Tested and rejected: 2026-12-28 NIGHT meanrev, textbook mean reversion at 1 MNQ and real fills (research/night1228/meanrev/, PREREG 004bc7d6 + addendum 1, 119 versions; net $ 2021-25 / 2026 H1 / H2): ten publis…",
-   "cat": "process",
    "who": "dev",
    "d": "2026-12-28",
    "kind": "rejected",
@@ -1247,6 +1281,25 @@
    ]
   },
   {
+   "text": "As their own strategy, 11 of the 12 ICT concepts lose money in at least 2 of the 5 years (PO3 is green 4 of 5 but trades 0.16 a week for +$370 in 5 years), and 16 of the 23 standalone rules lose money in 2026 as well.",
+   "cat": "process",
+   "who": "dev",
+   "d": "2026-11-25",
+   "kind": "finding",
+   "strength": 2,
+   "merged": 1,
+   "sources": [
+    {
+     "src": "docs/TESTED_AND_REJECTED.md",
+     "d": "2026-12-29"
+    },
+    {
+     "src": "research/writeups/ict-lab-2026-11-25.md",
+     "d": "2026-11-25"
+    }
+   ]
+  },
+  {
    "text": "0 of 19 LIT variants and 0 of 7 ATLAS variants meet the pre-registered rule (= +25% trades, 2-week eval pass = today in BOTH 2026 halves, 2021-25 not worse, walk-forward = half the windows).",
    "cat": "NQ strategy",
    "who": "atlas",
@@ -1287,21 +1340,6 @@
    "sources": [
     {
      "src": "research/writeups/ict-lab2-2026-11-25.md",
-     "d": "2026-11-25"
-    }
-   ]
-  },
-  {
-   "text": "As their own strategy, 11 of the 12 ICT concepts lose money in at least 2 of the 5 years (PO3 is green 4 of 5 but trades 0.16 a week for +$370 in 5 years), and 16 of the 23 standalone rules lose money in 2026 as well.",
-   "cat": "process",
-   "who": "dev",
-   "d": "2026-11-25",
-   "kind": "finding",
-   "strength": 1,
-   "merged": 1,
-   "sources": [
-    {
-     "src": "research/writeups/ict-lab-2026-11-25.md",
      "d": "2026-11-25"
     }
    ]
@@ -1724,40 +1762,6 @@
     {
      "src": "research/writeups/atlas-edge-2026-11-20.md",
      "d": "2026-11-20"
-    }
-   ]
-  },
-  {
-   "text": "Owner - \"improve all of our strategies, there's things we can do to make more\".",
-   "cat": "money",
-   "who": "chrysos",
-   "d": "2026-11-19",
-   "kind": "rejected",
-   "strength": 2,
-   "merged": 2,
-   "sources": [
-    {
-     "src": "research/writeups/lit-more-money-2026-11-19.md",
-     "d": "2026-11-19"
-    },
-    {
-     "src": "research/writeups/atlas-more-money-2026-11-19.md",
-     "d": "2026-11-19"
-    }
-   ]
-  },
-  {
-   "text": "After reading the rejected list (ORBs, gap fades, every VWAP / band / RSI / turtle-soup fade, level sweep-reclaims in all 9 windows, the lunch squeeze / value-area / 80% rule / London fade, the famous published edges, d…",
-   "cat": "NQ strategy",
-   "who": "dev",
-   "d": "2026-11-19",
-   "kind": "rejected",
-   "strength": 1,
-   "merged": 1,
-   "sources": [
-    {
-     "src": "research/writeups/third-strategy-2026-11-18.md",
-     "d": "2026-11-19"
     }
    ]
   }
@@ -3834,7 +3838,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798581180,
+   "t": 1798588140,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3856,104 +3860,104 @@
   "available": true,
   "commits": [
    {
-    "t": 1798581170,
-    "s": "Site builder: the video page goes live too, with a check"
-   },
-   {
-    "t": 1798580800,
+    "t": 1798588055,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    },
    {
-    "t": 1798580768,
+    "t": 1798588024,
     "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
    },
    {
-    "t": 1798580760,
-    "s": "Watch the videos: a page where Google watches the LIT videos with his own free key"
+    "t": 1798588017,
+    "s": "JARVIS, the reactor look (preview, off by default); live-account test corrected (even risk); LIT video list r…"
    },
    {
-    "t": 1798579233,
+    "t": 1798585864,
+    "s": "LIVE.md: nine winning months in 2018, not seven"
+   },
+   {
+    "t": 1798585838,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    },
    {
-    "t": 1798579196,
+    "t": 1798585796,
     "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
    },
    {
-    "t": 1798579189,
-    "s": "LIT: risk rules tested (24 lines, none pass) and a video reader ready for the owner key"
+    "t": 1798585788,
+    "s": "Real account year by year; owner holds on a live account"
    },
    {
-    "t": 1798579090,
-    "s": "LIT risk plans: written down before the reading (owner asked if LIT says $250 a trade)"
-   },
-   {
-    "t": 1798578652,
+    "t": 1798585352,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    },
    {
-    "t": 1798578605,
+    "t": 1798585300,
     "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
    },
    {
-    "t": 1798578586,
-    "s": "LIT learned and tested the way it is taught: 10 years, 6 versions, no edge"
+    "t": 1798585292,
+    "s": "Practice version of Book B built and checked; privacy test no longer trips on packed pictures; video page on…"
    },
    {
-    "t": 1798578353,
-    "s": "LIT as taught on 1m/3m, 2016-2026: rules written down before the reading"
-   },
-   {
-    "t": 1798568876,
+    "t": 1798583884,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    },
    {
-    "t": 1798568839,
+    "t": 1798583856,
     "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
    },
    {
-    "t": 1798568832,
-    "s": "Strategy library ready for the old years: 115 published rules, one frozen pass mark, dry run on made-up marke…"
+    "t": 1798583851,
+    "s": "Real clock times in tonight's notes"
    },
    {
-    "t": 1798567203,
-    "s": "Old-years test ready: 15 locked rules on 2016-21, waits for the owner"
-   },
-   {
-    "t": 1798567009,
+    "t": 1798583828,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    },
    {
-    "t": 1798566977,
+    "t": 1798583802,
     "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
    },
    {
-    "t": 1798566971,
-    "s": "STATE: trading only tonight, side jobs off, unseen years 2016-21 found"
+    "t": 1798583797,
+    "s": "Books B and C on a real account: graded risk helps Book B, MFFU rules cost most of the money"
    },
    {
-    "t": 1798565789,
+    "t": 1798583711,
+    "s": "Plan for Books B and C on a real account without MFFU rules, before the run"
+   },
+   {
+    "t": 1798583606,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    },
    {
-    "t": 1798565755,
+    "t": 1798583576,
     "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
    },
    {
-    "t": 1798565748,
-    "s": "Finder round 12:30 ET: email route vetted, PC still silent"
+    "t": 1798583570,
+    "s": "Size study for Books B and C: size has to follow the market, 1 micro was only the yardstick"
    },
    {
-    "t": 1798564054,
+    "t": 1798583210,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    },
    {
-    "t": 1798564021,
+    "t": 1798583174,
     "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
    },
    {
-    "t": 1798564015,
-    "s": "State: agency by email route found, first two ready for the owner"
+    "t": 1798583168,
+    "s": "Old years: real clock times in the notes, practice build noted"
+   },
+   {
+    "t": 1798583106,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798583073,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
    }
   ],
   "branches": [

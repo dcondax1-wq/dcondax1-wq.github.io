@@ -54,6 +54,16 @@
    ]
   },
   {
+   "text": "Tested and rejected: 2026-12-29 The other 11 locked rules and the strategy library on the same old years (research/oldyears29/, 115 rules can run, 15 frozen candidates + all together, one reading): 0 of 16 libr…",
+   "cat": "process",
+   "d": "2026-12-29",
+   "strength": 2,
+   "sources": [
+    "docs/TESTED_AND_REJECTED.md",
+    "research/writeups/ict-lab-2026-11-25.md"
+   ]
+  },
+  {
    "text": "LIT run through it on ES loses -$1,056 per micro (-$13k at LIT size): no edge, as twice before.",
    "cat": "NQ strategy",
    "d": "2026-12-20",
@@ -71,6 +81,16 @@
    "sources": [
     "research/writeups/allstrats-2026-11-28.md",
     "research/writeups/eval-game.md"
+   ]
+  },
+  {
+   "text": "As their own strategy, 11 of the 12 ICT concepts lose money in at least 2 of the 5 years (PO3 is green 4 of 5 but trades 0.16 a week for +$370 in 5 years), and 16 of the 23 standalone rules lose money in 2026 as well.",
+   "cat": "process",
+   "d": "2026-11-25",
+   "strength": 2,
+   "sources": [
+    "docs/TESTED_AND_REJECTED.md",
+    "research/writeups/ict-lab-2026-11-25.md"
    ]
   },
   {
@@ -94,27 +114,8 @@
    ]
   },
   {
-   "text": "Owner - \"improve all of our strategies, there's things we can do to make more\".",
-   "cat": "money",
-   "d": "2026-11-19",
-   "strength": 2,
-   "sources": [
-    "research/writeups/lit-more-money-2026-11-19.md",
-    "research/writeups/atlas-more-money-2026-11-19.md"
-   ]
-  },
-  {
-   "text": "Tested and rejected: 2026-12-29 Why LIT wins and loses (research/litwhy29/, PREREG first, live LIT, 0 versions tried, 1 MNQ, real fills): step 1 (+1R before the stop) is a coin flip outside Jan-Jun 2026; step 2…",
-   "cat": "NQ strategy",
-   "d": "2026-12-29",
-   "strength": 1,
-   "sources": [
-    "docs/TESTED_AND_REJECTED.md"
-   ]
-  },
-  {
-   "text": "Tested and rejected: 2026-12-29 The old Kalshi bot's rules on Nov 11 - Dec 28 (research/kalshi29-oldbot/, PREREG first): Bitcoin hourly 97-98c 1,031 bets -$25.19, 90-94c 969 bets -$100.66, 15-minute favourites…",
-   "cat": "Kalshi",
+   "text": "Tested and rejected: PASSED (not rejected), 2026-12-29: Book B (big gap + first-hour break + noise area) and Book C (without noise) on June 2016 - Oct 15 2021, one reading, sealed plan, owner's yes \"Use it for…",
+   "cat": "process",
    "d": "2026-12-29",
    "strength": 1,
    "sources": [
@@ -169,8 +170,8 @@
  "counts": {
   "NQ strategy": 41,
   "Kalshi": 1,
-  "money": 1,
-  "process": 17,
+  "money": 0,
+  "process": 18,
   "app": 0
  },
  "note": "Every lesson is a sentence lifted from a file in the repo; strength = how many independent files agree. Research notes, never a trade signal."
