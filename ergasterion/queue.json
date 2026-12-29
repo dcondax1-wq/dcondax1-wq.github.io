@@ -3838,7 +3838,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798529400,
+   "t": 1798541880,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3859,6 +3859,38 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1798541820,
+    "s": "Money soon hub: correct the paid-shifts row ($700 guess, no shift seen yet)"
+   },
+   {
+    "t": 1798540669,
+    "s": "Merge remote-tracking branch 'origin/pc' into pc"
+   },
+   {
+    "t": 1798540669,
+    "s": "Kalshi paper clock 2026-12-29 AM: settled"
+   },
+   {
+    "t": 1798540246,
+    "s": "Kalshi cloud paper: 2026-12-29 (30 live-leg bets +$16.08; all legs 51 bets +$6.04)"
+   },
+   {
+    "t": 1798539586,
+    "s": "Kalshi paper clock 2026-12-29 AM: bet placed, settles 05:30 ET"
+   },
+   {
+    "t": 1798529985,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798529954,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798529947,
+    "s": "Site data after the call sheet publish (v458)"
+   },
    {
     "t": 1798528924,
     "s": "Versions for the call sheet landing"
@@ -3926,40 +3958,34 @@
    {
     "t": 1798522371,
     "s": "Versions and knowledge graph for the Agency landing"
-   },
-   {
-    "t": 1798522344,
-    "s": "Merge remote-tracking branch 'origin/pc' into pc"
-   },
-   {
-    "t": 1798522326,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1798522294,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1798522254,
-    "s": "Agency tab, round two: the roof is a real house in three dimensions (work in progress)"
-   },
-   {
-    "t": 1798522183,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1798522157,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1798522153,
-    "s": "Site data after the second hubs publish (v455)"
-   },
-   {
-    "t": 1798522029,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    }
   ],
-  "branches": []
+  "branches": [
+   {
+    "name": "worktree-agent-a280f8518b471d0aa",
+    "t": 1794697955,
+    "s": "OLYMPUS backup: the code is on branch pc"
+   },
+   {
+    "name": "worktree-agent-a9401dcfc210931a8",
+    "t": 1794697955,
+    "s": "OLYMPUS backup: the code is on branch pc"
+   },
+   {
+    "name": "worktree-agent-ab0f2d86185974d78",
+    "t": 1794697955,
+    "s": "OLYMPUS backup: the code is on branch pc"
+   },
+   {
+    "name": "worktree-agent-aba68264ffde19812",
+    "t": 1794697955,
+    "s": "OLYMPUS backup: the code is on branch pc"
+   },
+   {
+    "name": "worktree-agent-acd550450e3ed4302",
+    "t": 1794697955,
+    "s": "OLYMPUS backup: the code is on branch pc"
+   }
+  ]
  }
 }
