@@ -3806,7 +3806,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798657740,
+   "t": 1798672980,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3827,6 +3827,18 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1798672830,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798672797,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798672761,
+    "s": "Second brain: trades as light, the spine as a calendar, names close up, vessels and inner parts, finer folds"
+   },
    {
     "t": 1798657562,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
@@ -3914,18 +3926,6 @@
    {
     "t": 1798630379,
     "s": "STATE: the boxes and the notes reader are live"
-   },
-   {
-    "t": 1798630090,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1798630045,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1798629938,
-    "s": "Home: the Obsidian picture, version tags raised"
    }
   ],
   "branches": [
