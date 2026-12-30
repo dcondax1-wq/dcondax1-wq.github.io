@@ -176,7 +176,7 @@ async function openThing(x, li, b) {
   const was = li.querySelector('.mi-ob'); if (was) { was.remove(); b.setAttribute('aria-expanded', 'false'); return; } b.setAttribute('aria-expanded', 'true'); const h = el('div', 'mi-ob'); h.append(el('p', 'k', 'Opening')); li.append(h);
   const r = x.path ? await OS.run('file_read', { path: x.path }) : await OS.get('record/' + x.id); h.textContent = ''; const v = await views(); h.append(r && r.ok !== false ? v.record(x.path ? { kind: 'file', title: x.title, path: x.path, text: r.text || r.say } : r, ctx) : el('p', 'bad', (r && r.say) || 'That is not here any more.'));
 }
-const views = () => (V ? Promise.resolve(V) : import('./jarvis-views.js?v=2').then((m) => (V = m)));
+const views = () => (V ? Promise.resolve(V) : import('./jarvis-views.js?v=3').then((m) => (V = m)));
 const ctx = { get OS() { return OS; }, el, btn, things, facts, note, draft, calm, follow, go, get mission() { return cur; }, get asked() { return asked; } };
 
 /* ------------------------------------------------------------------ what came out */
@@ -228,14 +228,14 @@ export function follow(x, opt = {}) {
   if (opt.quiet) { on = on && false; } else show(opt.from); keep({ id: x, on, ...(opt.sel ? { sel: opt.sel, y: opt.y } : {}) }); return pull();
 }
 function show(from) {
-  if (!id) return; on = true; box.hidden = false; card.dataset.empty = '1'; if (W.JHOME) W.JHOME.mission(true); keep({ id, on: true }); tab.hidden = true; draw(); ticking(); if (!wide()) scrollTo({ top: 0 }); if (from && !calm()) settle(from); else if (!from) title.focus({ preventScroll: true });
+  if (!id) return; on = true; box.hidden = false; card.dataset.empty = '1'; if (W.JHOME) W.JHOME.mission(true); keep({ id, on: true }); tab.hidden = true; draw(); ticking(); scrollTo({ top: 0 }); if (from && !calm()) settle(from); else if (!from) title.focus({ preventScroll: true });
 }
 /** his words settle into the mission's name: from where he read them to where they stay (one move, transform only) */
 function settle(r) { const b = title.getBoundingClientRect(); if (!b.width || !r) return; const a = title.animate([{ transform: `translate(${r.left - b.left}px, ${r.top - b.top}px) scale(.72)`, opacity: .35, transformOrigin: '0 0' }, { transform: 'none', opacity: 1, transformOrigin: '0 0' }], { duration: 420, easing: 'cubic-bezier(.645,.045,.355,1)' }); a.id = 'settle'; }
 /** into a room with this very record in his hand (carry.js marks it there); the way back brings the same mission, step and scroll */
 const place = () => { if (id && on) keep({ id, on, sel, y: Math.round(scrollY), left: left.querySelector('.mi-plan').scrollTop }); };
 export async function go(room, x) {
-  place(); const rec = { ...(x || {}) }; let hash = ''; if (room === 'planner' && rec.id && OS) { try { await (await import('./os/today.js?v=1')).sync(OS); } catch (e) { /* the list stays as it is */ } const d = rec.due ? new Date(rec.due) : null; if (!d || d > new Date(new Date().setHours(23, 59, 59))) hash = '#tasks'; }
+  place(); const rec = { ...(x || {}) }; let hash = ''; if (room === 'planner' && rec.id && OS) { try { await (await import('./os/today.js?v=2')).sync(OS); } catch (e) { /* the list stays as it is */ } const d = rec.due ? new Date(rec.due) : null; if (!d || d > new Date(new Date().setHours(23, 59, 59))) hash = '#tasks'; }
   if (rec.id && OS) { const f = await OS.get('record/' + rec.id).catch(() => null); if (f && f.pid) rec.id = f.pid; }      // the Planner knows a task by its own id
   try { sessionStorage.setItem('olympus.carry', JSON.stringify({ room, id: String(rec.id || '').replace(/[^\w-]/g, '').slice(0, 40), kind: rec.kind, title: rec.title || rec.name || (cur && cur.title) || '', why: cur && on ? `From the mission "${cur.title}"` : 'From JARVIS', back: 1, hash, at: Date.now() })); } catch (e) { /* the room opens without the mark */ } let desk = null; try { desk = parent !== W && parent.DESK; } catch (e) { /* another site's frame */ } if (desk) desk.open(room); else location.href = room + '.html';
 }

@@ -3806,7 +3806,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798610940,
+   "t": 1798615560,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3828,104 +3828,104 @@
   "available": true,
   "commits": [
    {
-    "t": 1798610851,
-    "s": "Remember that: one memory on the phone, the engine's"
+    "t": 1798614961,
+    "s": "Versions moved for tonight middle publish"
    },
    {
-    "t": 1798610657,
-    "s": "The finished meeting brief is shown itself; phone pack; task list from the tests"
+    "t": 1798614917,
+    "s": "The phone pack with the builders' work of 2:15 AM"
    },
    {
-    "t": 1798610532,
-    "s": "Merge branch 'night-1230-j1' of /home/user/j1 into night-1230-j0"
-   },
-   {
-    "t": 1798610531,
+    "t": 1798614804,
     "s": "Merge branch 'night-1230-j3' of /home/user/j3 into night-1230-j0"
    },
    {
-    "t": 1798610531,
+    "t": 1798614690,
     "s": "Merge branch 'night-1230-j2' of /home/user/j2 into night-1230-j0"
    },
    {
-    "t": 1798610531,
-    "s": "wip"
+    "t": 1798614599,
+    "s": "Acceptance tests 1 and 10 of the brief through the real page; the claps row stands on the same edges; two clu…"
    },
    {
-    "t": 1798610516,
-    "s": "JARVIS: one announcement per answer for a screen reader, abilities of this computer and of the Mac side by si…"
+    "t": 1798614565,
+    "s": "Merge branch 'night-1230-j1' of /home/user/j1 into night-1230-j0"
    },
    {
-    "t": 1798610465,
-    "s": "Change things with a plain sentence: a task away, another name, a project on hold, what is late, hours by voi…"
+    "t": 1798614556,
+    "s": "Facts about the world with no AI and no key: Wikipedia quoted with its page, currencies, words, holidays; a q…"
    },
    {
-    "t": 1798610331,
-    "s": "Prepare me for my next client meeting: a timer too, and without a calendar he names the project; the release…"
+    "t": 1798614041,
+    "s": "Merge night-1230-j0 into j3; the what-if desk, the papers and the pitch move to jarvis-try.js/.css"
    },
    {
-    "t": 1798610160,
-    "s": "Saved copies come back paused, an unknown ending is flagged, a new build proves itself first, the morning rep…"
+    "t": 1798614000,
+    "s": "Merge branch 'night-1230-j0' of https://github.com/dcondax1-wq/Olympus into night-1230-j1 (again)"
    },
    {
-    "t": 1798610131,
-    "s": "JARVIS: the desk in small, where the windows would stand before one moves, and a way back that restores every…"
-   },
-   {
-    "t": 1798610059,
-    "s": "Merge night-1230-j0 into night-1230-j1"
-   },
-   {
-    "t": 1798610041,
-    "s": "The JARVIS core page test waits as long as the answer takes to read, and checks each sentence is read once"
-   },
-   {
-    "t": 1798609998,
-    "s": "Organize my downloads stays with the clean-up; sorting them into projects needs the word sort"
-   },
-   {
-    "t": 1798609789,
-    "s": "Merge remote-tracking branch 'lead/j0' into night-1230-j2"
-   },
-   {
-    "t": 1798609786,
-    "s": "JARVIS understands the plain sentences of a day without any AI: sums, units, days, people, lists, reminders a…"
-   },
-   {
-    "t": 1798609769,
-    "s": "Merge commit 'refs/tmp/j0' into night-1230-j3"
-   },
-   {
-    "t": 1798609747,
-    "s": "Phone pack with all three builders' work"
-   },
-   {
-    "t": 1798609714,
+    "t": 1798613990,
     "s": "Merge branch 'night-1230-j0' of https://github.com/dcondax1-wq/Olympus into night-1230-j1"
    },
    {
-    "t": 1798609681,
+    "t": 1798613964,
+    "s": "Test: nothing is read by a general refresh while he is offline (X28)"
+   },
+   {
+    "t": 1798613942,
+    "s": "Move, rename, copy or put away one file by its name; undo brings the file itself back; try again; acceptance…"
+   },
+   {
+    "t": 1798613881,
+    "s": "The phone pack with everything merged by 2 AM"
+   },
+   {
+    "t": 1798613770,
     "s": "Merge branch 'night-1230-j3' of /home/user/j3 into night-1230-j0"
    },
    {
-    "t": 1798609681,
-    "s": "Merge builder 2: speaks up by himself, protocols, set times by voice"
+    "t": 1798613769,
+    "s": "A routine he showed once: names and rules for its inputs, a look at it filled in for another client, and a ru…"
    },
    {
-    "t": 1798609661,
-    "s": "JARVIS: the Planner monitor comes forward for a finished or moved task too; plain names in the private try"
+    "t": 1798613752,
+    "s": "Merge branch 'night-1230-j1' of /home/user/j1 into night-1230-j0"
    },
    {
-    "t": 1798609626,
-    "s": "Merge builder 1: research checks, his own projects"
+    "t": 1798613736,
+    "s": "The bigger answers get screens of their own: the road to the money, one decision queue with exact versions, t…"
    },
    {
-    "t": 1798609607,
-    "s": "One note tool instead of two; clean up my downloads goes to the clean-up again"
+    "t": 1798613672,
+    "s": "Merge night-1230-j0 into j3 (what-if desk, papers and pitch live in core/tools_whatif.py)"
    },
    {
-    "t": 1798609569,
-    "s": "JARVIS checks what others wrote: articles on one claim, a citation, the first source of a number, a claim's t…"
+    "t": 1798613650,
+    "s": "The pitch studio: a private phone preview with the one thing better, the proof behind it, a draft email and a…"
+   },
+   {
+    "t": 1798613530,
+    "s": "Acceptance tests 2 to 7 in the owner's words; what needs my attention; likes for hours; a report out of a fil…"
+   },
+   {
+    "t": 1798613479,
+    "s": "When the internet or one provider drops: what is his goes on, what came from outside says how old it is, only…"
+   },
+   {
+    "t": 1798613398,
+    "s": "One brief, four papers: checklist, outline, email and change request share the facts; a corrected fact shows…"
+   },
+   {
+    "t": 1798613241,
+    "s": "Health report: each source confirmed, stale, disconnected, not answering or only a sample, with its last real…"
+   },
+   {
+    "t": 1798613202,
+    "s": "Merge remote-tracking branch 'lead/j0' into night-1230-j2"
+   },
+   {
+    "t": 1798613199,
+    "s": "Everyday words: the weather, is my site up, who needs me, whom to call, a new client, what I did, hurry up, r…"
    }
   ],
   "branches": [

@@ -1,7 +1,7 @@
 {
  "v": 1,
  "title": "Your trading week",
- "built": "2026-12-30 01:09 ET",
+ "built": "2026-12-30 02:26 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-12-28",
@@ -193,14 +193,14 @@
  "changes": {
   "n": 200,
   "items": [
-   "Remember that: one memory on the phone, the engine's",
-   "The finished meeting brief is shown itself; phone pack; task list from the tests",
-   "wip",
-   "JARVIS: one announcement per answer for a screen reader, abilities of this computer and of the Mac...",
-   "Change things with a plain sentence: a task away, another name, a project on hold, what is late,...",
-   "Prepare me for my next client meeting: a timer too, and without a calendar he names the project;...",
-   "Saved copies come back paused, an unknown ending is flagged, a new build proves itself first, the...",
-   "JARVIS: the desk in small, where the windows would stand before one moves, and a way back that..."
+   "Versions moved for tonight middle publish",
+   "The phone pack with the builders' work of 2:15 AM",
+   "Acceptance tests 1 and 10 of the brief through the real page; the claps row stands on the same...",
+   "Facts about the world with no AI and no key: Wikipedia quoted with its page, currencies, words,...",
+   "Test: nothing is read by a general refresh while he is offline (X28)",
+   "Move, rename, copy or put away one file by its name; undo brings the file itself back; try again;...",
+   "The phone pack with everything merged by 2 AM",
+   "A routine he showed once: names and rules for its inputs, a look at it filled in for another..."
   ]
  },
  "next": {
