@@ -3806,7 +3806,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798626840,
+   "t": 1798627440,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3827,6 +3827,14 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1798627391,
+    "s": "Guard: no page says ren:data without the numbers"
+   },
+   {
+    "t": 1798627339,
+    "s": "The list's own signal: the Planner panel follows it and the account tile keeps its number"
+   },
    {
     "t": 1798626770,
     "s": "Version tags: the NQ desk and the old trading page too"
@@ -3918,14 +3926,6 @@
    {
     "t": 1798624141,
     "s": "One name less in a sentence pattern"
-   },
-   {
-    "t": 1798624137,
-    "s": "One name less in a sentence pattern"
-   },
-   {
-    "t": 1798624101,
-    "s": "Three loaders with letter tags get new ones"
    }
   ],
   "branches": [
