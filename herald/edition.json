@@ -1,13 +1,13 @@
 {
  "v": 1,
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "number": 2,
- "built": "2026-12-29T23:52:05Z",
+ "built": "2026-12-30T00:02:25Z",
  "demo": false,
  "masthead": {
   "title": "The Olympus Herald",
   "motto": "Only what the files say",
-  "date_words": "Tuesday, 29 December 2026"
+  "date_words": "Wednesday, 30 December 2026"
  },
  "label": "Some stories rest on sample data and say so.",
  "lead": {
@@ -168,9 +168,9 @@
    "standfirst": "Who is building what today, straight from the lead's roster.",
    "body": [
     "The roster the lead keeps lists 10 build agents at work on OLYMPUS, each on a branch of its own.",
-    "On the bench today: Hellas: A world of 200+ cities built from the real research data.",
-    "Next to it: Pinakes: A browser for every table of data OLYMPUS has.",
-    "And a third: Fixer: Fixing the broken tests and phone-layout bugs in old apps.",
+    "On the bench today: Theme finisher: One calm AGORA look in every app; a unique accent per app.",
+    "Next to it: Hellas: A world of 200+ cities built from the real research data.",
+    "And a third: Pinakes: A browser for every table of data OLYMPUS has.",
     "Between them they cover 9 areas: arena, cities, data, design, factory, jarvis, quality, research, trading.",
     "The roster was last updated at 2026-11-11T01:10:00Z."
    ],
@@ -180,6 +180,16 @@
      "src": "handoff/agents_now.json",
      "calc": "count of agents",
      "raw": 10
+    },
+    {
+     "t": "Theme finisher",
+     "src": "handoff/agents_now.json",
+     "quote": true
+    },
+    {
+     "t": "One calm AGORA look in every app; a unique accent per app",
+     "src": "handoff/agents_now.json",
+     "quote": true
     },
     {
      "t": "Hellas",
@@ -198,16 +208,6 @@
     },
     {
      "t": "A browser for every table of data OLYMPUS has",
-     "src": "handoff/agents_now.json",
-     "quote": true
-    },
-    {
-     "t": "Fixer",
-     "src": "handoff/agents_now.json",
-     "quote": true
-    },
-    {
-     "t": "Fixing the broken tests and phone-layout bugs in old apps",
      "src": "handoff/agents_now.json",
      "quote": true
     },
@@ -959,48 +959,54 @@
   "note": "Savings are estimates. Sample offers, not real ones."
  },
  "weather": {
-  "level": "calm",
-  "text": "Calm: nothing rated medium or high is on today's calendar.",
+  "level": "busy",
+  "text": "Busy: a medium-impact release is on today's calendar.",
   "src": "pythia/events.json",
-  "events": [],
+  "events": [
+   {
+    "time": "14:00",
+    "title": "FOMC minutes 2:00 PM (Dec meeting)",
+    "impact": "med"
+   }
+  ],
   "note": "From the saved calendar. It is not a forecast of price."
  },
  "quiz": [
   {
-   "id": "f1",
-   "topic": "flat",
-   "q": "What time is the bot flat by?",
-   "o": [
-    "15:55 New York time",
-    "16:10, the firm's limit",
-    "Whenever the trade ends"
-   ],
-   "a": 0,
-   "why": "Flat at 15:55 ET. MFFU requires flat by 16:10, so 15:55 leaves a margin."
-  },
-  {
-   "id": "s3",
+   "id": "s4",
    "topic": "stop",
-   "q": "Price is close to your stop and you feel sure it will turn. Move the stop further away?",
+   "q": "Why is the stop at the protected low or high?",
    "o": [
-    "No. A stop never moves away from price",
-    "Yes, give the trade room",
-    "Yes, but only by a few points"
+    "If price takes it, the trade idea is wrong",
+    "It is always the tightest stop",
+    "It makes the target bigger"
    ],
    "a": 0,
-   "why": "The stop only ever moves toward safety: to break-even at 1R. Widening it turns a small loss into a big one."
+   "why": "That level is where the idea is proven wrong, so the loss is cut exactly there."
   },
   {
-   "id": "t1",
+   "id": "t2",
    "topic": "target",
-   "q": "How many targets does the plan have?",
+   "q": "Price reaches the target. You",
    "o": [
-    "One: the VIX-band objective, banked at 8R",
-    "Two or three, scaling out",
-    "None, I trail by feel"
+    "Bank it",
+    "Wait for a bit more",
+    "Move the target up"
    ],
    "a": 0,
-   "why": "One clear target, banked. No greed, no scaling by feel."
+   "why": "The target is the plan. Bank it and the trade is done."
+  },
+  {
+   "id": "g4",
+   "topic": "greed",
+   "q": "You missed a big move and feel FOMO. You",
+   "o": [
+    "Let it go: no chase outside the plan",
+    "Chase it",
+    "Chase it with bigger size"
+   ],
+   "a": 0,
+   "why": "No setup, no trade. The next valid setup comes; chasing costs money."
   }
  ],
  "interviews": [
@@ -1046,22 +1052,22 @@
    ]
   },
   {
-   "id": "builder:a1d36b03",
-   "name": "Ergasterion",
-   "title": "Build agent, factory",
+   "id": "builder:a43a2dae",
+   "name": "Jarvis home",
+   "title": "Build agent, jarvis",
    "src": "handoff/agents_now.json",
    "qa": [
     {
      "q": "What are you building?",
-     "a": "The agent factory: watch every worker and what it learned."
+     "a": "A clean, beautiful Jarvis first screen with a golden-hour courtyard."
     },
     {
      "q": "Where does your work live?",
-     "a": "On my own branch, worktree-agent-a1d36b031da943214. The lead merges it when it is ready."
+     "a": "On my own branch, worktree-agent-a43a2daec19cf8666. The lead merges it when it is ready."
     },
     {
      "q": "Which part of OLYMPUS is yours?",
-     "a": "The factory area."
+     "a": "The jarvis area."
     }
    ]
   }

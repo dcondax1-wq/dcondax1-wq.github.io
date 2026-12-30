@@ -3838,7 +3838,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798588320,
+   "t": 1798588920,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3859,6 +3859,18 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1798588897,
+    "s": "JARVIS reactor test: tap the core only once it is home again"
+   },
+   {
+    "t": 1798588516,
+    "s": "JARVIS reactor test: wait for the reaction, not a fixed time"
+   },
+   {
+    "t": 1798588428,
+    "s": "JARVIS reactor: the Data screen keeps its title and VIX; a test reads every screen title"
+   },
    {
     "t": 1798588293,
     "s": "JARVIS reactor: the gamma chart shows in the shorter Data screen"
@@ -3945,18 +3957,6 @@
    },
    {
     "t": 1798583210,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1798583174,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1798583168,
-    "s": "Old years: real clock times in the notes, practice build noted"
-   },
-   {
-    "t": 1798583106,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    }
   ],

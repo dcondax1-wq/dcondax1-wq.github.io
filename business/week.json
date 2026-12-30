@@ -1,7 +1,7 @@
 {
  "v": 1,
  "title": "Your trading week",
- "built": "2026-12-29 18:52 ET",
+ "built": "2026-12-29 19:02 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-12-28",
@@ -193,14 +193,14 @@
  "changes": {
   "n": 200,
   "items": [
+   "JARVIS reactor test: tap the core only once it is home again",
+   "JARVIS reactor test: wait for the reaction, not a fixed time",
+   "JARVIS reactor: the Data screen keeps its title and VIX; a test reads every screen title",
    "JARVIS reactor: the gamma chart shows in the shorter Data screen",
    "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)",
    "vault: rebuilt for this landing (tools/obsidian_brain.py)",
    "JARVIS, the reactor look (preview, off by default); live-account test corrected (even risk); LIT...",
-   "LIVE.md: nine winning months in 2018, not seven",
-   "Real account year by year; owner holds on a live account",
-   "Practice version of Book B built and checked; privacy test no longer trips on packed pictures;...",
-   "Real clock times in tonight's notes"
+   "LIVE.md: nine winning months in 2018, not seven"
   ]
  },
  "next": {
