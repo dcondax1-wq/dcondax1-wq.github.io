@@ -1,7 +1,7 @@
 {
  "v": 1,
  "title": "Your trading week",
- "built": "2026-12-30 06:29 ET",
+ "built": "2026-12-30 11:53 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-12-28",
@@ -10,7 +10,7 @@
   "complete": false,
   "sessions_done": 3
  },
- "pc": "PC last reported Dec 29 21:37 ET",
+ "pc": "PC: no report reached the cloud",
  "accounts": [
   {
    "key": "zlarior",
@@ -195,12 +195,12 @@
   "items": [
    "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)",
    "vault: rebuilt for this landing (tools/obsidian_brain.py)",
+   "Second brain: a real scanned brain in glass light, nerve fibres, vertebrae, clean body, sharper...",
+   "The second brain: his Obsidian as a living brain of light, seven shapes, six themes, from Home's...",
+   "Second-strategy route test: a trade booked at the account's fills must equal the broker's own...",
+   "Practice rules on top of the booking repair: the tested merge answer, not landed",
    "Home: the Obsidian picture, version tags raised",
-   "JARVIS knows the Obsidian box; the notes reader works on older iPads too",
-   "Home: Chart and Obsidian are picture boxes like the others; the Obsidian page on the phone shows...",
-   "State; version tags",
-   "The phone-notes inbox skips our own video notes",
-   "State and release note, Wed 6 AM"
+   "JARVIS knows the Obsidian box; the notes reader works on older iPads too"
   ]
  },
  "next": {
@@ -265,16 +265,7 @@
  },
  "best": null,
  "worst": null,
- "kalshi": {
-  "src": "PC status post (card)",
-  "mode": "paper",
-  "loss_used": 0.0,
-  "loss_stop": 13.75,
-  "last": "WWLWWLWWWW",
-  "bets_total": 55,
-  "won_pct": 65,
-  "line": "K8 (paper): $0 of the $13.75 weekly loss stop used; last 10 bets WWLWWLWWWW; 55 bets so far, 65% won."
- },
+ "kalshi": null,
  "calendar": [
   {
    "date": "2027-01-04",
@@ -339,11 +330,11 @@
   }
  ],
  "missing": [
-  "PC live numbers: last report Dec 29 21:37 ET"
+  "PC live numbers: the PC has not reported here"
  ],
  "sources": {
-  "trades": "PC status post, trade log",
+  "trades": "trade log",
   "plan_updated": "2026-12-18",
-  "board_pc": "Dec 29 21:37 ET"
+  "board_pc": null
  }
 }

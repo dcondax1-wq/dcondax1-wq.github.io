@@ -3806,7 +3806,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798630140,
+   "t": 1798649640,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3827,6 +3827,58 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1798643741,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798643678,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798643670,
+    "s": "Second brain: a real scanned brain in glass light, nerve fibres, vertebrae, clean body, sharper notes"
+   },
+   {
+    "t": 1798641953,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798641893,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798641878,
+    "s": "The second brain: his Obsidian as a living brain of light, seven shapes, six themes, from Home's Obsidian box"
+   },
+   {
+    "t": 1798634441,
+    "s": "STATE: booking repair green in every run part"
+   },
+   {
+    "t": 1798633732,
+    "s": "Second-strategy route test: a trade booked at the account's fills must equal the broker's own reports (parts…"
+   },
+   {
+    "t": 1798633222,
+    "s": "Practice rules on top of the booking repair: the tested merge answer, not landed"
+   },
+   {
+    "t": 1798632788,
+    "s": "STATE: booking repair is on pc, long test passed"
+   },
+   {
+    "t": 1798630493,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798630459,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798630379,
+    "s": "STATE: the boxes and the notes reader are live"
+   },
    {
     "t": 1798630090,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
@@ -3874,58 +3926,6 @@
    {
     "t": 1798627787,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1798627750,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1798627743,
-    "s": "State and release note, Wed 6 AM"
-   },
-   {
-    "t": 1798627391,
-    "s": "Guard: no page says ren:data without the numbers"
-   },
-   {
-    "t": 1798627339,
-    "s": "The list's own signal: the Planner panel follows it and the account tile keeps its number"
-   },
-   {
-    "t": 1798626770,
-    "s": "Version tags: the NQ desk and the old trading page too"
-   },
-   {
-    "t": 1798626724,
-    "s": "Trading back under its size limit"
-   },
-   {
-    "t": 1798626564,
-    "s": "Version tags"
-   },
-   {
-    "t": 1798626551,
-    "s": "Merge branch 'night-1230-j0' of /home/user/os into pc"
-   },
-   {
-    "t": 1798626551,
-    "s": "Ledger: all jobs rerun on the morning version"
-   },
-   {
-    "t": 1798626355,
-    "s": "JARVIS: the Planner panel shows the task he just gave, and open tasks without a day"
-   },
-   {
-    "t": 1798626218,
-    "s": "The power-cut test takes a longer mission on a fast machine"
-   },
-   {
-    "t": 1798625719,
-    "s": "Version tags"
-   },
-   {
-    "t": 1798625679,
-    "s": "Merge branch 'night-1230-j0' of /home/user/os into pc"
    }
   ],
   "branches": [
