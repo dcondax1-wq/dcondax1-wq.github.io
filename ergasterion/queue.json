@@ -3806,7 +3806,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798625220,
+   "t": 1798625820,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3827,6 +3827,26 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1798625719,
+    "s": "Version tags"
+   },
+   {
+    "t": 1798625679,
+    "s": "Merge branch 'night-1230-j0' of /home/user/os into pc"
+   },
+   {
+    "t": 1798625678,
+    "s": "Trading: a price is only measured against the open of its own night, and an older chart names its day"
+   },
+   {
+    "t": 1798625606,
+    "s": "The phone's engine rebuilt"
+   },
+   {
+    "t": 1798625592,
+    "s": "Test visits: the page moves instead of scrolling, so no picture comes out empty on a Mac"
+   },
    {
     "t": 1798625156,
     "s": "Merge branch 'night-1230-j0' of /home/user/os into pc"
@@ -3906,26 +3926,6 @@
    {
     "t": 1798623759,
     "s": "Phone engine rebuilt"
-   },
-   {
-    "t": 1798623759,
-    "s": "Merge night-1230-j0 into j2"
-   },
-   {
-    "t": 1798623758,
-    "s": "Merge branch 'night-1230-j3' of /home/user/j3 into night-1230-j0"
-   },
-   {
-    "t": 1798623757,
-    "s": "Merge branch 'night-1230-j2' of /home/user/j2 into night-1230-j0"
-   },
-   {
-    "t": 1798623756,
-    "s": "A client asks for a change: on the list, with what the agreement includes; how clients can pay"
-   },
-   {
-    "t": 1798623755,
-    "s": "A page picture that comes out empty is taken again another way"
    }
   ],
   "branches": [
