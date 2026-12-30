@@ -3806,7 +3806,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798622040,
+   "t": 1798625220,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3828,104 +3828,104 @@
   "available": true,
   "commits": [
    {
-    "t": 1798621906,
+    "t": 1798625156,
     "s": "Merge branch 'night-1230-j0' of /home/user/os into pc"
    },
    {
-    "t": 1798621898,
-    "s": "Test bench: what a real Mac cannot do in a test is skipped, not red"
+    "t": 1798625155,
+    "s": "Ledger rerun on the morning version"
    },
    {
-    "t": 1798621714,
-    "s": "Merge branch 'night-1230-j1' of /home/user/j1 into night-1230-j0"
+    "t": 1798625153,
+    "s": "The hub test lets a spoken answer finish"
    },
    {
-    "t": 1798621681,
-    "s": "Version numbers after the small phone fixes"
+    "t": 1798624970,
+    "s": "A change put away stays away when the two lists join"
    },
    {
-    "t": 1798621667,
-    "s": "The core page test waits for the next picture up to six seconds instead of 0.6: a busy machine is no fault, a…"
+    "t": 1798624464,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    },
    {
-    "t": 1798621665,
+    "t": 1798624403,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798624396,
+    "s": "A half sentence from a link asks to be finished; STATE for the morning"
+   },
+   {
+    "t": 1798624273,
     "s": "Merge branch 'night-1230-j0' of /home/user/os into pc"
    },
    {
-    "t": 1798621620,
-    "s": "Merge commit 'refs/tmp/j0' into night-1230-j3"
-   },
-   {
-    "t": 1798621620,
-    "s": "Small phone, Display Zoom and large letters: nothing cut, nothing on top of each other, every button 44 px on…"
-   },
-   {
-    "t": 1798621586,
-    "s": "Merge branch 'night-1230-j0' of /home/user/os into pc"
-   },
-   {
-    "t": 1798621554,
-    "s": "Phone engine rebuilt"
-   },
-   {
-    "t": 1798621553,
-    "s": "Merge branch 'night-1230-j2' of /home/user/j2 into night-1230-j0"
-   },
-   {
-    "t": 1798621553,
-    "s": "Merge branch 'night-1230-j1' of /home/user/j1 into night-1230-j0"
-   },
-   {
-    "t": 1798621509,
-    "s": "Papers understand everyday words: I need an invoice, who has not paid, make it 1200, due Friday, cedar signed…"
-   },
-   {
-    "t": 1798621429,
-    "s": "The order of a task stands in the list, checked in a browser; what is due today is never shown as \"can wait\""
-   },
-   {
-    "t": 1798621415,
-    "s": "Tests use invented towns"
-   },
-   {
-    "t": 1798621389,
-    "s": "New version numbers for tonight's JARVIS"
-   },
-   {
-    "t": 1798621330,
-    "s": "Merge branch 'night-1230-j0' of /home/user/os into pc"
-   },
-   {
-    "t": 1798621317,
-    "s": "Is the PC on: the page answers when the engine cannot see it"
-   },
-   {
-    "t": 1798621225,
-    "s": "Merge night-1230-j0 into j2"
-   },
-   {
-    "t": 1798621168,
-    "s": "Merge branch 'night-1230-j1' of /home/user/j1 into night-1230-j0"
-   },
-   {
-    "t": 1798621153,
-    "s": "A mail about an invoice is a mail; a card number never lands on a paper; a blank picture is taken again"
-   },
-   {
-    "t": 1798621137,
-    "s": "Merge night-1230-j0 into j2"
-   },
-   {
-    "t": 1798621133,
-    "s": "Search reads only the records that hold enough of his words; the buttons under a paper look like buttons"
-   },
-   {
-    "t": 1798621003,
+    "t": 1798624210,
     "s": "Merge branch 'night-1230-j0' of https://github.com/dcondax1-wq/Olympus into night-1230-j1"
    },
    {
-    "t": 1798620932,
-    "s": "The link rule in a real browser: an order waits, a question is answered, a passed-on link gets nothing; an in…"
+    "t": 1798624210,
+    "s": "The HUD test allows a still picture to be drawn once more when a fact arrives late"
+   },
+   {
+    "t": 1798624141,
+    "s": "One name less in a sentence pattern"
+   },
+   {
+    "t": 1798624137,
+    "s": "One name less in a sentence pattern"
+   },
+   {
+    "t": 1798624101,
+    "s": "Three loaders with letter tags get new ones"
+   },
+   {
+    "t": 1798624090,
+    "s": "No old screens: Videos is a current page, the microphone lives in jarvis-voice.js"
+   },
+   {
+    "t": 1798624000,
+    "s": "JARVIS morning version: one list with the Planner, paid invoices, evenings, the emails first on Agency, one p…"
+   },
+   {
+    "t": 1798623924,
+    "s": "Merge branch 'night-1230-j2' of /home/user/j2 into night-1230-j0"
+   },
+   {
+    "t": 1798623776,
+    "s": "Merge branch 'night-1230-j0' of https://github.com/dcondax1-wq/Olympus into night-1230-j1"
+   },
+   {
+    "t": 1798623776,
+    "s": "Merge night-1230-j0 into j2"
+   },
+   {
+    "t": 1798623776,
+    "s": "The link test waits for a page that is still changing"
+   },
+   {
+    "t": 1798623759,
+    "s": "Phone engine rebuilt"
+   },
+   {
+    "t": 1798623759,
+    "s": "Merge night-1230-j0 into j2"
+   },
+   {
+    "t": 1798623758,
+    "s": "Merge branch 'night-1230-j3' of /home/user/j3 into night-1230-j0"
+   },
+   {
+    "t": 1798623757,
+    "s": "Merge branch 'night-1230-j2' of /home/user/j2 into night-1230-j0"
+   },
+   {
+    "t": 1798623756,
+    "s": "A client asks for a change: on the list, with what the agreement includes; how clients can pay"
+   },
+   {
+    "t": 1798623755,
+    "s": "A page picture that comes out empty is taken again another way"
    }
   ],
   "branches": [
