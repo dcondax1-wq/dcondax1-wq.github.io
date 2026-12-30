@@ -1866,7 +1866,7 @@
  ],
  "events": [
   {
-   "t": 1798510200,
+   "t": 1798596060,
    "who": "dev",
    "kind": "run",
    "ok": true,
@@ -1874,7 +1874,7 @@
    "src": "research/runs"
   },
   {
-   "t": 1798510200,
+   "t": 1798596060,
    "who": "atlas",
    "kind": "run",
    "ok": true,
@@ -3440,38 +3440,6 @@
    "ok": true,
    "text": "Write-up (adopt-candidate): ATLAS deep edge (2026-11-15) - the losers are not in the trades but in the account; a \"zombie-eval rule\" lift…",
    "src": "research/writeups/2026-11-15-atlas-deep.md"
-  },
-  {
-   "t": 1794689460,
-   "who": "dev",
-   "kind": "run",
-   "ok": true,
-   "text": "2 research runs stored (risk): 1 adopted, 1 open.",
-   "src": "research/runs"
-  },
-  {
-   "t": 1794682860,
-   "who": "dev",
-   "kind": "run",
-   "ok": true,
-   "text": "1 research run stored (other): 1 adopted.",
-   "src": "research/runs"
-  },
-  {
-   "t": 1794657600,
-   "who": "dev",
-   "kind": "writeup",
-   "ok": true,
-   "text": "Write-up (info): Prop-firm affiliate income (2026-11-14) - $500 a month takes about 35-45 referred purchases every month; most…",
-   "src": "research/writeups/affiliate-income-2026-11-14.md"
-  },
-  {
-   "t": 1794657600,
-   "who": "dev",
-   "kind": "writeup",
-   "ok": true,
-   "text": "Write-up (adopt-candidate): Account #4 (A4, 2026-11-14) - a LucidPro 50K that copies Zlarior is the same bet twice - it passes and fails…",
-   "src": "research/writeups/account-4-2026-11-14.md"
   }
  ],
  "pipeline": {
@@ -3838,7 +3806,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798597740,
+   "t": 1798605240,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3860,104 +3828,104 @@
   "available": true,
   "commits": [
    {
-    "t": 1798597692,
-    "s": "JARVIS opens as the October 7 reactor (owner: \"B should appear\"); the room stays one tap away; Videos goes ba…"
+    "t": 1798605132,
+    "s": "JARVIS worker: the voice page files at their new tag"
    },
    {
-    "t": 1798596829,
-    "s": "Shorter comments: the old Trading page is inside its size limit again"
+    "t": 1798604993,
+    "s": "One JARVIS live: violet reactor everywhere, his new voice, the engine in the phone; file versions"
    },
    {
-    "t": 1798596802,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+    "t": 1798604952,
+    "s": "Merge branch 'night-1230-j0' into pc"
    },
    {
-    "t": 1798596722,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+    "t": 1798604948,
+    "s": "The phone pack goes through the site's privacy pass; a guard keeps it that way"
    },
    {
-    "t": 1798596714,
-    "s": "Tonight goes live: Videos and Obsidian on the map, notes waiting on a phone say so, checks wait for the resul…"
+    "t": 1798604646,
+    "s": "Merge branch 'night-1230-j3' into night-1230-j0"
    },
    {
-    "t": 1798596220,
-    "s": "Olympus core goes in: JARVIS reactor, FRIDAY, EDITH, the desk, videos, Obsidian journal, connections, clean-u…"
+    "t": 1798604646,
+    "s": "Merge builder 2: context, watching, his rules for news"
    },
    {
-    "t": 1798595843,
-    "s": "EDITH: a day stamp is the day here, so evening leads are not refused"
+    "t": 1798604578,
+    "s": "The ring says what is true (this phone, waking up, computer not connected), a sign with Stop while the microp…"
    },
    {
-    "t": 1798595784,
-    "s": "Merge branch 'night-1229-os-obsidian' of https://github.com/dcondax1-wq/Olympus into night-1229-os"
+    "t": 1798604507,
+    "s": "Merge commit 'refs/tmp/j0' into night-1230-j3"
    },
    {
-    "t": 1798595695,
-    "s": "Journal: the accounts security checklist is written down too"
+    "t": 1798604507,
+    "s": "Briefings: every line opens its source at the words it stands on"
    },
    {
-    "t": 1798595603,
-    "s": "Every page brings the notes script; Obsidian and Videos on the map of pages; an unconnected phone keeps its n…"
+    "t": 1798604463,
+    "s": "Merge branch 'night-1230-j0' into night-1230-j1"
    },
    {
-    "t": 1798595476,
-    "s": "Desk menu fits a laptop screen with the two new entries"
+    "t": 1798604434,
+    "s": "The ledger is written by the lead's tool only"
    },
    {
-    "t": 1798595437,
-    "s": "Join the Obsidian lane: every dashboard writes what he does into his vault; Obsidian and Videos in the desk m…"
+    "t": 1798604428,
+    "s": "The Mac and the PC say hello in his own voice, never the computer's; in a meeting the page stays silent and s…"
    },
    {
-    "t": 1798595388,
-    "s": "Dashboards into his Obsidian vault: journal.js (core, private vault or waiting on the device), the Obsidian s…"
+    "t": 1798604407,
+    "s": "Phone and Mac on the map"
    },
    {
-    "t": 1798595236,
-    "s": "Mind screen test waits for the result, not for a fixed time"
+    "t": 1798604378,
+    "s": "Where a project stands and how it got there: last decision, two sessions, who changed it, what it hangs on, a…"
    },
    {
-    "t": 1798594869,
-    "s": "Join the video lane: Google watches the videos he pastes, one Obsidian note each"
+    "t": 1798604375,
+    "s": "Voice and pictures in the engine (J165, J166, J170-J180): silent in meetings, thirty seconds, read before yes…"
    },
    {
-    "t": 1798594822,
-    "s": "Videos: the desk screen, his own videos on the site page, the guide"
+    "t": 1798604345,
+    "s": "Merge commit 'refs/tmp/j2' into night-1230-j3"
    },
    {
-    "t": 1798594683,
-    "s": "Everything he says and does lands in his Obsidian vault: queue, day files, take back, whole notes, work found"
+    "t": 1798604345,
+    "s": "Merge commit 'refs/tmp/j0' into night-1230-j3"
    },
    {
-    "t": 1798594409,
-    "s": "Merge remote-tracking branch 'o/obs' into night-1229-os"
+    "t": 1798604345,
+    "s": "Search keeps every result and folds other clients only on the screen; records are carried by the Planner's ow…"
    },
    {
-    "t": 1798594394,
-    "s": "JARVIS phone: reactor at the size of his picture, words clear of the buttons; Home counts hand trades"
+    "t": 1798604278,
+    "s": "Views: payments open under their line, whole phrases in a comparison, runs that really ran, other clients sta…"
    },
    {
-    "t": 1798594304,
-    "s": "Chat test waits for its background helpers before cleaning up"
+    "t": 1798604119,
+    "s": "Dates that work on Windows, one owner per sentence, phone engine pack, ledger"
    },
    {
-    "t": 1798594268,
-    "s": "Videos: a queue that lets Google watch YouTube for $0 and writes one Obsidian note each; first list of 97 che…"
+    "t": 1798604093,
+    "s": "What JARVIS watches and how news reaches him: approvals, usage, sites, forms, files, meetings, risk, decision…"
    },
    {
-    "t": 1798594203,
-    "s": "Every Claude chat goes into his Obsidian vault by itself (hooks + backfill); one shared scrub"
+    "t": 1798604052,
+    "s": "Merge the three builders: screens, voice, productivity"
    },
    {
-    "t": 1798593952,
-    "s": "Project files work on the PC too; two tests fit a fast Mac; Mac lane joined"
+    "t": 1798603967,
+    "s": "Merge branch 'night-1230-j2' of /home/user/j2 into night-1230-j0"
    },
    {
-    "t": 1798593844,
-    "s": "Merge branch 'night-1229-os-mac' of https://github.com/dcondax1-wq/olympus into night-1229-os"
+    "t": 1798603967,
+    "s": "Merge branch 'night-1230-j1' of /home/user/j1 into night-1230-j0"
    },
    {
-    "t": 1798593819,
-    "s": "JARVIS reactor: dust, haze, ring words and disc matched to the October 7 picture; never the flat look while i…"
+    "t": 1798603966,
+    "s": "The phone hands to the Mac what it cannot do itself, and keeps both in step"
    }
   ],
   "branches": [

@@ -1,7 +1,7 @@
 {
  "v": 1,
  "title": "Your trading week",
- "built": "2026-12-29 21:29 ET",
+ "built": "2026-12-29 23:34 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-12-28",
@@ -10,7 +10,7 @@
   "complete": false,
   "sessions_done": 2
  },
- "pc": "PC last reported Dec 29 21:21 ET",
+ "pc": "PC last reported Dec 29 21:37 ET",
  "accounts": [
   {
    "key": "zlarior",
@@ -161,8 +161,8 @@
    "exp_src": "backtest_live.json (2026 Jul-Oct / Jan-Jun)",
    "exp_usd_week": 245.0,
    "plan_usd_month": 2656.0,
-   "verdict": "paused",
-   "why": "Trading is off until Feb 1 (your call)."
+   "verdict": "on track",
+   "why": "$0 vs about $245 expected"
   },
   {
    "name": "ATLAS",
@@ -182,25 +182,25 @@
    "exp_src": "edge_health.json (40-session medians, 2026)",
    "exp_usd_week": 46.0,
    "plan_usd_month": 500.0,
-   "verdict": "paused",
-   "why": "Trading is off until Feb 1 (your call)."
+   "verdict": "on track",
+   "why": "$0 vs about $46 expected"
   }
  ],
  "light": {
   "light": "RED",
-  "line": "Edge health: RED · last 40 sessions PF 0.02 vs 2026 H1 3.91 · data to Dec 23"
+  "line": "Edge health: RED · last 40 sessions PF 0.02 vs 2026 H1 3.91 · data to Dec 28"
  },
  "changes": {
   "n": 200,
   "items": [
-   "JARVIS opens as the October 7 reactor (owner: \"B should appear\"); the room stays one tap away;...",
-   "Shorter comments: the old Trading page is inside its size limit again",
-   "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)",
-   "vault: rebuilt for this landing (tools/obsidian_brain.py)",
-   "Tonight goes live: Videos and Obsidian on the map, notes waiting on a phone say so, checks wait...",
-   "EDITH: a day stamp is the day here, so evening leads are not refused",
-   "Journal: the accounts security checklist is written down too",
-   "Every page brings the notes script; Obsidian and Videos on the map of pages; an unconnected phone..."
+   "JARVIS worker: the voice page files at their new tag",
+   "One JARVIS live: violet reactor everywhere, his new voice, the engine in the phone; file versions",
+   "The phone pack goes through the site's privacy pass; a guard keeps it that way",
+   "The ring says what is true (this phone, waking up, computer not connected), a sign with Stop while...",
+   "Briefings: every line opens its source at the words it stands on",
+   "The ledger is written by the lead's tool only",
+   "The Mac and the PC say hello in his own voice, never the computer's; in a meeting the page stays...",
+   "Phone and Mac on the map"
   ]
  },
  "next": {
@@ -222,14 +222,46 @@
   "steps": []
  },
  "pace": {
-  "usd_month": null,
-  "basis": "hold",
-  "line": "No pace: trading is off until Feb 1 (your call). This week's trades came to $0 on the practice accounts, all before the pause. That is not cash: only a payout is."
+  "usd_month": 0.0,
+  "line": "On pace for $0 a month (estimate: this week's $0 x 4.3; one week is noise, the plan says about $3,156). Eval $ is not cash until the account passes and pays out.",
+  "basis": "this week"
  },
  "twins": {
-  "to": "2026-12-23",
-  "bots": [],
-  "note": "no bars for this week yet"
+  "to": "2026-12-28",
+  "days": [
+   "2026-12-28"
+  ],
+  "bots": [
+   {
+    "name": "Zlarior",
+    "rows": [],
+    "n": {
+     "matched": 0,
+     "missed": 0,
+     "extra": 0,
+     "not live yet": 0
+    },
+    "twin_r": 0,
+    "live_r": 0,
+    "verdict": "same as the twin",
+    "line": "twin 0 trades +0.00R, live 0 trades +0.00R."
+   },
+   {
+    "name": "ATLAS",
+    "rows": [],
+    "n": {
+     "matched": 0,
+     "missed": 0,
+     "extra": 0,
+     "not live yet": 0
+    },
+    "twin_r": 0,
+    "live_r": 0,
+    "verdict": "same as the twin",
+    "line": "twin 0 trades +0.00R, live 0 trades +0.00R."
+   }
+  ],
+  "note": "R only (the twin's $ is at the research size). Days after the cloud's last bars are not compared."
  },
  "best": null,
  "worst": null,
@@ -306,10 +338,12 @@
    "src": "Decide card"
   }
  ],
- "missing": [],
+ "missing": [
+  "PC live numbers: last report Dec 29 21:37 ET"
+ ],
  "sources": {
   "trades": "PC status post, trade log",
   "plan_updated": "2026-12-18",
-  "board_pc": "Dec 29 21:21 ET"
+  "board_pc": "Dec 29 21:37 ET"
  }
 }
