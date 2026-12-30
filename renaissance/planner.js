@@ -17,8 +17,8 @@ import { renderCal, openEvent, openItem } from './plancal.js?v=11';
 import { renderProjects, openGoal, openProject } from './plangoal.js?v=9';
 import { renderFocus, renderHabits, renderReview, tick, focusTask } from './planlife.js?v=9';
 import { renderWeekly, addWeeklyGoal, editPriorities, addWin, addWaiting, addTaskSheet, editWin, editWaiting } from './wcweek.js?v=10';
-import { renderDaily } from './wcday.js?v=15';
-import { gestures, arm } from './wcgest.js?v=4';
+import { renderDaily } from './wcday.js?v=16';
+import { gestures, arm } from './wcgest.js?v=5';
 
 /* ------------------------------------------------------------------ routes */
 const MAIN = {
@@ -380,6 +380,7 @@ function boot() {
   render(); loadHost();
   /* the other departments warm up in the background once the landing page is drawn (they are small; no request leaves this site) */
   setTimeout(() => { mod('wctasks.js'); mod('wcgoals.js'); mod('wcmore.js'); }, 900);
+  getJSON('trading_state.json').then((j) => { const q = j && j.pause; A.pause = q && /^\d{4}-\d\d-\d\d$/.test(q.until || '') ? { from: String(q.from || ''), until: q.until } : null; if (A.pause && A.route === 'daily' && calm()) render(); });
   getJSON('../pc_off.json').then((j) => { A.pcOff = j && Array.isArray(j.days) ? j.days : []; if (A.route === 'daily' && calm()) render(); });
   /* the agency bot's list with his Approve / Skip taps (read only, 'agency.bot.v1'): what a free hour is offered when his own list has nothing for it (wcdawn.js) */
   getJSON('agency_bot.json').then((j) => {

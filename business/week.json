@@ -1,7 +1,7 @@
 {
  "v": 1,
  "title": "Your trading week",
- "built": "2026-12-30 02:26 ET",
+ "built": "2026-12-30 04:14 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-12-28",
@@ -193,14 +193,14 @@
  "changes": {
   "n": 200,
   "items": [
-   "Versions moved for tonight middle publish",
-   "The phone pack with the builders' work of 2:15 AM",
-   "Acceptance tests 1 and 10 of the brief through the real page; the claps row stands on the same...",
-   "Facts about the world with no AI and no key: Wikipedia quoted with its page, currencies, words,...",
-   "Test: nothing is read by a general refresh while he is offline (X28)",
-   "Move, rename, copy or put away one file by its name; undo brings the file itself back; try again;...",
-   "The phone pack with everything merged by 2 AM",
-   "A routine he showed once: names and rules for its inputs, a look at it filled in for another..."
+   "Test bench: what a real Mac cannot do in a test is skipped, not red",
+   "Version numbers after the small phone fixes",
+   "The core page test waits for the next picture up to six seconds instead of 0.6: a busy machine is...",
+   "Small phone, Display Zoom and large letters: nothing cut, nothing on top of each other, every...",
+   "Phone engine rebuilt",
+   "Papers understand everyday words: I need an invoice, who has not paid, make it 1200, due Friday,...",
+   "The order of a task stands in the list, checked in a browser; what is due today is never shown as...",
+   "Tests use invented towns"
   ]
  },
  "next": {

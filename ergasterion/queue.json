@@ -3806,7 +3806,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798615560,
+   "t": 1798622040,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3828,104 +3828,104 @@
   "available": true,
   "commits": [
    {
-    "t": 1798614961,
-    "s": "Versions moved for tonight middle publish"
+    "t": 1798621906,
+    "s": "Merge branch 'night-1230-j0' of /home/user/os into pc"
    },
    {
-    "t": 1798614917,
-    "s": "The phone pack with the builders' work of 2:15 AM"
+    "t": 1798621898,
+    "s": "Test bench: what a real Mac cannot do in a test is skipped, not red"
    },
    {
-    "t": 1798614804,
-    "s": "Merge branch 'night-1230-j3' of /home/user/j3 into night-1230-j0"
+    "t": 1798621714,
+    "s": "Merge branch 'night-1230-j1' of /home/user/j1 into night-1230-j0"
    },
    {
-    "t": 1798614690,
+    "t": 1798621681,
+    "s": "Version numbers after the small phone fixes"
+   },
+   {
+    "t": 1798621667,
+    "s": "The core page test waits for the next picture up to six seconds instead of 0.6: a busy machine is no fault, a…"
+   },
+   {
+    "t": 1798621665,
+    "s": "Merge branch 'night-1230-j0' of /home/user/os into pc"
+   },
+   {
+    "t": 1798621620,
+    "s": "Merge commit 'refs/tmp/j0' into night-1230-j3"
+   },
+   {
+    "t": 1798621620,
+    "s": "Small phone, Display Zoom and large letters: nothing cut, nothing on top of each other, every button 44 px on…"
+   },
+   {
+    "t": 1798621586,
+    "s": "Merge branch 'night-1230-j0' of /home/user/os into pc"
+   },
+   {
+    "t": 1798621554,
+    "s": "Phone engine rebuilt"
+   },
+   {
+    "t": 1798621553,
     "s": "Merge branch 'night-1230-j2' of /home/user/j2 into night-1230-j0"
    },
    {
-    "t": 1798614599,
-    "s": "Acceptance tests 1 and 10 of the brief through the real page; the claps row stands on the same edges; two clu…"
-   },
-   {
-    "t": 1798614565,
+    "t": 1798621553,
     "s": "Merge branch 'night-1230-j1' of /home/user/j1 into night-1230-j0"
    },
    {
-    "t": 1798614556,
-    "s": "Facts about the world with no AI and no key: Wikipedia quoted with its page, currencies, words, holidays; a q…"
+    "t": 1798621509,
+    "s": "Papers understand everyday words: I need an invoice, who has not paid, make it 1200, due Friday, cedar signed…"
    },
    {
-    "t": 1798614041,
-    "s": "Merge night-1230-j0 into j3; the what-if desk, the papers and the pitch move to jarvis-try.js/.css"
+    "t": 1798621429,
+    "s": "The order of a task stands in the list, checked in a browser; what is due today is never shown as \"can wait\""
    },
    {
-    "t": 1798614000,
-    "s": "Merge branch 'night-1230-j0' of https://github.com/dcondax1-wq/Olympus into night-1230-j1 (again)"
+    "t": 1798621415,
+    "s": "Tests use invented towns"
    },
    {
-    "t": 1798613990,
+    "t": 1798621389,
+    "s": "New version numbers for tonight's JARVIS"
+   },
+   {
+    "t": 1798621330,
+    "s": "Merge branch 'night-1230-j0' of /home/user/os into pc"
+   },
+   {
+    "t": 1798621317,
+    "s": "Is the PC on: the page answers when the engine cannot see it"
+   },
+   {
+    "t": 1798621225,
+    "s": "Merge night-1230-j0 into j2"
+   },
+   {
+    "t": 1798621168,
+    "s": "Merge branch 'night-1230-j1' of /home/user/j1 into night-1230-j0"
+   },
+   {
+    "t": 1798621153,
+    "s": "A mail about an invoice is a mail; a card number never lands on a paper; a blank picture is taken again"
+   },
+   {
+    "t": 1798621137,
+    "s": "Merge night-1230-j0 into j2"
+   },
+   {
+    "t": 1798621133,
+    "s": "Search reads only the records that hold enough of his words; the buttons under a paper look like buttons"
+   },
+   {
+    "t": 1798621003,
     "s": "Merge branch 'night-1230-j0' of https://github.com/dcondax1-wq/Olympus into night-1230-j1"
    },
    {
-    "t": 1798613964,
-    "s": "Test: nothing is read by a general refresh while he is offline (X28)"
-   },
-   {
-    "t": 1798613942,
-    "s": "Move, rename, copy or put away one file by its name; undo brings the file itself back; try again; acceptance…"
-   },
-   {
-    "t": 1798613881,
-    "s": "The phone pack with everything merged by 2 AM"
-   },
-   {
-    "t": 1798613770,
-    "s": "Merge branch 'night-1230-j3' of /home/user/j3 into night-1230-j0"
-   },
-   {
-    "t": 1798613769,
-    "s": "A routine he showed once: names and rules for its inputs, a look at it filled in for another client, and a ru…"
-   },
-   {
-    "t": 1798613752,
-    "s": "Merge branch 'night-1230-j1' of /home/user/j1 into night-1230-j0"
-   },
-   {
-    "t": 1798613736,
-    "s": "The bigger answers get screens of their own: the road to the money, one decision queue with exact versions, t…"
-   },
-   {
-    "t": 1798613672,
-    "s": "Merge night-1230-j0 into j3 (what-if desk, papers and pitch live in core/tools_whatif.py)"
-   },
-   {
-    "t": 1798613650,
-    "s": "The pitch studio: a private phone preview with the one thing better, the proof behind it, a draft email and a…"
-   },
-   {
-    "t": 1798613530,
-    "s": "Acceptance tests 2 to 7 in the owner's words; what needs my attention; likes for hours; a report out of a fil…"
-   },
-   {
-    "t": 1798613479,
-    "s": "When the internet or one provider drops: what is his goes on, what came from outside says how old it is, only…"
-   },
-   {
-    "t": 1798613398,
-    "s": "One brief, four papers: checklist, outline, email and change request share the facts; a corrected fact shows…"
-   },
-   {
-    "t": 1798613241,
-    "s": "Health report: each source confirmed, stale, disconnected, not answering or only a sample, with its last real…"
-   },
-   {
-    "t": 1798613202,
-    "s": "Merge remote-tracking branch 'lead/j0' into night-1230-j2"
-   },
-   {
-    "t": 1798613199,
-    "s": "Everyday words: the weather, is my site up, who needs me, whom to call, a new client, what I did, hurry up, r…"
+    "t": 1798620932,
+    "s": "The link rule in a real browser: an order waits, a question is answered, a passed-on link gets nothing; an in…"
    }
   ],
   "branches": [

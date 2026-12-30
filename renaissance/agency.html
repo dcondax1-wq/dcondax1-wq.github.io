@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <script src="once.js?v=3"></script><!-- animations one time only per app open (owner 12-22) -->
-<script src="theme.js?v=21"></script><!-- light / dark (owner 2026-12-17): sets data-theme on the page before the first paint; light until he picks dark anywhere -->
+<script src="theme.js?v=22"></script><!-- light / dark (owner 2026-12-17): sets data-theme on the page before the first paint; light until he picks dark anywhere -->
 <link rel="manifest" href="manifest.webmanifest?v=2">
 <link rel="apple-touch-icon" href="../jarvis/apple-touch-icon.png?v=j10">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -19,10 +19,10 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <link rel="stylesheet" href="base.css">
 <link rel="stylesheet" href="modern.css">
-<link rel="stylesheet" href="hs.css?v=6"><!-- the home-screen kit (docs/HOME_WAVE_1225.md) -->
+<link rel="stylesheet" href="hs.css?v=7"><!-- the home-screen kit (docs/HOME_WAVE_1225.md) -->
 <link rel="stylesheet" href="../agency/demos/show.css?v=1"><!-- the sample: a moving picture, full screen on a computer -->
-<link rel="stylesheet" href="agency-one.css?v=3">
-<link rel="modulepreload" href="agency-one.js?v=3">
+<link rel="stylesheet" href="agency-one.css?v=4">
+<link rel="modulepreload" href="agency-one.js?v=4">
 <link rel="modulepreload" href="agency-onecore.js?v=3">
 <link rel="modulepreload" href="agency-roof.js?v=2">
 <link rel="modulepreload" href="../agency/leads/top100core.js"><!-- the do-not-call check: no name is shown before it -->
@@ -115,6 +115,7 @@
       <div class="hs-h"><h2 id="a1-st">Where you stand</h2></div>
       <dl class="a1-run" id="a1-run"></dl>
       <div class="a1-play" id="a1-play" aria-label="In play" role="group" hidden></div><!-- who he is talking to: visits, call-backs -->
+      <div class="a1-road" id="a1-road" hidden><div class="tr" aria-hidden="true"></div><p><b id="a1-road-a"></b><span id="a1-road-b"></span></p></div><!-- the working days to the first client, one block a day -->
       <p id="a1-odds"></p>
       <div class="a1-goal"><p><b id="a1-mrr"></b><span id="a1-of"></span></p><div class="a1-bar" aria-hidden="true"><i id="a1-bar"></i></div><p id="a1-math"></p><dl class="a1-grow" id="a1-grow"></dl></div>
     </section>
@@ -166,7 +167,7 @@
   </div>
 </dialog>
 
-<script type="module" src="agency-one.js?v=3"></script>
+<script type="module" src="agency-one.js?v=4"></script>
 <script src="../agency/demos/show.js?v=1" defer></script>
 
 <nav class="tabbar" aria-label="Departments">

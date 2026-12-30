@@ -11,7 +11,7 @@
  * Every sum is made by calc() and kept in log(), so tests/test_jarvis_book.mjs can redo it from the files.
  * No DOM, no write, no outside host, no lookbehind (iPhone Safari 16). JARVIS never tells him to arm, trade, type the phrase or change a size: safe(). */
 
-import { safe, sentences } from './now.js?v=10';
+import { safe, sentences } from './now.js?v=11';
 
 const arr = (x) => (Array.isArray(x) ? x : []), isO = (x) => !!x && typeof x === 'object' && !Array.isArray(x), obj = (x) => (isO(x) ? x : {}), num = (x) => (typeof x === 'number' && isFinite(x) ? x : null);
 const HIDDEN = new RegExp('bl' + 'itz', 'i'), YMD = /^\d{4}-\d\d-\d\d/;
@@ -274,7 +274,7 @@ export function createBook(C) {
         add('vol.expectedusd', 'what the expected NQ move is worth in dollars for one micro', `The expected move of about ${n(e.pts)} points is ${usd(mul(Math.round(e.pts), 2))} for one MNQ micro ($2 a point), from the files of ${day(j.asof)}.`); }
       if (num(v.pctl) != null) add('vol.level', ['is the market calm or wild now', 'how today compares with every other day since the start of the data', 'is volatility high or low'], `For NQ it is ${v.word} now: the VXN is higher than on only ${n(v.pctl)}% of days since 2021 (${day(j.asof)}).`);
       if (a.n) add('vol.analog', ['how far NQ usually ran on days with the same fear level', 'typical range at this VXN'], `On ${n(a.n)} past days with the VXN between ${n(a.lo, 1)} and ${n(a.hi, 1)}, NQ usually ran ${n(a.p50)} points high to low at today's price (the middle half: ${n(a.p25)} to ${n(a.p75)}). A usual day of any kind is ${n(a.all_p50)}.`);
-      for (const f of arr(j.forecast)) add(`vol.day.${f.d}`, ['how wild one day is expected to be', 'the volatility forecast for one day', 'is the market open on one day'], `${day(f.d)}: ${f.state === 'closed' ? 'the market is closed' : `expected ${f.level}${f.state === 'short' ? ', a short session' : ''}`}. ${f.state === 'closed' ? '' : dot(f.why)}`, { day: f.d });
+      for (const f of arr(j.forecast)) add(`vol.day.${f.d}`, ['how wild one day is expected to be', 'the volatility forecast for one day', 'is the market open on one day'], `${day(f.d)}: ${f.state === 'closed' ? 'the market is closed' : `expected ${f.level}${f.state === 'short' ? ', a short session' : ''}`}. ${f.state === 'closed' ? '' : dot(String(f.why || '').replace(/\b([01]?\d|2[0-3]):([0-5]\d) ET\b/g, (m, h, mi) => `${h % 12 || 12}:${mi} ${h < 12 ? 'AM' : 'PM'} ET`))}`, { day: f.d });
     }],
     ['terrain', 'terrain', async (x) => {
       const { add, get, day } = x, j = obj(await get('nq/hubs/terrain.json')), l = obj(j.latest), N = arr(j.norms), F = { Mon: 'Monday', Tue: 'Tuesday', Wed: 'Wednesday', Thu: 'Thursday', Fri: 'Friday' }, b = arr(j.band), s = obj(j.band_stats);

@@ -14,7 +14,7 @@
  * data may carry { label, also: { label, parts } }: both markets are always there, never only the good one.
  * PRIVATE: the Planner's pictures have private: true, stay on this phone, and the AI only gets "[shown to him]". Bills, mail, shifts: never drawn.
  * NQ is daily closes or older, never a live price. Read only. No outside host. ES2020, no lookbehind. Test: tests/test_jarvis_visuals.mjs. */
-import { createNow, match as nowMatch, accountsIn, dayIn, dayName, etDay, oddsOf, safe, botStart } from './now.js?v=10';
+import { createNow, match as nowMatch, accountsIn, dayIn, dayName, etDay, oddsOf, safe, botStart } from './now.js?v=11';
 
 const isObj = (x) => !!x && typeof x === 'object' && !Array.isArray(x), obj = (x) => (isObj(x) ? x : {}), arr = (x) => (Array.isArray(x) ? x : []);
 const num = (v) => (typeof v === 'number' && Number.isFinite(v) ? v : null), r2 = (v) => Math.round(v * 100) / 100;
@@ -413,8 +413,8 @@ const FOLLOW = { prices: ['How is the agency pipeline?', 'Show me the map of lea
   planner: ['What tasks are open?', 'What should I do today?', "What's the next date I need to know?"], nq: ["How did NQ's range look each day?", 'What is the VIX?', 'Where are the key levels?'], range: ['What is the VIX?', 'How much does CPI move NQ?', 'Is gamma positive?'],
   vix: ['How has the VIX been lately?', 'Is gamma positive?', 'How big a day is expected?'], gamma: ['How has gamma been over time?', 'What is the VIX?', 'Where are the key levels?'], curve: ['How has the 10-year yield been?', 'When is the next Fed decision?', 'What is the VIX?'],
   earnings: ['When are the next earnings?', 'Which news moves NQ the most?', 'What is the VIX?'], news: ['When is the next big news?', 'How much does CPI move NQ?', 'How big a day is expected?'], levels: ['How big a day is expected?', 'Is gamma positive?', 'What did the twin days do?'],
-  brain: ['How big a day is expected?', 'What did the twin days do?', 'What research was rejected?'], research: ['What did we test for ATLAS?', 'What did we test for Zlarior?', 'How accurate are the forecasts?'], leads: ['Who should I call first?', 'How many clients do I need for the goal?', 'What are my prices?'],
-  candles: ['Where are the key levels?', 'How big a day is expected?', 'What is the VIX?'], hours: ['How big a day is expected?', "How did NQ's range look each day?", 'What is the VIX?'], net: ['What research was rejected?', 'How accurate are the forecasts?'], funnel: ['Who should I call first?', 'Leads by town', 'What are my prices?'],
+  brain: ['How big a day is expected?', 'What did the twin days do?', 'What research was rejected?'], research: ['What did we test for ATLAS?', 'What did we test for Zlarior?', 'How accurate are the forecasts?'], leads: ['Who should I write to first?', 'How many clients do I need for the goal?', 'What are my prices?'],
+  candles: ['Where are the key levels?', 'How big a day is expected?', 'What is the VIX?'], hours: ['How big a day is expected?', "How did NQ's range look each day?", 'What is the VIX?'], net: ['What research was rejected?', 'How accurate are the forecasts?'], funnel: ['Who should I write to first?', 'Leads by town', 'What are my prices?'],
 };
 Object.assign(FOLLOW, { nqrange: FOLLOW.nq, vxn: FOLLOW.vix, dix: FOLLOW.gamma, yield: FOLLOW.curve, earnings_dates: FOLLOW.earnings, news_next: FOLLOW.news, twins: FOLLOW.levels, regime: FOLLOW.range, tasks: ["What's on my calendar today?", ...FOLLOW.planner.slice(1)] });
 /** up to 3 good next questions, plain words, each one JARVIS can answer; [] when the answer has no topic here */
@@ -531,7 +531,7 @@ export function layout(v, width, measure) {
       line([[z, top], [z, y]], 'gray', 1, null, 'zero'); break;
     }
     case 'compare': {
-      const key = d.key; if (key) { let x = X; key.forEach((t, i) => { swatch(x, y + 9, i ? 'violet' : 'ice'); text(x + 15, y + 9, t, 12, 400, 'left', 'dim'); x += 15 + mw(t, 12) + 16; }); y += 24; }
+      const key = d.key; if (key) { let x = X; key.forEach((t, i) => { if (i && x + 15 + mw(t, 12) > R) { x = X; y += 18; } swatch(x, y + 9, i ? 'violet' : 'ice'); text(x + 15, y + 9, t, 12, 400, 'left', 'dim'); x += 15 + mw(t, 12) + 16; }); y += 24; }
       for (const x of d.items) { const v1 = f(x.value), t = x.also != null ? `${v1}, or ${f(x.also)}` : v.unit === '%' ? v1 : `${v1} of ${f(x.max)}${x.low ? ', tight' : ''}`, w = mw(t, 13, 600), at = (n) => Math.max(0, Math.min(1, n / x.max)) * IW; text(X, y + 12, fit(x.name, 13, 400, IW - w - 10), 13); text(R, y + 12, t, 13, 600, 'right');
         rect(X, y + 19, IW, 8, 4, 'track', 'whole'); rect(X, y + 19, at(x.value), 8, Math.min(4, at(x.value) / 2), x.low ? 'violet' : 'ice', 'part'); if (x.also != null) { rect(X, y + 29, at(x.also), 4, Math.min(2, at(x.also) / 2), 'violet', 'also'); y += 5; } y += 42; } y -= 8; break;
     }
