@@ -1,7 +1,7 @@
 {
  "v": 1,
  "title": "Your trading week",
- "built": "2026-12-30 12:41 ET",
+ "built": "2026-12-30 14:08 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-12-28",
@@ -195,12 +195,12 @@
   "items": [
    "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)",
    "vault: rebuilt for this landing (tools/obsidian_brain.py)",
+   "Second brain: black glass looks (Obsidian the standard, Blackout, Deep)",
    "Second brain: every shape redrawn in detail, no broken light (black marks); research hundreds of...",
    "Site updates: no daily maximum any more (owner 12-30); second brain live",
    "Second brain: a real scanned brain in glass light, nerve fibres, vertebrae, clean body, sharper...",
    "The second brain: his Obsidian as a living brain of light, seven shapes, six themes, from Home's...",
-   "Second-strategy route test: a trade booked at the account's fills must equal the broker's own...",
-   "Practice rules on top of the booking repair: the tested merge answer, not landed"
+   "Second-strategy route test: a trade booked at the account's fills must equal the broker's own..."
   ]
  },
  "next": {

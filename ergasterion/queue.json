@@ -3806,7 +3806,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798652520,
+   "t": 1798657740,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3827,6 +3827,18 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1798657562,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798657521,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798657472,
+    "s": "Second brain: black glass looks (Obsidian the standard, Blackout, Deep)"
+   },
    {
     "t": 1798652386,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
@@ -3914,18 +3926,6 @@
    {
     "t": 1798629938,
     "s": "Home: the Obsidian picture, version tags raised"
-   },
-   {
-    "t": 1798629585,
-    "s": "JARVIS knows the Obsidian box; the notes reader works on older iPads too"
-   },
-   {
-    "t": 1798629492,
-    "s": "Merge the Chart and Obsidian boxes"
-   },
-   {
-    "t": 1798629471,
-    "s": "Home: Chart and Obsidian are picture boxes like the others; the Obsidian page on the phone shows the notes (s…"
    }
   ],
   "branches": [
