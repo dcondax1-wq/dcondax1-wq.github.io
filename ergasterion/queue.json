@@ -3806,7 +3806,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798627440,
+   "t": 1798630140,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3827,6 +3827,62 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1798630090,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798630045,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798629938,
+    "s": "Home: the Obsidian picture, version tags raised"
+   },
+   {
+    "t": 1798629585,
+    "s": "JARVIS knows the Obsidian box; the notes reader works on older iPads too"
+   },
+   {
+    "t": 1798629492,
+    "s": "Merge the Chart and Obsidian boxes"
+   },
+   {
+    "t": 1798629471,
+    "s": "Home: Chart and Obsidian are picture boxes like the others; the Obsidian page on the phone shows the notes (s…"
+   },
+   {
+    "t": 1798628199,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798628161,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798628132,
+    "s": "State; version tags"
+   },
+   {
+    "t": 1798628124,
+    "s": "The phone-notes inbox skips our own video notes"
+   },
+   {
+    "t": 1798627928,
+    "s": "Videos: the free library search and the packs on the Mac (video lane, last part)"
+   },
+   {
+    "t": 1798627787,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798627750,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798627743,
+    "s": "State and release note, Wed 6 AM"
+   },
    {
     "t": 1798627391,
     "s": "Guard: no page says ren:data without the numbers"
@@ -3870,62 +3926,6 @@
    {
     "t": 1798625679,
     "s": "Merge branch 'night-1230-j0' of /home/user/os into pc"
-   },
-   {
-    "t": 1798625678,
-    "s": "Trading: a price is only measured against the open of its own night, and an older chart names its day"
-   },
-   {
-    "t": 1798625606,
-    "s": "The phone's engine rebuilt"
-   },
-   {
-    "t": 1798625592,
-    "s": "Test visits: the page moves instead of scrolling, so no picture comes out empty on a Mac"
-   },
-   {
-    "t": 1798625156,
-    "s": "Merge branch 'night-1230-j0' of /home/user/os into pc"
-   },
-   {
-    "t": 1798625155,
-    "s": "Ledger rerun on the morning version"
-   },
-   {
-    "t": 1798625153,
-    "s": "The hub test lets a spoken answer finish"
-   },
-   {
-    "t": 1798624970,
-    "s": "A change put away stays away when the two lists join"
-   },
-   {
-    "t": 1798624464,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1798624403,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1798624396,
-    "s": "A half sentence from a link asks to be finished; STATE for the morning"
-   },
-   {
-    "t": 1798624273,
-    "s": "Merge branch 'night-1230-j0' of /home/user/os into pc"
-   },
-   {
-    "t": 1798624210,
-    "s": "Merge branch 'night-1230-j0' of https://github.com/dcondax1-wq/Olympus into night-1230-j1"
-   },
-   {
-    "t": 1798624210,
-    "s": "The HUD test allows a still picture to be drawn once more when a fact arrives late"
-   },
-   {
-    "t": 1798624141,
-    "s": "One name less in a sentence pattern"
    }
   ],
   "branches": [

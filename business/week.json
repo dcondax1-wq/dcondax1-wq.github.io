@@ -1,7 +1,7 @@
 {
  "v": 1,
  "title": "Your trading week",
- "built": "2026-12-30 05:44 ET",
+ "built": "2026-12-30 06:29 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-12-28",
@@ -193,14 +193,14 @@
  "changes": {
   "n": 200,
   "items": [
-   "Guard: no page says ren:data without the numbers",
-   "The list's own signal: the Planner panel follows it and the account tile keeps its number",
-   "Version tags: the NQ desk and the old trading page too",
-   "Trading back under its size limit",
-   "Version tags",
-   "Ledger: all jobs rerun on the morning version",
-   "JARVIS: the Planner panel shows the task he just gave, and open tasks without a day",
-   "The power-cut test takes a longer mission on a fast machine"
+   "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)",
+   "vault: rebuilt for this landing (tools/obsidian_brain.py)",
+   "Home: the Obsidian picture, version tags raised",
+   "JARVIS knows the Obsidian box; the notes reader works on older iPads too",
+   "Home: Chart and Obsidian are picture boxes like the others; the Obsidian page on the phone shows...",
+   "State; version tags",
+   "The phone-notes inbox skips our own video notes",
+   "State and release note, Wed 6 AM"
   ]
  },
  "next": {
