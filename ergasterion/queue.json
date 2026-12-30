@@ -3806,7 +3806,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798649640,
+   "t": 1798652520,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3827,6 +3827,30 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1798652386,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798652353,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798652295,
+    "s": "Second brain: every shape redrawn in detail, no broken light (black marks); research hundreds of videos at on…"
+   },
+   {
+    "t": 1798650051,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798650006,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798649991,
+    "s": "Site updates: no daily maximum any more (owner 12-30); second brain live"
+   },
    {
     "t": 1798643741,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
@@ -3902,30 +3926,6 @@
    {
     "t": 1798629471,
     "s": "Home: Chart and Obsidian are picture boxes like the others; the Obsidian page on the phone shows the notes (s…"
-   },
-   {
-    "t": 1798628199,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1798628161,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1798628132,
-    "s": "State; version tags"
-   },
-   {
-    "t": 1798628124,
-    "s": "The phone-notes inbox skips our own video notes"
-   },
-   {
-    "t": 1798627928,
-    "s": "Videos: the free library search and the packs on the Mac (video lane, last part)"
-   },
-   {
-    "t": 1798627787,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    }
   ],
   "branches": [
