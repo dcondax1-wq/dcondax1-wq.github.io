@@ -3838,7 +3838,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798596840,
+   "t": 1798597740,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3859,6 +3859,10 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1798597692,
+    "s": "JARVIS opens as the October 7 reactor (owner: \"B should appear\"); the room stays one tap away; Videos goes ba…"
+   },
    {
     "t": 1798596829,
     "s": "Shorter comments: the old Trading page is inside its size limit again"
@@ -3954,10 +3958,6 @@
    {
     "t": 1798593819,
     "s": "JARVIS reactor: dust, haze, ring words and disc matched to the October 7 picture; never the flat look while i…"
-   },
-   {
-    "t": 1798593783,
-    "s": "MAC.md: the final real-machine run"
    }
   ],
   "branches": [

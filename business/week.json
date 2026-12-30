@@ -1,7 +1,7 @@
 {
  "v": 1,
  "title": "Your trading week",
- "built": "2026-12-29 21:14 ET",
+ "built": "2026-12-29 21:29 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-12-28",
@@ -10,7 +10,7 @@
   "complete": false,
   "sessions_done": 2
  },
- "pc": "PC last reported Dec 29 21:05 ET",
+ "pc": "PC last reported Dec 29 21:21 ET",
  "accounts": [
   {
    "key": "zlarior",
@@ -193,14 +193,14 @@
  "changes": {
   "n": 200,
   "items": [
+   "JARVIS opens as the October 7 reactor (owner: \"B should appear\"); the room stays one tap away;...",
    "Shorter comments: the old Trading page is inside its size limit again",
    "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)",
    "vault: rebuilt for this landing (tools/obsidian_brain.py)",
    "Tonight goes live: Videos and Obsidian on the map, notes waiting on a phone say so, checks wait...",
    "EDITH: a day stamp is the day here, so evening leads are not refused",
    "Journal: the accounts security checklist is written down too",
-   "Every page brings the notes script; Obsidian and Videos on the map of pages; an unconnected phone...",
-   "Desk menu fits a laptop screen with the two new entries"
+   "Every page brings the notes script; Obsidian and Videos on the map of pages; an unconnected phone..."
   ]
  },
  "next": {
@@ -310,6 +310,6 @@
  "sources": {
   "trades": "PC status post, trade log",
   "plan_updated": "2026-12-18",
-  "board_pc": "Dec 29 21:05 ET"
+  "board_pc": "Dec 29 21:21 ET"
  }
 }
