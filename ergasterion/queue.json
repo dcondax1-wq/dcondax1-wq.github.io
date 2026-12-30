@@ -3838,7 +3838,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798588920,
+   "t": 1798596840,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3860,104 +3860,104 @@
   "available": true,
   "commits": [
    {
-    "t": 1798588897,
-    "s": "JARVIS reactor test: tap the core only once it is home again"
+    "t": 1798596829,
+    "s": "Shorter comments: the old Trading page is inside its size limit again"
    },
    {
-    "t": 1798588516,
-    "s": "JARVIS reactor test: wait for the reaction, not a fixed time"
-   },
-   {
-    "t": 1798588428,
-    "s": "JARVIS reactor: the Data screen keeps its title and VIX; a test reads every screen title"
-   },
-   {
-    "t": 1798588293,
-    "s": "JARVIS reactor: the gamma chart shows in the shorter Data screen"
-   },
-   {
-    "t": 1798588055,
+    "t": 1798596802,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    },
    {
-    "t": 1798588024,
+    "t": 1798596722,
     "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
    },
    {
-    "t": 1798588017,
-    "s": "JARVIS, the reactor look (preview, off by default); live-account test corrected (even risk); LIT video list r…"
+    "t": 1798596714,
+    "s": "Tonight goes live: Videos and Obsidian on the map, notes waiting on a phone say so, checks wait for the resul…"
    },
    {
-    "t": 1798585864,
-    "s": "LIVE.md: nine winning months in 2018, not seven"
+    "t": 1798596220,
+    "s": "Olympus core goes in: JARVIS reactor, FRIDAY, EDITH, the desk, videos, Obsidian journal, connections, clean-u…"
    },
    {
-    "t": 1798585838,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+    "t": 1798595843,
+    "s": "EDITH: a day stamp is the day here, so evening leads are not refused"
    },
    {
-    "t": 1798585796,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+    "t": 1798595784,
+    "s": "Merge branch 'night-1229-os-obsidian' of https://github.com/dcondax1-wq/Olympus into night-1229-os"
    },
    {
-    "t": 1798585788,
-    "s": "Real account year by year; owner holds on a live account"
+    "t": 1798595695,
+    "s": "Journal: the accounts security checklist is written down too"
    },
    {
-    "t": 1798585352,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+    "t": 1798595603,
+    "s": "Every page brings the notes script; Obsidian and Videos on the map of pages; an unconnected phone keeps its n…"
    },
    {
-    "t": 1798585300,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+    "t": 1798595476,
+    "s": "Desk menu fits a laptop screen with the two new entries"
    },
    {
-    "t": 1798585292,
-    "s": "Practice version of Book B built and checked; privacy test no longer trips on packed pictures; video page on…"
+    "t": 1798595437,
+    "s": "Join the Obsidian lane: every dashboard writes what he does into his vault; Obsidian and Videos in the desk m…"
    },
    {
-    "t": 1798583884,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+    "t": 1798595388,
+    "s": "Dashboards into his Obsidian vault: journal.js (core, private vault or waiting on the device), the Obsidian s…"
    },
    {
-    "t": 1798583856,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+    "t": 1798595236,
+    "s": "Mind screen test waits for the result, not for a fixed time"
    },
    {
-    "t": 1798583851,
-    "s": "Real clock times in tonight's notes"
+    "t": 1798594869,
+    "s": "Join the video lane: Google watches the videos he pastes, one Obsidian note each"
    },
    {
-    "t": 1798583828,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+    "t": 1798594822,
+    "s": "Videos: the desk screen, his own videos on the site page, the guide"
    },
    {
-    "t": 1798583802,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+    "t": 1798594683,
+    "s": "Everything he says and does lands in his Obsidian vault: queue, day files, take back, whole notes, work found"
    },
    {
-    "t": 1798583797,
-    "s": "Books B and C on a real account: graded risk helps Book B, MFFU rules cost most of the money"
+    "t": 1798594409,
+    "s": "Merge remote-tracking branch 'o/obs' into night-1229-os"
    },
    {
-    "t": 1798583711,
-    "s": "Plan for Books B and C on a real account without MFFU rules, before the run"
+    "t": 1798594394,
+    "s": "JARVIS phone: reactor at the size of his picture, words clear of the buttons; Home counts hand trades"
    },
    {
-    "t": 1798583606,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+    "t": 1798594304,
+    "s": "Chat test waits for its background helpers before cleaning up"
    },
    {
-    "t": 1798583576,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+    "t": 1798594268,
+    "s": "Videos: a queue that lets Google watch YouTube for $0 and writes one Obsidian note each; first list of 97 che…"
    },
    {
-    "t": 1798583570,
-    "s": "Size study for Books B and C: size has to follow the market, 1 micro was only the yardstick"
+    "t": 1798594203,
+    "s": "Every Claude chat goes into his Obsidian vault by itself (hooks + backfill); one shared scrub"
    },
    {
-    "t": 1798583210,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+    "t": 1798593952,
+    "s": "Project files work on the PC too; two tests fit a fast Mac; Mac lane joined"
+   },
+   {
+    "t": 1798593844,
+    "s": "Merge branch 'night-1229-os-mac' of https://github.com/dcondax1-wq/olympus into night-1229-os"
+   },
+   {
+    "t": 1798593819,
+    "s": "JARVIS reactor: dust, haze, ring words and disc matched to the October 7 picture; never the flat look while i…"
+   },
+   {
+    "t": 1798593783,
+    "s": "MAC.md: the final real-machine run"
    }
   ],
   "branches": [
