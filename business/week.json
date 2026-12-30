@@ -1,7 +1,7 @@
 {
  "v": 1,
  "title": "Your trading week",
- "built": "2026-12-30 05:17 ET",
+ "built": "2026-12-30 05:34 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-12-28",
@@ -193,14 +193,14 @@
  "changes": {
   "n": 200,
   "items": [
+   "Version tags: the NQ desk and the old trading page too",
+   "Trading back under its size limit",
    "Version tags",
+   "Ledger: all jobs rerun on the morning version",
+   "JARVIS: the Planner panel shows the task he just gave, and open tasks without a day",
+   "The power-cut test takes a longer mission on a fast machine",
    "Trading: a price is only measured against the open of its own night, and an older chart names its...",
-   "The phone's engine rebuilt",
-   "Test visits: the page moves instead of scrolling, so no picture comes out empty on a Mac",
-   "Ledger rerun on the morning version",
-   "The hub test lets a spoken answer finish",
-   "A change put away stays away when the two lists join",
-   "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   "The phone's engine rebuilt"
   ]
  },
  "next": {
