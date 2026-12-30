@@ -3806,7 +3806,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798605240,
+   "t": 1798610940,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3828,104 +3828,104 @@
   "available": true,
   "commits": [
    {
-    "t": 1798605132,
-    "s": "JARVIS worker: the voice page files at their new tag"
+    "t": 1798610851,
+    "s": "Remember that: one memory on the phone, the engine's"
    },
    {
-    "t": 1798604993,
-    "s": "One JARVIS live: violet reactor everywhere, his new voice, the engine in the phone; file versions"
+    "t": 1798610657,
+    "s": "The finished meeting brief is shown itself; phone pack; task list from the tests"
    },
    {
-    "t": 1798604952,
-    "s": "Merge branch 'night-1230-j0' into pc"
-   },
-   {
-    "t": 1798604948,
-    "s": "The phone pack goes through the site's privacy pass; a guard keeps it that way"
-   },
-   {
-    "t": 1798604646,
-    "s": "Merge branch 'night-1230-j3' into night-1230-j0"
-   },
-   {
-    "t": 1798604646,
-    "s": "Merge builder 2: context, watching, his rules for news"
-   },
-   {
-    "t": 1798604578,
-    "s": "The ring says what is true (this phone, waking up, computer not connected), a sign with Stop while the microp…"
-   },
-   {
-    "t": 1798604507,
-    "s": "Merge commit 'refs/tmp/j0' into night-1230-j3"
-   },
-   {
-    "t": 1798604507,
-    "s": "Briefings: every line opens its source at the words it stands on"
-   },
-   {
-    "t": 1798604463,
-    "s": "Merge branch 'night-1230-j0' into night-1230-j1"
-   },
-   {
-    "t": 1798604434,
-    "s": "The ledger is written by the lead's tool only"
-   },
-   {
-    "t": 1798604428,
-    "s": "The Mac and the PC say hello in his own voice, never the computer's; in a meeting the page stays silent and s…"
-   },
-   {
-    "t": 1798604407,
-    "s": "Phone and Mac on the map"
-   },
-   {
-    "t": 1798604378,
-    "s": "Where a project stands and how it got there: last decision, two sessions, who changed it, what it hangs on, a…"
-   },
-   {
-    "t": 1798604375,
-    "s": "Voice and pictures in the engine (J165, J166, J170-J180): silent in meetings, thirty seconds, read before yes…"
-   },
-   {
-    "t": 1798604345,
-    "s": "Merge commit 'refs/tmp/j2' into night-1230-j3"
-   },
-   {
-    "t": 1798604345,
-    "s": "Merge commit 'refs/tmp/j0' into night-1230-j3"
-   },
-   {
-    "t": 1798604345,
-    "s": "Search keeps every result and folds other clients only on the screen; records are carried by the Planner's ow…"
-   },
-   {
-    "t": 1798604278,
-    "s": "Views: payments open under their line, whole phrases in a comparison, runs that really ran, other clients sta…"
-   },
-   {
-    "t": 1798604119,
-    "s": "Dates that work on Windows, one owner per sentence, phone engine pack, ledger"
-   },
-   {
-    "t": 1798604093,
-    "s": "What JARVIS watches and how news reaches him: approvals, usage, sites, forms, files, meetings, risk, decision…"
-   },
-   {
-    "t": 1798604052,
-    "s": "Merge the three builders: screens, voice, productivity"
-   },
-   {
-    "t": 1798603967,
-    "s": "Merge branch 'night-1230-j2' of /home/user/j2 into night-1230-j0"
-   },
-   {
-    "t": 1798603967,
+    "t": 1798610532,
     "s": "Merge branch 'night-1230-j1' of /home/user/j1 into night-1230-j0"
    },
    {
-    "t": 1798603966,
-    "s": "The phone hands to the Mac what it cannot do itself, and keeps both in step"
+    "t": 1798610531,
+    "s": "Merge branch 'night-1230-j3' of /home/user/j3 into night-1230-j0"
+   },
+   {
+    "t": 1798610531,
+    "s": "Merge branch 'night-1230-j2' of /home/user/j2 into night-1230-j0"
+   },
+   {
+    "t": 1798610531,
+    "s": "wip"
+   },
+   {
+    "t": 1798610516,
+    "s": "JARVIS: one announcement per answer for a screen reader, abilities of this computer and of the Mac side by si…"
+   },
+   {
+    "t": 1798610465,
+    "s": "Change things with a plain sentence: a task away, another name, a project on hold, what is late, hours by voi…"
+   },
+   {
+    "t": 1798610331,
+    "s": "Prepare me for my next client meeting: a timer too, and without a calendar he names the project; the release…"
+   },
+   {
+    "t": 1798610160,
+    "s": "Saved copies come back paused, an unknown ending is flagged, a new build proves itself first, the morning rep…"
+   },
+   {
+    "t": 1798610131,
+    "s": "JARVIS: the desk in small, where the windows would stand before one moves, and a way back that restores every…"
+   },
+   {
+    "t": 1798610059,
+    "s": "Merge night-1230-j0 into night-1230-j1"
+   },
+   {
+    "t": 1798610041,
+    "s": "The JARVIS core page test waits as long as the answer takes to read, and checks each sentence is read once"
+   },
+   {
+    "t": 1798609998,
+    "s": "Organize my downloads stays with the clean-up; sorting them into projects needs the word sort"
+   },
+   {
+    "t": 1798609789,
+    "s": "Merge remote-tracking branch 'lead/j0' into night-1230-j2"
+   },
+   {
+    "t": 1798609786,
+    "s": "JARVIS understands the plain sentences of a day without any AI: sums, units, days, people, lists, reminders a…"
+   },
+   {
+    "t": 1798609769,
+    "s": "Merge commit 'refs/tmp/j0' into night-1230-j3"
+   },
+   {
+    "t": 1798609747,
+    "s": "Phone pack with all three builders' work"
+   },
+   {
+    "t": 1798609714,
+    "s": "Merge branch 'night-1230-j0' of https://github.com/dcondax1-wq/Olympus into night-1230-j1"
+   },
+   {
+    "t": 1798609681,
+    "s": "Merge branch 'night-1230-j3' of /home/user/j3 into night-1230-j0"
+   },
+   {
+    "t": 1798609681,
+    "s": "Merge builder 2: speaks up by himself, protocols, set times by voice"
+   },
+   {
+    "t": 1798609661,
+    "s": "JARVIS: the Planner monitor comes forward for a finished or moved task too; plain names in the private try"
+   },
+   {
+    "t": 1798609626,
+    "s": "Merge builder 1: research checks, his own projects"
+   },
+   {
+    "t": 1798609607,
+    "s": "One note tool instead of two; clean up my downloads goes to the clean-up again"
+   },
+   {
+    "t": 1798609569,
+    "s": "JARVIS checks what others wrote: articles on one claim, a citation, the first source of a number, a claim's t…"
    }
   ],
   "branches": [

@@ -82,7 +82,7 @@ export function mount(room, OS) {
     if (op.images && op.images.length) return page(text, op);
     if (SCREEN.test(q)) return look(/^(please |jarvis,? |hey )*(look at|see|read|check) (my|this|the) (screen|monitor|display)\W*$/i.test(q) ? undefined : q);
     // what the engine has a tool, a plan or an open question for goes to it; the page keeps its own live numbers and pages
-    if (!PAGE.test(q)) { const c = await OS.get('can?q=' + encodeURIComponent(q)).catch(() => null); if (c && (c.ask || c.plan || c.agent || (c.tool && !c.weak))) { const r = await core(q); if (!r.miss) return r; } else if (c && /^(recall|find_all)$/.test(c.tool)) { const r = await OS.say(q); r.tool = r.did; if (r.ok && (r.items || []).length) return shape(r); } }
+    if (!PAGE.test(q)) { const c = await OS.get('can?q=' + encodeURIComponent(q)).catch(() => null); if (c && (c.ask || c.plan || c.agent || (c.tool && (!c.weak || (c.tool === 'remember' && !/\bremember to\b/i.test(q)))))) { const r = await core(q); if (!r.miss) return r; } else if (c && /^(recall|find_all|search|file_search)$/.test(c.tool)) { const r = await OS.say(q); r.tool = r.did; if (r.ok && (r.items || []).length) return shape(r); } }
     if (CORE.test(q) || DO.test(q) || (OPEN.test(q) && !HIS.test(q))) { const r = await core(q); if (!r.miss) return r; const p = await page(text, op); return LOST(p) ? { ...plain(r.miss, 'ai_down'), links: (p && p.links) || [] } : p; }
     const p = await page(text, op), app = /^(?:please )?open (?:up )?([^/\\]{2,60}?)[.!]?$/i.exec(q);
     if (app && !(p && (p.openRequest || (p.apps || []).length))) { const r = await OS.run('app_open', { app: app[1] }); return r.ok ? shape(r) : p; }          // not one of his pages: an app on this computer (core/tools_mac.py)
@@ -123,5 +123,6 @@ export function mount(room, OS) {
   }
   mark(); if (navigator.mediaDevices && navigator.mediaDevices.getDisplayMedia) row.append(see); row.append(clap); D.head.append(css); const hint = $('vhint'); if (hint) hint.before(row);
   same().then((c) => { try { if (!c && localStorage.getItem(KEY) === '1') claps2(true); } catch (e) { /* off */ } }); addEventListener('jarvis:reply', () => same());
+  let top = null; try { top = parent !== window && parent.DESK; } catch (e) { /* another site's frame */ } if (!top) import('./news.js?v=1').then((m) => m.start(OS)).catch(() => {});          // what he says by himself; inside the desk, the desk does it
   return (J.plus = { ask, look, claps: claps2, wake });
 }

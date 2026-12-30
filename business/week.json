@@ -1,14 +1,14 @@
 {
  "v": 1,
  "title": "Your trading week",
- "built": "2026-12-29 23:34 ET",
+ "built": "2026-12-30 01:09 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-12-28",
   "to": "2027-01-01",
   "label": "Dec 28 - Jan 1",
   "complete": false,
-  "sessions_done": 2
+  "sessions_done": 3
  },
  "pc": "PC last reported Dec 29 21:37 ET",
  "accounts": [
@@ -159,10 +159,10 @@
     4.98
    ],
    "exp_src": "backtest_live.json (2026 Jul-Oct / Jan-Jun)",
-   "exp_usd_week": 245.0,
+   "exp_usd_week": 368.0,
    "plan_usd_month": 2656.0,
-   "verdict": "on track",
-   "why": "$0 vs about $245 expected"
+   "verdict": "paused",
+   "why": "Trading is off until Feb 1 (your call)."
   },
   {
    "name": "ATLAS",
@@ -180,10 +180,10 @@
     2.75
    ],
    "exp_src": "edge_health.json (40-session medians, 2026)",
-   "exp_usd_week": 46.0,
+   "exp_usd_week": 69.0,
    "plan_usd_month": 500.0,
-   "verdict": "on track",
-   "why": "$0 vs about $46 expected"
+   "verdict": "paused",
+   "why": "Trading is off until Feb 1 (your call)."
   }
  ],
  "light": {
@@ -193,14 +193,14 @@
  "changes": {
   "n": 200,
   "items": [
-   "JARVIS worker: the voice page files at their new tag",
-   "One JARVIS live: violet reactor everywhere, his new voice, the engine in the phone; file versions",
-   "The phone pack goes through the site's privacy pass; a guard keeps it that way",
-   "The ring says what is true (this phone, waking up, computer not connected), a sign with Stop while...",
-   "Briefings: every line opens its source at the words it stands on",
-   "The ledger is written by the lead's tool only",
-   "The Mac and the PC say hello in his own voice, never the computer's; in a meeting the page stays...",
-   "Phone and Mac on the map"
+   "Remember that: one memory on the phone, the engine's",
+   "The finished meeting brief is shown itself; phone pack; task list from the tests",
+   "wip",
+   "JARVIS: one announcement per answer for a screen reader, abilities of this computer and of the Mac...",
+   "Change things with a plain sentence: a task away, another name, a project on hold, what is late,...",
+   "Prepare me for my next client meeting: a timer too, and without a calendar he names the project;...",
+   "Saved copies come back paused, an unknown ending is flagged, a new build proves itself first, the...",
+   "JARVIS: the desk in small, where the windows would stand before one moves, and a way back that..."
   ]
  },
  "next": {
@@ -222,9 +222,9 @@
   "steps": []
  },
  "pace": {
-  "usd_month": 0.0,
-  "line": "On pace for $0 a month (estimate: this week's $0 x 4.3; one week is noise, the plan says about $3,156). Eval $ is not cash until the account passes and pays out.",
-  "basis": "this week"
+  "usd_month": null,
+  "basis": "hold",
+  "line": "No pace: trading is off until Feb 1 (your call). This week's trades came to $0 on the practice accounts, all before the pause. That is not cash: only a payout is."
  },
  "twins": {
   "to": "2026-12-28",
