@@ -3758,7 +3758,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798738380,
+   "t": 1798760460,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3779,6 +3779,30 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1798760339,
+    "s": "Version tags for the voice repair"
+   },
+   {
+    "t": 1798760029,
+    "s": "Merge remote-tracking branch 'origin/pc' into pc"
+   },
+   {
+    "t": 1798760029,
+    "s": "JARVIS is heard again: his voice was cut off from the speaker since noon; a typed question is answered out lo…"
+   },
+   {
+    "t": 1798750448,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798750421,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798750411,
+    "s": "Keep-alive missed Thu: to-do moved to Mon Jan 4, the last day"
+   },
    {
     "t": 1798738352,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
@@ -3854,30 +3878,6 @@
    {
     "t": 1798732268,
     "s": "Merge branch 'pc' of https://github.com/dcondax1-wq/Olympus into night-1231-brain"
-   },
-   {
-    "t": 1798732228,
-    "s": "JARVIS brain: no half sentence dropped, a hello is no job, shorter requests to the free key, the report"
-   },
-   {
-    "t": 1798732214,
-    "s": "Closer: report corrected, the public build privacy test was red before this branch"
-   },
-   {
-    "t": 1798731364,
-    "s": "Closer: never contact anybody at once, a new client is found in the next sentence, a site for a new name just…"
-   },
-   {
-    "t": 1798731029,
-    "s": "Merge remote-tracking branch 'w/look' into night-1231-join"
-   },
-   {
-    "t": 1798731017,
-    "s": "JARVIS wave one: Voice joined and wired; every key filter knows Google's newer keys"
-   },
-   {
-    "t": 1798730971,
-    "s": "JARVIS look: the ring says what he is, the calm view shows the next thing still ahead"
    }
   ],
   "branches": [

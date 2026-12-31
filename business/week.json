@@ -1,7 +1,7 @@
 {
  "v": 1,
  "title": "Your trading week",
- "built": "2026-12-31 12:33 ET",
+ "built": "2026-12-31 18:41 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-12-28",
@@ -10,7 +10,7 @@
   "complete": false,
   "sessions_done": 4
  },
- "pc": "PC: no report reached the cloud",
+ "pc": "PC last reported Dec 31 18:29 ET",
  "accounts": [
   {
    "key": "zlarior",
@@ -193,14 +193,14 @@
  "changes": {
   "n": 200,
   "items": [
+   "Version tags for the voice repair",
+   "JARVIS is heard again: his voice was cut off from the speaker since noon; a typed question is...",
    "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)",
    "vault: rebuilt for this landing (tools/obsidian_brain.py)",
+   "Keep-alive missed Thu: to-do moved to Mon Jan 4, the last day",
    "JARVIS: the 911 and 988 buttons stand right under the question, big and red, never below the edge...",
    "JARVIS: what is said in the first seconds waits for the engine and is kept; a website keeps its town",
-   "JARVIS: no signal is said as no signal, not as a town that does not exist",
-   "JARVIS wave one: ideas, bills and goals hear his own words first; two lists in one line; a hidden...",
-   "JARVIS: danger first, words out of a page are no order, exact sums, the other one; his own names...",
-   "JARVIS: a note, idea, reminder or message keeps every word; half a sentence is never looked up on..."
+   "JARVIS: no signal is said as no signal, not as a town that does not exist"
   ]
  },
  "next": {
@@ -265,7 +265,16 @@
  },
  "best": null,
  "worst": null,
- "kalshi": null,
+ "kalshi": {
+  "src": "PC status post (card)",
+  "mode": "paper",
+  "loss_used": 0.0,
+  "loss_stop": 13.75,
+  "last": "WLWWWWWWWL",
+  "bets_total": 59,
+  "won_pct": 66,
+  "line": "K8 (paper): $0 of the $13.75 weekly loss stop used; last 10 bets WLWWWWWWWL; 59 bets so far, 66% won."
+ },
  "calendar": [
   {
    "date": "2027-01-04",
@@ -329,12 +338,10 @@
    "src": "Decide card"
   }
  ],
- "missing": [
-  "PC live numbers: the PC has not reported here"
- ],
+ "missing": [],
  "sources": {
-  "trades": "trade log",
+  "trades": "PC status post, trade log",
   "plan_updated": "2026-12-18",
-  "board_pc": null
+  "board_pc": "Dec 31 18:29 ET"
  }
 }
