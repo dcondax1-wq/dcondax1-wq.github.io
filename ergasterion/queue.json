@@ -3758,7 +3758,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798691880,
+   "t": 1798705140,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3780,106 +3780,132 @@
   "available": true,
   "commits": [
    {
-    "t": 1798688321,
-    "s": "328 lines of real talk for JARVIS, and how he did before tonight: 130 right"
+    "t": 1798705000,
+    "s": "JARVIS release check: the real job with the power cut, re-run after tonight's work"
    },
    {
-    "t": 1798687605,
-    "s": "A test that talks to JARVIS: whole talks on the real page, with and without a pretend key"
+    "t": 1798704898,
+    "s": "Talk test: 'taken back' counts as forgotten"
    },
    {
-    "t": 1798687217,
-    "s": "Merge branch 'pc' of https://github.com/dcondax1-wq/Olympus into pc"
+    "t": 1798704886,
+    "s": "JARVIS: a draft shows its button, never a raw table; what is taken back is named once"
    },
    {
-    "t": 1798687207,
-    "s": "JARVIS hands work to Claude and hears back (his private vault is the box)"
+    "t": 1798704453,
+    "s": "JARVIS: good night offers to move what is open, tomorrow names the bills, last ear round joined"
    },
    {
-    "t": 1798686932,
-    "s": "Merge remote-tracking branch 'origin/pc' into pc"
+    "t": 1798704270,
+    "s": "Merge branch 'night-1230-ear' of https://github.com/dcondax1-wq/Olympus into join-1230"
    },
    {
-    "t": 1798686930,
-    "s": "Agency bot 2026-12-30"
+    "t": 1798704269,
+    "s": "JARVIS: sums go on, spending lines stay apart, an unread notice comes back after he talked"
    },
    {
-    "t": 1798686767,
-    "s": "JARVIS night 12-30: the brief for every lane"
+    "t": 1798704086,
+    "s": "JARVIS ear: next alarm coming, report of the lane with the honest scores"
    },
    {
-    "t": 1798684904,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+    "t": 1798703749,
+    "s": "JARVIS ear: round 15 causes (an hour later, \"never mind delete that\", 630, packs, the holiday after the quest…"
    },
    {
-    "t": 1798684860,
-    "s": "Nightly learning 2026-12-30"
+    "t": 1798703734,
+    "s": "JARVIS first ear: money words, people, appointments that move, a new talk that forgets the old question; test…"
    },
    {
-    "t": 1798672830,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+    "t": 1798703587,
+    "s": "Merge branch 'night-1230-ear' of https://github.com/dcondax1-wq/Olympus into join-1230"
    },
    {
-    "t": 1798672797,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+    "t": 1798703586,
+    "s": "JARVIS first ear: loose talk becomes the plain sentence he knows, slang orders and secret numbers stop first,…"
    },
    {
-    "t": 1798672761,
-    "s": "Second brain: trades as light, the spine as a calendar, names close up, vessels and inner parts, finer folds"
+    "t": 1798703119,
+    "s": "JARVIS ear: round 14 causes (a task moves for real, lists without commas, a fact with \"remember it\" after it,…"
    },
    {
-    "t": 1798657562,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+    "t": 1798702848,
+    "s": "Merge branch 'night-1230-ear' of https://github.com/dcondax1-wq/Olympus into join-1230"
    },
    {
-    "t": 1798657521,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+    "t": 1798702477,
+    "s": "JARVIS ear: his own bills never go into an AI request, round 13 causes, 21 new checks"
    },
    {
-    "t": 1798657472,
-    "s": "Second brain: black glass looks (Obsidian the standard, Blackout, Deep)"
+    "t": 1798701413,
+    "s": "JARVIS ear: round 12 causes, and with a key the phone answers what stays private"
    },
    {
-    "t": 1798652386,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+    "t": 1798700468,
+    "s": "JARVIS ear: rounds 9 to 11, named days, shares, budgets, weekly reminders, 90 more senses"
    },
    {
-    "t": 1798652353,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+    "t": 1798699787,
+    "s": "JARVIS first line: a tap opens the whole reason, also when the watch speaks"
    },
    {
-    "t": 1798652295,
-    "s": "Second brain: every shape redrawn in detail, no broken light (black marks); research hundreds of videos at on…"
+    "t": 1798698957,
+    "s": "JARVIS join: the ear and the work block, wired"
    },
    {
-    "t": 1798650051,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+    "t": 1798698904,
+    "s": "Merge branch 'night-1230-ear' of https://github.com/dcondax1-wq/Olympus into join-1230"
    },
    {
-    "t": 1798650006,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+    "t": 1798698669,
+    "s": "JARVIS ear: loose old answers must fit the question, wider sense of follow-ups"
    },
    {
-    "t": 1798649991,
-    "s": "Site updates: no daily maximum any more (owner 12-30); second brain live"
+    "t": 1798697748,
+    "s": "JARVIS ear: sense.js matches what he means by meaning, on the phone"
    },
    {
-    "t": 1798643741,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+    "t": 1798696941,
+    "s": "JARVIS work: a proposal takes a bare number, the rehearsal listens better, the follow-up text is right"
    },
    {
-    "t": 1798643678,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+    "t": 1798696694,
+    "s": "JARVIS work: right small words, the same text for another person, the last block remembered, the report"
    },
    {
-    "t": 1798643670,
-    "s": "Second brain: a real scanned brain in glass light, nerve fibres, vertebrae, clean body, sharper notes"
+    "t": 1798696637,
+    "s": "EAR brief: second list by cause"
    },
    {
-    "t": 1798641953,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+    "t": 1798696600,
+    "s": "tests/run_jarvis.sh: every JARVIS test with one command"
    }
   ],
-  "branches": []
+  "branches": [
+   {
+    "name": "worktree-agent-a280f8518b471d0aa",
+    "t": 1794697955,
+    "s": "OLYMPUS backup: the code is on branch pc"
+   },
+   {
+    "name": "worktree-agent-a9401dcfc210931a8",
+    "t": 1794697955,
+    "s": "OLYMPUS backup: the code is on branch pc"
+   },
+   {
+    "name": "worktree-agent-ab0f2d86185974d78",
+    "t": 1794697955,
+    "s": "OLYMPUS backup: the code is on branch pc"
+   },
+   {
+    "name": "worktree-agent-aba68264ffde19812",
+    "t": 1794697955,
+    "s": "OLYMPUS backup: the code is on branch pc"
+   },
+   {
+    "name": "worktree-agent-acd550450e3ed4302",
+    "t": 1794697955,
+    "s": "OLYMPUS backup: the code is on branch pc"
+   }
+  ]
  }
 }
