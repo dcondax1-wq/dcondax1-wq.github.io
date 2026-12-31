@@ -1,7 +1,7 @@
 {
  "v": 1,
  "title": "Your trading week",
- "built": "2026-12-31 12:24 ET",
+ "built": "2026-12-31 12:33 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-12-28",
@@ -195,12 +195,12 @@
   "items": [
    "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)",
    "vault: rebuilt for this landing (tools/obsidian_brain.py)",
+   "JARVIS: the 911 and 988 buttons stand right under the question, big and red, never below the edge...",
    "JARVIS: what is said in the first seconds waits for the engine and is kept; a website keeps its town",
    "JARVIS: no signal is said as no signal, not as a town that does not exist",
    "JARVIS wave one: ideas, bills and goals hear his own words first; two lists in one line; a hidden...",
    "JARVIS: danger first, words out of a page are no order, exact sums, the other one; his own names...",
-   "JARVIS: a note, idea, reminder or message keeps every word; half a sentence is never looked up on...",
-   "JARVIS wave one: Brain and Closer joined and wired; never-contact also stops leads found later;..."
+   "JARVIS: a note, idea, reminder or message keeps every word; half a sentence is never looked up on..."
   ]
  },
  "next": {
