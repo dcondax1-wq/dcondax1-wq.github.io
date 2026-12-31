@@ -3758,7 +3758,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798735860,
+   "t": 1798737840,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3779,6 +3779,10 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1798736269,
+    "s": "JARVIS: danger lines answer at once on every page, words out of a page are no order, exact sums, the other on…"
+   },
    {
     "t": 1798735840,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
@@ -3812,6 +3816,10 @@
     "s": "JARVIS wave one: ideas, bills and goals hear his own words first; two lists in one line; a hidden name out of…"
    },
    {
+    "t": 1798733482,
+    "s": "JARVIS: danger first, words out of a page are no order, exact sums, the other one; his own names never go out…"
+   },
+   {
     "t": 1798733011,
     "s": "JARVIS: a note, idea, reminder or message keeps every word; half a sentence is never looked up on the web"
    },
@@ -3826,6 +3834,10 @@
    {
     "t": 1798732274,
     "s": "Merge remote-tracking branch 'w/brain' into night-1231-join"
+   },
+   {
+    "t": 1798732268,
+    "s": "Merge branch 'pc' of https://github.com/dcondax1-wq/Olympus into night-1231-brain"
    },
    {
     "t": 1798732228,
@@ -3866,18 +3878,6 @@
    {
     "t": 1798730597,
     "s": "JARVIS wave one: Money and Look joined and wired"
-   },
-   {
-    "t": 1798730518,
-    "s": "Merge remote-tracking branch 'w/look' into night-1231-join"
-   },
-   {
-    "t": 1798730518,
-    "s": "Merge remote-tracking branch 'w/money' into night-1231-join"
-   },
-   {
-    "t": 1798730482,
-    "s": "STATE: JARVIS wave one and the privacy fix; the private-line test runs with the JARVIS tests"
    }
   ],
   "branches": [
