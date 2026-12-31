@@ -16,7 +16,8 @@
 import { dataOf } from '../jarvis/hud.js?v=11';
 import { hourly, hourOf, timeOf } from './jarvis-log.js?v=2';
 import './jarvis-thread.js?v=4';
-import { choose, part, first, why } from './jarvis-picture.js?v=1';
+import './jarvis-scenes.js?v=1';
+import { choose, part, first, why } from './jarvis-picture.js?v=2';
 import { briefOf, headOf, questionsOf, words, WPS } from './jarvis-brief.js?v=10';
 const D = document, R = D.documentElement, $ = (id) => D.getElementById(id), host = $('jhud'), view = $('jview'), cv = $('room'), card = $('ans');
 const calm = () => { try { return matchMedia('(prefers-reduced-motion: reduce)').matches || R.dataset.fx === 'off'; } catch (e) { return false; } };
@@ -152,7 +153,7 @@ const film = () => R.classList.contains('oly-intro-on') || R.classList.contains(
 function run1() { if (!room) return; try { if (D.hidden || film() || nap || R.classList.contains('talks-on') || (deskIn && H.state === 'idle')) room.stop(); else room.start(); } catch (e) { /* its own business */ } }
 /* nobody touched it for a while: the room stands still, the phone stays cool */
 let nap = false, napT = 0; const REST = 75e3;
-function awake() { clearTimeout(napT); napT = setTimeout(() => { if (H.state !== 'idle' || H.talk || working) { awake(); return; } nap = true; run1(); }, REST); if (nap) { nap = false; run1(); } }
+function awake() { clearTimeout(napT); napT = setTimeout(() => { if (H.state !== 'idle' || H.talk || working || (R.dataset.calm && R.dataset.calm !== 'night')) { awake(); return; } nap = true; run1(); }, REST); if (nap) { nap = false; run1(); } }
 for (const k of ['pointerdown', 'keydown', 'scroll', 'jarvis:ask']) addEventListener(k, awake, { passive: true }); awake();
 function lost(x) { view.dataset.on = x ? '0' : '1'; host.dataset.gl = x ? '0' : '1'; lay(); }
 function mount() {
@@ -200,7 +201,7 @@ function draw() {
 let told = null, whyOn = ''; { const l = $('jline'), tap = () => { if (H.state === 'listening' || place !== 'home' || !told) return; whyOn = whyOn === told.line ? '' : told.line; const w = told.say || why(told); draw(); if (whyOn && window.JPAGE) { window.JPAGE.prime(); window.JPAGE.say(w); } }; l.addEventListener('click', tap); l.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); tap(); } }); }
 addEventListener('jarvis:tasks', () => draw());
 const refresh = () => read().then(draw);
-import('./jarvis-edge.js?v=1').catch(() => { /* the page works without them */ }); addEventListener('jarvis:hello', () => draw()); import('./jarvis-hello.js?v=1').catch(() => { /* the plain line stays */ });
+import('./jarvis-edge.js?v=2').catch(() => { /* the page works without them */ }); addEventListener('jarvis:hello', () => draw()); import('./jarvis-hello.js?v=1').catch(() => { /* the plain line stays */ });
 
 /* what the answer card says about itself moves the page */
 new MutationObserver(mode).observe(card, { attributes: true, attributeFilter: ['data-empty', 'data-busy'] }); new MutationObserver(mode).observe($('ansa'), { attributes: true, attributeFilter: ['data-wait'] });

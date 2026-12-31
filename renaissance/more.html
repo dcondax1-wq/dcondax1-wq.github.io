@@ -6,7 +6,7 @@
 <script>/* one JARVIS (owner 2026-12-29: "It should only be one"): the violet reactor. An old choice on this device or in the address is forgotten */
 (function(){try{if(/^(room|reactor)$/.test(localStorage.getItem("jarvis.look")))localStorage.removeItem("jarvis.look");localStorage.removeItem("jarvis.core");var u=new URL(location.href),n=0;["look","core","room","wall","at"].forEach(function(k){if(u.searchParams.has(k)){u.searchParams.delete(k);n=1;}});if(n)history.replaceState(history.state,"",u.pathname+u.search+u.hash);}catch(e){}})();</script>
 <script src="once.js?v=3"></script><!-- animations one time only per app open (owner 12-22) -->
-<script src="theme.js?v=25"></script><!-- light / dark switch (owner 2026-12-17), before the CSS: no flash -->
+<script src="theme.js?v=26"></script><!-- light / dark switch (owner 2026-12-17), before the CSS: no flash -->
 <link rel="manifest" href="manifest.webmanifest?v=2"><!-- full screen from the Home Screen icon (day-w1211-dash-entry): Olympus, start Home, scope = the whole site -->
 <link rel="apple-touch-icon" href="../jarvis/apple-touch-icon.png?v=j10">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -22,8 +22,8 @@
 <link rel="stylesheet" href="base.css">
 <link rel="stylesheet" href="hs.css?v=7">
 <link rel="stylesheet" href="jarvis-home.css?v=6"><!-- this page's own rules: the places, the dock, the answer, the desk -->
-<link rel="stylesheet" href="jarvis-reactor.css?v=10"><!-- the reactor: the core, the parts round it, his fonts -->
-<link rel="modulepreload" href="../jarvis/chain.js?v=36"><!-- the brain starts loading with the page, not after it -->
+<link rel="stylesheet" href="jarvis-reactor.css?v=11"><!-- the reactor: the core, the parts round it, his fonts -->
+<link rel="modulepreload" href="../jarvis/chain.js?v=37"><!-- the brain starts loading with the page, not after it -->
 <script src="../jarvis/ready.js?v=1"></script><!-- his data in memory before he asks, one fetch per file, time limits that fail fast (12-30 night; was the "same file within 15 seconds" lines here) -->
 <link rel="stylesheet" href="light-homes.css?v=1">
 </head>
@@ -66,7 +66,7 @@
     </div>
 
     <!-- what stands in light (jarvis-holo.js draws it): put aside, and what was put aside -->
-    <div class="jshow" id="jshow" role="group" aria-label="On the screen" hidden><p class="sr" id="jshowW" role="status"></p><button class="rm-ic" type="button" id="jshowA" aria-label="Put this aside"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14v5h16v-5M12 4v10M8 10.500l4 4 4-4"/></svg></button><div class="jshelf" id="jshelf"></div></div>
+    <div class="jshow" id="jshow" role="group" aria-label="On the screen" hidden><p class="sr" id="jshowW" role="status"></p><button class="rm-ic" type="button" id="jshowA" aria-label="Put this aside"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14v5h16v-5M12 4v10M8 10.500l4 4 4-4"/></svg></button><button class="rm-ic" type="button" id="jshowI" aria-label="Take it apart" hidden><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.500 9.500 4 4M4 8V4h4M14.500 14.500 20 20M20 16v4h-4M12 10.500v3M10.500 12h3"/></svg></button><button class="rm-ic" type="button" id="jshowO" aria-label="Put it together again" hidden><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4l5.500 5.500M9.500 5.500v4h-4M20 20l-5.500-5.500M14.500 18.500v-4h4"/></svg></button><div class="jshelf" id="jshelf"></div></div>
     <!-- he speaks up without nagging: a line of light at the edge (jarvis:notice, jarvis-edge.js) -->
     <div class="jedge" id="jedge" role="region" aria-label="Notices"></div>
     <!-- a live talk (jarvis-talk.js fills it: words, mute, the camera, end) -->
@@ -179,9 +179,9 @@
 <script type="module" src="ren-live.js?v=d23"></script>
 <script type="module" src="../jarvis/answers.js?v=26"></script>
 <script src="hs.js?v=2"></script>
-<script src="jarvis-reactor.js?v=11" defer></script><!-- the engine: window.ROOM -->
+<script src="jarvis-reactor.js?v=12" defer></script><!-- the engine: window.ROOM -->
 <script type="module" src="jarvis-ask.js?v=5"></script><!-- photos, steps, pictures, Yes / No, reminders, keys (12-25) -->
-<script type="module" src="jarvis-home.js?v=23"></script><!-- + jarvis-log.js, jarvis-thread.js: his talks --><!-- the room on this page: states, monitors, keyboard, "Brief me", the three questions (jarvis-brief.js) -->
+<script type="module" src="jarvis-home.js?v=24"></script><!-- + jarvis-log.js, jarvis-thread.js: his talks --><!-- the room on this page: states, monitors, keyboard, "Brief me", the three questions (jarvis-brief.js) -->
 <script>
 (function () {
   function $(id) { return document.getElementById(id); }
@@ -297,7 +297,7 @@
      the dashboards' answers (answers.js), the business feeds (biz.js), then the brain (brain.js: every feed, the assistant, the tools, and
      smart mode with his own free key, localStorage 'jarvis.smart', this phone only). Loaded at once; until it is there the dashboards answer. */
   var bp = null, brainIn = 0;
-  function brainGo() { if (!bp) bp = import("../jarvis/chain.js?v=36").then(function (m) { brainIn = 2; pill(); return m; }, function () { brainIn = 2; return null; }); return bp; }
+  function brainGo() { if (!bp) bp = import("../jarvis/chain.js?v=37").then(function (m) { brainIn = 2; pill(); return m; }, function () { brainIn = 2; return null; }); return bp; }
   function J1() { return window.JARVIS_SMART || null; }
   function st() { var J = J1(); try { return J ? J.status() : null; } catch (e) { return null; } }
   /* his talks: jarvis-log.js keeps them (this phone only, 60 days), jarvis-thread.js shows them; it may load a moment after the first answer */
@@ -409,7 +409,7 @@
   addEventListener("jarvis:chips", chips);   /* the PC is off or trading is paused: the questions that fit a day off */
   /* VOICE: jarvis-voice.js has his voice (../jarvis/say.js), the microphone and its buttons; this page asks and shows. A spoken question is
      answered out loud unless the speaker is off (localStorage 'jarvis.speak' = 'off'). */
-  var V = null, vP = import("./jarvis-voice.js?v=4").then(function (m) { return (V = m.wire({ ask: function (q) { show(q, null, true); } })); }).catch(function () { return null; });
+  var V = null, vP = import("./jarvis-voice.js?v=5").then(function (m) { return (V = m.wire({ ask: function (q) { show(q, null, true); } })); }).catch(function () { return null; });
   function speakOn() { try { return localStorage.getItem("jarvis.speak") !== "off"; } catch (e) { return true; } }
   function hush() { if (V) V.hush(); }
   function stop() { if (V) V.deaf(); }
@@ -455,7 +455,7 @@
 <script src="botlight.js?v=13" defer></script>
 <script src="../olympus/meter.js" async></script><!-- day-1215-meter: phone meter (?meter=1, two-finger hold 1.5 s, More > Settings) -->
 <script src="depth.js?v=1" data-depth=".card.links" defer></script><!-- depth: 3D settle + press, no colour (owner 12-18) -->
-<script type="module" src="jarvis-talk.js?v=2"></script><!-- one tap, then he just talks: the live voice with his free Google key (12-30) -->
-<script type="module" src="os/phone.js?v=12"></script>
+<script type="module" src="jarvis-talk.js?v=3"></script><!-- one tap, then he just talks: the live voice with his free Google key (12-30) -->
+<script type="module" src="os/phone.js?v=13"></script>
 </body>
 </html>

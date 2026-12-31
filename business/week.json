@@ -1,7 +1,7 @@
 {
  "v": 1,
  "title": "Your trading week",
- "built": "2026-12-31 10:15 ET",
+ "built": "2026-12-31 11:40 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-12-28",
@@ -193,14 +193,14 @@
  "changes": {
   "n": 200,
   "items": [
-   "JARVIS: his own names and matters never go out as a web search, 'look up' works, a change is saved...",
-   "JARVIS breakers: report",
-   "JARVIS: rough conditions test",
-   "JARVIS: trick orders and private-line count against the real page, with a pretend AI that obeys...",
-   "JARVIS exam: 1,000 tired-person sentences in whole talks, a split restartable runner",
-   "JARVIS: house party works on the phone again, and a file asked for by name is never dropped from...",
-   "JARVIS wave one: the brief for six teams",
-   "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)",
+   "vault: rebuilt for this landing (tools/obsidian_brain.py)",
+   "JARVIS: no signal is said as no signal, not as a town that does not exist",
+   "JARVIS wave one: ideas, bills and goals hear his own words first; two lists in one line; a hidden...",
+   "JARVIS: a note, idea, reminder or message keeps every word; half a sentence is never looked up on...",
+   "JARVIS wave one: Brain and Closer joined and wired; never-contact also stops leads found later;...",
+   "JARVIS brain: no half sentence dropped, a hello is no job, shorter requests to the free key, the...",
+   "Closer: report corrected, the public build privacy test was red before this branch"
   ]
  },
  "next": {

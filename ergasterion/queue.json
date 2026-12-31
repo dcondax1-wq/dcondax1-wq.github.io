@@ -3758,7 +3758,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798730100,
+   "t": 1798735200,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3780,104 +3780,104 @@
   "available": true,
   "commits": [
    {
-    "t": 1798729997,
-    "s": "JARVIS: his own names and matters never go out as a web search, 'look up' works, a change is saved before he…"
-   },
-   {
-    "t": 1798729168,
-    "s": "JARVIS breakers: report"
-   },
-   {
-    "t": 1798728957,
-    "s": "JARVIS: rough conditions test (slow phone, no signal, killed halfway, two talks, storage full)"
-   },
-   {
-    "t": 1798728723,
-    "s": "JARVIS: trick orders and private-line count against the real page, with a pretend AI that obeys the trick"
-   },
-   {
-    "t": 1798728157,
-    "s": "JARVIS exam: 1,000 tired-person sentences in whole talks, a split restartable runner (node tests/exam.cjs)"
-   },
-   {
-    "t": 1798727533,
-    "s": "JARVIS: house party works on the phone again, and a file asked for by name is never dropped from the phone's…"
-   },
-   {
-    "t": 1798726775,
-    "s": "JARVIS wave one: the brief for six teams"
-   },
-   {
-    "t": 1798717671,
+    "t": 1798735137,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    },
    {
-    "t": 1798717643,
+    "t": 1798735046,
     "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
    },
    {
-    "t": 1798717636,
-    "s": "STATE: Thu morning, one shop on hold, keep-alive check after 3:48 PM ET"
+    "t": 1798735036,
+    "s": "STATE: JARVIS wave one joined"
    },
    {
-    "t": 1798705541,
-    "s": "JARVIS: a spoken list keeps its commas, undo on a list says what came back"
+    "t": 1798734913,
+    "s": "JARVIS: no signal is said as no signal, not as a town that does not exist"
    },
    {
-    "t": 1798705454,
-    "s": "STATE: JARVIS night live, honest score, next step"
+    "t": 1798734301,
+    "s": "JARVIS wave one: ideas, bills and goals hear his own words first; two lists in one line; a hidden name out of…"
    },
    {
-    "t": 1798705000,
-    "s": "JARVIS release check: the real job with the power cut, re-run after tonight's work"
+    "t": 1798733011,
+    "s": "JARVIS: a note, idea, reminder or message keeps every word; half a sentence is never looked up on the web"
    },
    {
-    "t": 1798704898,
-    "s": "Talk test: 'taken back' counts as forgotten"
+    "t": 1798732333,
+    "s": "JARVIS wave one: Brain and Closer joined and wired; never-contact also stops leads found later; the words he…"
    },
    {
-    "t": 1798704886,
-    "s": "JARVIS: a draft shows its button, never a raw table; what is taken back is named once"
+    "t": 1798732275,
+    "s": "Merge remote-tracking branch 'w/closer' into night-1231-join"
    },
    {
-    "t": 1798704553,
-    "s": "JARVIS ear: the paper bot is only 'the scalper' in public files"
+    "t": 1798732274,
+    "s": "Merge remote-tracking branch 'w/brain' into night-1231-join"
    },
    {
-    "t": 1798704500,
-    "s": "JARVIS ear: a list keeps its commas; report with rounds 4 and 6 run again"
+    "t": 1798732228,
+    "s": "JARVIS brain: no half sentence dropped, a hello is no job, shorter requests to the free key, the report"
    },
    {
-    "t": 1798704453,
-    "s": "JARVIS: good night offers to move what is open, tomorrow names the bills, last ear round joined"
+    "t": 1798732214,
+    "s": "Closer: report corrected, the public build privacy test was red before this branch"
    },
    {
-    "t": 1798704270,
-    "s": "Merge branch 'night-1230-ear' of https://github.com/dcondax1-wq/Olympus into join-1230"
+    "t": 1798731364,
+    "s": "Closer: never contact anybody at once, a new client is found in the next sentence, a site for a new name just…"
    },
    {
-    "t": 1798704269,
-    "s": "JARVIS: sums go on, spending lines stay apart, an unread notice comes back after he talked"
+    "t": 1798731029,
+    "s": "Merge remote-tracking branch 'w/look' into night-1231-join"
    },
    {
-    "t": 1798704086,
-    "s": "JARVIS ear: next alarm coming, report of the lane with the honest scores"
+    "t": 1798731017,
+    "s": "JARVIS wave one: Voice joined and wired; every key filter knows Google's newer keys"
    },
    {
-    "t": 1798703749,
-    "s": "JARVIS ear: round 15 causes (an hour later, \"never mind delete that\", 630, packs, the holiday after the quest…"
+    "t": 1798730971,
+    "s": "JARVIS look: the ring says what he is, the calm view shows the next thing still ahead"
    },
    {
-    "t": 1798703734,
-    "s": "JARVIS first ear: money words, people, appointments that move, a new talk that forgets the old question; test…"
+    "t": 1798730852,
+    "s": "Merge remote-tracking branch 'w/voice' into night-1231-join"
    },
    {
-    "t": 1798703587,
-    "s": "Merge branch 'night-1230-ear' of https://github.com/dcondax1-wq/Olympus into join-1230"
+    "t": 1798730803,
+    "s": "JARVIS brain: the reader learned from 14,031 sentences; a sealed exam (old 40 percent, new 83, with the phone…"
    },
    {
-    "t": 1798703586,
-    "s": "JARVIS first ear: loose talk becomes the plain sentence he knows, slang orders and secret numbers stop first,…"
+    "t": 1798730779,
+    "s": "JARVIS voice: louder, quieter, slower, faster and say that again do the thing on every road, and he says wher…"
+   },
+   {
+    "t": 1798730597,
+    "s": "JARVIS wave one: Money and Look joined and wired"
+   },
+   {
+    "t": 1798730518,
+    "s": "Merge remote-tracking branch 'w/look' into night-1231-join"
+   },
+   {
+    "t": 1798730518,
+    "s": "Merge remote-tracking branch 'w/money' into night-1231-join"
+   },
+   {
+    "t": 1798730482,
+    "s": "STATE: JARVIS wave one and the privacy fix; the private-line test runs with the JARVIS tests"
+   },
+   {
+    "t": 1798730460,
+    "s": "JARVIS brain: a free brain on the Mac when one is there, private questions stay on it; the mind reaches his l…"
+   },
+   {
+    "t": 1798730263,
+    "s": "Closer: papers, their yes and follow-ups reach the engine on a phone; any customer can be practiced and leave…"
+   },
+   {
+    "t": 1798729997,
+    "s": "JARVIS: his own names and matters never go out as a web search, 'look up' works, a change is saved before he…"
    }
   ],
   "branches": [
