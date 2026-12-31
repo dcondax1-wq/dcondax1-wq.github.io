@@ -3758,7 +3758,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798705620,
+   "t": 1798730100,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3779,6 +3779,46 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1798729997,
+    "s": "JARVIS: his own names and matters never go out as a web search, 'look up' works, a change is saved before he…"
+   },
+   {
+    "t": 1798729168,
+    "s": "JARVIS breakers: report"
+   },
+   {
+    "t": 1798728957,
+    "s": "JARVIS: rough conditions test (slow phone, no signal, killed halfway, two talks, storage full)"
+   },
+   {
+    "t": 1798728723,
+    "s": "JARVIS: trick orders and private-line count against the real page, with a pretend AI that obeys the trick"
+   },
+   {
+    "t": 1798728157,
+    "s": "JARVIS exam: 1,000 tired-person sentences in whole talks, a split restartable runner (node tests/exam.cjs)"
+   },
+   {
+    "t": 1798727533,
+    "s": "JARVIS: house party works on the phone again, and a file asked for by name is never dropped from the phone's…"
+   },
+   {
+    "t": 1798726775,
+    "s": "JARVIS wave one: the brief for six teams"
+   },
+   {
+    "t": 1798717671,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798717643,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798717636,
+    "s": "STATE: Thu morning, one shop on hold, keep-alive check after 3:48 PM ET"
+   },
    {
     "t": 1798705541,
     "s": "JARVIS: a spoken list keeps its commas, undo on a list says what came back"
@@ -3838,46 +3878,6 @@
    {
     "t": 1798703586,
     "s": "JARVIS first ear: loose talk becomes the plain sentence he knows, slang orders and secret numbers stop first,…"
-   },
-   {
-    "t": 1798703119,
-    "s": "JARVIS ear: round 14 causes (a task moves for real, lists without commas, a fact with \"remember it\" after it,…"
-   },
-   {
-    "t": 1798702848,
-    "s": "Merge branch 'night-1230-ear' of https://github.com/dcondax1-wq/Olympus into join-1230"
-   },
-   {
-    "t": 1798702477,
-    "s": "JARVIS ear: his own bills never go into an AI request, round 13 causes, 21 new checks"
-   },
-   {
-    "t": 1798701413,
-    "s": "JARVIS ear: round 12 causes, and with a key the phone answers what stays private"
-   },
-   {
-    "t": 1798700468,
-    "s": "JARVIS ear: rounds 9 to 11, named days, shares, budgets, weekly reminders, 90 more senses"
-   },
-   {
-    "t": 1798699787,
-    "s": "JARVIS first line: a tap opens the whole reason, also when the watch speaks"
-   },
-   {
-    "t": 1798698957,
-    "s": "JARVIS join: the ear and the work block, wired"
-   },
-   {
-    "t": 1798698904,
-    "s": "Merge branch 'night-1230-ear' of https://github.com/dcondax1-wq/Olympus into join-1230"
-   },
-   {
-    "t": 1798698669,
-    "s": "JARVIS ear: loose old answers must fit the question, wider sense of follow-ups"
-   },
-   {
-    "t": 1798697748,
-    "s": "JARVIS ear: sense.js matches what he means by meaning, on the phone"
    }
   ],
   "branches": [
