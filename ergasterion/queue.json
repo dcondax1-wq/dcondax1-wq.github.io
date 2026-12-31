@@ -1866,7 +1866,7 @@
  ],
  "events": [
   {
-   "t": 1798596060,
+   "t": 1798683060,
    "who": "dev",
    "kind": "run",
    "ok": true,
@@ -1874,7 +1874,7 @@
    "src": "research/runs"
   },
   {
-   "t": 1798596060,
+   "t": 1798683060,
    "who": "atlas",
    "kind": "run",
    "ok": true,
@@ -3392,54 +3392,6 @@
    "ok": true,
    "text": "Write-up (promising): More strategies on ONE MFFU account - LIT + ATLAS () on the Builder 50K and on a Rapid EOD 50K",
    "src": "research/writeups/stack-one-account-2026-11-16.md"
-  },
-  {
-   "t": 1794763200,
-   "who": "atlas",
-   "kind": "run",
-   "ok": true,
-   "text": "8 research runs stored (risk): 1 adopted, 4 rejected, 3 open.",
-   "src": "research/runs"
-  },
-  {
-   "t": 1794760260,
-   "who": "dev",
-   "kind": "run",
-   "ok": true,
-   "text": "9 research runs stored (other): 8 rejected, 1 open.",
-   "src": "research/runs"
-  },
-  {
-   "t": 1794758340,
-   "who": "dev",
-   "kind": "run",
-   "ok": true,
-   "text": "8 research runs stored (other): 6 rejected, 2 open.",
-   "src": "research/runs"
-  },
-  {
-   "t": 1794744000,
-   "who": "lit",
-   "kind": "writeup",
-   "ok": true,
-   "text": "Write-up (rejected): LIT deep edge (2026-11-15) - why LIT loses, why Jul-Oct made less than Jan-Jun, the setups it skipped, and 16…",
-   "src": "research/writeups/2026-11-15-lit-deep.md"
-  },
-  {
-   "t": 1794744000,
-   "who": "dev",
-   "kind": "writeup",
-   "ok": true,
-   "text": "Write-up (adopt-candidate): S2 edge (2026-11-15) - six things other NQ / prop bots use that LIT had not tested (holiday-thin days, contra…",
-   "src": "research/writeups/2026-11-15-s2-edge.md"
-  },
-  {
-   "t": 1794744000,
-   "who": "atlas",
-   "kind": "writeup",
-   "ok": true,
-   "text": "Write-up (adopt-candidate): ATLAS deep edge (2026-11-15) - the losers are not in the trades but in the account; a \"zombie-eval rule\" lift…",
-   "src": "research/writeups/2026-11-15-atlas-deep.md"
   }
  ],
  "pipeline": {
@@ -3806,7 +3758,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798672980,
+   "t": 1798691880,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3827,6 +3779,42 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1798688321,
+    "s": "328 lines of real talk for JARVIS, and how he did before tonight: 130 right"
+   },
+   {
+    "t": 1798687605,
+    "s": "A test that talks to JARVIS: whole talks on the real page, with and without a pretend key"
+   },
+   {
+    "t": 1798687217,
+    "s": "Merge branch 'pc' of https://github.com/dcondax1-wq/Olympus into pc"
+   },
+   {
+    "t": 1798687207,
+    "s": "JARVIS hands work to Claude and hears back (his private vault is the box)"
+   },
+   {
+    "t": 1798686932,
+    "s": "Merge remote-tracking branch 'origin/pc' into pc"
+   },
+   {
+    "t": 1798686930,
+    "s": "Agency bot 2026-12-30"
+   },
+   {
+    "t": 1798686767,
+    "s": "JARVIS night 12-30: the brief for every lane"
+   },
+   {
+    "t": 1798684904,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798684860,
+    "s": "Nightly learning 2026-12-30"
+   },
    {
     "t": 1798672830,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
@@ -3890,70 +3878,8 @@
    {
     "t": 1798641953,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1798641893,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1798641878,
-    "s": "The second brain: his Obsidian as a living brain of light, seven shapes, six themes, from Home's Obsidian box"
-   },
-   {
-    "t": 1798634441,
-    "s": "STATE: booking repair green in every run part"
-   },
-   {
-    "t": 1798633732,
-    "s": "Second-strategy route test: a trade booked at the account's fills must equal the broker's own reports (parts…"
-   },
-   {
-    "t": 1798633222,
-    "s": "Practice rules on top of the booking repair: the tested merge answer, not landed"
-   },
-   {
-    "t": 1798632788,
-    "s": "STATE: booking repair is on pc, long test passed"
-   },
-   {
-    "t": 1798630493,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1798630459,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1798630379,
-    "s": "STATE: the boxes and the notes reader are live"
    }
   ],
-  "branches": [
-   {
-    "name": "worktree-agent-a280f8518b471d0aa",
-    "t": 1794697955,
-    "s": "OLYMPUS backup: the code is on branch pc"
-   },
-   {
-    "name": "worktree-agent-a9401dcfc210931a8",
-    "t": 1794697955,
-    "s": "OLYMPUS backup: the code is on branch pc"
-   },
-   {
-    "name": "worktree-agent-ab0f2d86185974d78",
-    "t": 1794697955,
-    "s": "OLYMPUS backup: the code is on branch pc"
-   },
-   {
-    "name": "worktree-agent-aba68264ffde19812",
-    "t": 1794697955,
-    "s": "OLYMPUS backup: the code is on branch pc"
-   },
-   {
-    "name": "worktree-agent-acd550450e3ed4302",
-    "t": 1794697955,
-    "s": "OLYMPUS backup: the code is on branch pc"
-   }
-  ]
+  "branches": []
  }
 }
