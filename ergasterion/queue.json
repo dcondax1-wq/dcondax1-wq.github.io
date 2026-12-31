@@ -3758,7 +3758,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798705140,
+   "t": 1798705620,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3780,6 +3780,14 @@
   "available": true,
   "commits": [
    {
+    "t": 1798705541,
+    "s": "JARVIS: a spoken list keeps its commas, undo on a list says what came back"
+   },
+   {
+    "t": 1798705454,
+    "s": "STATE: JARVIS night live, honest score, next step"
+   },
+   {
     "t": 1798705000,
     "s": "JARVIS release check: the real job with the power cut, re-run after tonight's work"
    },
@@ -3790,6 +3798,14 @@
    {
     "t": 1798704886,
     "s": "JARVIS: a draft shows its button, never a raw table; what is taken back is named once"
+   },
+   {
+    "t": 1798704553,
+    "s": "JARVIS ear: the paper bot is only 'the scalper' in public files"
+   },
+   {
+    "t": 1798704500,
+    "s": "JARVIS ear: a list keeps its commas; report with rounds 4 and 6 run again"
    },
    {
     "t": 1798704453,
@@ -3862,22 +3878,6 @@
    {
     "t": 1798697748,
     "s": "JARVIS ear: sense.js matches what he means by meaning, on the phone"
-   },
-   {
-    "t": 1798696941,
-    "s": "JARVIS work: a proposal takes a bare number, the rehearsal listens better, the follow-up text is right"
-   },
-   {
-    "t": 1798696694,
-    "s": "JARVIS work: right small words, the same text for another person, the last block remembered, the report"
-   },
-   {
-    "t": 1798696637,
-    "s": "EAR brief: second list by cause"
-   },
-   {
-    "t": 1798696600,
-    "s": "tests/run_jarvis.sh: every JARVIS test with one command"
    }
   ],
   "branches": [
