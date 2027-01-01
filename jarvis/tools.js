@@ -153,7 +153,7 @@ const WEEKDAYS = ['sunday', 'monday', 'tuesday', 'wednesday', 'thursday', 'frida
 
 // ------------------------------------------------------------------------------------------------ what he says (no key)
 const WEATHER_RX = /\b(weather|forecast|temperature|temp outside|rain(ing|y)?|snow(ing|y)?|umbrella|jacket|humid(ity)?|windy|sunny|how (hot|cold|warm) is it|degrees outside|storm(s|y)?)\b/;
-const NOT_WEATHER_RX = /\b(kalshi|market|markets|contracts?|positions?|bots?)\b/;
+const NOT_WEATHER_RX = /\b(kalshi|market|markets|contracts?|positions?|bots?)\b|\b(story|stories|tale|poems?|songs?|lyrics|lines|rhymes?|haiku|smell|jokes?|riddle|movies?|films?|books?|novel|essay|rap|painting|quotes?)\b|^(?:please )?(?:write|draw|compose|sing|imagine|pretend)\b/;          // "tell me a story about a storm" asks for no forecast
 const WEATHER_PLACE_RX = /\b(?:in|for|at|around)\s+([a-z][a-z .'-]{1,40}?)(?:\s+(?:today|tomorrow|tonight|this week|next week|this weekend|on \w+day|right now|now))?$/;
 const DAY_RX = /\b(today|tonight|tomorrow|this week|the week|next week|this weekend|the weekend|weekend|monday|tuesday|wednesday|thursday|friday|saturday|sunday)\b/;
 const TIME_IN_RX = /^(?:what(?:'s| is)? )?(?:the )?(?:time|clock|local time)(?: is it| now| right now)? in (.{2,40})$|^what time is it in (.{2,40})$|^time in (.{2,40})$/;
@@ -294,7 +294,7 @@ export function createTools(opts) {
     if (ans) return { text: `${sentences(ans, 3)}${j.AbstractSource ? ` (${str(j.AbstractSource, 40)})` : ''}`, speak: sentences(ans, 2), intent: 'tool_search', result: { answer: ans, source: str(j.AbstractSource, 40) || 'DuckDuckGo' } };
     const w = await wikiSummary(q).catch(() => null);
     if (w) return { text: `${sentences(w.extract, 3)} (Wikipedia: ${w.title})`, speak: sentences(w.extract, 2), intent: 'tool_search', result: w };
-    return { text: 'No quick answer for that, and I have no full web search (there is no free one a phone page can call).', intent: 'tool_search', result: { found: false, note: 'no instant answer; full web search is not available' } };
+    return { text: 'No quick answer for that, and I have no full web search without the free Google key.', intent: 'tool_search', result: { found: false, note: 'no instant answer; full web search is not available' } };
   }
   async function timeIn(place) {
     const p = str(place, 60).replace(/[?.!]+$/, '');

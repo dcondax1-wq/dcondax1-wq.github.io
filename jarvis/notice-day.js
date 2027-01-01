@@ -1,5 +1,5 @@
 // THE DAY'S BOOKENDS AND THE COACH (12-30): good morning, good night, tomorrow, the week, one push a day, five sentences on the week, and "not now".
-//   import { createDay, dayMatch } from './notice-day.js?v=1';
+//   import { createDay, dayMatch } from './notice-day.js?v=2';
 //   dayMatch(text) -> 'morning' | 'night' | 'tomorrow' | 'week' | 'review' | 'push' | 'noticed' | 'why' | 'later' | 'mute' | 'unmute' | 'earlier' | 'muted' | 'buy' | 'reach' | null      his words only
 //   const Y = createDay({ storage?, now?, get?, world?, notice? });
 //   Y.match(text) -> bool      await Y.answer(text, { offer }) -> { text, say, intent: 'day_*', private, from, links, file?, follow? } | null       offer = recall.js's own yes or no
@@ -8,7 +8,7 @@
 // A change (moving what is open to tomorrow) waits for his own yes. Never a trade, a size, the start script. PRIVATE: his plan, bills and memory stay on this phone.
 // Test: tests/test_n1230_day.mjs. Plain ES2020, no DOM.
 import { safe, sentences, dayName } from './now.js?v=11';
-import { notice, createNotice, KINDS, holiday, fullDay, addDays, between, dow, dayWord, clockOf, usd, and, n1, localDay, WDL, sayOf, mirror, marketDays } from './notice.js?v=1';
+import { notice, createNotice, KINDS, holiday, fullDay, addDays, between, dow, dayWord, clockOf, usd, and, n1, localDay, WDL, sayOf, mirror, marketDays } from './notice.js?v=2';
 
 const arr = (x) => (Array.isArray(x) ? x : []), obj = (x) => (x && typeof x === 'object' && !Array.isArray(x) ? x : {}), num = (v) => (typeof v === 'number' && Number.isFinite(v) ? v : null), okDay = (s) => /^\d{4}-\d\d-\d\d$/.test(String(s || ''));
 const cap = (s) => (s ? s[0].toUpperCase() + s.slice(1) : s), toMin = (s) => { const m = /^(\d\d):(\d\d)$/.exec(String(s || '')); return m ? +m[1] * 60 + +m[2] : null; }, end = (s) => String(s || '').replace(/\s+/g, ' ').trim().replace(/[.!?,;:]+$/, '');
@@ -34,7 +34,7 @@ const RX = [
 const LATER = /^(?:not now|later|not today|remind me (?:later|tomorrow)|tell me (?:later|tomorrow)|ask me (?:later|tomorrow)|leave it for (?:now|today))$/, MUTE = /^(?:stop|quit|do not|don'?t) (?:telling|tell|bothering|bother|reminding|remind|bugging|bug|nagging|nag|warn|warning) me (?:about|with|of) (.+)$|^(?:i don'?t (?:want to|need to) hear about|no more about|mute) (.+)$/, UNMUTE = /^(?:(?:you can |please )?(?:tell|remind|warn) me about (.+) again|unmute (.+)|start telling me about (.+)(?: again)?)$/, EARLIER = /^(?:tell|warn|remind) me (?:about (.+?) )?(?:earlier|sooner)(?: about (.+?))?(?: next time)?$/, WHY = /^(?:why (?:are|did) you (?:telling|tell|say|saying) (?:me )?(?:this|that)|why (?:this|that|now)|says who)$/;
 const norm = (t) => String(t || '').toLowerCase().replace(/[\u2018\u2019]/g, "'").replace(/[?!.,]+/g, ' ').replace(/\s+/g, ' ').trim().replace(/^(?:(?:hey|ok|okay|so|and|please|jarvis|well|alright)\s+)+/, '').replace(/\s+(?:please|jarvis|now then|sir)$/g, '').trim();
 // "stop telling me about ..." -> a kind of notice
-const WORDS = { bill: /\bbills?|rent\b/, deadline: /\bdeadlines?|due (?:dates?|things?)\b/, promise: /\bpromises?\b/, owed: /\bowes?|owed\b/, moved: /\bput(?:ting)? off|moved|moving|postpon/, habit: /\bhabits?|streaks?\b/, goal: /\bgoals?\b/, clock: /\bclocks?|7 days?|seven days?|keep.?alives?\b/, pc: /\b(?:pc|computer)\b/, payout: /\bpay ?outs?\b/, lead: /\bleads?|agency|calls? to make\b/, waiting: /\bwaiting|open answers?\b/, date: /\bbirthdays?|dates\b/, pattern: /\bpatterns?|my trades\b/, streak: /\blosing\b/, usual: /\busual(?:ly)?|what i usually do\b/, hour: /\bbest hour\b/, good: /\bgood news\b/, year: /\ba year ago|anniversar/, decide: /\bdecisions?\b/, data: /\bold data|prices?\b/, soon: /\bappointments?|what starts soon\b/, room: /\baccounts?\b/ };
+const WORDS = { nodate: /\bpromises? (?:without|with no|that have no) (?:a )?(?:day|date)\b/, client: /\b(?:first|new|getting a|finding a) clients?\b|\bno clients?\b/, bill: /\bbills?|rent\b/, deadline: /\bdeadlines?|due (?:dates?|things?)\b/, promise: /\bpromises?\b/, owed: /\bowes?|owed\b/, moved: /\bput(?:ting)? off|moved|moving|postpon/, habit: /\bhabits?|streaks?\b/, goal: /\bgoals?\b/, clock: /\bclocks?|7 days?|seven days?|keep.?alives?\b/, pc: /\b(?:pc|computer)\b/, payout: /\bpay ?outs?\b/, lead: /\bleads?|agency|calls? to make\b/, waiting: /\bwaiting|open answers?\b/, date: /\bbirthdays?|dates\b/, pattern: /\bpatterns?|my trades\b/, streak: /\blosing\b/, usual: /\busual(?:ly)?|what i usually do\b/, hour: /\bbest hour\b/, good: /\bgood news\b/, year: /\ba year ago|anniversar/, decide: /\bdecisions?\b/, data: /\bold data|prices?\b/, soon: /\bappointments?|what starts soon\b/, room: /\baccounts?\b/ };
 export const kindIn = (s) => { const t = norm(s); return Object.keys(WORDS).find((k) => WORDS[k].test(t)) || ''; };
 /** what a sentence is for this file, his words only */
 export function dayMatch(t0) {

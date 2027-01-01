@@ -4,7 +4,7 @@
 //   F.note(text, r)   every line and its answer          F.fresh()   a new talk: nothing said before can be changed by "that"
 // Two hard rules stand here first: an order in slang is refused like any order, and a number that opens his life (social security, card, account, PIN) is never kept.
 // Nothing here trades, pays, sends or asks an AI. Test: node tests/test_first.mjs
-import { low, core } from './ear.js?v=2';
+import { low, core } from './ear.js?v=3';
 
 const flat = (v) => String(v == null ? '' : v).replace(/[’‘]/g, "'").replace(/[“”]/g, '"').replace(/\s+/g, ' ').trim(), money = (n) => { const v = Math.round(Math.abs(n) * 100) / 100; return `${n < 0 ? '-' : ''}$${v.toLocaleString('en-US', Number.isInteger(v) ? {} : { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`; };
 const NUM = { a: 1, an: 1, one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10, twelve: 12, fifteen: 15, twenty: 20, thirty: 30, forty: 40, 'forty five': 45, sixty: 60, ninety: 90 }, W = '(\\d+(?:\\.\\d+)?|' + Object.keys(NUM).sort((a, b) => b.length - a.length).join('|') + ')', num = (x) => (/^\d/.test(x) ? +x : NUM[x]);
@@ -40,7 +40,9 @@ export function createFirst(o = {}) {
       const c = S.filter((x) => !/\b(?:limited|offer|guarantee|act now|don't miss|best price|i look forward)\b/i.test(x)).join('').replace(/^(?:Hi|Hello|Good (?:morning|afternoon|evening)|Dear)\b/, 'Hey').replace(/\bI am\b/g, "I'm").replace(/\bI will\b/g, "I'll").replace(/\bdo not\b/g, "don't").replace(/\bcannot\b/g, "can't").replace(/\bSorry about that\./g, 'Sorry!').replace(/\bThank you(?: very much| for your patience)?\b/g, 'Thanks').replace(/\bWould you be (?:able|available) to\b/gi, 'Can you').replace(/\bQuick question: /g, '').replace(/\b(?:Kind|Best) regards,?/gi, 'Thanks,').replace(/([.!?]\s+|^)([a-z])/g, (_, a, z) => a + z.toUpperCase()).trim();
       return mine(c === b ? b.replace(/^Hey/, 'Yo') : c, 'Looser.');
     }
-    if (D.own && /^(?:make it )?(?:shorter|short|even shorter)$/.test(t)) return mine((S.length > 2 ? S.slice(0, 2) : S.slice(0, 1)).join('').trim(), 'Shorter.');
+    if (/^(?:(?:make|keep) it )?(?:a (?:bit|little) )?(?:shorter|short|even shorter)$/.test(t)) {          // the greeting, the first thing, the price and the question stay: a mail without its question gets no answer
+      const C = S.map((x, i) => [x, i]).filter(([x]) => !/^\s*(?:hi|hey|hello|dear|thanks|kind regards|yo)\b[^.?!]{0,30}$/i.test(x.trim())), Q = C.filter(([x]) => /\?/.test(x)).pop(), P = C.find(([x]) => /\$\d/.test(x)), K = new Set([C.length ? C[0][1] : 0, Q ? Q[1] : -1, P ? P[1] : -1, /^\s*(?:hi|hey|hello|dear|yo)\b/i.test(S[0]) ? 0 : -1]), L = S.filter((_, i) => K.has(i));
+      return mine((L.length < S.length && C.length > 2 ? L : S.length > 2 ? S.slice(0, 2) : S.slice(0, 1)).join('').trim(), 'Shorter.'); }
     return null;
   }
 
@@ -73,7 +75,7 @@ export function createFirst(o = {}) {
     if (had && turn - had.at === 1 && t.split(' ').length <= 12 && !ASK.test(t) && !/^(?:never ?mind|nothing|forget it|cancel|no|stop)\b/.test(t0)) return to(`remind me ${had.when} to ${raw.replace(/^(?:to|about) /i, '').replace(/[.!]+$/, '')}`);
 
     /* ---- what "that" may take back: only something from this talk */
-    if (/^(?:forget|undo|scratch|delete|remove|erase|take back|cancel|drop|reverse) (?:that|it|this|that one|the last (?:one|thing))(?: back)?$|^take (?:that|it) back$/.test(t) && (!change || turn - change > 12) && !(draft && turn - draft.at <= 2)) return R('There is nothing from this talk to take back, sir. Say the name of the thing and I take it off.', 'nothing');
+    if (/^(?:forget|undo|scratch|delete|remove|erase|take back|cancel|drop|reverse) (?:that|it|this|that one|the last (?:one|thing))(?: back)?$|^take (?:that|it) back$/.test(t) && turn - team > 2 && (!change || turn - change > 12) && !(draft && turn - draft.at <= 2)) return R('There is nothing from this talk to take back, sir. Say the name of the thing and I take it off.', 'nothing');
     if (change && turn - change <= 2 && !(draft && draft.at > change) && /^(?:forget|scratch|erase|take back|reverse) (?:that|it|this|that one|the last (?:one|thing))$|^take (?:that|it) back$/.test(t)) return by === 'timer' ? to(`stop the ${/^(?:the )?(.+? )?timer$/.exec(undone) && timers.length ? `${timers[timers.length - 1]} ` : ''}timer`) : by === 'page' ? to('undo', { page: true }) : to('undo that', { plain: true });
     if (by === 'page' && change && /^(?:undo|undo it|undo that|take it back)$/.test(t)) return to('undo', { page: true });
     if (change === turn - 1 && /^(?:did|do) you (?:get|catch|save|write|add|set|note|hear|have) (?:that|it|this)(?: down| up)?$|^(?:is|was) (?:it|that) (?:set|saved|on|added|written down|done)$/.test(t)) return R(`Yes, sir. ${undone ? `It is down: ${undone}.` : 'It is down.'} Say "undo that" if it is wrong.`, 'yes');
@@ -219,7 +221,9 @@ export function createFirst(o = {}) {
   /** he asked for it himself, it is small, and undo takes it back: done at once instead of "Yes or no?" */
   const yes = (r) => !!(r && r.intent === 'act_confirm' && SAFE.test(r.text || '') && !/\b(?:delete|remove|send|pay|clear|\d+ (?:tasks|events|notes))\b/i.test((r.text || '').replace(/"[^"]*"/g, '')));
 
+  let team = -9;          // the turn a team answered last: what it did, it takes back itself
   function note(q, r) {
+    if (r && (r.team || /^(?:assistant_fact|ear_told|assistant_recall|k_\w+)$/.test(String(r.intent || '')))) team = turn;
     if (!r || !r.text) return; const x = String(r.text), I = String(r.intent || ''), t = low(q); let m; prev = t; if (/^Noted: \$[\d,.]+ for /.test(x)) spent = turn; { const f1 = /\bToday: ([^\n]{4,60}?)(?: by [A-Z][^\n]*)?(?:,| then|\n|\.|$)/.exec(x); if (f1 && !/No tasks/.test(f1[1])) task = { name: f1[1].trim(), today: true, at: turn }; } if ((m = /\bwon (\d+) of (\d+)\b/.exec(x))) share = [+m[1], +m[2]]; if (/\bprice files go to\b/.test(x)) set('data'); if ((m = /^What should it say to ((?:my )?[\w ]{2,24})\?/.exec(x))) msgTo = m[1]; if (I === 'act_done' && /^Done\. [^\n]+: (?:\w+ )?\w+(?: \d+)? at \d/.test(x)) plan = { q: flat((r.asked && !/^(?:yes|undo)/i.test(r.asked)) ? r.asked : q), at: turn };
     if ((m = /\b(?:call|text|message|email|dial|ring) my (\w+)\b/.exec(t))) person = m[1]; if ((m = /^Written down: ([A-Z][\w ]{1,24}?) owes you\b/.exec(x))) debtor = m[1];
     if ((m = /^(?:You could say|Say|Write|You could write)[^:\n]{0,30}: "([^"]{15,400})"/.exec(x))) quote = m[1]; if ((m = /^I remind you to (.+?): every /.exec(x))) { every = m[1]; change = turn; by = 'core'; undone = m[1]; }
@@ -229,7 +233,7 @@ export function createFirst(o = {}) {
     else if ((m = /^Your ([\w ]+?) list: ([^\n]+)\.$/.exec(x))) { list = m[1].toLowerCase(); items = m[2].toLowerCase().split(/, /); set('list'); }
     if ((m = /^([A-Z][\w -]{1,24}): \d+ (?:minutes?|hours?|seconds?), started/.exec(x))) { timers.push(m[1].toLowerCase()); set('timer'); change = turn; by = 'timer'; undone = `the ${m[1]} timer`; } else if (/^\d+ (?:minutes?|hours?|seconds?), started/.test(x)) { set('timer'); change = turn; by = 'timer'; undone = 'the timer'; } else if (/\btimer: \d+/i.test(x)) set('timer');
     if ((m = /^Stopped the (.+?) timer/.exec(x))) { timers = timers.filter((y) => y !== m[1].toLowerCase()); set('timer'); }
-    if (I === 'act_done' || /^(?:Task added|Written down|I remember|Noted|Changed|Set for|Done\.|Remembered|I will remember|Put down)\b/.test(x)) { change = turn; by = I === 'act_done' ? 'page' : 'core'; undone = (/: ([^\n.]{3,70})/.exec(x) || /^Set for ([^\n]{4,60}?), and it rings/.exec(x) || [0, 'what I just wrote down'])[1]; }
+    if (I === 'act_done' || /^(?:Task added|Written down|I remember|Noted|Changed|Set for|Done(?=\.)|Remembered|I will remember|Put down)\b/.test(x) && I !== 'assistant_fact') { change = turn; by = I === 'act_done' ? 'page' : 'core'; undone = (/: ([^\n.]{3,70})/.exec(x) || /^Set for ([^\n]{4,60}?), and it rings/.exec(x) || [0, 'what I just wrote down'])[1]; }
     if (/^(?:Taken back|Cancelled|Nothing to undo|Undone|Stopped the)\b/.test(x)) change = 0;
     if ((m = /^(?:Done\. |Add ")?([^:"\n]*\b(?:interview|meeting|appointment|dentist|date)\b[^:"\n]*)(?:"|:)/i.exec(x)) && /\binterview\b/i.test(m[1])) { ev = m[1]; set('event'); }
     if ((m = /^(?:Start with|Do this first:|First:|\d+ things? for today, first:) ([^:.;\n]{4,80})(?:: (due [^.\n]+))?/.exec(x))) { const d = new Date(now()), D = d.toLocaleDateString('en-US', { month: 'long', day: 'numeric' }); task = { name: m[1].trim(), today: /things? for today/.test(x) || (m[2] || '').includes(D) || /today/.test(m[2] || ''), at: turn }; }

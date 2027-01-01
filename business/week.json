@@ -1,7 +1,7 @@
 {
  "v": 1,
  "title": "Your trading week",
- "built": "2026-12-31 23:39 ET",
+ "built": "2027-01-01 00:56 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-12-28",
@@ -161,8 +161,8 @@
    "exp_src": "backtest_live.json (2026 Jul-Oct / Jan-Jun)",
    "exp_usd_week": 491.0,
    "plan_usd_month": 2656.0,
-   "verdict": "on track",
-   "why": "$0 vs about $491 expected"
+   "verdict": "paused",
+   "why": "Trading is off until Feb 1 (your call)."
   },
   {
    "name": "ATLAS",
@@ -182,8 +182,8 @@
    "exp_src": "edge_health.json (40-session medians, 2026)",
    "exp_usd_week": 92.0,
    "plan_usd_month": 500.0,
-   "verdict": "on track",
-   "why": "$0 vs about $92 expected"
+   "verdict": "paused",
+   "why": "Trading is off until Feb 1 (your call)."
   }
  ],
  "light": {
@@ -193,14 +193,14 @@
  "changes": {
   "n": 200,
   "items": [
-   "Board: note that the price data is stale",
-   "Agency bot 2026-12-31",
    "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)",
-   "Nightly learning 2026-12-31",
    "vault: rebuilt for this landing (tools/obsidian_brain.py)",
-   "Version tags and log: few words on the JARVIS screen, his voice back, Monday's deadline",
-   "Few words on the JARVIS screen: one short line, he says the rest, More shows everything; chest...",
-   "Version tags for the voice repair"
+   "The massive JARVIS wave lands: STATE, and no example address in the voice code",
+   "JARVIS: two search patterns written so the privacy guard stays strict",
+   "Report: the hidden bot stays unnamed",
+   "JARVIS: a talk goes on with its own numbers, fast money gets a first step, the language stays, a...",
+   "JARVIS: a built site is changed by talking (line, button, hours, prices, undo), every price its...",
+   "Version tags for the JARVIS wave"
   ]
  },
  "next": {
@@ -224,9 +224,9 @@
   ]
  },
  "pace": {
-  "usd_month": 0.0,
-  "line": "On pace for $0 a month (estimate: this week's $0 x 4.3; one week is noise, the plan says about $3,156). Eval $ is not cash until the account passes and pays out.",
-  "basis": "this week"
+  "usd_month": null,
+  "basis": "hold",
+  "line": "No pace: trading is off until Feb 1 (your call). This week's trades came to $0 on the practice accounts, all before the pause. That is not cash: only a payout is."
  },
  "twins": {
   "to": "2026-12-28",
@@ -340,7 +340,9 @@
    "src": "Decide card"
   }
  ],
- "missing": [],
+ "missing": [
+  "PC live numbers: last report Dec 31 23:30 ET"
+ ],
  "sources": {
   "trades": "PC status post, trade log",
   "plan_updated": "2026-12-18",

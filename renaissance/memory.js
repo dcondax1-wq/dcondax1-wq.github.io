@@ -1,8 +1,8 @@
 // MY MEMORY (memory.html, 12-26): what JARVIS keeps, to see, search, edit and forget. All words come from ../jarvis/recall.js (this device); no request carries one, nothing is logged.
-import { createRecall } from '../jarvis/recall.js?v=2';
+import { createRecall } from '../jarvis/recall.js?v=3';
 import { understand, dayOf, dayPlus, noDay } from '../jarvis/memstore.js';
 import { keyOf } from '../jarvis/learn.js?v=1';
-import { createNotice } from '../jarvis/notice.js?v=1';
+import { createNotice } from '../jarvis/notice.js?v=2';
 
 const R = createRecall({}), $ = (id) => document.getElementById(id), W = window;
 const el = (tag, cls, text) => { const x = document.createElement(tag); if (cls) x.className = cls; if (text != null) x.textContent = text; return x; };
@@ -134,12 +134,12 @@ document.querySelectorAll('[data-day]').forEach((b) => b.addEventListener('click
 const md = () => { const d = dayPlus(today(), noteDay); return { d, text: R.note(d).replace(/^(?!- )(\S.*)$/gm, '### $1') }; };
 $('mmCopy').addEventListener('click', async () => { const x = md(); try { await navigator.clipboard.writeText(`# ${x.d}\n\n${x.text}`); toast('Copied'); } catch (_) { toast('This browser did not allow the copy.'); } });
 $('mmObs').addEventListener('click', async () => {
-  const x = md(), b = $('mmObs'); b.disabled = true; let r = null; try { const V = await import('../jarvis/vault-link.js?v=6'), v = V.createVaultLink({}); await v.ready; r = await v.save({ title: 'Daily note', text: x.text }); } catch (_) { r = null; } b.disabled = false;
+  const x = md(), b = $('mmObs'); b.disabled = true; let r = null; try { const V = await import('../jarvis/vault-link.js?v=7'), v = V.createVaultLink({}); await v.ready; r = await v.save({ title: 'Daily note', text: x.text }); } catch (_) { r = null; } b.disabled = false;
   if (r && r.ok) { toast(`Saved: ${r.path}`); return; } if (r && r.uri) { toast('Opening your Obsidian app'); location.href = r.uri; return; } toast('That did not save. Copy it instead.');
 });
 $('mmOut').addEventListener('click', () => { const a = el('a'), u = URL.createObjectURL(new Blob([R.mem.exportJson()], { type: 'application/json' })); a.href = u; a.download = `jarvis-memory-${today()}.json`; a.click(); setTimeout(() => URL.revokeObjectURL(u), 4000); toast('Your copy is in Downloads'); });
 $('mmIn').addEventListener('change', async (e) => { const f = e.target.files && e.target.files[0]; e.target.value = ''; if (!f) return; if (f.size > 3e6) { toast('That file is too big to be a memory.'); return; } const was = R.mem.list(), r = R.mem.importJson(await f.text()); draw(); toast(r.ok ? `${n1(r.added, 'line')} added${r.skipped ? `, ${r.skipped} already here` : ''}` : r.reason, r.ok && r.added ? () => { R.mem.clear(); R.mem.restore(was); } : null); });
-let sure = 0; $('mmWipe').addEventListener('click', () => { const b = $('mmWipe'), l = R.all().filter((x) => x.src !== 'planner'); T0 = learned(), all = l.length + T0.length; if (!all) { toast('There is nothing to forget.'); return; } if (Date.now() - sure > 6000) { sure = Date.now(); b.textContent = `Yes, forget all ${all}`; setTimeout(() => { b.textContent = 'Forget everything'; }, 6000); return; } sure = 0; b.textContent = 'Forget everything'; const backs = l.map((x) => R.drop(x.key)).filter((r) => r.ok).map((r) => r.before); if (T0.length) keepWords([]); draw(); toast(`Forgot ${n1(backs.length + T0.length, 'thing')}`, () => { if (T0.length) keepWords(T0); R.mem.restore(backs.filter((x) => x.key.startsWith('mem:')).map((x) => x.item)); backs.filter((x) => !x.key.startsWith('mem:')).forEach((x) => R.back(x)); }); });
+let sure = 0; $('mmWipe').addEventListener('click', () => { const b = $('mmWipe'), l = R.all().filter((x) => x.src !== 'planner'), T0 = learned(), all = l.length + T0.length; if (!all) { toast('There is nothing to forget.'); return; } if (Date.now() - sure > 6000) { sure = Date.now(); b.textContent = `Yes, forget all ${all}`; setTimeout(() => { b.textContent = 'Forget everything'; }, 6000); return; } sure = 0; b.textContent = 'Forget everything'; const backs = l.map((x) => R.drop(x.key)).filter((r) => r.ok).map((r) => r.before); if (T0.length) keepWords([]); draw(); toast(`Forgot ${n1(backs.length + T0.length, 'thing')}`, () => { if (T0.length) keepWords(T0); R.mem.restore(backs.filter((x) => x.key.startsWith('mem:')).map((x) => x.item)); backs.filter((x) => !x.key.startsWith('mem:')).forEach((x) => R.back(x)); }); });
 
 const u0 = new URLSearchParams(location.hash.slice(1));   // after the #: a browser never sends that part
  if (u0.get('who')) who = u0.get('who').slice(0, 60); if (u0.get('q')) { q = u0.get('q').slice(0, 100); $('mmQ').value = q; } if (who && !R.person(who)) who = '';

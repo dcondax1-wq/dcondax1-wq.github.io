@@ -1,6 +1,6 @@
 // JARVIS remembers (12-26): what he told JARVIS, asked back in his own words. People, promises, decisions, facts, "what did I say about X", the daily note.
 // One ES module, no DOM, no network, no new storage of its own words: it reads what is already on this phone.
-//   import { createRecall } from './recall.js?v=2';
+//   import { createRecall } from './recall.js?v=3';
 //   const R = createRecall({ storage?, now?, save? });      save({ title, text }) -> Promise<{ ok, path, uri, error }>  (vault-link.js: the daily note into his Obsidian)
 //   R.match(text) -> bool            is this one for the memory? Call it for EVERY message: another question lets a waiting "yes or no" go
 //   await R.answer(text) -> { text, say, intent: 'm_*', private: true, from, links, pending? } | null        null = not here, the other parts answer
@@ -15,14 +15,14 @@
 
 import { createMemStore, MEM_KEY, understand, dayOf, dayPlus, okDay, dueIn, noDay, keywords, isName, hasSecret } from './memstore.js';
 import { norm, tokens } from './router.js';
-import { createDay } from './notice-day.js?v=1';
+import { createDay } from './notice-day.js?v=2';
 import { learn, keyOf, isTell, homeOf } from './learn.js?v=1';
-import { createThread } from './thread-day.js?v=1';
+import { createThread } from './thread-day.js?v=2';
 
 const ASST = 'jarvis.assistant.v1', PLAN = 'ren.planner.v2', TASKS = 'ren.planner.tasks', WAIT = 180e3;
 const isObj = (x) => !!x && typeof x === 'object' && !Array.isArray(x), arr = (x) => (Array.isArray(x) ? x : []), str = (v, n) => String(v == null ? '' : v).slice(0, n || 400);
 const WD = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'], MO = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'], LONG = ['sunday', 'monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday'];
-const HIDE = /\bblitz\b/i;                                        // a paper test he does not want named
+export const HIDE = /\bblitz\b/i;                                        // a paper test he does not want named
 export const PAGE = 'renaissance/memory.html';
 /** his words back to him: "I promised Dana" -> "you promised Dana" */
 export function toYou(s) {
@@ -225,7 +225,7 @@ export function createRecall(o0) {
   }
   const USE = { payday: 'I hold your bills against it from now on.', date: 'I tell you a few days before.', 'work.hours': 'I keep your day clear of it.', goal: 'I will hold you to it, one small step at a time.' };
   /** something he said on the way to something else: kept when it is plain, never when it is private */
-  function observe(t0) { if (!DAY) return []; const t = plain(t0); if (!t || HIDE.test(t) || dayFor(t) || (waiting() && (YES.test(t) || NO.test(t)))) return []; return learn(t, nowMs()).filter((x) => !x.ask).map((x) => put(x, t, 'talk')).filter((p) => p && !p.known).map((p) => p.item); }
+  function observe(t0) { if (!DAY) return []; const t = plain(t0); if (!t || HIDE.test(t) || dayFor(t) || mem.list().some((x) => x.said && norm(x.said) === norm(t0) && nowMs() - x.u < 300e3) || (waiting() && (YES.test(t) || NO.test(t)))) return []; return learn(t, nowMs()).filter((x) => !x.ask).map((x) => put(x, t, 'talk')).filter((p) => p && !p.known).map((p) => p.item); }
   // "how do you know that", "that's wrong, it is Marko", "forget that": about the one line he was just told
   const HOWKNOW = /^(?:how (?:do|did|would) you know(?: (?:that|this|it))?|where (?:did|do) you (?:get|have|know) (?:that|this|it)(?: from)?|who told you(?: that| this)?|when did i (?:say|tell you) (?:that|this))$/i, WRONG = /^(?:no,? |nope,? |wrong,? )?(?:that'?s|that is|it'?s|this is)? ?(?:wrong|not right|not true|incorrect|old|outdated)?[,.;: ]*(?:it'?s|it is|it should be|make it|change it to|the right (?:one|name|answer) is) (?!not\b|fine|ok|good|wrong|true|right\b)(.{2,80})$/i, FORGET = /^(?:please )?(?:forget|delete|erase|drop) (?:that|this|it)(?: again)?$/i;
   function aboutLast(t0) {

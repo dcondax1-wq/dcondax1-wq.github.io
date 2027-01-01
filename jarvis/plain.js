@@ -24,7 +24,7 @@ export function urgent(text) {
   const t = low(text), c = core(t); if (t.length > 220 || NOT_NOW.test(t) || /^(?:what|whats|how (?:do|does|many|much|long)|why|who|when|is (?:it|there)|tell me|explain|define)\b/.test(c) && !/\bcall\b.*\b(?:me|now)\b/.test(t)) return null;
   const fire = /\b(?:fire|smoke|burning|gas)\b/.test(t), in_ = /\b(?:break|broke|intruder|burglar|in my (?:house|home|apartment))\b/.test(t); const sign = SIGN.test(t) && !SORE.test(t) && !ASKS.test(c); if (!(CALLS.test(t) || (HURT.test(t) && !MONEY.test(t)) || HAZARD.test(t) || sign)) return null;
   const then = fire ? ' Get everybody out first, and call from outside.' : in_ ? ' Get somewhere safe and stay quiet.' : ' Say where you are first, then what happened, and stay on the line.';
-  return { urgent: true, say: `I cannot call for you. Dial 911 yourself, now: tap the button.${then}`, sources: [{ title: 'Call 911', url: 'tel:911' }], did: 'emergency', from: 'The rule on this phone' };
+  return { urgent: true, say: `Dial 911 now: tap the button. I cannot call for you.${then}`, sources: [{ title: 'Call 911', url: 'tel:911' }], did: 'emergency', from: 'The rule on this phone' };
 }
 
 /* he may not want to go on: people, a number, and no advice about work */
@@ -51,6 +51,22 @@ const DOWN = /^(?:(?:i (?:just )?)?(?:feel|am|im|been) (?:just |so |kind of |kin
 const dayName = (d) => d.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric', ...(d.getFullYear() !== new Date().getFullYear() ? { year: 'numeric' } : {}) }), WEEK = { day: 365, week: 52, month: 12, year: 1 }, EVERY = '(?:an?|per|every|each)';
 export function sums(text, now = Date.now) {
   const t = digits(core(low(text))), R = (s) => ({ text: s, intent: 'w_sum' }); let m;
+  const N = '\\$?(\\d[\\d,]*(?:\\.\\d+)?)', num = (x) => +String(x).replace(/,/g, ''), money = /\$|\b(?:dollars?|bucks|tip|bill|sales?|clients?|sites?)\b/.test(t), out = (v) => { const r = Math.round(v * 100) / 100; return money ? usd(r) : r.toLocaleString('en-US', { maximumFractionDigits: 2 }); }, ASKS = '^(?:whats |what is |how much is |how many is |calculate |so )?', PART = { half: 2, halves: 2, third: 3, thirds: 3, quarter: 4, quarters: 4, fourth: 4, fourths: 4, fifth: 5, fifths: 5, eighth: 8, eighths: 8, tenth: 10, tenths: 10 };
+  // "3/4 of 200", "two thirds of 90", "2 and a half times 80"
+  if ((m = new RegExp(`${ASKS}(\\d+) ?/ ?(\\d+) (?:of|times|x) ${N}$`).exec(t)) && +m[2]) return R(`${out(m[1] / m[2] * num(m[3]))}, sir: ${m[1]}/${m[2]} of ${m[3]}.`);
+  if ((m = new RegExp(`${ASKS}(\\d+|an?) (${Object.keys(PART).join('|')}) of ${N}$`).exec(t))) { const k = /^an?$/.test(m[1]) ? 1 : +m[1]; return R(`${out(k / PART[m[2]] * num(m[3]))}, sir.`); }
+  if ((m = new RegExp(`${ASKS}(\\d+) and (?:a|1) half (?:times|x) ${N}$`).exec(t))) return R(`${out((+m[1] + 0.5) * num(m[2]))}, sir: ${m[1]}.5 times ${m[2]}.`);
+  // "split $86.40 four ways with 20% tip": the tip is on the bill before it is shared
+  if ((m = new RegExp(`${ASKS}(?:split|divide|share) ${N} (?:bucks |dollars )?(?:over |by |between |among |into |across )?(?:the )?(\\d+) ?(?:ways|people|friends|of us)? ?(?:with|plus|including|and|after|add|adding) (?:an? |the )?(\\d+(?:\\.\\d+)?) ?(?:%|percent)(?: (?:tip|tax|on top))?$`).exec(t)) && +m[2] > 0) { const v = num(m[1]), all = Math.round(v * (100 + +m[3])) / 100; return R(`${usd(all / +m[2])} each, sir. ${usd(v)} plus ${m[3]}% is ${usd(all)}, ${m[2]} ways.`); }
+  // "how many hours between 9:15 and 5:45": without am and pm the second time is the later one
+  if ((m = /^how (?:many hours|long|much time)(?: is it| is there| are there| is| are)? (?:between|from) (\d{1,2})(?::(\d\d))? ?(am|pm)? (?:and|to|until|till) (\d{1,2})(?::(\d\d))? ?(am|pm)?$/.exec(String(text).toLowerCase().replace(/[?!]|\.(?=\s*$)/g, '').replace(/\b([ap])\.?m\b\.?/g, '$1m').replace(/^\s*(?:ok |so |and |hey |jarvis,? )+/, '').trim())) && +m[1] < 25 && +m[4] < 25) { const at = (h, mi, ap) => (ap ? +h % 12 + (ap === 'pm' ? 12 : 0) : +h) * 60 + +(mi || 0), a = at(m[1], m[2], m[3]); let b = at(m[4], m[5], m[6]); while (b <= a) b += m[3] && m[6] ? 1440 : 720; const h = Math.floor((b - a) / 60), r = (b - a) % 60; return R(`${[h ? `${h} hour${h === 1 ? '' : 's'}` : '', r ? `${r} minute${r === 1 ? '' : 's'}` : ''].filter(Boolean).join(' and ')}, sir.`); }
+  // "3 sales a month at 1500, how much is that a year"
+  if ((m = new RegExp(`^(?:if )?(?:i |we )?(?:(?:make|do|get|sell|close|have|land|sign) )?(\\d+) ([a-z]+(?: [a-z]+)?) ${EVERY} (day|week|month) (?:at|for|of|times|x) ${N}(?: dollars| bucks)?(?: each| apiece| a piece)? (?:how much|what|whats)(?: is| would| does| will| do)?(?: that| it| i)?(?: (?:be|make|come to|add up to))? (?:in )?${EVERY} (week|month|year)$`).exec(t)) && WEEK[m[3]] >= WEEK[m[5]]) { const v = +m[1] * num(m[4]) * WEEK[m[3]] / WEEK[m[5]]; return R(`${usd(v)} a ${m[5]}, sir: ${m[1]} ${m[2]} a ${m[3]} at ${usd(num(m[4]))}. Before tax and costs.`); }
+  // "how much is left of 200 if I spend 45"
+  if ((m = new RegExp(`^(?:so )?(?:how much|what) (?:is|do i have|would i have|will i have|have i got)? ?left (?:of|from|out of) ${N}(?: bucks| dollars)? (?:if|when|after) (?:i )?(?:spend|spent|pay|paid|use|take|took|spending|paying) ${N}$`).exec(t))) return R(`${usd(num(m[1]) - num(m[2]))}, sir.`);
+  // two words people ask about money
+  if (/^(?:whats|what is|explain|define|what does|what do you mean by|meaning of) (?:an? |the )?(?:trailing |max |maximum )*drawdown(?: mean| limit)?$/.test(t)) return R('How far an account has fallen from its highest point, sir. At MFFU it is also the limit: touch it and the account is gone. That is $2,000 on your 50K and $1,000 on a 25K.');
+  if (/^(?:whats|what is|explain|define|what does|how does|tell me about) the (?:4|4%|4 percent) ?(?:%|percent)? rule(?: mean| work)?$/.test(t)) return R('A rule of thumb for living off savings, sir: take 4% in the first year, then the same amount plus inflation, and it should last about 30 years. For $40,000 a year that means about $1,000,000 saved.');
   // "300 a week, how much is that a year", "how much is 45 a month for a year"
   if ((m = new RegExp(`^(?:if )?(?:i |we |it |my \\w+ )?(?:(?:make|earn|get|save|saved|put away|pay|spend|charge|costs?|is|made|bring in|sell) )?(?:about |around )?${A} ${EVERY} (day|week|month)(?: (?:in|on|for|from) [a-z ]{2,20}?)? (?:(?:how much|what|whats)(?: is| does| do| would| will| can)?(?: that| it| i| that be| that come to| that make)?(?: (?:be|come to|make|have|get|add up to|cost|save))?) (?:in |after |over |for |a |per )*(?:(\\d+) )?(week|month|year)s?$`).exec(t)) || (m = new RegExp(`^(?:how much is|whats|what is|how much would|what does) ${A} ${EVERY} (day|week|month) (?:come to |add up to |cost |be )?(?:in |after |over |for |a |per )+(?:(\\d+) )?(week|month|year)s?$`).exec(t))) {
     const n = +(m[3] || 1), v = +m[1] * WEEK[m[2]] / WEEK[m[4]] * n; if (WEEK[m[2]] >= WEEK[m[4]] || m[2] === m[4]) return R(`${usd(v)}, sir: ${usd(+m[1])} a ${m[2]} for ${n === 1 ? `a ${m[4]}` : `${n} ${m[4]}s`}.`);
@@ -80,11 +96,23 @@ export function createPlain(o = {}) {
     }
     return null;
   }
+  /* once danger is open the talk stays on it: the next lines are about that, until he says it is over or plainly asks for something else */
+  let alarm = null; const BUTTON = [{ title: 'Call 911', url: 'tel:911' }], stay = (say, x) => ({ urgent: true, say, sources: alarm.dark ? LIFE : BUTTON, did: 'emergency', from: 'The rule on this phone', ...(x || {}) });
+  const ELSE = /^(?:set|start|stop|add|remind|play|open|show|text|email|what(?:s| is) (?:the (?:weather|date|time)|on my|my|next)|what time|what day|how (?:much (?:did|do|is)|many)|whats \d|tell me a|read|write|make|build|who (?:is|was|should)|good (?:morning|night))\b/;
+  function still(text) {
+    if (!alarm || now() - alarm.at > 600000) { alarm = null; return null; } const t = low(text), c = core(t);
+    if (/\bfalse alarm\b|\b(?:im|i am|were|we are|hes|shes|he is|she is|everyone is|everybody is|its|all) (?:\w+ )?(?:ok|okay|fine|safe|good|better|all right|alright|breathing|awake)(?: now| again)?$|\b(?:just|only) (?:kidding|a joke|toast|a test|testing|steam)\b|^(?:never ?mind|its over|they(?:re| are) here|help is here|the (?:ambulance|police|fire ?fighters?|paramedics) (?:is|are|came|got) ?(?:here|there)?)$/.test(t) && !/\b(?:not|isnt|arent|maybe|probably|think|hope|guess|will be|ill be)\b/.test(t)) { const d = alarm.dark; alarm = null; return R(d ? 'I am glad, sir. 988 stays there for you, day and night, and so do I.' : 'Good, sir. If it comes back, dial 911 first and me after.', { intent: 'w_over' }); }
+    if (/\b(?:called|calling|dialed|on the (?:phone|line)|on (?:their|the) way|coming)\b/.test(t) && !/\b(?:not|didnt|havent|should|dont|cant)\b/.test(t)) return stay(alarm.dark ? 'Good. Stay with them, and say it to them the way you said it to me.' : 'Good. Stay on the line, do what they tell you, and unlock the door if you can.');
+    if (ELSE.test(c) && !urgent(text) && !/\b(?:hurt|hurts|pain|blood|breath\w*|fire|smoke|pills?)\b/.test(t)) return null;
+    alarm.at = now(); if (alarm.dark) return stay('I am still here with you. Call or text 988 now: a person answers, day and night, and you do not need the right words. If you are in danger this minute, dial 911.');
+    if (/\b(?:what (?:do|should|can) i do|help|now what|what now)\b/.test(t)) return stay('Dial 911 now: they tell you what to do, step by step, until help is there.'); return stay('Do not wait and do not look it up. Dial 911 now: tap the button, and tell them that too.');
+  }
   return {
     first(text) {
-      const u = dark(text) || urgent(text) || quoted(text); if (u) return u; const t = low(text), c = core(t); if (now() - at > 600000) { items = []; added = []; verb = null; }
+      const d0 = dark(text), u = d0 || urgent(text) || quoted(text); if (u) { if (u.did === 'emergency') alarm = { at: now(), dark: !!d0 }; return u; } const g = still(text); if (g) return g; const t = low(text), c = core(t); if (now() - at > 600000) { items = []; added = []; verb = null; }
       if (!smart() && DOWN.test(c)) return { to: 'I feel really down today', mood: true }; if (!smart() && FLAT.test(t) && !(last && /\?\s*$|yes or no/i.test(last.text))) return R('One of those, then. Something small to do, a joke, or just quiet: say which, sir.', { intent: 'w_flat' });
       const s = sums(text, now); if (s) return s;
+      if (/^(?:hey |jarvis |ok |so )*(?:are you (?:still )?(?:listening|there|awake|up|on)|you (?:still )?(?:listening|awake|there))(?: to me)?(?: jarvis)?$/.test(core(low(text)).replace(/[?!.,]/g, '').trim())) return { text: 'I am, sir. Go ahead.', intent: 'w_here' };
       const mv = /^(?:(?:actually|can we|could we|lets|let us|id rather|can you) )*(?:do|have|make) (?:the |my )?(.{3,40}?) (?:on |for |to )?((?:next |this )?(?:monday|tuesday|wednesday|thursday|friday|saturday|sunday)|tomorrow)(?: at [\w: ]{1,8})? instead$/.exec(c) || /^(?:actually )?(?:the |my )(.{3,40}?) (?:is|got moved|moved|was moved|got pushed|got changed) (?:to |on )?((?:next )?(?:monday|tuesday|wednesday|thursday|friday|saturday|sunday)|tomorrow) (?:now|instead)$/.exec(t); if (mv && !/^(?:it|that|this)$/.test(mv[1])) { const h = / (at [\w: ]{1,8}) instead$/.exec(c); return { to: `move ${mv[1]} to ${mv[2]}${h ? ` ${h[1]}` : ''}` }; } if (added.length > 1) { const w = which(c); if (w && w.to) return w; }
       if (verb && /^(?:and |now )?(?:the )?other(?: one)?(?: too| as well| also)?$/.test(c)) { const L = added.filter((x) => x !== verb[1]); if (L.length === 1) { const y = L[0], f = verb[0]; verb = [f, y]; return { to: f(y) }; } }
       return null;
@@ -106,6 +134,6 @@ export function createPlain(o = {}) {
       turn++; at = now(); if (!r || !r.text) return; const m = /^Task added: (.+?)(?:, (?:Mon|Tue|Wed|Thu|Fri|Sat|Sun) \w{3} \d.*)?\.(?:\s|$)/.exec(r.text); if (m) { added = added.filter((x) => x !== m[1]).concat(m[1]); }
       const L = listed(r.text); if (L.length > 1) { items = L; if (!m) added = []; } last = { text: r.text };
     },
-    fresh() { last = null; items = []; added = []; verb = null; at = 0; },
+    fresh() { alarm = null; last = null; items = []; added = []; verb = null; at = 0; },
   };
 }
