@@ -1,15 +1,15 @@
 {
  "v": 1,
  "kind": "olympus-polis",
- "date": "2026-12-31",
- "built": "2026-12-31T23:41:49Z",
+ "date": "2027-01-01",
+ "built": "2027-01-01T00:04:36Z",
  "demo": false,
  "paper": true,
  "label": "Written from the published files. Nothing is invented. Paper only.",
  "herald": [
   {
    "kind": "money",
-   "day": "2026-12-31",
+   "day": "2027-01-01",
    "cry": "The 5 money machines reckon about $1,493.81 a month. An estimate, not a promise.",
    "plain": "Money machines (paper): an estimate of about $1,493.81 a month. Not a promise.",
    "usd": 1493.81,
@@ -123,8 +123,8 @@
     "date": "2027-01-08",
     "date_words": "Fri 8 Jan",
     "time": "08:30",
-    "days_left": 8,
-    "when": "in 8 days",
+    "days_left": 7,
+    "when": "in 7 days",
     "verify": true,
     "week_of": null
    },
@@ -140,8 +140,8 @@
     "date": "2027-01-13",
     "date_words": "Wed 13 Jan",
     "time": "08:30",
-    "days_left": 13,
-    "when": "in 13 days",
+    "days_left": 12,
+    "when": "in 12 days",
     "verify": true,
     "week_of": null
    },
@@ -157,8 +157,8 @@
     "date": "2027-01-27",
     "date_words": "Wed 27 Jan",
     "time": "14:00",
-    "days_left": 27,
-    "when": "in 27 days",
+    "days_left": 26,
+    "when": "in 26 days",
     "verify": true,
     "week_of": null
    },
@@ -174,8 +174,8 @@
     "date": "2027-02-05",
     "date_words": "Fri 5 Feb",
     "time": "08:30",
-    "days_left": 36,
-    "when": "in 36 days",
+    "days_left": 35,
+    "when": "in 35 days",
     "verify": true,
     "week_of": null
    },
@@ -191,8 +191,8 @@
     "date": "2027-02-11",
     "date_words": "Thu 11 Feb",
     "time": "08:30",
-    "days_left": 42,
-    "when": "in 42 days",
+    "days_left": 41,
+    "when": "in 41 days",
     "verify": true,
     "week_of": null
    },
@@ -208,8 +208,8 @@
     "date": "2027-03-05",
     "date_words": "Fri 5 Mar",
     "time": "08:30",
-    "days_left": 64,
-    "when": "in 64 days",
+    "days_left": 63,
+    "when": "in 63 days",
     "verify": true,
     "week_of": null
    },
@@ -225,8 +225,8 @@
     "date": "2027-03-10",
     "date_words": "Wed 10 Mar",
     "time": "08:30",
-    "days_left": 69,
-    "when": "in 69 days",
+    "days_left": 68,
+    "when": "in 68 days",
     "verify": true,
     "week_of": null
    },
@@ -242,8 +242,8 @@
     "date": "2027-03-10",
     "date_words": "Wed 10 Mar",
     "time": "16:00",
-    "days_left": 69,
-    "when": "in 69 days",
+    "days_left": 68,
+    "when": "in 68 days",
     "verify": false,
     "week_of": "2027-03-08"
    },
@@ -259,8 +259,8 @@
     "date": "2027-03-17",
     "date_words": "Wed 17 Mar",
     "time": "14:00",
-    "days_left": 76,
-    "when": "in 76 days",
+    "days_left": 75,
+    "when": "in 75 days",
     "verify": true,
     "week_of": null
    }

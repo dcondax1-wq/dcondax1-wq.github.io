@@ -3758,7 +3758,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798760460,
+   "t": 1798761840,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3779,6 +3779,22 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1798761838,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798761803,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798761774,
+    "s": "Version tags and log: few words on the JARVIS screen, his voice back, Monday's deadline"
+   },
+   {
+    "t": 1798761718,
+    "s": "Few words on the JARVIS screen: one short line, he says the rest, More shows everything; chest pain and strok…"
+   },
    {
     "t": 1798760339,
     "s": "Version tags for the voice repair"
@@ -3862,22 +3878,6 @@
    {
     "t": 1798733011,
     "s": "JARVIS: a note, idea, reminder or message keeps every word; half a sentence is never looked up on the web"
-   },
-   {
-    "t": 1798732333,
-    "s": "JARVIS wave one: Brain and Closer joined and wired; never-contact also stops leads found later; the words he…"
-   },
-   {
-    "t": 1798732275,
-    "s": "Merge remote-tracking branch 'w/closer' into night-1231-join"
-   },
-   {
-    "t": 1798732274,
-    "s": "Merge remote-tracking branch 'w/brain' into night-1231-join"
-   },
-   {
-    "t": 1798732268,
-    "s": "Merge branch 'pc' of https://github.com/dcondax1-wq/Olympus into night-1231-brain"
    }
   ],
   "branches": [
