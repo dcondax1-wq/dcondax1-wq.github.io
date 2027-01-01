@@ -3734,7 +3734,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798825320,
+   "t": 1798827300,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3756,8 +3756,52 @@
   "available": true,
   "commits": [
    {
+    "t": 1798827307,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798827260,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798827252,
+    "s": "Every page moves: guard in the olympus area, Trading's size limit, STATE"
+   },
+   {
+    "t": 1798827095,
+    "s": "Version tags for the motion script and the Settings switch"
+   },
+   {
+    "t": 1798826954,
+    "s": "Merge branch 'day-0101-october-tests' of https://github.com/dcondax1-wq/Olympus into day-0101p-motion"
+   },
+   {
+    "t": 1798826954,
+    "s": "Every page of his moves, whatever the computer's reduce-motion setting says; one switch in Settings holds the…"
+   },
+   {
+    "t": 1798825475,
+    "s": "Merge branch 'pc' of https://github.com/dcondax1-wq/Olympus into day-0101-october-tests"
+   },
+   {
     "t": 1798825280,
     "s": "JARVIS phone screen: the sorted ramble card keeps its own ground and padding, its buttons fit"
+   },
+   {
+    "t": 1798825140,
+    "s": "Mind test types into his question field, not the first field on the page"
+   },
+   {
+    "t": 1798824020,
+    "s": "Lead finder test types into his question field, not the first field on the page"
+   },
+   {
+    "t": 1798823226,
+    "s": "Merge pc (war room, live talk, Stop) into the JARVIS test branch"
+   },
+   {
+    "t": 1798823200,
+    "s": "Live talk test: one head on the screen while he talks, never two"
    },
    {
     "t": 1798822966,
@@ -3778,6 +3822,14 @@
    {
     "t": 1798821942,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798821877,
+    "s": "Merge branch 'day-0101-october' of https://github.com/dcondax1-wq/Olympus into day-0101-october-tests"
+   },
+   {
+    "t": 1798821876,
+    "s": "JARVIS tests: the phone's October screen and December's, each with its own checks"
    },
    {
     "t": 1798821844,
@@ -3802,58 +3854,6 @@
    {
     "t": 1798821374,
     "s": "JARVIS phone: one head in a live talk, Send while he types, Stop never under the bar, Settings open at their…"
-   },
-   {
-    "t": 1798821295,
-    "s": "Second brain: the background stays as black as before while the brain's waves run (softer light shafts)"
-   },
-   {
-    "t": 1798821266,
-    "s": "First-seconds test: each emergency number is waited for by itself, today's wording"
-   },
-   {
-    "t": 1798821066,
-    "s": "JARVIS phone: a tap on his line tells why again; the monkey hides that too"
-   },
-   {
-    "t": 1798820982,
-    "s": "Second brain: every shape moves by itself (one law of motion for notes, dust, glass and lines), Motion steps…"
-   },
-   {
-    "t": 1798820740,
-    "s": "Trading pages load the newest menu; the theme guard knows JARVIS's October screen"
-   },
-   {
-    "t": 1798820591,
-    "s": "Version tags for the phone's October screen"
-   },
-   {
-    "t": 1798820521,
-    "s": "JARVIS moves by itself: sweep, name, diamonds, touch ring, power-up; notes"
-   },
-   {
-    "t": 1798820307,
-    "s": "The phone's October screen: light tuned to his picture, motion follows his word, tests"
-   },
-   {
-    "t": 1798819844,
-    "s": "WIP: the screen of October 7 on the phone (first version, not released)"
-   },
-   {
-    "t": 1798819628,
-    "s": "motion.js: the owner's word about motion, not the computer's; the second brain loads it"
-   },
-   {
-    "t": 1798810825,
-    "s": "STATE: October 7 is JARVIS's screen on a computer"
-   },
-   {
-    "t": 1798810460,
-    "s": "JARVIS on a computer opens October 7 (owner: \"I want this exact look for Jarvis\"); a click on the core = he l…"
-   },
-   {
-    "t": 1798809623,
-    "s": "October screen: its own flag name; the shared menu gets its new tag"
    }
   ],
   "branches": [
