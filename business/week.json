@@ -1,7 +1,7 @@
 {
  "v": 1,
  "title": "Your trading week",
- "built": "2027-01-01 15:43 ET",
+ "built": "2027-01-01 15:56 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-12-28",
@@ -193,14 +193,14 @@
  "changes": {
   "n": 200,
   "items": [
+   "JARVIS: in an emergency no app opens over 911 or 988, 'I am safe' ends it, calls to a friend go...",
    "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)",
    "vault: rebuilt for this landing (tools/obsidian_brain.py)",
    "JARVIS at full power: answers the world, opens apps, calls on Discord, every dashboard by voice,...",
    "Every page moves: guard in the olympus area, Trading's size limit, STATE",
    "Version tags for the motion script and the Settings switch",
    "Every page of his moves, whatever the computer's reduce-motion setting says; one switch in...",
-   "JARVIS phone screen: the sorted ramble card keeps its own ground and padding, its buttons fit",
-   "Mind test types into his question field, not the first field on the page"
+   "JARVIS phone screen: the sorted ramble card keeps its own ground and padding, its buttons fit"
   ]
  },
  "next": {
@@ -340,7 +340,9 @@
    "src": "Decide card"
   }
  ],
- "missing": [],
+ "missing": [
+  "PC live numbers: last report Jan 1 15:26 ET"
+ ],
  "sources": {
   "trades": "PC status post, trade log",
   "plan_updated": "2026-12-18",

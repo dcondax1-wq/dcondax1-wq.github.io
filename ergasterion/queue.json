@@ -3734,7 +3734,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798836180,
+   "t": 1798836960,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3755,6 +3755,10 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1798836956,
+    "s": "JARVIS: in an emergency no app opens over 911 or 988, 'I am safe' ends it, calls to a friend go through"
+   },
    {
     "t": 1798836173,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
@@ -3850,10 +3854,6 @@
    {
     "t": 1798821806,
     "s": "Merge branch 'night-0101-brain-motion' of https://github.com/dcondax1-wq/Olympus into day-0101-october"
-   },
-   {
-    "t": 1798821586,
-    "s": "JARVIS's October screen: the two amber marks are orange (no gold); version tags"
    }
   ],
   "branches": [
