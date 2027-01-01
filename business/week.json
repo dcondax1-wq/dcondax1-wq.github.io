@@ -1,7 +1,7 @@
 {
  "v": 1,
  "title": "Your trading week",
- "built": "2027-01-01 11:46 ET",
+ "built": "2027-01-01 12:03 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-12-28",
@@ -10,7 +10,7 @@
   "complete": false,
   "sessions_done": 4
  },
- "pc": "PC last reported Jan 1 11:41 ET",
+ "pc": "PC last reported Jan 1 11:52 ET",
  "accounts": [
   {
    "key": "zlarior",
@@ -195,12 +195,12 @@
   "items": [
    "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)",
    "vault: rebuilt for this landing (tools/obsidian_brain.py)",
+   "JARVIS October screen: the war room stands free of the panels, its way out is under the head; tests",
    "JARVIS's October screen: the two amber marks are orange (no gold); version tags",
    "JARVIS phone: one head in a live talk, Send while he types, Stop never under the bar, Settings...",
    "Second brain: the background stays as black as before while the brain's waves run",
    "First-seconds test: each emergency number is waited for by itself, today's wording",
-   "JARVIS phone: a tap on his line tells why again; the monkey hides that too",
-   "Second brain: every shape moves by itself (one law of motion for notes, dust, glass and lines),..."
+   "JARVIS phone: a tap on his line tells why again; the monkey hides that too"
   ]
  },
  "next": {
@@ -344,6 +344,6 @@
  "sources": {
   "trades": "PC status post, trade log",
   "plan_updated": "2026-12-18",
-  "board_pc": "Jan 1 11:41 ET"
+  "board_pc": "Jan 1 11:52 ET"
  }
 }
