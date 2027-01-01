@@ -1,7 +1,7 @@
 {
  "v": 1,
  "title": "Your trading week",
- "built": "2027-01-01 08:36 ET",
+ "built": "2027-01-01 11:46 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-12-28",
@@ -10,7 +10,7 @@
   "complete": false,
   "sessions_done": 4
  },
- "pc": "PC last reported Dec 31 23:30 ET",
+ "pc": "PC last reported Jan 1 11:41 ET",
  "accounts": [
   {
    "key": "zlarior",
@@ -193,14 +193,14 @@
  "changes": {
   "n": 200,
   "items": [
-   "JARVIS on a computer opens October 7 (owner: \"I want this exact look for Jarvis\"); a click on the...",
-   "October screen: its own flag name; the shared menu gets its new tag",
-   "Version tags for the October screen",
-   "JARVIS on a computer: the screen of October 7 is back as a working page (?pc=october), not the...",
    "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)",
    "vault: rebuilt for this landing (tools/obsidian_brain.py)",
-   "The massive JARVIS wave lands: STATE, and no example address in the voice code",
-   "JARVIS: two search patterns written so the privacy guard stays strict"
+   "JARVIS's October screen: the two amber marks are orange (no gold); version tags",
+   "JARVIS phone: one head in a live talk, Send while he types, Stop never under the bar, Settings...",
+   "Second brain: the background stays as black as before while the brain's waves run",
+   "First-seconds test: each emergency number is waited for by itself, today's wording",
+   "JARVIS phone: a tap on his line tells why again; the monkey hides that too",
+   "Second brain: every shape moves by itself (one law of motion for notes, dust, glass and lines),..."
   ]
  },
  "next": {
@@ -340,12 +340,10 @@
    "src": "Decide card"
   }
  ],
- "missing": [
-  "PC live numbers: last report Dec 31 23:30 ET"
- ],
+ "missing": [],
  "sources": {
   "trades": "PC status post, trade log",
   "plan_updated": "2026-12-18",
-  "board_pc": "Dec 31 23:30 ET"
+  "board_pc": "Jan 1 11:41 ET"
  }
 }
