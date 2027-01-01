@@ -1,7 +1,7 @@
 {
  "v": 1,
  "title": "Your trading week",
- "built": "2027-01-01 00:56 ET",
+ "built": "2027-01-01 08:36 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-12-28",
@@ -193,14 +193,14 @@
  "changes": {
   "n": 200,
   "items": [
+   "JARVIS on a computer opens October 7 (owner: \"I want this exact look for Jarvis\"); a click on the...",
+   "October screen: its own flag name; the shared menu gets its new tag",
+   "Version tags for the October screen",
+   "JARVIS on a computer: the screen of October 7 is back as a working page (?pc=october), not the...",
    "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)",
    "vault: rebuilt for this landing (tools/obsidian_brain.py)",
    "The massive JARVIS wave lands: STATE, and no example address in the voice code",
-   "JARVIS: two search patterns written so the privacy guard stays strict",
-   "Report: the hidden bot stays unnamed",
-   "JARVIS: a talk goes on with its own numbers, fast money gets a first step, the language stays, a...",
-   "JARVIS: a built site is changed by talking (line, button, hours, prices, undo), every price its...",
-   "Version tags for the JARVIS wave"
+   "JARVIS: two search patterns written so the privacy guard stays strict"
   ]
  },
  "next": {

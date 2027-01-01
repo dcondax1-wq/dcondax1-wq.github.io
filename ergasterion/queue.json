@@ -3734,7 +3734,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798782960,
+   "t": 1798810620,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3755,6 +3755,42 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1798810460,
+    "s": "JARVIS on a computer opens October 7 (owner: \"I want this exact look for Jarvis\"); a click on the core = he l…"
+   },
+   {
+    "t": 1798809623,
+    "s": "October screen: its own flag name; the shared menu gets its new tag"
+   },
+   {
+    "t": 1798809572,
+    "s": "Version tags for the October screen"
+   },
+   {
+    "t": 1798809554,
+    "s": "Merge branch 'pc' of https://github.com/dcondax1-wq/Olympus into day-0101-october"
+   },
+   {
+    "t": 1798809554,
+    "s": "JARVIS on a computer: the screen of October 7 is back as a working page (?pc=october), not the default"
+   },
+   {
+    "t": 1798804147,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798804103,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798804095,
+    "s": "STATE: Fri 01-01 morning chat, Monday keep-alive checked"
+   },
+   {
+    "t": 1798783211,
+    "s": "STATE: the massive JARVIS wave is live since 12:59 AM ET"
+   },
    {
     "t": 1798782941,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
@@ -3818,42 +3854,6 @@
    {
     "t": 1798777696,
     "s": "Board: note that the price data is stale"
-   },
-   {
-    "t": 1798777351,
-    "s": "JARVIS: forget that clears it everywhere, he is the person just asked about, his own question is no record; t…"
-   },
-   {
-    "t": 1798777009,
-    "s": "JARVIS: no invented memory for 'she said', who do I owe, push a task moves it, next month is not tomorrow, wh…"
-   },
-   {
-    "t": 1798776607,
-    "s": "Merge branch 'night-0101-guard' of https://github.com/dcondax1-wq/Olympus into night-0101-join"
-   },
-   {
-    "t": 1798776596,
-    "s": "Merge branch 'pc' of https://github.com/dcondax1-wq/Olympus into night-0101-join"
-   },
-   {
-    "t": 1798776585,
-    "s": "JARVIS: with a key a slow source never stands before the mind, deeper questions go to it, stories are no weat…"
-   },
-   {
-    "t": 1798775971,
-    "s": "GUARD part two: a dropped don't needs his yes, joined page tests, HOLES2 and report"
-   },
-   {
-    "t": 1798775755,
-    "s": "JARVIS: the gym is not a client, a Mac that is not paired says so, the PC keeps its own sentences"
-   },
-   {
-    "t": 1798775399,
-    "s": "Merge branch 'night-0101-join' of https://github.com/dcondax1-wq/Olympus into night-0101-guard"
-   },
-   {
-    "t": 1798775398,
-    "s": "GUARD part two: danger before a shop list, one yes for one question, practice calls write nothing real, a pla…"
    }
   ],
   "branches": [
