@@ -1,7 +1,7 @@
 {
  "v": 1,
  "title": "Your trading week",
- "built": "2027-01-01 13:15 ET",
+ "built": "2027-01-01 15:43 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-12-28",
@@ -10,7 +10,7 @@
   "complete": false,
   "sessions_done": 4
  },
- "pc": "PC last reported Jan 1 13:05 ET",
+ "pc": "PC last reported Jan 1 15:26 ET",
  "accounts": [
   {
    "key": "zlarior",
@@ -195,12 +195,12 @@
   "items": [
    "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)",
    "vault: rebuilt for this landing (tools/obsidian_brain.py)",
+   "JARVIS at full power: answers the world, opens apps, calls on Discord, every dashboard by voice,...",
    "Every page moves: guard in the olympus area, Trading's size limit, STATE",
    "Version tags for the motion script and the Settings switch",
    "Every page of his moves, whatever the computer's reduce-motion setting says; one switch in...",
    "JARVIS phone screen: the sorted ramble card keeps its own ground and padding, its buttons fit",
-   "Mind test types into his question field, not the first field on the page",
-   "Lead finder test types into his question field, not the first field on the page"
+   "Mind test types into his question field, not the first field on the page"
   ]
  },
  "next": {
@@ -344,6 +344,6 @@
  "sources": {
   "trades": "PC status post, trade log",
   "plan_updated": "2026-12-18",
-  "board_pc": "Jan 1 13:05 ET"
+  "board_pc": "Jan 1 15:26 ET"
  }
 }
