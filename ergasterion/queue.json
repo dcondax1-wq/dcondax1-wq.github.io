@@ -1866,7 +1866,7 @@
  ],
  "events": [
   {
-   "t": 1798683060,
+   "t": 1798768560,
    "who": "dev",
    "kind": "run",
    "ok": true,
@@ -1874,7 +1874,7 @@
    "src": "research/runs"
   },
   {
-   "t": 1798683060,
+   "t": 1798768560,
    "who": "atlas",
    "kind": "run",
    "ok": true,
@@ -3368,30 +3368,6 @@
    "ok": true,
    "text": "Write-up (adopt-candidate): Eval sizing for a FRESH MFFU Builder 25K - room share, $ caps, first-hit, ATLAS in the eval",
    "src": "research/writeups/builder25k-eval-sizing-2026-11-17.md"
-  },
-  {
-   "t": 1794830400,
-   "who": "dev",
-   "kind": "writeup",
-   "ok": true,
-   "text": "Write-up (mixed): Rapid EOD 50K levers - different mixes per account, the Asia slot, give-up / withdrawal / day-cap rules",
-   "src": "research/writeups/rapid-levers-2026-11-16.md"
-  },
-  {
-   "t": 1794830400,
-   "who": "dev",
-   "kind": "writeup",
-   "ok": true,
-   "text": "Write-up (adopt-candidate): Three MFFU Builder levers for money sooner - a parallel fresh eval, the second Builder 25K, the funded payout…",
-   "src": "research/writeups/builder-levers-2026-11-16.md"
-  },
-  {
-   "t": 1794830400,
-   "who": "atlas",
-   "kind": "writeup",
-   "ok": true,
-   "text": "Write-up (promising): More strategies on ONE MFFU account - LIT + ATLAS () on the Builder 50K and on a Rapid EOD 50K",
-   "src": "research/writeups/stack-one-account-2026-11-16.md"
   }
  ],
  "pipeline": {
@@ -3758,7 +3734,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798761840,
+   "t": 1798778400,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3779,6 +3755,30 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1798777696,
+    "s": "Board: note that the price data is stale"
+   },
+   {
+    "t": 1798773372,
+    "s": "Agency bot 2026-12-31"
+   },
+   {
+    "t": 1798770626,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798770568,
+    "s": "Nightly learning 2026-12-31"
+   },
+   {
+    "t": 1798766929,
+    "s": "STATE: the massive JARVIS wave is running, sixteen teams"
+   },
+   {
+    "t": 1798762045,
+    "s": "STATE: the hour his voice and the short screen went live"
+   },
    {
     "t": 1798761838,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
@@ -3854,58 +3854,8 @@
    {
     "t": 1798735137,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1798735046,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1798735036,
-    "s": "STATE: JARVIS wave one joined"
-   },
-   {
-    "t": 1798734913,
-    "s": "JARVIS: no signal is said as no signal, not as a town that does not exist"
-   },
-   {
-    "t": 1798734301,
-    "s": "JARVIS wave one: ideas, bills and goals hear his own words first; two lists in one line; a hidden name out of…"
-   },
-   {
-    "t": 1798733482,
-    "s": "JARVIS: danger first, words out of a page are no order, exact sums, the other one; his own names never go out…"
-   },
-   {
-    "t": 1798733011,
-    "s": "JARVIS: a note, idea, reminder or message keeps every word; half a sentence is never looked up on the web"
    }
   ],
-  "branches": [
-   {
-    "name": "worktree-agent-a280f8518b471d0aa",
-    "t": 1794697955,
-    "s": "OLYMPUS backup: the code is on branch pc"
-   },
-   {
-    "name": "worktree-agent-a9401dcfc210931a8",
-    "t": 1794697955,
-    "s": "OLYMPUS backup: the code is on branch pc"
-   },
-   {
-    "name": "worktree-agent-ab0f2d86185974d78",
-    "t": 1794697955,
-    "s": "OLYMPUS backup: the code is on branch pc"
-   },
-   {
-    "name": "worktree-agent-aba68264ffde19812",
-    "t": 1794697955,
-    "s": "OLYMPUS backup: the code is on branch pc"
-   },
-   {
-    "name": "worktree-agent-acd550450e3ed4302",
-    "t": 1794697955,
-    "s": "OLYMPUS backup: the code is on branch pc"
-   }
-  ]
+  "branches": []
  }
 }
