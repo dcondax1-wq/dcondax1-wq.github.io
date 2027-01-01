@@ -1,14 +1,14 @@
 {
  "v": 1,
  "title": "Your trading week",
- "built": "2027-01-01 15:56 ET",
+ "built": "2027-01-01 16:08 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-12-28",
   "to": "2027-01-01",
   "label": "Dec 28 - Jan 1",
-  "complete": false,
-  "sessions_done": 4
+  "complete": true,
+  "sessions_done": 5
  },
  "pc": "PC last reported Jan 1 15:26 ET",
  "accounts": [
@@ -159,7 +159,7 @@
     4.98
    ],
    "exp_src": "backtest_live.json (2026 Jul-Oct / Jan-Jun)",
-   "exp_usd_week": 491.0,
+   "exp_usd_week": 613.0,
    "plan_usd_month": 2656.0,
    "verdict": "paused",
    "why": "Trading is off until Feb 1 (your call)."
@@ -180,7 +180,7 @@
     2.75
    ],
    "exp_src": "edge_health.json (40-session medians, 2026)",
-   "exp_usd_week": 92.0,
+   "exp_usd_week": 115.0,
    "plan_usd_month": 500.0,
    "verdict": "paused",
    "why": "Trading is off until Feb 1 (your call)."
@@ -193,14 +193,14 @@
  "changes": {
   "n": 200,
   "items": [
+   "JARVIS: the small JARVIS on every page stays on 911 and 988 until he is safe",
    "JARVIS: in an emergency no app opens over 911 or 988, 'I am safe' ends it, calls to a friend go...",
    "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)",
    "vault: rebuilt for this landing (tools/obsidian_brain.py)",
    "JARVIS at full power: answers the world, opens apps, calls on Discord, every dashboard by voice,...",
    "Every page moves: guard in the olympus area, Trading's size limit, STATE",
    "Version tags for the motion script and the Settings switch",
-   "Every page of his moves, whatever the computer's reduce-motion setting says; one switch in...",
-   "JARVIS phone screen: the sorted ramble card keeps its own ground and padding, its buttons fit"
+   "Every page of his moves, whatever the computer's reduce-motion setting says; one switch in..."
   ]
  },
  "next": {
