@@ -3574,7 +3574,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798889760,
+   "t": 1798892880,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3595,6 +3595,18 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1798892876,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798892846,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798892839,
+    "s": "JARVIS everyday commands: put milk on my shopping list adds it, a saved note is said as it is, the whole bill…"
+   },
    {
     "t": 1798889734,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
@@ -3682,18 +3694,6 @@
    {
     "t": 1798827307,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
-   },
-   {
-    "t": 1798827260,
-    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1798827252,
-    "s": "Every page moves: guard in the olympus area, Trading's size limit, STATE"
-   },
-   {
-    "t": 1798827095,
-    "s": "Version tags for the motion script and the Settings switch"
    }
   ],
   "branches": [
