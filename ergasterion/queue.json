@@ -3734,7 +3734,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798843500,
+   "t": 1798849920,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3755,6 +3755,18 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1798849854,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798849756,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798849749,
+    "s": "JARVIS: danger is answered first with 911 / 988, also with no signal; the Agency page moves by itself; secret…"
+   },
    {
     "t": 1798843456,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
@@ -3842,18 +3854,6 @@
    {
     "t": 1798822935,
     "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
-   },
-   {
-    "t": 1798822890,
-    "s": "JARVIS October screen: the war room stands free of the panels, its way out is under the head; tests"
-   },
-   {
-    "t": 1798822354,
-    "s": "STATE: the second brain moves by itself, live"
-   },
-   {
-    "t": 1798821942,
-    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
    }
   ],
   "branches": [

@@ -1,7 +1,7 @@
 {
  "v": 1,
  "title": "Your trading week",
- "built": "2027-01-01 17:44 ET",
+ "built": "2027-01-01 19:32 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-12-28",
@@ -195,12 +195,12 @@
   "items": [
    "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)",
    "vault: rebuilt for this landing (tools/obsidian_brain.py)",
+   "JARVIS: danger is answered first with 911 / 988, also with no signal; the Agency page moves by...",
    "JARVIS talk: every spoken turn sends, on every road",
    "JARVIS: the small JARVIS on every page stays on 911 and 988 until he is safe",
    "JARVIS: in an emergency no app opens over 911 or 988, 'I am safe' ends it, calls to a friend go...",
    "JARVIS at full power: answers the world, opens apps, calls on Discord, every dashboard by voice,...",
-   "Every page moves: guard in the olympus area, Trading's size limit, STATE",
-   "Version tags for the motion script and the Settings switch"
+   "Every page moves: guard in the olympus area, Trading's size limit, STATE"
   ]
  },
  "next": {
