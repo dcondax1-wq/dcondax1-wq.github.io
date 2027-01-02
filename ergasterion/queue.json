@@ -3574,7 +3574,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798864680,
+   "t": 1798884420,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3595,6 +3595,22 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1798884372,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798884278,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798884269,
+    "s": "JARVIS night 01-02: the talking games, his price book, his orders and the help line keep their place"
+   },
+   {
+    "t": 1798879791,
+    "s": "JARVIS night 01-02: makes anything from one sentence, 3D effects, smarter talk, help first, second brain that…"
+   },
    {
     "t": 1798859790,
     "s": "Agency bot 2027-01-01"
@@ -3678,24 +3694,34 @@
    {
     "t": 1798825475,
     "s": "Merge branch 'pc' of https://github.com/dcondax1-wq/Olympus into day-0101-october-tests"
-   },
-   {
-    "t": 1798825280,
-    "s": "JARVIS phone screen: the sorted ramble card keeps its own ground and padding, its buttons fit"
-   },
-   {
-    "t": 1798825140,
-    "s": "Mind test types into his question field, not the first field on the page"
-   },
-   {
-    "t": 1798824020,
-    "s": "Lead finder test types into his question field, not the first field on the page"
-   },
-   {
-    "t": 1798823226,
-    "s": "Merge pc (war room, live talk, Stop) into the JARVIS test branch"
    }
   ],
-  "branches": []
+  "branches": [
+   {
+    "name": "worktree-agent-a280f8518b471d0aa",
+    "t": 1794697955,
+    "s": "OLYMPUS backup: the code is on branch pc"
+   },
+   {
+    "name": "worktree-agent-a9401dcfc210931a8",
+    "t": 1794697955,
+    "s": "OLYMPUS backup: the code is on branch pc"
+   },
+   {
+    "name": "worktree-agent-ab0f2d86185974d78",
+    "t": 1794697955,
+    "s": "OLYMPUS backup: the code is on branch pc"
+   },
+   {
+    "name": "worktree-agent-aba68264ffde19812",
+    "t": 1794697955,
+    "s": "OLYMPUS backup: the code is on branch pc"
+   },
+   {
+    "name": "worktree-agent-acd550450e3ed4302",
+    "t": 1794697955,
+    "s": "OLYMPUS backup: the code is on branch pc"
+   }
+  ]
  }
 }

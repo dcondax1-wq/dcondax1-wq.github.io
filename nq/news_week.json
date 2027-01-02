@@ -1,9 +1,9 @@
 {
  "v": 1,
  "src": "data/news/events.csv (the bot's high-impact US calendar), copied by tools/nqdash_export.py",
- "built": "2027-01-01",
- "from": "2026-12-25",
- "to": "2027-01-29",
+ "built": "2027-01-02",
+ "from": "2026-12-26",
+ "to": "2027-01-30",
  "events": [
   {
    "date": "2026-12-30",
