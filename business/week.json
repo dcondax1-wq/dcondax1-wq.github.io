@@ -1,7 +1,7 @@
 {
  "v": 1,
  "title": "Your trading week",
- "built": "2027-01-02 05:07 ET",
+ "built": "2027-01-02 06:36 ET",
  "built_by": "tools/weekly_review.py",
  "week": {
   "from": "2026-12-28",
@@ -195,12 +195,12 @@
   "items": [
    "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)",
    "vault: rebuilt for this landing (tools/obsidian_brain.py)",
+   "JARVIS second update 01-02: 13 more trades, 90 more papers, undo takes back what changed last,...",
    "JARVIS night 01-02: the talking games, his price book, his orders and the help line keep their place",
    "JARVIS night 01-02: makes anything from one sentence, 3D effects, smarter talk, help first, second...",
    "Agency bot 2027-01-01",
    "Nightly learning 2027-01-01",
-   "JARVIS: danger is answered first with 911 / 988, also with no signal; the Agency page moves by...",
-   "JARVIS talk: every spoken turn sends, on every road"
+   "JARVIS: danger is answered first with 911 / 988, also with no signal; the Agency page moves by..."
   ]
  },
  "next": {

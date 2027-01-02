@@ -3574,7 +3574,7 @@
    "src": "money/sibyl.json"
   },
   {
-   "t": 1798884420,
+   "t": 1798889760,
    "who": "oikos",
    "kind": "money",
    "ok": true,
@@ -3595,6 +3595,18 @@
  "git": {
   "available": true,
   "commits": [
+   {
+    "t": 1798889734,
+    "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
+   },
+   {
+    "t": 1798889703,
+    "s": "vault: rebuilt for this landing (tools/obsidian_brain.py)"
+   },
+   {
+    "t": 1798889697,
+    "s": "JARVIS second update 01-02: 13 more trades, 90 more papers, undo takes back what changed last, money papers r…"
+   },
    {
     "t": 1798884372,
     "s": "site data: rebuilt for this ship, hidden bots out of the public copies (tools/ship.py)"
@@ -3682,18 +3694,6 @@
    {
     "t": 1798827095,
     "s": "Version tags for the motion script and the Settings switch"
-   },
-   {
-    "t": 1798826954,
-    "s": "Merge branch 'day-0101-october-tests' of https://github.com/dcondax1-wq/Olympus into day-0101p-motion"
-   },
-   {
-    "t": 1798826954,
-    "s": "Every page of his moves, whatever the computer's reduce-motion setting says; one switch in Settings holds the…"
-   },
-   {
-    "t": 1798825475,
-    "s": "Merge branch 'pc' of https://github.com/dcondax1-wq/Olympus into day-0101-october-tests"
    }
   ],
   "branches": [
